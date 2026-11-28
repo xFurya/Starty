@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-29T00:15:28+03:00",
- "checked": "2026-11-28T21:44:26.766128+00:00",
- "complete": false,
+ "generated": "2026-11-29T00:46:11+03:00",
+ "checked": "2026-11-29T00:46:11+03:00",
+ "complete": true,
  "epoch": 1,
  "facts_version": "9",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "fail",
+  "Golden Skate": "ok",
   "ФФКМ": "ok",
   "Самара": "ok"
  },
@@ -72444,7 +72444,7 @@
      "who": "Lucca Dijkhuizen"
     }
    ],
-   "proto": null
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "isu:isu-gp-nhk-trophy-2026:men-senior-pp",
@@ -73029,7 +73029,7 @@
      "who": "Jakub Tykal"
     }
    ],
-   "proto": null
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "isu:isu-cs-pge-warsaw-cup-2026:women-senior-kp",
@@ -73844,7 +73844,7 @@
    "seg": "КП",
    "title": "Skate Celje — женщины КП",
    "start": "2026-11-28T21:15:00+03:00",
-   "end": "2026-11-28T22:33:00+03:00",
+   "end": "2026-11-28T22:35:00+03:00",
    "venue": "Celje, Slovenia",
    "intl": true,
    "broadcast": [],
@@ -73882,7 +73882,7 @@
      "points": "54.62"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Alexandra Feigin — 62.63\n2. Barbora Tykalova — 60.57\n3. Julija Lovrencic — 54.62\n\nНачало: 21:15 МСК",
+   "desc": "Итог:\n1. Alexandra Feigin — 62.63\n2. Barbora Tykalova — 60.57\n3. Julija Lovrencic — 54.62\n\nПримечательное:\n• Alexandra Feigin — Личный рекорд за КП: 62.63 (был 60.90)\n• Barbora Tykalova — Личный рекорд за КП: 60.57 (был 54.16)\n• Julija Lovrencic — Личный рекорд за КП: 54.62 (был 51.94)\n\nНачало: 21:15 МСК",
    "field": [
     {
      "name": "Barbora Tykalova",
@@ -73898,7 +73898,7 @@
      "nation": "SRB",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "42.63",
      "time": "21:27"
     },
@@ -73916,7 +73916,7 @@
      "nation": "SRB",
      "no": 5,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "40.59",
      "time": "21:43"
     },
@@ -73943,7 +73943,7 @@
      "nation": "SRB",
      "no": 8,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "45.14",
      "time": "22:04"
     },
@@ -73952,27 +73952,27 @@
      "nation": "ROU",
      "no": 10,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "44.21",
      "time": "22:15"
     },
     {
      "name": "Melisa Basturk",
      "nation": "TUR",
-     "time": "22:20",
      "no": 11,
      "warmup": 2,
      "place": 10,
-     "points": "28.62"
+     "points": "28.62",
+     "time": "22:20"
     },
     {
      "name": "Ula Zadnikar",
      "nation": "SLO",
-     "time": "22:26",
      "no": 12,
      "warmup": 2,
      "place": 5,
-     "points": "49.79"
+     "points": "49.79",
+     "time": "22:26"
     }
    ],
    "absences": {
@@ -73983,7 +73983,6 @@
      "status": "WD"
     }
    },
-   "provisional": true,
    "live": {
     "idx": "https://dev.mbit.si/EC/skcel2026/index.htm",
     "seg": "https://dev.mbit.si/EC/skcel2026/SEG003.htm",
@@ -73994,16 +73993,33 @@
      "Barbora TYKALOVA": "Barbora Tykalova",
      "Julija LOVRENCIC": "Julija Lovrencic",
      "Ulla NIEMINEN": "Ulla Nieminen",
+     "Ula ZADNIKAR": "Ula Zadnikar",
      "Ana SCEPANOVIC": "Ana Scepanovic",
      "Ana Sofia BESCHEA": "Ana Sofia Beschea",
      "Mariia KRYZHOVA": "Mariia Kryzhova",
      "Dunja TRESNJIC": "Dunja Tresnjic",
-     "Melisa BASTURK": "Melisa Basturk",
-     "Ula ZADNIKAR": "Ula Zadnikar"
+     "Melisa BASTURK": "Melisa Basturk"
     },
     "basis": "judges"
    },
-   "proto": null
+   "facts": [
+    {
+     "who": "Alexandra Feigin",
+     "text": "Личный рекорд за КП: 62.63 (был 60.90)",
+     "kind": "score"
+    },
+    {
+     "who": "Barbora Tykalova",
+     "text": "Личный рекорд за КП: 60.57 (был 54.16)",
+     "kind": "score"
+    },
+    {
+     "who": "Julija Lovrencic",
+     "text": "Личный рекорд за КП: 54.62 (был 51.94)",
+     "kind": "score"
+    }
+   ],
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "isu:isu-cs-pge-warsaw-cup-2026:pairs-senior-pp",
@@ -74255,110 +74271,20 @@
    "seg": "КП",
    "title": "Skate Celje — мужчины КП",
    "start": "2026-11-28T22:45:00+03:00",
-   "end": "2026-11-28T23:35:00+03:00",
+   "end": "2026-11-28T23:30:00+03:00",
    "venue": "Celje, Slovenia",
    "intl": true,
    "broadcast": [],
-   "ours": [
-    {
-     "name": "Лев Лазарев",
-     "nation": "RUS",
-     "time": "23:17",
-     "no": 5,
-     "warmup": 2
-    }
-   ],
+   "ours": [],
    "athletes": [
     "Alessandro Liberatore",
     "Anton Skoficz",
     "David Sedej",
     "Furkan Emre Incel",
     "Mikayel Salazaryan",
-    "Лев Лазарев",
     "Макар Николаев"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Итог:\n1. David Sedej — 70.40\n2. Макар Николаев — 68.51\n3. Mikayel Salazaryan — 63.14\n\nПримечательное:\n• David Sedej — Личный рекорд за КП: 70.40 (был 62.81)\n• Макар Николаев — Личный рекорд за КП: 68.51 (был 66.52)\n• Mikayel Salazaryan — Личный рекорд за КП: 63.14 (был 62.35)\n\nРоссияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
-   "field": [
-    {
-     "name": "Furkan Emre Incel",
-     "nation": "TUR",
-     "time": "22:51",
-     "no": 1,
-     "warmup": 1,
-     "place": 6,
-     "points": "49.09"
-    },
-    {
-     "name": "Макар Николаев",
-     "nation": "GEO",
-     "time": "22:57",
-     "no": 2,
-     "warmup": 1,
-     "place": 2,
-     "points": "68.51"
-    },
-    {
-     "name": "Mikayel Salazaryan",
-     "nation": "ARM",
-     "time": "23:02",
-     "no": 3,
-     "warmup": 1,
-     "place": 3,
-     "points": "63.14"
-    },
-    {
-     "name": "Anton Skoficz",
-     "nation": "AUT",
-     "time": "23:12",
-     "no": 4,
-     "warmup": 2,
-     "place": 4,
-     "points": "59.73"
-    },
-    {
-     "name": "Лев Лазарев",
-     "nation": "RUS",
-     "time": "23:17",
-     "no": 5,
-     "warmup": 2
-    },
-    {
-     "name": "Alessandro Liberatore",
-     "nation": "SLO",
-     "time": "23:23",
-     "no": 6,
-     "warmup": 2,
-     "place": 5,
-     "points": "51.63"
-    },
-    {
-     "name": "David Sedej",
-     "nation": "SLO",
-     "time": "23:28",
-     "no": 7,
-     "warmup": 2,
-     "place": 1,
-     "points": "70.40"
-    }
-   ],
-   "live": {
-    "idx": "https://dev.mbit.si/EC/skcel2026/index.htm",
-    "seg": "https://dev.mbit.si/EC/skcel2026/SEG001.htm",
-    "cat": null,
-    "first": null,
-    "names": {
-     "Furkan Emre INCEL": "Furkan Emre Incel",
-     "Makar NIKOLAEV": "Макар Николаев",
-     "Mikayel SALAZARYAN": "Mikayel Salazaryan",
-     "Anton SKOFICZ": "Anton Skoficz",
-     "Lev LAZAREV": "Лев Лазарев",
-     "Alessandro LIBERATORE": "Alessandro Liberatore",
-     "David SEDEJ": "David Sedej"
-    },
-    "basis": "judges"
-   },
-   "proto": null,
    "podium": [
     {
      "place": 1,
@@ -74379,6 +74305,83 @@
      "points": "63.14"
     }
    ],
+   "desc": "Итог:\n1. David Sedej — 70.40\n2. Макар Николаев — 68.51\n3. Mikayel Salazaryan — 63.14\n\nПримечательное:\n• David Sedej — Личный рекорд за КП: 70.40 (был 62.81)\n• Макар Николаев — Личный рекорд за КП: 68.51 (был 66.52)\n• Mikayel Salazaryan — Личный рекорд за КП: 63.14 (был 62.35)\n\nНачало: 22:45 МСК",
+   "field": [
+    {
+     "name": "Furkan Emre Incel",
+     "nation": "TUR",
+     "no": 1,
+     "warmup": 1,
+     "place": 6,
+     "points": "49.09",
+     "time": "22:51"
+    },
+    {
+     "name": "Макар Николаев",
+     "nation": "GEO",
+     "no": 2,
+     "warmup": 1,
+     "place": 2,
+     "points": "68.51",
+     "time": "22:57"
+    },
+    {
+     "name": "Mikayel Salazaryan",
+     "nation": "ARM",
+     "no": 3,
+     "warmup": 1,
+     "place": 3,
+     "points": "63.14",
+     "time": "23:02"
+    },
+    {
+     "name": "Anton Skoficz",
+     "nation": "AUT",
+     "no": 4,
+     "warmup": 2,
+     "place": 4,
+     "points": "59.73",
+     "time": "23:12"
+    },
+    {
+     "name": "Alessandro Liberatore",
+     "nation": "SLO",
+     "no": 6,
+     "warmup": 2,
+     "place": 5,
+     "points": "51.63",
+     "time": "23:23"
+    },
+    {
+     "name": "David Sedej",
+     "nation": "SLO",
+     "no": 7,
+     "warmup": 2,
+     "place": 1,
+     "points": "70.40",
+     "time": "23:28"
+    }
+   ],
+   "absences": {
+    "Лев Лазарев": {
+     "status": "WD"
+    }
+   },
+   "live": {
+    "idx": "https://dev.mbit.si/EC/skcel2026/index.htm",
+    "seg": "https://dev.mbit.si/EC/skcel2026/SEG001.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "David SEDEJ": "David Sedej",
+     "Makar NIKOLAEV": "Макар Николаев",
+     "Mikayel SALAZARYAN": "Mikayel Salazaryan",
+     "Anton SKOFICZ": "Anton Skoficz",
+     "Alessandro LIBERATORE": "Alessandro Liberatore",
+     "Furkan Emre INCEL": "Furkan Emre Incel"
+    },
+    "basis": "judges"
+   },
    "facts": [
     {
      "who": "David Sedej",
@@ -74395,7 +74398,8 @@
      "text": "Личный рекорд за КП: 63.14 (был 62.35)",
      "kind": "score"
     }
-   ]
+   ],
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "gs:skate-celje:women-junior-pp",
@@ -74750,7 +74754,7 @@
     },
     "basis": null
    },
-   "proto": null
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "isu:isu-cs-pge-warsaw-cup-2026:women-senior-pp",
@@ -75163,7 +75167,7 @@
     },
     "basis": null
    },
-   "proto": null
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "gs:skate-celje:women-senior-pp",
@@ -75174,32 +75178,25 @@
    "seg": "ПП",
    "title": "Skate Celje — женщины ПП",
    "start": "2026-11-29T16:00:00+03:00",
-   "end": "2026-11-29T17:45:00+03:00",
+   "end": "2026-11-29T17:20:00+03:00",
    "venue": "Celje, Slovenia",
    "intl": true,
    "broadcast": [],
-   "ours": [
-    {
-     "name": "Камилла Нелюбова",
-     "nation": "RUS"
-    }
-   ],
+   "ours": [],
    "athletes": [
     "Alexandra Feigin",
     "Ana Scepanovic",
     "Ana Sofia Beschea",
-    "Andrea Montesinos Cantu",
     "Barbora Tykalova",
     "Dunja Tresnjic",
     "Julija Lovrencic",
     "Mariia Kryzhova",
     "Melisa Basturk",
     "Ula Zadnikar",
-    "Ulla Nieminen",
-    "Камилла Нелюбова"
+    "Ulla Nieminen"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Россияне:\n• Камилла Нелюбова\n\nНачало: 16:00 МСК",
+   "desc": "Начало: 16:00 МСК",
    "field": [
     {
      "name": "Alexandra Feigin",
@@ -75212,10 +75209,6 @@
     {
      "name": "Ana Sofia Beschea",
      "nation": "ROU"
-    },
-    {
-     "name": "Andrea Montesinos Cantu",
-     "nation": "MEX"
     },
     {
      "name": "Barbora Tykalova",
@@ -75244,10 +75237,6 @@
     {
      "name": "Ulla Nieminen",
      "nation": "FIN"
-    },
-    {
-     "name": "Камилла Нелюбова",
-     "nation": "RUS"
     }
    ],
    "live": {
@@ -75257,21 +75246,19 @@
     "first": "https://dev.mbit.si/EC/skcel2026/SEG003.htm",
     "names": {
      "Melisa BASTURK": "Melisa Basturk",
-     "Ana Sofia BESCHEA": "Ana Sofia Beschea",
-     "Alexandra FEIGIN": "Alexandra Feigin",
-     "Mariia KRYZHOVA": "Mariia Kryzhova",
-     "Julija LOVRENCIC": "Julija Lovrencic",
-     "Andrea MONTESINOS CANTU": "Andrea Montesinos Cantu",
-     "Kamilla NELIUBOVA": "Камилла Нелюбова",
-     "Ulla NIEMINEN": "Ulla Nieminen",
-     "Ana SCEPANOVIC": "Ana Scepanovic",
      "Dunja TRESNJIC": "Dunja Tresnjic",
+     "Mariia KRYZHOVA": "Mariia Kryzhova",
+     "Ana Sofia BESCHEA": "Ana Sofia Beschea",
+     "Ana SCEPANOVIC": "Ana Scepanovic",
+     "Ula ZADNIKAR": "Ula Zadnikar",
+     "Ulla NIEMINEN": "Ulla Nieminen",
+     "Julija LOVRENCIC": "Julija Lovrencic",
      "Barbora TYKALOVA": "Barbora Tykalova",
-     "Ula ZADNIKAR": "Ula Zadnikar"
+     "Alexandra FEIGIN": "Alexandra Feigin"
     },
     "basis": null
    },
-   "proto": null
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:dance-junior-pt",
@@ -75410,56 +75397,64 @@
    "level": "senior",
    "seg": "ПП",
    "title": "Skate Celje — мужчины ПП",
-   "start": "2026-11-29T17:44:00+03:00",
-   "end": "2026-11-29T18:49:00+03:00",
+   "start": "2026-11-29T17:30:00+03:00",
+   "end": "2026-11-29T18:18:00+03:00",
    "venue": "Celje, Slovenia",
    "intl": true,
    "broadcast": [],
-   "ours": [
-    {
-     "name": "Лев Лазарев",
-     "nation": "RUS"
-    }
-   ],
+   "ours": [],
    "athletes": [
     "Alessandro Liberatore",
     "Anton Skoficz",
     "David Sedej",
     "Furkan Emre Incel",
     "Mikayel Salazaryan",
-    "Лев Лазарев",
     "Макар Николаев"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Россияне:\n• Лев Лазарев\n\nНачало: 17:44 МСК",
+   "desc": "Начало: 17:30 МСК",
    "field": [
     {
+     "name": "Furkan Emre Incel",
+     "nation": "TUR",
+     "time": "17:36",
+     "no": 1,
+     "warmup": 1
+    },
+    {
      "name": "Alessandro Liberatore",
-     "nation": "SLO"
+     "nation": "SLO",
+     "time": "17:43",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Anton Skoficz",
-     "nation": "AUT"
-    },
-    {
-     "name": "David Sedej",
-     "nation": "SLO"
-    },
-    {
-     "name": "Furkan Emre Incel",
-     "nation": "TUR"
+     "nation": "AUT",
+     "time": "17:50",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Mikayel Salazaryan",
-     "nation": "ARM"
-    },
-    {
-     "name": "Лев Лазарев",
-     "nation": "RUS"
+     "nation": "ARM",
+     "time": "17:57",
+     "no": 4,
+     "warmup": 1
     },
     {
      "name": "Макар Николаев",
-     "nation": "GEO"
+     "nation": "GEO",
+     "time": "18:03",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "David Sedej",
+     "nation": "SLO",
+     "time": "18:10",
+     "no": 6,
+     "warmup": 1
     }
    ],
    "live": {
@@ -75469,16 +75464,15 @@
     "first": "https://dev.mbit.si/EC/skcel2026/SEG001.htm",
     "names": {
      "Furkan Emre INCEL": "Furkan Emre Incel",
-     "Lev LAZAREV": "Лев Лазарев",
      "Alessandro LIBERATORE": "Alessandro Liberatore",
-     "Makar NIKOLAEV": "Макар Николаев",
+     "Anton SKOFICZ": "Anton Skoficz",
      "Mikayel SALAZARYAN": "Mikayel Salazaryan",
-     "David SEDEJ": "David Sedej",
-     "Anton SKOFICZ": "Anton Skoficz"
+     "Makar NIKOLAEV": "Макар Николаев",
+     "David SEDEJ": "David Sedej"
     },
     "basis": null
    },
-   "proto": null
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:dance-senior-pt",
@@ -94137,12 +94131,14 @@
   {
    "n": "Августина Устинова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "81eb6ca18ef5"
   },
   {
    "n": "Авелина Бердоносова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "ec143b424ef7"
   },
   {
    "n": "Агата Монаширова / Алексей Тамеев",
@@ -94187,7 +94183,8 @@
   {
    "n": "Аделина Усманова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "3af51e814487"
   },
   {
    "n": "Аделия Петросян",
@@ -94340,7 +94337,8 @@
   {
    "n": "Александра Васенева / Максим Ситько",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "1e967ec110a6"
   },
   {
    "n": "Александра Гришина",
@@ -94483,7 +94481,8 @@
   {
    "n": "Алена Кривоносова / Андрей Анисимов",
    "c": "RUS",
-   "k": "p"
+   "k": "p",
+   "p": "e878a45e1b27"
   },
   {
    "n": "Алеся Тиуртьева",
@@ -94672,7 +94671,8 @@
   {
    "n": "Алёна Клопова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "7562b47657c4"
   },
   {
    "n": "Алёна Принёва",
@@ -94768,12 +94768,14 @@
   {
    "n": "Анастасия Иванкевич / Георгий Павловский",
    "c": "RUS",
-   "k": "P"
+   "k": "P",
+   "p": "b56a17da65cf"
   },
   {
    "n": "Анастасия Кондык",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "1cbce52fb720"
   },
   {
    "n": "Анастасия Лебедева / Никита Пыльной",
@@ -94850,7 +94852,8 @@
   {
    "n": "Анастасия Уткина / Артемий Мохов",
    "c": "RUS",
-   "k": "P"
+   "k": "P",
+   "p": "621219684f50"
   },
   {
    "n": "Анастасия Фурсова",
@@ -94903,7 +94906,8 @@
   {
    "n": "Ангелина Сенько / Вадим Кайзер",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "bcd444772ee1"
   },
   {
    "n": "Ангелина Сенько / Тимофей Пилипенко",
@@ -95064,7 +95068,8 @@
   {
    "n": "Анна Карпук / Илья Миронов",
    "c": "RUS",
-   "k": "p"
+   "k": "p",
+   "p": "9d0a25f76acf"
   },
   {
    "n": "Анна Коломенская / Артём Фролов",
@@ -95081,7 +95086,8 @@
   {
    "n": "Анна Ляшенко / Пётр Алексеенко",
    "c": "RUS",
-   "k": "p"
+   "k": "p",
+   "p": "d916587d0c97"
   },
   {
    "n": "Анна Матвеева",
@@ -95280,7 +95286,8 @@
   {
    "n": "Арина Новикова / Кирилл Лихачев",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "b33df8f11b24"
   },
   {
    "n": "Арина Ореховская",
@@ -95471,7 +95478,8 @@
   {
    "n": "Валерия Иорданова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "11af90574f83"
   },
   {
    "n": "Валерия Литвинчёва",
@@ -95514,7 +95522,8 @@
   {
    "n": "Варвара Авдеева",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "346f292d4a9c"
   },
   {
    "n": "Варвара Воронина",
@@ -95525,7 +95534,8 @@
   {
    "n": "Варвара Гарибян",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "250dfe490b7c"
   },
   {
    "n": "Варвара Гордиенко",
@@ -95711,7 +95721,8 @@
   {
    "n": "Вероника Шиленкова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "694ab8bd2973"
   },
   {
    "n": "Вероника Яметова",
@@ -96143,7 +96154,8 @@
   {
    "n": "Дарья Балясникова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "0412f219c13c"
   },
   {
    "n": "Дарья Дрожжина",
@@ -96166,7 +96178,8 @@
   {
    "n": "Дарья Кардаполова / Антон Рязанов",
    "c": "RUS",
-   "k": "P"
+   "k": "P",
+   "p": "34381eb81375"
   },
   {
    "n": "Дарья Кузнецова",
@@ -96185,7 +96198,8 @@
   {
    "n": "Дарья Парфенова / Павел Николаев",
    "c": "RUS",
-   "k": "P"
+   "k": "P",
+   "p": "c1873e7f47ce"
   },
   {
    "n": "Дарья Романенко",
@@ -96235,7 +96249,8 @@
   {
    "n": "Дарья Хришкова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "044c33ac26c6"
   },
   {
    "n": "Дарья Царегородцева",
@@ -96264,7 +96279,8 @@
   {
    "n": "Денис Никитин",
    "c": "RUS",
-   "k": "M"
+   "k": "M",
+   "p": "5226984b4a10"
   },
   {
    "n": "Денис Яшин",
@@ -96295,7 +96311,8 @@
   {
    "n": "Диана Сарвартинова / Игорь Зубцов",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "672f5b5da512"
   },
   {
    "n": "Диана Сашина",
@@ -96546,7 +96563,8 @@
   {
    "n": "Екатерина Андреева",
    "c": "BLR",
-   "k": "Wd"
+   "k": "Wd",
+   "p": "06b99a6def40"
   },
   {
    "n": "Екатерина Андреева / Дмитрий Блинов",
@@ -96565,12 +96583,14 @@
   {
    "n": "Екатерина Богданова / Ярослав Черняев",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "cc20aa7c0a3b"
   },
   {
    "n": "Екатерина Гейниш / Андрей Рудь",
    "c": "RUS",
-   "k": "p"
+   "k": "p",
+   "p": "a716af6d4f27"
   },
   {
    "n": "Екатерина Кольцова",
@@ -96851,7 +96871,8 @@
   {
    "n": "Елизавета Ширяева",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "992bd85e2f07"
   },
   {
    "n": "Елизавета Шичина",
@@ -96914,7 +96935,8 @@
   {
    "n": "Зоя Ковязина / Дмитрий Родионов",
    "c": "RUS",
-   "k": "P"
+   "k": "P",
+   "p": "9a8948c485bd"
   },
   {
    "n": "Зоя Пестова",
@@ -97209,7 +97231,8 @@
   {
    "n": "Кира Васильева",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "322ee891c5b0"
   },
   {
    "n": "Кира Гудаева",
@@ -97573,12 +97596,14 @@
   {
    "n": "Мадина Абзипарова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "afc033cd36cb"
   },
   {
    "n": "Майя Бабиченко / Максим Савинский",
    "c": "RUS",
-   "k": "P"
+   "k": "P",
+   "p": "c4d26fe856b6"
   },
   {
    "n": "Майя Сарафанова",
@@ -97645,7 +97670,8 @@
   {
    "n": "Макар Ушаков",
    "c": "RUS",
-   "k": "M"
+   "k": "M",
+   "p": "feb8300236f7"
   },
   {
    "n": "Максим Бадави",
@@ -97718,7 +97744,8 @@
   {
    "n": "Маргарита Сырова / Илья Павлинов",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "37b27a561fb3"
   },
   {
    "n": "Маргарита Энкина",
@@ -97768,7 +97795,8 @@
   {
    "n": "Мария Драчёва",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "8a1cc193f4f9"
   },
   {
    "n": "Мария Евтухина",
@@ -97810,7 +97838,8 @@
   {
    "n": "Мария Карпанова / Артем Устинов",
    "c": "RUS",
-   "k": "P"
+   "k": "P",
+   "p": "08a0595d5f2a"
   },
   {
    "n": "Мария Котова",
@@ -97875,7 +97904,8 @@
   {
    "n": "Мария Семенова / Илья Ивкин",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "15f9eea442e7"
   },
   {
    "n": "Мария Симонова",
@@ -97911,7 +97941,8 @@
   {
    "n": "Мария Чередниченко / Эмиль Хисамов",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "cb0ec522b991"
   },
   {
    "n": "Мария Черемисина / Григорий Мельников",
@@ -98040,7 +98071,8 @@
   {
    "n": "Милада Кожевникова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "92a596329e02"
   },
   {
    "n": "Милана Горицкова",
@@ -98403,7 +98435,8 @@
   {
    "n": "Полина Афанасьева / Максим Кузнецов",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "4f7dd51267b2"
   },
   {
    "n": "Полина Бершадская",
@@ -98480,12 +98513,14 @@
   {
    "n": "Полина Неганова / Степан Чучкалов",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "e23413dfb819"
   },
   {
    "n": "Полина Павликова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "889d1b775b92"
   },
   {
    "n": "Полина Пилипенко",
@@ -98568,7 +98603,8 @@
   {
    "n": "Полина Шишкина",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "8edb73c99bb9"
   },
   {
    "n": "Прохор Кухтенков",
@@ -98587,7 +98623,8 @@
   {
    "n": "Риана Ганиева",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "2a498faba6fe"
   },
   {
    "n": "Риана Кадырова",
@@ -98672,7 +98709,8 @@
   {
    "n": "Серафим Макеев",
    "c": "RUS",
-   "k": "M"
+   "k": "M",
+   "p": "5eba3668c1b1"
   },
   {
    "n": "Серафима Голубева",
@@ -98742,7 +98780,8 @@
   {
    "n": "София Загребаева / Иван Тертышников",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "a7257a03f45e"
   },
   {
    "n": "София Касинс",
@@ -99061,7 +99100,8 @@
   {
    "n": "Ульяна Бессонова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "d5776331c677"
   },
   {
    "n": "Ульяна Бобринева",
@@ -99152,12 +99192,14 @@
   {
    "n": "Эвелина Валиева / Даниил Лавриненко",
    "c": "RUS",
-   "k": "D"
+   "k": "D",
+   "p": "8ecea364c606"
   },
   {
    "n": "Эвелина Шестакова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "87d9b948125b"
   },
   {
    "n": "Эдуард Камоев",
@@ -99208,7 +99250,8 @@
   {
    "n": "Эмилия Марданова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "2543bb9a8d98"
   },
   {
    "n": "Эсмира Терегулова",
@@ -99219,7 +99262,8 @@
   {
    "n": "Юлиана Новиченкова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "6fbd4b71dbcd"
   },
   {
    "n": "Юлиана Черенёва",
@@ -99270,7 +99314,8 @@
   {
    "n": "Юлия Филимонова / Андрей Шадерков",
    "c": "RUS",
-   "k": "p"
+   "k": "p",
+   "p": "2259924e243a"
   },
   {
    "n": "Юлия Филимонова / Илья Пыльнев",
@@ -113436,14 +113481,16 @@
    "c": "RUS",
    "k": "",
    "was": "p",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "1ad50adc5965"
   },
   {
    "n": "Oliwia Strokosz",
    "c": "RUS",
    "k": "",
    "was": "w",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "3f122e725680"
   },
   {
    "n": "Kendall Erne",
@@ -113478,7 +113525,8 @@
    "c": "HUN",
    "k": "",
    "was": "D",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "aa784a9d1ef6"
   },
   {
    "n": "Rose Anne Marie Bordet / Hugo Tomas",
@@ -113564,7 +113612,8 @@
    "c": "FIN",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "403e7db80ec8"
   },
   {
    "n": "Maria Smaranda",
@@ -113600,7 +113649,8 @@
    "c": "CZE",
    "k": "",
    "was": "D",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "c25093820695"
   },
   {
    "n": "Alessandro Liberatore",
@@ -113635,7 +113685,8 @@
    "c": "EST",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "b41e34649469"
   },
   {
    "n": "Anastassiya Engelgardt",
@@ -113656,7 +113707,8 @@
    "c": "SWE",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "825cc70eb4a6"
   },
   {
    "n": "Siloe Nayeli Clai. Desbois-renaudin / Enzo Tomas",
@@ -113698,119 +113750,136 @@
    "c": "CRO",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "facdf82b510d"
   },
   {
    "n": "Martina Lucchi",
    "c": "ITA",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "873de4f0d803"
   },
   {
    "n": "Stefania Zagorovskaja",
    "c": "EST",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "83035ea06d40"
   },
   {
    "n": "Vilena Ivannikova",
    "c": "EST",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "5595ae3464b9"
   },
   {
    "n": "Alice Westling",
    "c": "SWE",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "f9b27aaec0e8"
   },
   {
    "n": "Alina Shavela",
    "c": "EST",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "69c249dcd531"
   },
   {
    "n": "Eleonora Ciferri",
    "c": "ITA",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "871cb28edd59"
   },
   {
    "n": "Natalie Tieva",
    "c": "FIN",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "2298a98de906"
   },
   {
    "n": "Pinja Peltola",
    "c": "FIN",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "5be1f127b474"
   },
   {
    "n": "Sofia Gaddo",
    "c": "ITA",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "33ad82b2a1ec"
   },
   {
    "n": "Saaga Volkova",
    "c": "FIN",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "811f8f02578c"
   },
   {
    "n": "Annabel Jaamu",
    "c": "EST",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "a49092ab6fc5"
   },
   {
    "n": "Marina Sekulovski",
    "c": "SUI",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "400077b737f7"
   },
   {
    "n": "Nella Andelin",
    "c": "FIN",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "22e2145b83e2"
   },
   {
    "n": "Sophia Jonsson Zhou",
    "c": "SWE",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "b14e1c315be3"
   },
   {
    "n": "Alessandro Giuliano",
    "c": "ITA",
    "k": "",
    "was": "M",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "6196489188e5"
   },
   {
    "n": "Tomas Strazds",
    "c": "LAT",
    "k": "",
    "was": "M",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "7ba178974b00"
   },
   {
    "n": "Ярослав Евгеньевич Овчинников",
@@ -113887,14 +113956,16 @@
    "c": "FRA",
    "k": "",
    "was": "P",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "25ec80dcd7c7"
   },
   {
    "n": "Jolena Grohne / Manuel Rossi",
    "c": "ITA",
    "k": "",
    "was": "P",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "8987c7dcf620"
   },
   {
    "n": "Екатерина Гайдукова",
@@ -116728,7 +116799,8 @@
    "c": "RUS",
    "k": "",
    "was": "d",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "3ffe8a496bfe"
   },
   {
    "n": "Aniela Zielinska",
@@ -118304,7 +118376,8 @@
    "c": "SUI",
    "k": "",
    "was": "w",
-   "y": "2025/26"
+   "y": "2025/26",
+   "p": "358cd26e48e8"
   },
   {
    "n": "Pavel Haudzis",
@@ -118809,7 +118882,8 @@
    "c": "SUI",
    "k": "",
    "was": "W",
-   "y": "2025/26"
+   "y": "2025/26",
+   "p": "ae3e75d938dc"
   },
   {
    "n": "Natalia Lipinska",
@@ -127472,5 +127546,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "d88af5a41bad220b"
+ "rev": "da75f55e246d8428"
 }
