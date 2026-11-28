@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-28T22:06:35+03:00",
- "checked": "2026-11-28T20:32:29.232749+00:00",
- "complete": true,
+ "generated": "2026-11-28T23:33:03+03:00",
+ "checked": "2026-11-28T23:33:03+03:00",
+ "complete": false,
  "epoch": 1,
  "facts_version": "9",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "ok",
+  "Golden Skate": "fail",
   "ФФКМ": "ok",
   "Самара": "ok"
  },
@@ -73040,7 +73040,7 @@
    "seg": "КП",
    "title": "CS PGE Warsaw Cup — женщины КП",
    "start": "2026-11-28T17:00:00+03:00",
-   "end": "2026-11-28T22:20:00+03:00",
+   "end": "2026-11-28T22:05:00+03:00",
    "venue": "Warsaw, Poland",
    "intl": true,
    "broadcast": [],
@@ -73111,7 +73111,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 32,
+     "place": 33,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73129,7 +73129,7 @@
      "nation": "FRA",
      "no": 3,
      "warmup": 1,
-     "place": 26,
+     "place": 27,
      "points": "45.37",
      "time": "17:19"
     },
@@ -73165,7 +73165,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 33,
+     "place": 34,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73174,7 +73174,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 31,
+     "place": 32,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73210,7 +73210,7 @@
      "nation": "EST",
      "no": 12,
      "warmup": 3,
-     "place": 28,
+     "place": 29,
      "points": "44.13",
      "time": "18:43"
     },
@@ -73228,7 +73228,7 @@
      "nation": "SUI",
      "no": 14,
      "warmup": 3,
-     "place": 25,
+     "place": 26,
      "points": "45.40",
      "time": "18:55"
     },
@@ -73246,7 +73246,7 @@
      "nation": "SUI",
      "no": 16,
      "warmup": 30,
-     "place": 27,
+     "place": 28,
      "points": "45.30",
      "time": "19:15"
     },
@@ -73282,7 +73282,7 @@
      "nation": "ISR",
      "no": 20,
      "warmup": 30,
-     "place": 35,
+     "place": 36,
      "points": "28.99",
      "time": "19:39"
     },
@@ -73300,7 +73300,7 @@
      "nation": "LAT",
      "no": 22,
      "warmup": 5,
-     "place": 34,
+     "place": 35,
      "points": "32.02",
      "time": "20:13"
     },
@@ -73336,7 +73336,7 @@
      "nation": "CZE",
      "no": 26,
      "warmup": 30,
-     "place": 18,
+     "place": 19,
      "points": "49.38",
      "time": "20:45"
     },
@@ -73354,7 +73354,7 @@
      "nation": "CZE",
      "no": 28,
      "warmup": 30,
-     "place": 20,
+     "place": 21,
      "points": "48.77",
      "time": "20:57"
     },
@@ -73390,7 +73390,7 @@
      "nation": "POL",
      "no": 32,
      "warmup": 7,
-     "place": 30,
+     "place": 31,
      "points": "40.14",
      "time": "21:43"
     },
@@ -73399,7 +73399,7 @@
      "nation": "TPE",
      "no": 34,
      "warmup": 7,
-     "place": 17,
+     "place": 18,
      "points": "49.82",
      "time": "21:55"
     },
@@ -73408,7 +73408,7 @@
      "nation": "POL",
      "no": 35,
      "warmup": 7,
-     "place": 29,
+     "place": 30,
      "points": "42.34",
      "time": "22:01"
     },
@@ -73417,16 +73417,18 @@
      "nation": "UKR",
      "no": 36,
      "warmup": 7,
-     "place": 24,
+     "place": 25,
      "points": "45.61",
      "time": "22:07"
     },
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
-     "time": "22:13",
      "no": 37,
-     "warmup": 7
+     "warmup": 7,
+     "place": 17,
+     "points": "49.87",
+     "time": "22:13"
     }
    ],
    "absences": {
@@ -73434,7 +73436,6 @@
      "status": "WD"
     }
    },
-   "provisional": true,
    "live": {
     "idx": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
     "seg": "https://pzlf-wyniki.pl/2627/CSPOL2026/SEG003.htm",
@@ -73457,6 +73458,7 @@
      "Ariadna GUPTA ESPADA": "Ariadna Gupta Espada",
      "Zhasmin SHLAGA": "Zhasmin Shlaga",
      "Selma VALITALO": "Selma Valitalo",
+     "Oliwia STROKOSZ": "Oliwia Strokosz",
      "Yu-Feng TSAI": "Yu-Feng Tsai",
      "Michaela MALKOVA": "Michaela Malkova",
      "Julia KASPRZYK": "Julia Kasprzyk",
@@ -73475,24 +73477,23 @@
      "Linda DZERVE": "Linda Dzerve",
      "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
      "Adelija MATJUNINA": "Adelija Matjunina",
-     "Julia FENNELL": "Julia Fennell",
-     "Oliwia STROKOSZ": "Oliwia Strokosz"
+     "Julia FENNELL": "Julia Fennell"
     },
     "basis": "judges"
    },
-   "proto": "isu_isu-cs-pge-warsaw-cup-2026.json",
    "facts": [
     {
-     "who": "Olivia Lengyelova",
+     "kind": "score",
      "text": "Личный рекорд за КП: 63.17 (был 62.28)",
-     "kind": "score"
+     "who": "Olivia Lengyelova"
     },
     {
-     "who": "Gioia Fiori",
+     "kind": "score",
      "text": "Личный рекорд за КП: 58.47 (был 56.67)",
-     "kind": "score"
+     "who": "Gioia Fiori"
     }
-   ]
+   ],
+   "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:dance-senior-rt",
@@ -74025,63 +74026,6 @@
     "Xuanyu Liu / Wenbao Han"
    ],
    "src": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-   "desc": "Итог:\n1. Xuanyu Liu / Wenbao Han — 87.35\n2. Sofia Tridello / Alberto Tommasi — 83.12\n3. Sarah Nunez / Blake Eisenach — 80.33\n\nИтог турнира:\n1. Xuanyu Liu / Wenbao Han — 138.32\n2. Sofia Tridello / Alberto Tommasi — 136.85\n3. Sarah Nunez / Blake Eisenach — 131.17\n\nПримечательное:\n• Xuanyu Liu / Wenbao Han — Личный рекорд за ПП: 87.35 (был 73.60)\n• Sarah Nunez / Blake Eisenach — Личный рекорд за ПП: 80.33 (был 79.19)\n• Xuanyu Liu / Wenbao Han — Личный рекорд по сумме: 138.32 (был 116.45)\n• Sarah Nunez / Blake Eisenach — Личный рекорд по сумме: 131.17 (был 125.44)\n\nНачало: 22:40 МСК",
-   "field": [
-    {
-     "name": "Laura Gauch / Linus Mager",
-     "nation": "SUI",
-     "time": "22:47",
-     "no": 1,
-     "warmup": 1,
-     "place": 4,
-     "points": "68.38",
-     "final": 4
-    },
-    {
-     "name": "Sarah Nunez / Blake Eisenach",
-     "nation": "USA",
-     "time": "22:55",
-     "no": 2,
-     "warmup": 1,
-     "place": 3,
-     "points": "80.33",
-     "final": 3
-    },
-    {
-     "name": "Xuanyu Liu / Wenbao Han",
-     "nation": "CHN",
-     "time": "23:03",
-     "no": 3,
-     "warmup": 1,
-     "place": 1,
-     "points": "87.35",
-     "final": 1
-    },
-    {
-     "name": "Sofia Tridello / Alberto Tommasi",
-     "nation": "ITA",
-     "time": "23:11",
-     "no": 4,
-     "warmup": 1,
-     "place": 2,
-     "points": "83.12",
-     "final": 2
-    }
-   ],
-   "live": {
-    "idx": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-    "seg": "https://pzlf-wyniki.pl/2627/CSPOL2026/SEG006.htm",
-    "cat": "https://pzlf-wyniki.pl/2627/CSPOL2026/CAT003RS.htm",
-    "first": "https://pzlf-wyniki.pl/2627/CSPOL2026/SEG005.htm",
-    "names": {
-     "Laura GAUCH / Linus MAGER": "Laura Gauch / Linus Mager",
-     "Sarah NUNEZ / Blake EISENACH": "Sarah Nunez / Blake Eisenach",
-     "Xuanyu LIU / Wenbao HAN": "Xuanyu Liu / Wenbao Han",
-     "Sofia TRIDELLO / Alberto TOMMASI": "Sofia Tridello / Alberto Tommasi"
-    },
-    "basis": "judges"
-   },
-   "proto": "isu_isu-cs-pge-warsaw-cup-2026.json",
    "podium": [
     {
      "place": 1,
@@ -74100,28 +74044,6 @@
      "name": "Sarah Nunez / Blake Eisenach",
      "nation": "USA",
      "points": "80.33"
-    }
-   ],
-   "facts": [
-    {
-     "who": "Xuanyu Liu / Wenbao Han",
-     "text": "Личный рекорд за ПП: 87.35 (был 73.60)",
-     "kind": "score"
-    },
-    {
-     "who": "Sarah Nunez / Blake Eisenach",
-     "text": "Личный рекорд за ПП: 80.33 (был 79.19)",
-     "kind": "score"
-    },
-    {
-     "who": "Xuanyu Liu / Wenbao Han",
-     "text": "Личный рекорд по сумме: 138.32 (был 116.45)",
-     "kind": "score"
-    },
-    {
-     "who": "Sarah Nunez / Blake Eisenach",
-     "text": "Личный рекорд по сумме: 131.17 (был 125.44)",
-     "kind": "score"
     }
    ],
    "total": [
@@ -74143,7 +74065,86 @@
      "nation": "USA",
      "points": "131.17"
     }
-   ]
+   ],
+   "desc": "Итог:\n1. Xuanyu Liu / Wenbao Han — 87.35\n2. Sofia Tridello / Alberto Tommasi — 83.12\n3. Sarah Nunez / Blake Eisenach — 80.33\n\nИтог турнира:\n1. Xuanyu Liu / Wenbao Han — 138.32\n2. Sofia Tridello / Alberto Tommasi — 136.85\n3. Sarah Nunez / Blake Eisenach — 131.17\n\nПримечательное:\n• Xuanyu Liu / Wenbao Han — Личный рекорд за ПП: 87.35 (был 73.60)\n• Sarah Nunez / Blake Eisenach — Личный рекорд за ПП: 80.33 (был 79.19)\n• Xuanyu Liu / Wenbao Han — Личный рекорд по сумме: 138.32 (был 116.45)\n• Sarah Nunez / Blake Eisenach — Личный рекорд по сумме: 131.17 (был 125.44)\n\nНачало: 22:40 МСК",
+   "field": [
+    {
+     "name": "Laura Gauch / Linus Mager",
+     "nation": "SUI",
+     "no": 1,
+     "warmup": 1,
+     "place": 4,
+     "points": "68.38",
+     "final": 4,
+     "time": "22:47"
+    },
+    {
+     "name": "Sarah Nunez / Blake Eisenach",
+     "nation": "USA",
+     "no": 2,
+     "warmup": 1,
+     "place": 3,
+     "points": "80.33",
+     "final": 3,
+     "time": "22:55"
+    },
+    {
+     "name": "Xuanyu Liu / Wenbao Han",
+     "nation": "CHN",
+     "no": 3,
+     "warmup": 1,
+     "place": 1,
+     "points": "87.35",
+     "final": 1,
+     "time": "23:03"
+    },
+    {
+     "name": "Sofia Tridello / Alberto Tommasi",
+     "nation": "ITA",
+     "no": 4,
+     "warmup": 1,
+     "place": 2,
+     "points": "83.12",
+     "final": 2,
+     "time": "23:11"
+    }
+   ],
+   "live": {
+    "idx": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
+    "seg": "https://pzlf-wyniki.pl/2627/CSPOL2026/SEG006.htm",
+    "cat": "https://pzlf-wyniki.pl/2627/CSPOL2026/CAT003RS.htm",
+    "first": "https://pzlf-wyniki.pl/2627/CSPOL2026/SEG005.htm",
+    "names": {
+     "Xuanyu LIU / Wenbao HAN": "Xuanyu Liu / Wenbao Han",
+     "Sofia TRIDELLO / Alberto TOMMASI": "Sofia Tridello / Alberto Tommasi",
+     "Sarah NUNEZ / Blake EISENACH": "Sarah Nunez / Blake Eisenach",
+     "Laura GAUCH / Linus MAGER": "Laura Gauch / Linus Mager"
+    },
+    "basis": "judges"
+   },
+   "facts": [
+    {
+     "kind": "score",
+     "text": "Личный рекорд за ПП: 87.35 (был 73.60)",
+     "who": "Xuanyu Liu / Wenbao Han"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд за ПП: 80.33 (был 79.19)",
+     "who": "Sarah Nunez / Blake Eisenach"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд по сумме: 138.32 (был 116.45)",
+     "who": "Xuanyu Liu / Wenbao Han"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд по сумме: 131.17 (был 125.44)",
+     "who": "Sarah Nunez / Blake Eisenach"
+    }
+   ],
+   "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:men-senior-kp",
@@ -74172,6 +74173,26 @@
     {
      "name": "VK Видео",
      "url": "https://vkvideo.ru/live-213287096_456239537"
+    }
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Иван Макиев",
+     "nation": "",
+     "points": "79.50"
+    },
+    {
+     "place": 2,
+     "name": "Егор Баулин",
+     "nation": "",
+     "points": "70.99"
+    },
+    {
+     "place": 3,
+     "name": "Дмитрий Железняк",
+     "nation": "",
+     "points": "62.11"
     }
    ],
    "desc": "Промежуточные итоги:\n1. Иван Макиев — 79.50\n2. Егор Баулин — 70.99\n3. Дмитрий Железняк — 62.11\n\nНачало: 22:40 МСК\nТрансляция: VK Видео",
@@ -74209,6 +74230,7 @@
      "points": "70.99"
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://fsperm.ru/2627/281126/",
     "seg": "https://fsperm.ru/2627/281126/SEG007.HTM",
@@ -74222,28 +74244,7 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Иван Макиев",
-     "nation": "",
-     "points": "79.50"
-    },
-    {
-     "place": 2,
-     "name": "Егор Баулин",
-     "nation": "",
-     "points": "70.99"
-    },
-    {
-     "place": 3,
-     "name": "Дмитрий Железняк",
-     "nation": "",
-     "points": "62.11"
-    }
-   ],
-   "provisional": true
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
   },
   {
    "id": "gs:skate-celje:men-senior-kp",
@@ -74759,15 +74760,14 @@
    "level": "senior",
    "seg": "ПП",
    "title": "CS PGE Warsaw Cup — женщины ПП",
-   "start": "2026-11-29T13:00:00+03:00",
-   "end": "2026-11-29T19:10:00+03:00",
+   "start": "2026-11-29T13:10:00+03:00",
+   "end": "2026-11-29T18:55:00+03:00",
    "venue": "Warsaw, Poland",
    "intl": true,
    "broadcast": [],
    "ours": [],
    "athletes": [
     "Adelija Matjunina",
-    "Andrea Montesinos Cantu",
     "Ariadna Gupta Espada",
     "Barbora Vrankova",
     "Ekaterina Kurakova",
@@ -74805,155 +74805,259 @@
     "Zhasmin Shlaga"
    ],
    "src": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-   "desc": "Начало: 13:00 МСК",
+   "desc": "Начало: 13:10 МСК",
    "field": [
     {
-     "name": "Adelija Matjunina",
-     "nation": "LAT"
-    },
-    {
-     "name": "Andrea Montesinos Cantu",
-     "nation": "MEX"
-    },
-    {
-     "name": "Ariadna Gupta Espada",
-     "nation": "ESP"
-    },
-    {
-     "name": "Barbora Vrankova",
-     "nation": "CZE"
-    },
-    {
-     "name": "Ekaterina Kurakova",
-     "nation": "POL"
-    },
-    {
-     "name": "Evelina Stavickyte",
-     "nation": "LTU"
-    },
-    {
-     "name": "Gioia Fiori",
-     "nation": "ITA"
-    },
-    {
-     "name": "Janna Jyrkinen",
-     "nation": "FIN"
-    },
-    {
-     "name": "Jolanda Vos",
-     "nation": "NED"
-    },
-    {
      "name": "Julia Fennell",
-     "nation": "ISR"
+     "nation": "ISR",
+     "time": "13:17",
+     "no": 1,
+     "warmup": 1
     },
     {
-     "name": "Julia Kasprzyk",
-     "nation": "POL"
-    },
-    {
-     "name": "Julia van Dijk",
-     "nation": "NED"
-    },
-    {
-     "name": "Karolina Bialas",
-     "nation": "POL"
-    },
-    {
-     "name": "Katerina Hanusova",
-     "nation": "CZE"
-    },
-    {
-     "name": "Kristina Lisovskaja",
-     "nation": "EST"
-    },
-    {
-     "name": "Laura Szczesna",
-     "nation": "POL"
-    },
-    {
-     "name": "Linda Dzerve",
-     "nation": "LAT"
-    },
-    {
-     "name": "Mariia Dmitrieva",
-     "nation": "ISR"
-    },
-    {
-     "name": "Meda Variakojyte",
-     "nation": "LTU"
-    },
-    {
-     "name": "Michaela Malkova",
-     "nation": "CZE"
-    },
-    {
-     "name": "Milana Mozeiko",
-     "nation": "FRA"
-    },
-    {
-     "name": "Minja Peltonen",
-     "nation": "FIN"
-    },
-    {
-     "name": "Nataly Langerbaur",
-     "nation": "EST"
-    },
-    {
-     "name": "Olesja Leonova",
-     "nation": "EST"
-    },
-    {
-     "name": "Olivia Lengyelova",
-     "nation": "SVK"
-    },
-    {
-     "name": "Oliwia Strokosz",
-     "nation": "POL"
-    },
-    {
-     "name": "Ophelie Clerc",
-     "nation": "SUI"
-    },
-    {
-     "name": "Paula Belevica",
-     "nation": "LAT"
-    },
-    {
-     "name": "Polina Dzsumanyijazova",
-     "nation": "HUN"
-    },
-    {
-     "name": "Sayra Bessire",
-     "nation": "SUI"
-    },
-    {
-     "name": "Selma Valitalo",
-     "nation": "FIN"
-    },
-    {
-     "name": "Sofiia Ekzarkhova",
-     "nation": "UKR"
+     "name": "Adelija Matjunina",
+     "nation": "LAT",
+     "time": "13:25",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Sofiia Hryhorenko",
-     "nation": "UKR"
+     "nation": "UKR",
+     "time": "13:32",
+     "no": 3,
+     "warmup": 1
     },
     {
-     "name": "Sofiia Rymshyna",
-     "nation": "UKR"
+     "name": "Linda Dzerve",
+     "nation": "LAT",
+     "time": "13:40",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Paula Belevica",
+     "nation": "LAT",
+     "time": "13:47",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Laura Szczesna",
+     "nation": "POL",
+     "time": "13:55",
+     "no": 6,
+     "warmup": 1
     },
     {
      "name": "Yelyzaveta Surova",
-     "nation": "POL"
+     "nation": "POL",
+     "time": "14:10",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Olesja Leonova",
+     "nation": "EST",
+     "time": "14:17",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Ophelie Clerc",
+     "nation": "SUI",
+     "time": "14:25",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Milana Mozeiko",
+     "nation": "FRA",
+     "time": "14:32",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "Sayra Bessire",
+     "nation": "SUI",
+     "time": "14:40",
+     "no": 11,
+     "warmup": 2
+    },
+    {
+     "name": "Sofiia Ekzarkhova",
+     "nation": "UKR",
+     "time": "14:47",
+     "no": 12,
+     "warmup": 2
+    },
+    {
+     "name": "Meda Variakojyte",
+     "nation": "LTU",
+     "time": "15:17",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Nataly Langerbaur",
+     "nation": "EST",
+     "time": "15:25",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Jolanda Vos",
+     "nation": "NED",
+     "time": "15:32",
+     "no": 15,
+     "warmup": 3
+    },
+    {
+     "name": "Barbora Vrankova",
+     "nation": "CZE",
+     "time": "15:40",
+     "no": 16,
+     "warmup": 3
+    },
+    {
+     "name": "Julia Kasprzyk",
+     "nation": "POL",
+     "time": "15:47",
+     "no": 17,
+     "warmup": 3
+    },
+    {
+     "name": "Michaela Malkova",
+     "nation": "CZE",
+     "time": "15:55",
+     "no": 18,
+     "warmup": 3
     },
     {
      "name": "Yu-Feng Tsai",
-     "nation": "TPE"
+     "nation": "TPE",
+     "time": "16:10",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Oliwia Strokosz",
+     "nation": "POL",
+     "time": "16:17",
+     "no": 20,
+     "warmup": 4
+    },
+    {
+     "name": "Selma Valitalo",
+     "nation": "FIN",
+     "time": "16:25",
+     "no": 21,
+     "warmup": 4
     },
     {
      "name": "Zhasmin Shlaga",
-     "nation": "KGZ"
+     "nation": "KGZ",
+     "time": "16:32",
+     "no": 22,
+     "warmup": 4
+    },
+    {
+     "name": "Ariadna Gupta Espada",
+     "nation": "ESP",
+     "time": "16:40",
+     "no": 23,
+     "warmup": 4
+    },
+    {
+     "name": "Mariia Dmitrieva",
+     "nation": "ISR",
+     "time": "16:47",
+     "no": 24,
+     "warmup": 4
+    },
+    {
+     "name": "Minja Peltonen",
+     "nation": "FIN",
+     "time": "17:17",
+     "no": 25,
+     "warmup": 5
+    },
+    {
+     "name": "Julia van Dijk",
+     "nation": "NED",
+     "time": "17:25",
+     "no": 26,
+     "warmup": 5
+    },
+    {
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "time": "17:32",
+     "no": 27,
+     "warmup": 5
+    },
+    {
+     "name": "Janna Jyrkinen",
+     "nation": "FIN",
+     "time": "17:40",
+     "no": 28,
+     "warmup": 5
+    },
+    {
+     "name": "Katerina Hanusova",
+     "nation": "CZE",
+     "time": "17:47",
+     "no": 29,
+     "warmup": 5
+    },
+    {
+     "name": "Evelina Stavickyte",
+     "nation": "LTU",
+     "time": "17:55",
+     "no": 30,
+     "warmup": 5
+    },
+    {
+     "name": "Kristina Lisovskaja",
+     "nation": "EST",
+     "time": "18:10",
+     "no": 31,
+     "warmup": 6
+    },
+    {
+     "name": "Polina Dzsumanyijazova",
+     "nation": "HUN",
+     "time": "18:17",
+     "no": 32,
+     "warmup": 6
+    },
+    {
+     "name": "Karolina Bialas",
+     "nation": "POL",
+     "time": "18:25",
+     "no": 33,
+     "warmup": 6
+    },
+    {
+     "name": "Gioia Fiori",
+     "nation": "ITA",
+     "time": "18:32",
+     "no": 34,
+     "warmup": 6
+    },
+    {
+     "name": "Olivia Lengyelova",
+     "nation": "SVK",
+     "time": "18:40",
+     "no": 35,
+     "warmup": 6
+    },
+    {
+     "name": "Ekaterina Kurakova",
+     "nation": "POL",
+     "time": "18:47",
+     "no": 36,
+     "warmup": 6
     }
    ],
    "live": {
@@ -74962,43 +75066,42 @@
     "cat": "https://pzlf-wyniki.pl/2627/CSPOL2026/CAT002RS.htm",
     "first": "https://pzlf-wyniki.pl/2627/CSPOL2026/SEG003.htm",
     "names": {
-     "Katerina HANUSOVA": "Katerina Hanusova",
-     "Michaela MALKOVA": "Michaela Malkova",
-     "Barbora VRANKOVA": "Barbora Vrankova",
-     "Ariadna GUPTA ESPADA": "Ariadna Gupta Espada",
-     "Nataly LANGERBAUR": "Nataly Langerbaur",
-     "Olesja LEONOVA": "Olesja Leonova",
-     "Kristina LISOVSKAJA": "Kristina Lisovskaja",
-     "Janna JYRKINEN": "Janna Jyrkinen",
-     "Minja PELTONEN": "Minja Peltonen",
-     "Selma VALITALO": "Selma Valitalo",
-     "Milana MOZEIKO": "Milana Mozeiko",
-     "Polina DZSUMANYIJAZOVA": "Polina Dzsumanyijazova",
-     "Mariia DMITRIEVA": "Mariia Dmitrieva",
      "Julia FENNELL": "Julia Fennell",
-     "Gioia FIORI": "Gioia Fiori",
-     "Zhasmin SHLAGA": "Zhasmin Shlaga",
-     "Paula BELEVICA": "Paula Belevica",
-     "Linda DZERVE": "Linda Dzerve",
      "Adelija MATJUNINA": "Adelija Matjunina",
-     "Evelina STAVICKYTE": "Evelina Stavickyte",
-     "Meda VARIAKOJYTE": "Meda Variakojyte",
-     "Andrea MONTESINOS CANTU": "Andrea Montesinos Cantu",
-     "Julia van DIJK": "Julia van Dijk",
-     "Jolanda VOS": "Jolanda Vos",
-     "Karolina BIALAS": "Karolina Bialas",
-     "Julia KASPRZYK": "Julia Kasprzyk",
-     "Ekaterina KURAKOVA": "Ekaterina Kurakova",
-     "Oliwia STROKOSZ": "Oliwia Strokosz",
-     "Yelyzaveta SUROVA": "Yelyzaveta Surova",
-     "Laura SZCZESNA": "Laura Szczesna",
-     "Sayra BESSIRE": "Sayra Bessire",
-     "Ophelie CLERC": "Ophelie Clerc",
-     "Olivia LENGYELOVA": "Olivia Lengyelova",
-     "Yu-Feng TSAI": "Yu-Feng Tsai",
-     "Sofiia EKZARKHOVA": "Sofiia Ekzarkhova",
      "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
-     "Sofiia RYMSHYNA": "Sofiia Rymshyna"
+     "Linda DZERVE": "Linda Dzerve",
+     "Paula BELEVICA": "Paula Belevica",
+     "Laura SZCZESNA": "Laura Szczesna",
+     "Yelyzaveta SUROVA": "Yelyzaveta Surova",
+     "Olesja LEONOVA": "Olesja Leonova",
+     "Ophelie CLERC": "Ophelie Clerc",
+     "Milana MOZEIKO": "Milana Mozeiko",
+     "Sayra BESSIRE": "Sayra Bessire",
+     "Sofiia EKZARKHOVA": "Sofiia Ekzarkhova",
+     "Meda VARIAKOJYTE": "Meda Variakojyte",
+     "Nataly LANGERBAUR": "Nataly Langerbaur",
+     "Jolanda VOS": "Jolanda Vos",
+     "Barbora VRANKOVA": "Barbora Vrankova",
+     "Julia KASPRZYK": "Julia Kasprzyk",
+     "Michaela MALKOVA": "Michaela Malkova",
+     "Yu-Feng TSAI": "Yu-Feng Tsai",
+     "Oliwia STROKOSZ": "Oliwia Strokosz",
+     "Selma VALITALO": "Selma Valitalo",
+     "Zhasmin SHLAGA": "Zhasmin Shlaga",
+     "Ariadna GUPTA ESPADA": "Ariadna Gupta Espada",
+     "Mariia DMITRIEVA": "Mariia Dmitrieva",
+     "Minja PELTONEN": "Minja Peltonen",
+     "Julia van DIJK": "Julia van Dijk",
+     "Sofiia RYMSHYNA": "Sofiia Rymshyna",
+     "Janna JYRKINEN": "Janna Jyrkinen",
+     "Katerina HANUSOVA": "Katerina Hanusova",
+     "Evelina STAVICKYTE": "Evelina Stavickyte",
+     "Kristina LISOVSKAJA": "Kristina Lisovskaja",
+     "Polina DZSUMANYIJAZOVA": "Polina Dzsumanyijazova",
+     "Karolina BIALAS": "Karolina Bialas",
+     "Gioia FIORI": "Gioia Fiori",
+     "Olivia LENGYELOVA": "Olivia Lengyelova",
+     "Ekaterina KURAKOVA": "Ekaterina Kurakova"
     },
     "basis": null
    },
@@ -113395,7 +113498,8 @@
    "c": "RUS",
    "k": "",
    "was": "w",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "3f122e725680"
   },
   {
    "n": "Kendall Erne",
@@ -118301,7 +118405,8 @@
    "c": "SUI",
    "k": "",
    "was": "w",
-   "y": "2025/26"
+   "y": "2025/26",
+   "p": "358cd26e48e8"
   },
   {
    "n": "Pavel Haudzis",
@@ -118806,7 +118911,8 @@
    "c": "SUI",
    "k": "",
    "was": "W",
-   "y": "2025/26"
+   "y": "2025/26",
+   "p": "ae3e75d938dc"
   },
   {
    "n": "Natalia Lipinska",
@@ -124346,6 +124452,20 @@
    "y": "2026/27"
   },
   {
+   "n": "Мария Иванова / Олег Мориц",
+   "c": "RUS",
+   "k": "",
+   "was": "d",
+   "y": "2026/27"
+  },
+  {
+   "n": "Диана Арнет / Мирон Суслов",
+   "c": "RUS",
+   "k": "",
+   "was": "d",
+   "y": "2026/27"
+  },
+  {
    "n": "Salma Agamova",
    "c": "TUR",
    "k": "",
@@ -124367,10 +124487,17 @@
    "y": "2026/27"
   },
   {
-   "n": "Мария Иванова / Олег Мориц",
+   "n": "Виктория Русеева",
    "c": "RUS",
    "k": "",
-   "was": "d",
+   "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Вероника Попова",
+   "c": "RUS",
+   "k": "",
+   "was": "w",
    "y": "2026/27"
   },
   {
@@ -124392,13 +124519,6 @@
    "c": "CAN",
    "k": "",
    "was": "w",
-   "y": "2026/27"
-  },
-  {
-   "n": "Диана Арнет / Мирон Суслов",
-   "c": "RUS",
-   "k": "",
-   "was": "d",
    "y": "2026/27"
   }
  ],
@@ -127445,5 +127565,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "9e85b78b89393809"
+ "rev": "882e8f99f15deb7f"
 }
