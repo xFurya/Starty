@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T22:06:35+03:00",
- "checked": "2026-11-28T20:28:25.136703+00:00",
+ "checked": "2026-11-28T20:32:29.232749+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74277,7 +74277,7 @@
     "Макар Николаев"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Макар Николаев — 68.51\n2. Mikayel Salazaryan — 63.14\n3. Anton Skoficz — 59.73\n\nРоссияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
+   "desc": "Итог:\n1. David Sedej — 70.40\n2. Макар Николаев — 68.51\n3. Mikayel Salazaryan — 63.14\n\nПримечательное:\n• David Sedej — Личный рекорд за КП: 70.40 (был 62.81)\n• Макар Николаев — Личный рекорд за КП: 68.51 (был 66.52)\n• Mikayel Salazaryan — Личный рекорд за КП: 63.14 (был 62.35)\n\nРоссияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
    "field": [
     {
      "name": "Furkan Emre Incel",
@@ -74285,7 +74285,7 @@
      "time": "22:51",
      "no": 1,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "49.09"
     },
     {
@@ -74294,7 +74294,7 @@
      "time": "22:57",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "68.51"
     },
     {
@@ -74303,7 +74303,7 @@
      "time": "23:02",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.14"
     },
     {
@@ -74312,7 +74312,7 @@
      "time": "23:12",
      "no": 4,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "59.73"
     },
     {
@@ -74328,7 +74328,7 @@
      "time": "23:23",
      "no": 6,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "51.63"
     },
     {
@@ -74336,7 +74336,9 @@
      "nation": "SLO",
      "time": "23:28",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "70.40"
     }
    ],
    "live": {
@@ -74353,30 +74355,46 @@
      "Alessandro LIBERATORE": "Alessandro Liberatore",
      "David SEDEJ": "David Sedej"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "gs_skate-celje.json",
    "podium": [
     {
      "place": 1,
+     "name": "David Sedej",
+     "nation": "SLO",
+     "points": "70.40"
+    },
+    {
+     "place": 2,
      "name": "Макар Николаев",
      "nation": "GEO",
      "points": "68.51"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Mikayel Salazaryan",
      "nation": "ARM",
      "points": "63.14"
-    },
-    {
-     "place": 3,
-     "name": "Anton Skoficz",
-     "nation": "AUT",
-     "points": "59.73"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "David Sedej",
+     "text": "Личный рекорд за КП: 70.40 (был 62.81)",
+     "kind": "score"
+    },
+    {
+     "who": "Макар Николаев",
+     "text": "Личный рекорд за КП: 68.51 (был 66.52)",
+     "kind": "score"
+    },
+    {
+     "who": "Mikayel Salazaryan",
+     "text": "Личный рекорд за КП: 63.14 (был 62.35)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "gs:skate-celje:women-junior-pp",
@@ -127427,5 +127445,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "9a8545a5acdf0b0a"
+ "rev": "9e85b78b89393809"
 }
