@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T22:06:35+03:00",
- "checked": "2026-11-28T20:12:25.633376+00:00",
+ "checked": "2026-11-28T20:20:25.200437+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74025,7 +74025,7 @@
     "Xuanyu Liu / Wenbao Han"
    ],
    "src": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Xuanyu Liu / Wenbao Han — 87.35\n2. Sarah Nunez / Blake Eisenach — 80.33\n3. Laura Gauch / Linus Mager — 68.38\n\nНачало: 22:40 МСК",
+   "desc": "Итог:\n1. Xuanyu Liu / Wenbao Han — 87.35\n2. Sofia Tridello / Alberto Tommasi — 83.12\n3. Sarah Nunez / Blake Eisenach — 80.33\n\nИтог турнира:\n1. Xuanyu Liu / Wenbao Han — 138.32\n2. Sofia Tridello / Alberto Tommasi — 136.85\n3. Sarah Nunez / Blake Eisenach — 131.17\n\nПримечательное:\n• Xuanyu Liu / Wenbao Han — Личный рекорд за ПП: 87.35 (был 73.60)\n• Sarah Nunez / Blake Eisenach — Личный рекорд за ПП: 80.33 (был 79.19)\n• Xuanyu Liu / Wenbao Han — Личный рекорд по сумме: 138.32 (был 116.45)\n• Sarah Nunez / Blake Eisenach — Личный рекорд по сумме: 131.17 (был 125.44)\n\nНачало: 22:40 МСК",
    "field": [
     {
      "name": "Laura Gauch / Linus Mager",
@@ -74033,8 +74033,9 @@
      "time": "22:47",
      "no": 1,
      "warmup": 1,
-     "place": 3,
-     "points": "68.38"
+     "place": 4,
+     "points": "68.38",
+     "final": 4
     },
     {
      "name": "Sarah Nunez / Blake Eisenach",
@@ -74042,8 +74043,9 @@
      "time": "22:55",
      "no": 2,
      "warmup": 1,
-     "place": 2,
-     "points": "80.33"
+     "place": 3,
+     "points": "80.33",
+     "final": 3
     },
     {
      "name": "Xuanyu Liu / Wenbao Han",
@@ -74052,14 +74054,18 @@
      "no": 3,
      "warmup": 1,
      "place": 1,
-     "points": "87.35"
+     "points": "87.35",
+     "final": 1
     },
     {
      "name": "Sofia Tridello / Alberto Tommasi",
      "nation": "ITA",
      "time": "23:11",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "83.12",
+     "final": 2
     }
    ],
    "live": {
@@ -74073,7 +74079,7 @@
      "Xuanyu LIU / Wenbao HAN": "Xuanyu Liu / Wenbao Han",
      "Sofia TRIDELLO / Alberto TOMMASI": "Sofia Tridello / Alberto Tommasi"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "isu_isu-cs-pge-warsaw-cup-2026.json",
    "podium": [
@@ -74085,18 +74091,59 @@
     },
     {
      "place": 2,
-     "name": "Sarah Nunez / Blake Eisenach",
-     "nation": "USA",
-     "points": "80.33"
+     "name": "Sofia Tridello / Alberto Tommasi",
+     "nation": "ITA",
+     "points": "83.12"
     },
     {
      "place": 3,
-     "name": "Laura Gauch / Linus Mager",
-     "nation": "SUI",
-     "points": "68.38"
+     "name": "Sarah Nunez / Blake Eisenach",
+     "nation": "USA",
+     "points": "80.33"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Xuanyu Liu / Wenbao Han",
+     "text": "Личный рекорд за ПП: 87.35 (был 73.60)",
+     "kind": "score"
+    },
+    {
+     "who": "Sarah Nunez / Blake Eisenach",
+     "text": "Личный рекорд за ПП: 80.33 (был 79.19)",
+     "kind": "score"
+    },
+    {
+     "who": "Xuanyu Liu / Wenbao Han",
+     "text": "Личный рекорд по сумме: 138.32 (был 116.45)",
+     "kind": "score"
+    },
+    {
+     "who": "Sarah Nunez / Blake Eisenach",
+     "text": "Личный рекорд по сумме: 131.17 (был 125.44)",
+     "kind": "score"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Xuanyu Liu / Wenbao Han",
+     "nation": "CHN",
+     "points": "138.32"
+    },
+    {
+     "place": 2,
+     "name": "Sofia Tridello / Alberto Tommasi",
+     "nation": "ITA",
+     "points": "136.85"
+    },
+    {
+     "place": 3,
+     "name": "Sarah Nunez / Blake Eisenach",
+     "nation": "USA",
+     "points": "131.17"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:men-senior-kp",
@@ -74230,7 +74277,7 @@
     "Макар Николаев"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Макар Николаев — 68.51\n2. Mikayel Salazaryan — 63.14\n3. Furkan Emre Incel — 49.09\n\nРоссияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
+   "desc": "Промежуточные итоги:\n1. Макар Николаев — 68.51\n2. Mikayel Salazaryan — 63.14\n3. Anton Skoficz — 59.73\n\nРоссияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
    "field": [
     {
      "name": "Furkan Emre Incel",
@@ -74238,7 +74285,7 @@
      "time": "22:51",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "49.09"
     },
     {
@@ -74264,7 +74311,9 @@
      "nation": "AUT",
      "time": "23:12",
      "no": 4,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "59.73"
     },
     {
      "name": "Лев Лазарев",
@@ -74320,9 +74369,9 @@
     },
     {
      "place": 3,
-     "name": "Furkan Emre Incel",
-     "nation": "TUR",
-     "points": "49.09"
+     "name": "Anton Skoficz",
+     "nation": "AUT",
+     "points": "59.73"
     }
    ],
    "provisional": true
@@ -127376,5 +127425,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "66ef36ea48d84f88"
+ "rev": "49870f5969e13cfa"
 }
