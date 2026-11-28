@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T17:39:58.900934+00:00",
+ "checked": "2026-11-28T17:47:58.913681+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73645,91 +73645,119 @@
      "url": "https://vkvideo.ru/live-213287096_456239537"
     }
    ],
-   "desc": "Начало: 20:45 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Виктория Русеева — 65.81\n2. Мария Красноженова — 63.67\n3. Валерия Мельникова — 63.15\n\nНачало: 20:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Екатерина Гайдукова",
      "nation": "",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 12,
+     "points": "46.08"
     },
     {
      "name": "Ульяна Третьякова",
      "nation": "",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 13,
+     "points": "45.46"
     },
     {
      "name": "Диана Евлахина",
      "nation": "",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 5,
+     "points": "60.22"
     },
     {
      "name": "Анастасия Шигина",
      "nation": "",
      "no": 5,
-     "warmup": null
+     "warmup": null,
+     "place": 4,
+     "points": "61.54"
     },
     {
      "name": "Ангелина Грачева",
      "nation": "",
      "no": 6,
-     "warmup": null
+     "warmup": null,
+     "place": 10,
+     "points": "55.14"
     },
     {
      "name": "Милана Архипова",
      "nation": "",
      "no": 7,
-     "warmup": null
+     "warmup": null,
+     "place": 14,
+     "points": "42.67"
     },
     {
      "name": "Виктория Русеева",
      "nation": "",
      "no": 8,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "65.81"
     },
     {
      "name": "Полина Цурикова",
      "nation": "",
      "no": 9,
-     "warmup": null
+     "warmup": null,
+     "place": 11,
+     "points": "52.22"
     },
     {
      "name": "Александра Пискотина",
      "nation": "",
      "no": 10,
-     "warmup": null
+     "warmup": null,
+     "place": 8,
+     "points": "56.34"
     },
     {
      "name": "Полина Тимошенко",
      "nation": "",
      "no": 11,
-     "warmup": null
+     "warmup": null,
+     "place": 9,
+     "points": "55.40"
     },
     {
      "name": "Вероника Попова",
      "nation": "",
      "no": 12,
-     "warmup": null
+     "warmup": null,
+     "place": 6,
+     "points": "60.01"
     },
     {
      "name": "Мария Парамонова",
      "nation": "",
      "no": 13,
-     "warmup": null
+     "warmup": null,
+     "place": 7,
+     "points": "56.45"
     },
     {
      "name": "Валерия Мельникова",
      "nation": "",
      "no": 14,
-     "warmup": null
+     "warmup": null,
+     "place": 3,
+     "points": "63.15"
     },
     {
      "name": "Мария Красноженова",
      "nation": "",
      "no": 15,
-     "warmup": null
+     "warmup": null,
+     "place": 2,
+     "points": "63.67"
     }
    ],
    "live": {
@@ -73755,7 +73783,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Виктория Русеева",
+     "nation": "",
+     "points": "65.81"
+    },
+    {
+     "place": 2,
+     "name": "Мария Красноженова",
+     "nation": "",
+     "points": "63.67"
+    },
+    {
+     "place": 3,
+     "name": "Валерия Мельникова",
+     "nation": "",
+     "points": "63.15"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "gs:skate-celje:women-senior-kp",
@@ -127179,5 +127228,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "ec8e8e3403153d39"
+ "rev": "80f749d556b77854"
 }
