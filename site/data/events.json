@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T22:06:35+03:00",
- "checked": "2026-11-28T22:06:35+03:00",
+ "checked": "2026-11-28T19:43:59.328426+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74100,31 +74100,39 @@
      "url": "https://vkvideo.ru/live-213287096_456239537"
     }
    ],
-   "desc": "Начало: 22:40 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Иван Макиев — 79.50\n2. Егор Баулин — 70.99\n3. Дмитрий Железняк — 62.11\n\nНачало: 22:40 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Дмитрий Железняк",
      "nation": "",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 3,
+     "points": "62.11"
     },
     {
      "name": "Станислав Гунтасов",
      "nation": "",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 4,
+     "points": "59.96"
     },
     {
      "name": "Иван Макиев",
      "nation": "",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "79.50"
     },
     {
      "name": "Егор Баулин",
      "nation": "",
      "no": 4,
-     "warmup": null
+     "warmup": null,
+     "place": 2,
+     "points": "70.99"
     }
    ],
    "live": {
@@ -74140,7 +74148,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Иван Макиев",
+     "nation": "",
+     "points": "79.50"
+    },
+    {
+     "place": 2,
+     "name": "Егор Баулин",
+     "nation": "",
+     "points": "70.99"
+    },
+    {
+     "place": 3,
+     "name": "Дмитрий Железняк",
+     "nation": "",
+     "points": "62.11"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "gs:skate-celje:men-senior-kp",
@@ -127293,5 +127322,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "200a40a8ad34ffca"
+ "rev": "2e5a8bdbd606b915"
 }
