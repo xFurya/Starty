@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T22:06:35+03:00",
- "checked": "2026-11-28T20:00:25.079871+00:00",
+ "checked": "2026-11-28T20:04:24.934672+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74025,7 +74025,7 @@
     "Xuanyu Liu / Wenbao Han"
    ],
    "src": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Laura Gauch / Linus Mager — 68.38\n\nНачало: 22:40 МСК",
+   "desc": "Промежуточные итоги:\n1. Sarah Nunez / Blake Eisenach — 80.33\n2. Laura Gauch / Linus Mager — 68.38\n\nНачало: 22:40 МСК",
    "field": [
     {
      "name": "Laura Gauch / Linus Mager",
@@ -74033,7 +74033,7 @@
      "time": "22:47",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "68.38"
     },
     {
@@ -74041,7 +74041,9 @@
      "nation": "USA",
      "time": "22:55",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "80.33"
     },
     {
      "name": "Xuanyu Liu / Wenbao Han",
@@ -74075,6 +74077,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Sarah Nunez / Blake Eisenach",
+     "nation": "USA",
+     "points": "80.33"
+    },
+    {
+     "place": 2,
      "name": "Laura Gauch / Linus Mager",
      "nation": "SUI",
      "points": "68.38"
@@ -74214,7 +74222,7 @@
     "Макар Николаев"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Furkan Emre Incel — 49.09\n\nРоссияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
+   "desc": "Промежуточные итоги:\n1. Макар Николаев — 68.51\n2. Furkan Emre Incel — 49.09\n\nРоссияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
    "field": [
     {
      "name": "Furkan Emre Incel",
@@ -74222,7 +74230,7 @@
      "time": "22:51",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "49.09"
     },
     {
@@ -74230,7 +74238,9 @@
      "nation": "GEO",
      "time": "22:57",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "68.51"
     },
     {
      "name": "Mikayel Salazaryan",
@@ -74288,6 +74298,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Макар Николаев",
+     "nation": "GEO",
+     "points": "68.51"
+    },
+    {
+     "place": 2,
      "name": "Furkan Emre Incel",
      "nation": "TUR",
      "points": "49.09"
@@ -127344,5 +127360,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "57bafbb485654864"
+ "rev": "29cffa5b01eeec46"
 }
