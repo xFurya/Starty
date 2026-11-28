@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T18:32:37+03:00",
- "checked": "2026-11-28T15:51:58.157780+00:00",
+ "checked": "2026-11-28T15:59:57.975091+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -73088,31 +73088,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Ekaterina Kurakova",
+     "nation": "POL",
+     "points": "64.40"
+    },
+    {
+     "place": 2,
      "name": "Gioia Fiori",
      "nation": "ITA",
      "points": "58.47"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Kristina Lisovskaja",
      "nation": "EST",
      "points": "55.88"
-    },
-    {
-     "place": 3,
-     "name": "Selma Valitalo",
-     "nation": "FIN",
-     "points": "50.11"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Gioia Fiori — 58.47\n2. Kristina Lisovskaja — 55.88\n3. Selma Valitalo — 50.11\n\nНачало: 17:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Ekaterina Kurakova — 64.40\n2. Gioia Fiori — 58.47\n3. Kristina Lisovskaja — 55.88\n\nНачало: 17:00 МСК",
    "field": [
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 11,
+     "place": 12,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73121,7 +73121,7 @@
      "nation": "POL",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "49.10",
      "time": "17:13"
     },
@@ -73130,7 +73130,7 @@
      "nation": "FRA",
      "no": 3,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "45.37",
      "time": "17:19"
     },
@@ -73139,7 +73139,7 @@
      "nation": "EST",
      "no": 4,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "46.74",
      "time": "17:25"
     },
@@ -73148,7 +73148,7 @@
      "nation": "LTU",
      "no": 5,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "46.38",
      "time": "17:31"
     },
@@ -73157,7 +73157,7 @@
      "nation": "ITA",
      "no": 6,
      "warmup": 30,
-     "place": 1,
+     "place": 2,
      "points": "58.47",
      "time": "17:45"
     },
@@ -73166,7 +73166,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 12,
+     "place": 13,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73175,7 +73175,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 10,
+     "place": 11,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73184,7 +73184,7 @@
      "nation": "NED",
      "no": 9,
      "warmup": 30,
-     "place": 5,
+     "place": 6,
      "points": "48.26",
      "time": "18:03"
     },
@@ -73193,7 +73193,7 @@
      "nation": "EST",
      "no": 10,
      "warmup": 30,
-     "place": 2,
+     "place": 3,
      "points": "55.88",
      "time": "18:09"
     },
@@ -73230,7 +73230,9 @@
      "nation": "POL",
      "time": "18:49",
      "no": 13,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "64.40"
     },
     {
      "name": "Evelina Stavickyte",
@@ -73308,7 +73310,7 @@
      "time": "18:43",
      "no": 12,
      "warmup": 3,
-     "place": 9,
+     "place": 10,
      "points": "44.13"
     },
     {
@@ -73352,7 +73354,7 @@
      "time": "18:37",
      "no": 11,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "50.11"
     },
     {
@@ -127108,5 +127110,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "63e969d74c298c5f"
+ "rev": "fb983b41319c2eea"
 }
