@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T18:32:37+03:00",
- "checked": "2026-11-28T18:32:37+03:00",
+ "checked": "2026-11-28T15:51:58.157780+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -73112,7 +73112,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73166,7 +73166,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 10,
+     "place": 12,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73175,7 +73175,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 8,
+     "place": 10,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73184,7 +73184,7 @@
      "nation": "NED",
      "no": 9,
      "warmup": 30,
-     "place": 4,
+     "place": 5,
      "points": "48.26",
      "time": "18:03"
     },
@@ -73307,7 +73307,9 @@
      "nation": "EST",
      "time": "18:43",
      "no": 12,
-     "warmup": 3
+     "warmup": 3,
+     "place": 9,
+     "points": "44.13"
     },
     {
      "name": "Olivia Lengyelova",
@@ -127106,5 +127108,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "6ce4bb2cb5834003"
+ "rev": "63e969d74c298c5f"
 }
