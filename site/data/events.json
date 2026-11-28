@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T18:32:37+03:00",
- "checked": "2026-11-28T15:59:57.975091+00:00",
+ "checked": "2026-11-28T16:03:57.951624+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -73112,7 +73112,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 12,
+     "place": 13,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73130,7 +73130,7 @@
      "nation": "FRA",
      "no": 3,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "45.37",
      "time": "17:19"
     },
@@ -73166,7 +73166,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 13,
+     "place": 14,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73175,7 +73175,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 11,
+     "place": 12,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73310,7 +73310,7 @@
      "time": "18:43",
      "no": 12,
      "warmup": 3,
-     "place": 10,
+     "place": 11,
      "points": "44.13"
     },
     {
@@ -73346,7 +73346,9 @@
      "nation": "SUI",
      "time": "18:55",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 9,
+     "points": "45.40"
     },
     {
      "name": "Selma Valitalo",
@@ -127110,5 +127112,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "fb983b41319c2eea"
+ "rev": "3ca0b638e03f3b58"
 }
