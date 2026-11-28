@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T18:32:37+03:00",
- "checked": "2026-11-28T16:03:57.951624+00:00",
+ "checked": "2026-11-28T16:11:58.188380+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -73112,7 +73112,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 13,
+     "place": 14,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73121,7 +73121,7 @@
      "nation": "POL",
      "no": 2,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "49.10",
      "time": "17:13"
     },
@@ -73130,7 +73130,7 @@
      "nation": "FRA",
      "no": 3,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "45.37",
      "time": "17:19"
     },
@@ -73139,7 +73139,7 @@
      "nation": "EST",
      "no": 4,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "46.74",
      "time": "17:25"
     },
@@ -73148,7 +73148,7 @@
      "nation": "LTU",
      "no": 5,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "46.38",
      "time": "17:31"
     },
@@ -73166,7 +73166,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 14,
+     "place": 15,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73175,7 +73175,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 12,
+     "place": 13,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73184,7 +73184,7 @@
      "nation": "NED",
      "no": 9,
      "warmup": 30,
-     "place": 6,
+     "place": 7,
      "points": "48.26",
      "time": "18:03"
     },
@@ -73260,7 +73260,9 @@
      "nation": "NED",
      "time": "19:01",
      "no": 15,
-     "warmup": 3
+     "warmup": 3,
+     "place": 4,
+     "points": "52.25"
     },
     {
      "name": "Karolina Bialas",
@@ -73310,7 +73312,7 @@
      "time": "18:43",
      "no": 12,
      "warmup": 3,
-     "place": 11,
+     "place": 12,
      "points": "44.13"
     },
     {
@@ -73347,7 +73349,7 @@
      "time": "18:55",
      "no": 14,
      "warmup": 3,
-     "place": 9,
+     "place": 10,
      "points": "45.40"
     },
     {
@@ -73356,7 +73358,7 @@
      "time": "18:37",
      "no": 11,
      "warmup": 3,
-     "place": 4,
+     "place": 5,
      "points": "50.11"
     },
     {
@@ -127112,5 +127114,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "3ca0b638e03f3b58"
+ "rev": "2e4b2eee29f4fdc2"
 }
