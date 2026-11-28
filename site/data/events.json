@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T17:30:22+03:00",
- "checked": "2026-11-28T14:59:58.348759+00:00",
+ "checked": "2026-11-28T15:03:57.556302+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73112,7 +73112,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73313,7 +73313,9 @@
      "nation": "LAT",
      "time": "17:57",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "39.56"
     },
     {
      "name": "Polina Dzsumanyijazova",
@@ -73349,7 +73351,7 @@
      "time": "17:51",
      "no": 7,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "32.99"
     },
     {
@@ -126970,5 +126972,5 @@
   "Ясмина Кадырова": "",
   "Jan Vrsek": "photos/0b4bccccb16eb1bc.jpg"
  },
- "rev": "72139c664133ffa7"
+ "rev": "b2e971796c4960b2"
 }
