@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T22:06:35+03:00",
- "checked": "2026-11-28T19:43:59.328426+00:00",
+ "checked": "2026-11-28T19:55:58.877188+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74025,14 +74025,16 @@
     "Xuanyu Liu / Wenbao Han"
    ],
    "src": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-   "desc": "Начало: 22:40 МСК",
+   "desc": "Промежуточные итоги:\n1. Laura Gauch / Linus Mager — 68.38\n\nНачало: 22:40 МСК",
    "field": [
     {
      "name": "Laura Gauch / Linus Mager",
      "nation": "SUI",
      "time": "22:47",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "68.38"
     },
     {
      "name": "Sarah Nunez / Blake Eisenach",
@@ -74069,7 +74071,16 @@
     },
     "basis": null
    },
-   "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
+   "proto": "isu_isu-cs-pge-warsaw-cup-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Laura Gauch / Linus Mager",
+     "nation": "SUI",
+     "points": "68.38"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:men-senior-kp",
@@ -127322,5 +127333,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "2e5a8bdbd606b915"
+ "rev": "7f2d048a0de65b13"
 }
