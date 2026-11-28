@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T18:23:59.067931+00:00",
+ "checked": "2026-11-28T18:27:58.844820+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73855,14 +73855,16 @@
     "Камилла Нелюбова"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Россияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Barbora Tykalova — 60.57\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
    "field": [
     {
      "name": "Barbora Tykalova",
      "nation": "CZE",
      "time": "21:21",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "60.57"
     },
     {
      "name": "Mariia Kryzhova",
@@ -73963,7 +73965,16 @@
     },
     "basis": null
    },
-   "proto": "gs_skate-celje.json"
+   "proto": "gs_skate-celje.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Barbora Tykalova",
+     "nation": "CZE",
+     "points": "60.57"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-cs-pge-warsaw-cup-2026:pairs-senior-pp",
@@ -127240,5 +127251,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "ca9b639059754bc0"
+ "rev": "21b51db468eabc4f"
 }
