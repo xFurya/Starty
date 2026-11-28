@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T18:59:59.099083+00:00",
+ "checked": "2026-11-28T19:07:59.000947+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73112,7 +73112,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 30,
+     "place": 31,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73166,7 +73166,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 31,
+     "place": 32,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73175,7 +73175,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 29,
+     "place": 30,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73284,7 +73284,7 @@
      "time": "20:13",
      "no": 22,
      "warmup": 5,
-     "place": 32,
+     "place": 33,
      "points": "32.02"
     },
     {
@@ -73336,7 +73336,7 @@
      "time": "19:39",
      "no": 20,
      "warmup": 4,
-     "place": 33,
+     "place": 34,
      "points": "28.99"
     },
     {
@@ -73363,7 +73363,7 @@
      "time": "21:43",
      "no": 32,
      "warmup": 7,
-     "place": 28,
+     "place": 29,
      "points": "40.14"
     },
     {
@@ -73421,7 +73421,9 @@
      "nation": "POL",
      "time": "22:01",
      "no": 35,
-     "warmup": 7
+     "warmup": 7,
+     "place": 28,
+     "points": "42.34"
     },
     {
      "name": "Yu-Feng Tsai",
@@ -73876,7 +73878,7 @@
      "time": "21:27",
      "no": 2,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "42.63"
     },
     {
@@ -73901,7 +73903,7 @@
      "time": "21:43",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "40.59"
     },
     {
@@ -73927,7 +73929,9 @@
      "nation": "SRB",
      "time": "22:04",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "45.14"
     },
     {
      "name": "Камилла Нелюбова",
@@ -127277,5 +127281,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "004d08e70eb6af67"
+ "rev": "f54a30c566943483"
 }
