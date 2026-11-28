@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T16:44:21+03:00",
- "checked": "2026-11-28T14:27:57.381714+00:00",
+ "checked": "2026-11-28T14:31:57.411306+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -73126,7 +73126,7 @@
     "Zhasmin Shlaga"
    ],
    "src": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Julia Kasprzyk — 49.10\n2. Milana Mozeiko — 45.37\n3. Linda Dzerve — 34.04\n\nНачало: 17:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Julia Kasprzyk — 49.10\n2. Nataly Langerbaur — 46.74\n3. Milana Mozeiko — 45.37\n\nНачало: 17:00 МСК",
    "field": [
     {
      "name": "Linda Dzerve",
@@ -73134,7 +73134,7 @@
      "time": "17:07",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "34.04"
     },
     {
@@ -73152,7 +73152,7 @@
      "time": "17:19",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "45.37"
     },
     {
@@ -73160,7 +73160,9 @@
      "nation": "EST",
      "time": "17:25",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "46.74"
     },
     {
      "name": "Meda Variakojyte",
@@ -73450,15 +73452,15 @@
     },
     {
      "place": 2,
-     "name": "Milana Mozeiko",
-     "nation": "FRA",
-     "points": "45.37"
+     "name": "Nataly Langerbaur",
+     "nation": "EST",
+     "points": "46.74"
     },
     {
      "place": 3,
-     "name": "Linda Dzerve",
-     "nation": "LAT",
-     "points": "34.04"
+     "name": "Milana Mozeiko",
+     "nation": "FRA",
+     "points": "45.37"
     }
    ],
    "provisional": true
@@ -126988,5 +126990,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "87c0040b69192a87"
+ "rev": "bbf93ecf40a78a56"
 }
