@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T18:43:59.364291+00:00",
+ "checked": "2026-11-28T18:51:59.525692+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73855,7 +73855,7 @@
     "Камилла Нелюбова"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Barbora Tykalova — 60.57\n2. Ulla Nieminen — 50.63\n3. Mariia Kryzhova — 42.63\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Barbora Tykalova — 60.57\n2. Julija Lovrencic — 54.62\n3. Ulla Nieminen — 50.63\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
    "field": [
     {
      "name": "Barbora Tykalova",
@@ -73872,7 +73872,7 @@
      "time": "21:27",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "42.63"
     },
     {
@@ -73888,7 +73888,7 @@
      "time": "21:38",
      "no": 4,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "50.63"
     },
     {
@@ -73897,7 +73897,7 @@
      "time": "21:43",
      "no": 5,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "40.59"
     },
     {
@@ -73905,7 +73905,9 @@
      "nation": "SLO",
      "time": "21:49",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "54.62"
     },
     {
      "name": "Alexandra Feigin",
@@ -73981,15 +73983,15 @@
     },
     {
      "place": 2,
-     "name": "Ulla Nieminen",
-     "nation": "FIN",
-     "points": "50.63"
+     "name": "Julija Lovrencic",
+     "nation": "SLO",
+     "points": "54.62"
     },
     {
      "place": 3,
-     "name": "Mariia Kryzhova",
-     "nation": "SRB",
-     "points": "42.63"
+     "name": "Ulla Nieminen",
+     "nation": "FIN",
+     "points": "50.63"
     }
    ],
    "provisional": true
@@ -127269,5 +127271,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "621364300a798270"
+ "rev": "bcb4e4ab70161646"
 }
