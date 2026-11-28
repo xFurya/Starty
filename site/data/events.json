@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T18:32:37+03:00",
- "checked": "2026-11-28T16:11:58.188380+00:00",
+ "checked": "2026-11-28T16:23:57.931734+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -73112,7 +73112,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 14,
+     "place": 15,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73166,7 +73166,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 15,
+     "place": 16,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73175,7 +73175,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 13,
+     "place": 14,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73312,7 +73312,7 @@
      "time": "18:43",
      "no": 12,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "44.13"
     },
     {
@@ -73334,7 +73334,9 @@
      "nation": "SUI",
      "time": "19:15",
      "no": 16,
-     "warmup": 4
+     "warmup": 4,
+     "place": 12,
+     "points": "45.30"
     },
     {
      "name": "Polina Dzsumanyijazova",
@@ -73479,55 +73481,71 @@
      "url": "https://vkvideo.ru/live-213287096_456239537"
     }
    ],
-   "desc": "Начало: 19:23 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Александра Прокопец / Александр Васькович — 69.25\n2. Мария Иванова / Олег Мориц — 61.85\n3. Алиса Крайнюкова / Семен Нетсев — 61.68\n\nНачало: 19:23 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Александра Прокопец / Александр Васькович",
      "nation": "",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "69.25"
     },
     {
      "name": "Анна Смирнова / Богдан Шамков",
      "nation": "",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 4,
+     "points": "60.00"
     },
     {
      "name": "Алиса Крайнюкова / Семен Нетсев",
      "nation": "",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 3,
+     "points": "61.68"
     },
     {
      "name": "Валерия Бугаевская / Егор Козлов",
      "nation": "",
      "no": 4,
-     "warmup": null
+     "warmup": null,
+     "place": 5,
+     "points": "57.90"
     },
     {
      "name": "Ирина Кузнецова / Андрей Тихомиров",
      "nation": "",
      "no": 5,
-     "warmup": null
+     "warmup": null,
+     "place": 8,
+     "points": "54.07"
     },
     {
      "name": "Мария Иванова / Олег Мориц",
      "nation": "",
      "no": 6,
-     "warmup": null
+     "warmup": null,
+     "place": 2,
+     "points": "61.85"
     },
     {
      "name": "Диана Арнет / Мирон Суслов",
      "nation": "",
      "no": 7,
-     "warmup": null
+     "warmup": null,
+     "place": 6,
+     "points": "55.60"
     },
     {
      "name": "Ангелина Сенько / Вадим Кайзер",
      "nation": "",
      "no": 8,
-     "warmup": null
+     "warmup": null,
+     "place": 7,
+     "points": "54.99"
     }
    ],
    "live": {
@@ -73547,7 +73565,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Александра Прокопец / Александр Васькович",
+     "nation": "",
+     "points": "69.25"
+    },
+    {
+     "place": 2,
+     "name": "Мария Иванова / Олег Мориц",
+     "nation": "",
+     "points": "61.85"
+    },
+    {
+     "place": 3,
+     "name": "Алиса Крайнюкова / Семен Нетсев",
+     "nation": "",
+     "points": "61.68"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:women-senior-kp",
@@ -127114,5 +127153,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "2e4b2eee29f4fdc2"
+ "rev": "a2a6f60c1cc65372"
 }
