@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T19:19:58.913619+00:00",
+ "checked": "2026-11-28T19:23:59.471443+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73876,7 +73876,7 @@
     "Камилла Нелюбова"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Alexandra Feigin — 62.63\n2. Barbora Tykalova — 60.57\n3. Julija Lovrencic — 54.62\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
+   "desc": "Итог:\n1. Alexandra Feigin — 62.63\n2. Barbora Tykalova — 60.57\n3. Julija Lovrencic — 54.62\n\nПримечательное:\n• Alexandra Feigin — Личный рекорд за КП: 62.63 (был 60.90)\n• Barbora Tykalova — Личный рекорд за КП: 60.57 (был 54.16)\n• Julija Lovrencic — Личный рекорд за КП: 54.62 (был 51.94)\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
    "field": [
     {
      "name": "Barbora Tykalova",
@@ -73893,7 +73893,7 @@
      "time": "21:27",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "42.63"
     },
     {
@@ -73918,7 +73918,7 @@
      "time": "21:43",
      "no": 5,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "40.59"
     },
     {
@@ -73945,7 +73945,7 @@
      "time": "22:04",
      "no": 8,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "45.14"
     },
     {
@@ -73961,7 +73961,7 @@
      "time": "22:15",
      "no": 10,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "44.21"
     },
     {
@@ -73970,7 +73970,7 @@
      "time": "22:20",
      "no": 11,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "28.62"
     },
     {
@@ -73978,7 +73978,9 @@
      "nation": "SLO",
      "time": "22:26",
      "no": 12,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "49.79"
     }
    ],
    "live": {
@@ -74000,7 +74002,7 @@
      "Melisa BASTURK": "Melisa Basturk",
      "Ula ZADNIKAR": "Ula Zadnikar"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "gs_skate-celje.json",
    "podium": [
@@ -74023,7 +74025,23 @@
      "points": "54.62"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Alexandra Feigin",
+     "text": "Личный рекорд за КП: 62.63 (был 60.90)",
+     "kind": "score"
+    },
+    {
+     "who": "Barbora Tykalova",
+     "text": "Личный рекорд за КП: 60.57 (был 54.16)",
+     "kind": "score"
+    },
+    {
+     "who": "Julija Lovrencic",
+     "text": "Личный рекорд за КП: 54.62 (был 51.94)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:isu-cs-pge-warsaw-cup-2026:pairs-senior-pp",
@@ -127300,5 +127318,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "b4187f2fc12ed826"
+ "rev": "0dc2ed2aa0e462f5"
 }
