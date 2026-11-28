@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T22:06:35+03:00",
- "checked": "2026-11-28T19:55:58.877188+00:00",
+ "checked": "2026-11-28T20:00:25.079871+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74214,14 +74214,16 @@
     "Макар Николаев"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Россияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
+   "desc": "Промежуточные итоги:\n1. Furkan Emre Incel — 49.09\n\nРоссияне:\n• Лев Лазарев — 23:17\n\nНачало: 22:45 МСК",
    "field": [
     {
      "name": "Furkan Emre Incel",
      "nation": "TUR",
      "time": "22:51",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "49.09"
     },
     {
      "name": "Макар Николаев",
@@ -74282,7 +74284,16 @@
     },
     "basis": null
    },
-   "proto": "gs_skate-celje.json"
+   "proto": "gs_skate-celje.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Furkan Emre Incel",
+     "nation": "TUR",
+     "points": "49.09"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "gs:skate-celje:women-junior-pp",
@@ -127333,5 +127344,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "7f2d048a0de65b13"
+ "rev": "57bafbb485654864"
 }
