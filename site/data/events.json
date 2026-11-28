@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T16:44:21+03:00",
- "checked": "2026-11-28T14:47:58.390990+00:00",
+ "checked": "2026-11-28T14:51:57.762498+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -73177,7 +73177,7 @@
     "Zhasmin Shlaga"
    ],
    "src": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Julia Kasprzyk — 49.10\n2. Nataly Langerbaur — 46.74\n3. Meda Variakojyte — 46.38\n\nНачало: 17:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Gioia Fiori — 58.47\n2. Julia Kasprzyk — 49.10\n3. Nataly Langerbaur — 46.74\n\nНачало: 17:00 МСК",
    "field": [
     {
      "name": "Linda Dzerve",
@@ -73185,7 +73185,7 @@
      "time": "17:07",
      "no": 1,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "34.04"
     },
     {
@@ -73194,7 +73194,7 @@
      "time": "17:13",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "49.10"
     },
     {
@@ -73203,7 +73203,7 @@
      "time": "17:19",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "45.37"
     },
     {
@@ -73212,7 +73212,7 @@
      "time": "17:25",
      "no": 4,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "46.74"
     },
     {
@@ -73221,7 +73221,7 @@
      "time": "17:31",
      "no": 5,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "46.38"
     },
     {
@@ -73229,7 +73229,9 @@
      "nation": "ITA",
      "time": "17:45",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "58.47"
     },
     {
      "name": "Sofiia Hryhorenko",
@@ -73499,21 +73501,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Gioia Fiori",
+     "nation": "ITA",
+     "points": "58.47"
+    },
+    {
+     "place": 2,
      "name": "Julia Kasprzyk",
      "nation": "POL",
      "points": "49.10"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Nataly Langerbaur",
      "nation": "EST",
      "points": "46.74"
-    },
-    {
-     "place": 3,
-     "name": "Meda Variakojyte",
-     "nation": "LTU",
-     "points": "46.38"
     }
    ],
    "provisional": true
@@ -127043,5 +127045,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "06554f2fd6bedf3c"
+ "rev": "ec9b146de40167f1"
 }
