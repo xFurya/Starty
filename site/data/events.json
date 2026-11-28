@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T17:30:22+03:00",
- "checked": "2026-11-28T17:30:22+03:00",
+ "checked": "2026-11-28T14:59:58.348759+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73088,31 +73088,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Gioia Fiori",
+     "nation": "ITA",
+     "points": "58.47"
+    },
+    {
+     "place": 2,
      "name": "Julia Kasprzyk",
      "nation": "POL",
      "points": "49.10"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Nataly Langerbaur",
      "nation": "EST",
      "points": "46.74"
-    },
-    {
-     "place": 3,
-     "name": "Meda Variakojyte",
-     "nation": "LTU",
-     "points": "46.38"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Julia Kasprzyk — 49.10\n2. Nataly Langerbaur — 46.74\n3. Meda Variakojyte — 46.38\n\nНачало: 17:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Gioia Fiori — 58.47\n2. Julia Kasprzyk — 49.10\n3. Nataly Langerbaur — 46.74\n\nНачало: 17:00 МСК",
    "field": [
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73121,7 +73121,7 @@
      "nation": "POL",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "49.10",
      "time": "17:13"
     },
@@ -73130,7 +73130,7 @@
      "nation": "FRA",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "45.37",
      "time": "17:19"
     },
@@ -73139,7 +73139,7 @@
      "nation": "EST",
      "no": 4,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "46.74",
      "time": "17:25"
     },
@@ -73148,7 +73148,7 @@
      "nation": "LTU",
      "no": 5,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "46.38",
      "time": "17:31"
     },
@@ -73199,7 +73199,9 @@
      "nation": "ITA",
      "time": "17:45",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "58.47"
     },
     {
      "name": "Janna Jyrkinen",
@@ -73346,7 +73348,9 @@
      "nation": "UKR",
      "time": "17:51",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 7,
+     "points": "32.99"
     },
     {
      "name": "Sofiia Rymshyna",
@@ -126966,5 +126970,5 @@
   "Ясмина Кадырова": "",
   "Jan Vrsek": "photos/0b4bccccb16eb1bc.jpg"
  },
- "rev": "b89868112dbbbf50"
+ "rev": "72139c664133ffa7"
 }
