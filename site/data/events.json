@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-28T17:30:22+03:00",
- "checked": "2026-11-28T15:47:57.361160+00:00",
- "complete": true,
+ "generated": "2026-11-28T18:32:37+03:00",
+ "checked": "2026-11-28T18:32:37+03:00",
+ "complete": false,
  "epoch": 1,
  "facts_version": "9",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "ok",
+  "Golden Skate": "fail",
   "ФФКМ": "ok",
   "Самара": "ok"
  },
@@ -73153,6 +73153,51 @@
      "time": "17:31"
     },
     {
+     "name": "Gioia Fiori",
+     "nation": "ITA",
+     "no": 6,
+     "warmup": 30,
+     "place": 1,
+     "points": "58.47",
+     "time": "17:45"
+    },
+    {
+     "name": "Sofiia Hryhorenko",
+     "nation": "UKR",
+     "no": 7,
+     "warmup": 30,
+     "place": 10,
+     "points": "32.99",
+     "time": "17:51"
+    },
+    {
+     "name": "Paula Belevica",
+     "nation": "LAT",
+     "no": 8,
+     "warmup": 30,
+     "place": 8,
+     "points": "39.56",
+     "time": "17:57"
+    },
+    {
+     "name": "Jolanda Vos",
+     "nation": "NED",
+     "no": 9,
+     "warmup": 30,
+     "place": 4,
+     "points": "48.26",
+     "time": "18:03"
+    },
+    {
+     "name": "Kristina Lisovskaja",
+     "nation": "EST",
+     "no": 10,
+     "warmup": 30,
+     "place": 2,
+     "points": "55.88",
+     "time": "18:09"
+    },
+    {
      "name": "Adelija Matjunina",
      "nation": "LAT",
      "time": "20:13",
@@ -73195,29 +73240,11 @@
      "warmup": 5
     },
     {
-     "name": "Gioia Fiori",
-     "nation": "ITA",
-     "time": "17:45",
-     "no": 6,
-     "warmup": 2,
-     "place": 1,
-     "points": "58.47"
-    },
-    {
      "name": "Janna Jyrkinen",
      "nation": "FIN",
      "time": "21:09",
      "no": 30,
      "warmup": 6
-    },
-    {
-     "name": "Jolanda Vos",
-     "nation": "NED",
-     "time": "18:03",
-     "no": 9,
-     "warmup": 2,
-     "place": 5,
-     "points": "48.26"
     },
     {
      "name": "Julia Fennell",
@@ -73246,15 +73273,6 @@
      "time": "21:03",
      "no": 29,
      "warmup": 6
-    },
-    {
-     "name": "Kristina Lisovskaja",
-     "nation": "EST",
-     "time": "18:09",
-     "no": 10,
-     "warmup": 2,
-     "place": 2,
-     "points": "55.88"
     },
     {
      "name": "Laura Szczesna",
@@ -73313,15 +73331,6 @@
      "warmup": 4
     },
     {
-     "name": "Paula Belevica",
-     "nation": "LAT",
-     "time": "17:57",
-     "no": 8,
-     "warmup": 2,
-     "place": 9,
-     "points": "39.56"
-    },
-    {
      "name": "Polina Dzsumanyijazova",
      "nation": "HUN",
      "time": "20:25",
@@ -73350,15 +73359,6 @@
      "time": "22:07",
      "no": 36,
      "warmup": 7
-    },
-    {
-     "name": "Sofiia Hryhorenko",
-     "nation": "UKR",
-     "time": "17:51",
-     "no": 7,
-     "warmup": 2,
-     "place": 11,
-     "points": "32.99"
     },
     {
      "name": "Sofiia Rymshyna",
@@ -73396,16 +73396,16 @@
     "cat": null,
     "first": null,
     "names": {
+     "Gioia FIORI": "Gioia Fiori",
+     "Kristina LISOVSKAJA": "Kristina Lisovskaja",
      "Julia KASPRZYK": "Julia Kasprzyk",
+     "Jolanda VOS": "Jolanda Vos",
      "Nataly LANGERBAUR": "Nataly Langerbaur",
      "Meda VARIAKOJYTE": "Meda Variakojyte",
      "Milana MOZEIKO": "Milana Mozeiko",
-     "Linda DZERVE": "Linda Dzerve",
-     "Gioia FIORI": "Gioia Fiori",
-     "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
      "Paula BELEVICA": "Paula Belevica",
-     "Jolanda VOS": "Jolanda Vos",
-     "Kristina LISOVSKAJA": "Kristina Lisovskaja",
+     "Linda DZERVE": "Linda Dzerve",
+     "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
      "Selma VALITALO": "Selma Valitalo",
      "Olesja LEONOVA": "Olesja Leonova",
      "Ekaterina KURAKOVA": "Ekaterina Kurakova",
@@ -73632,27 +73632,39 @@
     },
     {
      "name": "Александра Пискотина",
-     "nation": ""
-    },
-    {
-     "name": "Валерия Мельникова",
-     "nation": ""
-    },
-    {
-     "name": "Вероника Попова",
-     "nation": ""
-    },
-    {
-     "name": "Мария Красноженова",
-     "nation": ""
-    },
-    {
-     "name": "Мария Парамонова",
-     "nation": ""
+     "nation": "",
+     "no": 10,
+     "warmup": null
     },
     {
      "name": "Полина Тимошенко",
-     "nation": ""
+     "nation": "",
+     "no": 11,
+     "warmup": null
+    },
+    {
+     "name": "Вероника Попова",
+     "nation": "",
+     "no": 12,
+     "warmup": null
+    },
+    {
+     "name": "Мария Парамонова",
+     "nation": "",
+     "no": 13,
+     "warmup": null
+    },
+    {
+     "name": "Валерия Мельникова",
+     "nation": "",
+     "no": 14,
+     "warmup": null
+    },
+    {
+     "name": "Мария Красноженова",
+     "nation": "",
+     "no": 15,
+     "warmup": null
     }
    ],
    "live": {
@@ -73662,19 +73674,19 @@
     "first": null,
     "names": {
      "Виктория Сергеевна РУСЕЕВА": "Виктория Русеева",
+     "Мария Алексеевна КРАСНОЖЕНОВА": "Мария Красноженова",
+     "Валерия Павловна МЕЛЬНИКОВА": "Валерия Мельникова",
      "Анастасия Сергеевна ШИГИНА": "Анастасия Шигина",
      "Диана Викторовна ЕВЛАХИНА": "Диана Евлахина",
+     "Вероника Владимировна ПОПОВА": "Вероника Попова",
+     "Мария Витальевна ПАРАМОНОВА": "Мария Парамонова",
+     "Александра Дмитриевна ПИСКОТИНА": "Александра Пискотина",
+     "Полина Сергеевна ТИМОШЕНКО": "Полина Тимошенко",
      "Ангелина Олеговна ГРАЧЕВА": "Ангелина Грачева",
      "Полина Александровна ЦУРИКОВА": "Полина Цурикова",
      "Екатерина Олеговна ГАЙДУКОВА": "Екатерина Гайдукова",
      "Ульяна Олеговна ТРЕТЬЯКОВА": "Ульяна Третьякова",
-     "Милана Андреевна АРХИПОВА": "Милана Архипова",
-     "Александра Дмитриевна ПИСКОТИНА": "Александра Пискотина",
-     "Полина Сергеевна ТИМОШЕНКО": "Полина Тимошенко",
-     "Вероника Владимировна ПОПОВА": "Вероника Попова",
-     "Мария Витальевна ПАРАМОНОВА": "Мария Парамонова",
-     "Валерия Павловна МЕЛЬНИКОВА": "Валерия Мельникова",
-     "Мария Алексеевна КРАСНОЖЕНОВА": "Мария Красноженова"
+     "Милана Андреевна АРХИПОВА": "Милана Архипова"
     },
     "basis": null
    },
@@ -123897,10 +123909,24 @@
    "y": "2026/27"
   },
   {
+   "n": "Julia Subocz",
+   "c": "POL",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
    "n": "Salma Agamova",
    "c": "TUR",
    "k": "",
    "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Zala Kas",
+   "c": "SLO",
+   "k": "",
+   "was": "W",
    "y": "2026/27"
   },
   {
@@ -123911,10 +123937,45 @@
    "y": "2023/24"
   },
   {
+   "n": "Tiana Kaligaro",
+   "c": "SLO",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
    "n": "Veronika Zhilina",
    "c": "AZE",
    "k": "",
    "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Jan Vrsek",
+   "c": "CZE",
+   "k": "",
+   "was": "M",
+   "y": "2026/27"
+  },
+  {
+   "n": "Arina Gertsog",
+   "c": "GER",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Tamara Grahovac",
+   "c": "CRO",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Ajda Preskar",
+   "c": "SLO",
+   "k": "",
+   "was": "W",
    "y": "2026/27"
   },
   {
@@ -123932,10 +123993,73 @@
    "y": "2025/26"
   },
   {
+   "n": "Nina Lazarevic",
+   "c": "SLO",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
    "n": "Uliana Shiryaeva",
    "c": "CAN",
    "k": "",
    "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Hanna Elteto",
+   "c": "HUN",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Angelica Orsi",
+   "c": "ITA",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Teresa Naia Eder",
+   "c": "AUT",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Diana Marjanovic",
+   "c": "SRB",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Lajla Mucic",
+   "c": "BIH",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Neea Haapala",
+   "c": "FIN",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Djurdja Nikolic",
+   "c": "SRB",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Tereza Havrankova",
+   "c": "CZE",
+   "k": "",
+   "was": "W",
    "y": "2026/27"
   }
  ],
@@ -126976,7 +127100,11 @@
   "Яна Анашкина": "",
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": "",
-  "Jan Vrsek": "photos/0b4bccccb16eb1bc.jpg"
+  "Jan Vrsek": "photos/0b4bccccb16eb1bc.jpg",
+  "Teresa Naia Eder": "photos/efedae9e16668422.jpg",
+  "Diana Marjanovic": "photos/0c63b88ba37a403e.jpg",
+  "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
+  "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "3cc10e203c9cd112"
+ "rev": "6ce4bb2cb5834003"
 }
