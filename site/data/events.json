@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-28T18:32:37+03:00",
- "checked": "2026-11-28T16:47:59.098266+00:00",
- "complete": false,
+ "generated": "2026-11-28T19:36:34+03:00",
+ "checked": "2026-11-28T19:36:34+03:00",
+ "complete": true,
  "epoch": 1,
  "facts_version": "9",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "fail",
+  "Golden Skate": "ok",
   "ФФКМ": "ok",
   "Самара": "ok"
  },
@@ -72439,9 +72439,9 @@
    },
    "facts": [
     {
-     "who": "Lucca Dijkhuizen",
+     "kind": "score",
      "text": "Личный рекорд за КП: 59.05 (был 50.25)",
-     "kind": "score"
+     "who": "Lucca Dijkhuizen"
     }
    ],
    "proto": "gs_skate-celje.json"
@@ -73024,9 +73024,9 @@
    },
    "facts": [
     {
-     "who": "Jakub Tykal",
+     "kind": "score",
      "text": "Личный рекорд за КП: 72.06 (был 58.95)",
-     "kind": "score"
+     "who": "Jakub Tykal"
     }
    ],
    "proto": "gs_skate-celje.json"
@@ -73198,6 +73198,87 @@
      "time": "18:09"
     },
     {
+     "name": "Selma Valitalo",
+     "nation": "FIN",
+     "no": 11,
+     "warmup": 3,
+     "place": 8,
+     "points": "50.11",
+     "time": "18:37"
+    },
+    {
+     "name": "Olesja Leonova",
+     "nation": "EST",
+     "no": 12,
+     "warmup": 3,
+     "place": 16,
+     "points": "44.13",
+     "time": "18:43"
+    },
+    {
+     "name": "Ekaterina Kurakova",
+     "nation": "POL",
+     "no": 13,
+     "warmup": 3,
+     "place": 1,
+     "points": "64.40",
+     "time": "18:49"
+    },
+    {
+     "name": "Sayra Bessire",
+     "nation": "SUI",
+     "no": 14,
+     "warmup": 3,
+     "place": 13,
+     "points": "45.40",
+     "time": "18:55"
+    },
+    {
+     "name": "Julia van Dijk",
+     "nation": "NED",
+     "no": 15,
+     "warmup": 3,
+     "place": 5,
+     "points": "52.25",
+     "time": "19:01"
+    },
+    {
+     "name": "Ophelie Clerc",
+     "nation": "SUI",
+     "no": 16,
+     "warmup": 30,
+     "place": 15,
+     "points": "45.30",
+     "time": "19:15"
+    },
+    {
+     "name": "Minja Peltonen",
+     "nation": "FIN",
+     "no": 17,
+     "warmup": 30,
+     "place": 6,
+     "points": "52.04",
+     "time": "19:21"
+    },
+    {
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "no": 18,
+     "warmup": 30,
+     "place": 4,
+     "points": "53.08",
+     "time": "19:27"
+    },
+    {
+     "name": "Zhasmin Shlaga",
+     "nation": "KGZ",
+     "no": 19,
+     "warmup": 30,
+     "place": 7,
+     "points": "50.69",
+     "time": "19:33"
+    },
+    {
      "name": "Adelija Matjunina",
      "nation": "LAT",
      "time": "20:13",
@@ -73226,15 +73307,6 @@
      "warmup": 6
     },
     {
-     "name": "Ekaterina Kurakova",
-     "nation": "POL",
-     "time": "18:49",
-     "no": 13,
-     "warmup": 3,
-     "place": 1,
-     "points": "64.40"
-    },
-    {
      "name": "Evelina Stavickyte",
      "nation": "LTU",
      "time": "20:07",
@@ -73256,15 +73328,6 @@
      "warmup": 4,
      "place": 20,
      "points": "28.99"
-    },
-    {
-     "name": "Julia van Dijk",
-     "nation": "NED",
-     "time": "19:01",
-     "no": 15,
-     "warmup": 3,
-     "place": 5,
-     "points": "52.25"
     },
     {
      "name": "Karolina Bialas",
@@ -73302,24 +73365,6 @@
      "warmup": 6
     },
     {
-     "name": "Minja Peltonen",
-     "nation": "FIN",
-     "time": "19:21",
-     "no": 17,
-     "warmup": 4,
-     "place": 6,
-     "points": "52.04"
-    },
-    {
-     "name": "Olesja Leonova",
-     "nation": "EST",
-     "time": "18:43",
-     "no": 12,
-     "warmup": 3,
-     "place": 16,
-     "points": "44.13"
-    },
-    {
      "name": "Olivia Lengyelova",
      "nation": "SVK",
      "time": "20:19",
@@ -73334,15 +73379,6 @@
      "warmup": 7
     },
     {
-     "name": "Ophelie Clerc",
-     "nation": "SUI",
-     "time": "19:15",
-     "no": 16,
-     "warmup": 4,
-     "place": 15,
-     "points": "45.30"
-    },
-    {
      "name": "Polina Dzsumanyijazova",
      "nation": "HUN",
      "time": "20:25",
@@ -73350,38 +73386,11 @@
      "warmup": 5
     },
     {
-     "name": "Sayra Bessire",
-     "nation": "SUI",
-     "time": "18:55",
-     "no": 14,
-     "warmup": 3,
-     "place": 13,
-     "points": "45.40"
-    },
-    {
-     "name": "Selma Valitalo",
-     "nation": "FIN",
-     "time": "18:37",
-     "no": 11,
-     "warmup": 3,
-     "place": 8,
-     "points": "50.11"
-    },
-    {
      "name": "Sofiia Ekzarkhova",
      "nation": "UKR",
      "time": "22:07",
      "no": 36,
      "warmup": 7
-    },
-    {
-     "name": "Sofiia Rymshyna",
-     "nation": "UKR",
-     "time": "19:27",
-     "no": 18,
-     "warmup": 4,
-     "place": 4,
-     "points": "53.08"
     },
     {
      "name": "Yelyzaveta Surova",
@@ -73396,15 +73405,6 @@
      "time": "21:55",
      "no": 34,
      "warmup": 7
-    },
-    {
-     "name": "Zhasmin Shlaga",
-     "nation": "KGZ",
-     "time": "19:33",
-     "no": 19,
-     "warmup": 4,
-     "place": 7,
-     "points": "50.69"
     }
    ],
    "provisional": true,
@@ -73414,25 +73414,25 @@
     "cat": null,
     "first": null,
     "names": {
+     "Ekaterina KURAKOVA": "Ekaterina Kurakova",
      "Gioia FIORI": "Gioia Fiori",
      "Kristina LISOVSKAJA": "Kristina Lisovskaja",
+     "Sofiia RYMSHYNA": "Sofiia Rymshyna",
+     "Julia van DIJK": "Julia van Dijk",
+     "Minja PELTONEN": "Minja Peltonen",
+     "Zhasmin SHLAGA": "Zhasmin Shlaga",
+     "Selma VALITALO": "Selma Valitalo",
      "Julia KASPRZYK": "Julia Kasprzyk",
      "Jolanda VOS": "Jolanda Vos",
      "Nataly LANGERBAUR": "Nataly Langerbaur",
      "Meda VARIAKOJYTE": "Meda Variakojyte",
+     "Sayra BESSIRE": "Sayra Bessire",
      "Milana MOZEIKO": "Milana Mozeiko",
+     "Ophelie CLERC": "Ophelie Clerc",
+     "Olesja LEONOVA": "Olesja Leonova",
      "Paula BELEVICA": "Paula Belevica",
      "Linda DZERVE": "Linda Dzerve",
      "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
-     "Selma VALITALO": "Selma Valitalo",
-     "Olesja LEONOVA": "Olesja Leonova",
-     "Ekaterina KURAKOVA": "Ekaterina Kurakova",
-     "Sayra BESSIRE": "Sayra Bessire",
-     "Julia van DIJK": "Julia van Dijk",
-     "Ophelie CLERC": "Ophelie Clerc",
-     "Minja PELTONEN": "Minja Peltonen",
-     "Sofiia RYMSHYNA": "Sofiia Rymshyna",
-     "Zhasmin SHLAGA": "Zhasmin Shlaga",
      "Julia FENNELL": "Julia Fennell",
      "Evelina STAVICKYTE": "Evelina Stavickyte",
      "Adelija MATJUNINA": "Adelija Matjunina",
@@ -73487,6 +73487,26 @@
     {
      "name": "VK Видео",
      "url": "https://vkvideo.ru/live-213287096_456239537"
+    }
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Александра Прокопец / Александр Васькович",
+     "nation": "",
+     "points": "69.25"
+    },
+    {
+     "place": 2,
+     "name": "Мария Иванова / Олег Мориц",
+     "nation": "",
+     "points": "61.85"
+    },
+    {
+     "place": 3,
+     "name": "Алиса Крайнюкова / Семен Нетсев",
+     "nation": "",
+     "points": "61.68"
     }
    ],
    "desc": "Промежуточные итоги:\n1. Александра Прокопец / Александр Васькович — 69.25\n2. Мария Иванова / Олег Мориц — 61.85\n3. Алиса Крайнюкова / Семен Нетсев — 61.68\n\nНачало: 19:23 МСК\nТрансляция: VK Видео",
@@ -73556,6 +73576,7 @@
      "points": "54.99"
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://fsperm.ru/2627/281126/",
     "seg": "https://fsperm.ru/2627/281126/SEG015.HTM",
@@ -73573,28 +73594,7 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Александра Прокопец / Александр Васькович",
-     "nation": "",
-     "points": "69.25"
-    },
-    {
-     "place": 2,
-     "name": "Мария Иванова / Олег Мориц",
-     "nation": "",
-     "points": "61.85"
-    },
-    {
-     "place": 3,
-     "name": "Алиса Крайнюкова / Семен Нетсев",
-     "nation": "",
-     "points": "61.68"
-    }
-   ],
-   "provisional": true
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:women-senior-kp",
@@ -73994,19 +73994,27 @@
    "field": [
     {
      "name": "Дмитрий Железняк",
-     "nation": ""
-    },
-    {
-     "name": "Егор Баулин",
-     "nation": ""
-    },
-    {
-     "name": "Иван Макиев",
-     "nation": ""
+     "nation": "",
+     "no": 1,
+     "warmup": null
     },
     {
      "name": "Станислав Гунтасов",
-     "nation": ""
+     "nation": "",
+     "no": 2,
+     "warmup": null
+    },
+    {
+     "name": "Иван Макиев",
+     "nation": "",
+     "no": 3,
+     "warmup": null
+    },
+    {
+     "name": "Егор Баулин",
+     "nation": "",
+     "no": 4,
+     "warmup": null
     }
    ],
    "live": {
@@ -74015,10 +74023,10 @@
     "cat": null,
     "first": null,
     "names": {
+     "Иван Юрьевич МАКИЕВ": "Иван Макиев",
      "Егор Максимович БАУЛИН": "Егор Баулин",
-     "Станислав Олегович ГУНТАСОВ": "Станислав Гунтасов",
      "Дмитрий Сергеевич ЖЕЛЕЗНЯК": "Дмитрий Железняк",
-     "Иван Юрьевич МАКИЕВ": "Иван Макиев"
+     "Станислав Олегович ГУНТАСОВ": "Станислав Гунтасов"
     },
     "basis": null
    },
@@ -123971,13 +123979,6 @@
    "y": "2026/27"
   },
   {
-   "n": "Salma Agamova",
-   "c": "TUR",
-   "k": "",
-   "was": "w",
-   "y": "2026/27"
-  },
-  {
    "n": "Zala Kas",
    "c": "SLO",
    "k": "",
@@ -123985,24 +123986,10 @@
    "y": "2026/27"
   },
   {
-   "n": "Daniil Murzin",
-   "c": "USA",
-   "k": "",
-   "was": "m",
-   "y": "2023/24"
-  },
-  {
    "n": "Tiana Kaligaro",
    "c": "SLO",
    "k": "",
    "was": "W",
-   "y": "2026/27"
-  },
-  {
-   "n": "Veronika Zhilina",
-   "c": "AZE",
-   "k": "",
-   "was": "w",
    "y": "2026/27"
   },
   {
@@ -124034,31 +124021,10 @@
    "y": "2026/27"
   },
   {
-   "n": "Genrikh Gartung",
-   "c": "GER",
-   "k": "",
-   "was": "m",
-   "y": "2026/27"
-  },
-  {
-   "n": "Mariia Kryzhova",
-   "c": "SRB",
-   "k": "",
-   "was": "w",
-   "y": "2025/26"
-  },
-  {
    "n": "Nina Lazarevic",
    "c": "SLO",
    "k": "",
    "was": "W",
-   "y": "2026/27"
-  },
-  {
-   "n": "Uliana Shiryaeva",
-   "c": "CAN",
-   "k": "",
-   "was": "w",
    "y": "2026/27"
   },
   {
@@ -124115,6 +124081,48 @@
    "c": "CZE",
    "k": "",
    "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Salma Agamova",
+   "c": "TUR",
+   "k": "",
+   "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Daniil Murzin",
+   "c": "USA",
+   "k": "",
+   "was": "m",
+   "y": "2023/24"
+  },
+  {
+   "n": "Veronika Zhilina",
+   "c": "AZE",
+   "k": "",
+   "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Genrikh Gartung",
+   "c": "GER",
+   "k": "",
+   "was": "m",
+   "y": "2026/27"
+  },
+  {
+   "n": "Mariia Kryzhova",
+   "c": "SRB",
+   "k": "",
+   "was": "w",
+   "y": "2025/26"
+  },
+  {
+   "n": "Uliana Shiryaeva",
+   "c": "CAN",
+   "k": "",
+   "was": "w",
    "y": "2026/27"
   }
  ],
@@ -127161,5 +127169,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "14d2d8e7ccbb2a9c"
+ "rev": "da74b1439b80224e"
 }
