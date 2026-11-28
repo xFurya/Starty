@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T18:27:58.844820+00:00",
+ "checked": "2026-11-28T18:35:59.243038+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73855,7 +73855,7 @@
     "Камилла Нелюбова"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Barbora Tykalova — 60.57\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Barbora Tykalova — 60.57\n2. Mariia Kryzhova — 42.63\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
    "field": [
     {
      "name": "Barbora Tykalova",
@@ -73871,7 +73871,9 @@
      "nation": "SRB",
      "time": "21:27",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "42.63"
     },
     {
      "name": "Andrea Montesinos Cantu",
@@ -73972,6 +73974,12 @@
      "name": "Barbora Tykalova",
      "nation": "CZE",
      "points": "60.57"
+    },
+    {
+     "place": 2,
+     "name": "Mariia Kryzhova",
+     "nation": "SRB",
+     "points": "42.63"
     }
    ],
    "provisional": true
@@ -127251,5 +127259,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "21b51db468eabc4f"
+ "rev": "350f65335a183042"
 }
