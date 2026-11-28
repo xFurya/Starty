@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T19:07:59.000947+00:00",
+ "checked": "2026-11-28T19:11:59.848146+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73112,7 +73112,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 31,
+     "place": 32,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73130,7 +73130,7 @@
      "nation": "FRA",
      "no": 3,
      "warmup": 1,
-     "place": 25,
+     "place": 26,
      "points": "45.37",
      "time": "17:19"
     },
@@ -73166,7 +73166,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 32,
+     "place": 33,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73175,7 +73175,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 30,
+     "place": 31,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73211,7 +73211,7 @@
      "nation": "EST",
      "no": 12,
      "warmup": 3,
-     "place": 27,
+     "place": 28,
      "points": "44.13",
      "time": "18:43"
     },
@@ -73229,7 +73229,7 @@
      "nation": "SUI",
      "no": 14,
      "warmup": 3,
-     "place": 24,
+     "place": 25,
      "points": "45.40",
      "time": "18:55"
     },
@@ -73247,7 +73247,7 @@
      "nation": "SUI",
      "no": 16,
      "warmup": 30,
-     "place": 26,
+     "place": 27,
      "points": "45.30",
      "time": "19:15"
     },
@@ -73284,7 +73284,7 @@
      "time": "20:13",
      "no": 22,
      "warmup": 5,
-     "place": 33,
+     "place": 34,
      "points": "32.02"
     },
     {
@@ -73336,7 +73336,7 @@
      "time": "19:39",
      "no": 20,
      "warmup": 4,
-     "place": 34,
+     "place": 35,
      "points": "28.99"
     },
     {
@@ -73363,7 +73363,7 @@
      "time": "21:43",
      "no": 32,
      "warmup": 7,
-     "place": 29,
+     "place": 30,
      "points": "40.14"
     },
     {
@@ -73414,7 +73414,9 @@
      "nation": "UKR",
      "time": "22:07",
      "no": 36,
-     "warmup": 7
+     "warmup": 7,
+     "place": 24,
+     "points": "45.61"
     },
     {
      "name": "Yelyzaveta Surova",
@@ -73422,7 +73424,7 @@
      "time": "22:01",
      "no": 35,
      "warmup": 7,
-     "place": 28,
+     "place": 29,
      "points": "42.34"
     },
     {
@@ -73878,7 +73880,7 @@
      "time": "21:27",
      "no": 2,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "42.63"
     },
     {
@@ -73903,7 +73905,7 @@
      "time": "21:43",
      "no": 5,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "40.59"
     },
     {
@@ -73945,7 +73947,9 @@
      "nation": "ROU",
      "time": "22:15",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "44.21"
     },
     {
      "name": "Melisa Basturk",
@@ -127281,5 +127285,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "f54a30c566943483"
+ "rev": "57271a7109b0204c"
 }
