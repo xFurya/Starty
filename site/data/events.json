@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T18:35:59.243038+00:00",
+ "checked": "2026-11-28T18:39:59.283549+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73855,7 +73855,7 @@
     "Камилла Нелюбова"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Barbora Tykalova — 60.57\n2. Mariia Kryzhova — 42.63\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Barbora Tykalova — 60.57\n2. Ulla Nieminen — 50.63\n3. Mariia Kryzhova — 42.63\n\nРоссияне:\n• Камилла Нелюбова — 22:09\n\nНачало: 21:15 МСК",
    "field": [
     {
      "name": "Barbora Tykalova",
@@ -73872,7 +73872,7 @@
      "time": "21:27",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "42.63"
     },
     {
@@ -73887,7 +73887,9 @@
      "nation": "FIN",
      "time": "21:38",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "50.63"
     },
     {
      "name": "Dunja Tresnjic",
@@ -73977,6 +73979,12 @@
     },
     {
      "place": 2,
+     "name": "Ulla Nieminen",
+     "nation": "FIN",
+     "points": "50.63"
+    },
+    {
+     "place": 3,
      "name": "Mariia Kryzhova",
      "nation": "SRB",
      "points": "42.63"
@@ -127259,5 +127267,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "350f65335a183042"
+ "rev": "c67c87bed8572906"
 }
