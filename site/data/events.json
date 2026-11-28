@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T17:15:58.974718+00:00",
+ "checked": "2026-11-28T17:23:58.738904+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73283,7 +73283,9 @@
      "nation": "LAT",
      "time": "20:13",
      "no": 22,
-     "warmup": 5
+     "warmup": 5,
+     "place": 21,
+     "points": "32.02"
     },
     {
      "name": "Andrea Montesinos Cantu",
@@ -73328,7 +73330,7 @@
      "time": "19:39",
      "no": 20,
      "warmup": 4,
-     "place": 21,
+     "place": 22,
      "points": "28.99"
     },
     {
@@ -127171,5 +127173,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "17bea9191354e9f6"
+ "rev": "1eed6dad4d1227f5"
 }
