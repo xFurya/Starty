@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T19:36:34+03:00",
- "checked": "2026-11-28T18:51:59.525692+00:00",
+ "checked": "2026-11-28T18:55:59.225322+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -73112,7 +73112,7 @@
      "nation": "LAT",
      "no": 1,
      "warmup": 1,
-     "place": 28,
+     "place": 29,
      "points": "34.04",
      "time": "17:07"
     },
@@ -73166,7 +73166,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 30,
-     "place": 29,
+     "place": 30,
      "points": "32.99",
      "time": "17:51"
     },
@@ -73175,7 +73175,7 @@
      "nation": "LAT",
      "no": 8,
      "warmup": 30,
-     "place": 27,
+     "place": 28,
      "points": "39.56",
      "time": "17:57"
     },
@@ -73284,7 +73284,7 @@
      "time": "20:13",
      "no": 22,
      "warmup": 5,
-     "place": 30,
+     "place": 31,
      "points": "32.02"
     },
     {
@@ -73336,7 +73336,7 @@
      "time": "19:39",
      "no": 20,
      "warmup": 4,
-     "place": 31,
+     "place": 32,
      "points": "28.99"
     },
     {
@@ -73362,7 +73362,9 @@
      "nation": "POL",
      "time": "21:43",
      "no": 32,
-     "warmup": 7
+     "warmup": 7,
+     "place": 27,
+     "points": "40.14"
     },
     {
      "name": "Mariia Dmitrieva",
@@ -127271,5 +127273,5 @@
   "Lajla Mucic": "photos/83f1fa575a9ef5be.jpg",
   "Djurdja Nikolic": "photos/404007c6a4622c2b.jpg"
  },
- "rev": "bcb4e4ab70161646"
+ "rev": "f4aa18e0a505754f"
 }
