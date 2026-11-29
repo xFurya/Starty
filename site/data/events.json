@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T16:02:44+03:00",
- "checked": "2026-11-29T14:26:34.095990+00:00",
+ "generated": "2026-11-29T17:07:09+03:00",
+ "checked": "2026-11-29T17:07:09+03:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -75013,11 +75013,11 @@
     {
      "name": "Ariadna Gupta Espada",
      "nation": "ESP",
+     "place": 6,
+     "points": "87.60",
      "time": "16:40",
      "no": 23,
-     "warmup": 4,
-     "place": 7,
-     "points": "87.60"
+     "warmup": 4
     },
     {
      "name": "Barbora Vrankova",
@@ -75132,11 +75132,11 @@
     {
      "name": "Mariia Dmitrieva",
      "nation": "ISR",
+     "place": 20,
+     "points": "59.82",
      "time": "16:47",
      "no": 24,
-     "warmup": 4,
-     "place": 21,
-     "points": "59.82"
+     "warmup": 4
     },
     {
      "name": "Meda Variakojyte",
@@ -75202,11 +75202,11 @@
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
+     "place": 10,
+     "points": "80.18",
      "time": "16:17",
      "no": 20,
-     "warmup": 4,
-     "place": 11,
-     "points": "80.18"
+     "warmup": 4
     },
     {
      "name": "Ophelie Clerc",
@@ -75245,11 +75245,11 @@
     {
      "name": "Selma Valitalo",
      "nation": "FIN",
+     "place": 11,
+     "points": "78.83",
      "time": "16:25",
      "no": 21,
-     "warmup": 4,
-     "place": 12,
-     "points": "78.83"
+     "warmup": 4
     },
     {
      "name": "Sofiia Ekzarkhova",
@@ -75288,20 +75288,20 @@
     {
      "name": "Yu-Feng Tsai",
      "nation": "TPE",
+     "place": 4,
+     "points": "90.33",
      "time": "16:10",
      "no": 19,
-     "warmup": 4,
-     "place": 5,
-     "points": "90.33"
+     "warmup": 4
     },
     {
      "name": "Zhasmin Shlaga",
      "nation": "KGZ",
+     "place": 7,
+     "points": "84.10",
      "time": "16:32",
      "no": 22,
-     "warmup": 4,
-     "place": 8,
-     "points": "84.10"
+     "warmup": 4
     }
    ],
    "provisional": true,
@@ -75313,15 +75313,21 @@
     "names": {
      "Barbora VRANKOVA": "Barbora Vrankova",
      "Nataly LANGERBAUR": "Nataly Langerbaur",
+     "Yu-Feng TSAI": "Yu-Feng Tsai",
+     "Ariadna GUPTA ESPADA": "Ariadna Gupta Espada",
      "Meda VARIAKOJYTE": "Meda Variakojyte",
      "Jolanda VOS": "Jolanda Vos",
+     "Zhasmin SHLAGA": "Zhasmin Shlaga",
      "Michaela MALKOVA": "Michaela Malkova",
+     "Oliwia STROKOSZ": "Oliwia Strokosz",
+     "Selma VALITALO": "Selma Valitalo",
      "Sayra BESSIRE": "Sayra Bessire",
      "Julia KASPRZYK": "Julia Kasprzyk",
      "Sofiia EKZARKHOVA": "Sofiia Ekzarkhova",
      "Olesja LEONOVA": "Olesja Leonova",
      "Milana MOZEIKO": "Milana Mozeiko",
      "Paula BELEVICA": "Paula Belevica",
+     "Mariia DMITRIEVA": "Mariia Dmitrieva",
      "Ophelie CLERC": "Ophelie Clerc",
      "Yelyzaveta SUROVA": "Yelyzaveta Surova",
      "Laura SZCZESNA": "Laura Szczesna",
@@ -75329,12 +75335,6 @@
      "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
      "Linda DZERVE": "Linda Dzerve",
      "Julia FENNELL": "Julia Fennell",
-     "Yu-Feng TSAI": "Yu-Feng Tsai",
-     "Oliwia STROKOSZ": "Oliwia Strokosz",
-     "Selma VALITALO": "Selma Valitalo",
-     "Zhasmin SHLAGA": "Zhasmin Shlaga",
-     "Ariadna GUPTA ESPADA": "Ariadna Gupta Espada",
-     "Mariia DMITRIEVA": "Mariia Dmitrieva",
      "Minja PELTONEN": "Minja Peltonen",
      "Julia van DIJK": "Julia van Dijk",
      "Sofiia RYMSHYNA": "Sofiia Rymshyna",
@@ -75459,9 +75459,9 @@
    },
    "facts": [
     {
-     "who": "Jakub Tykal",
+     "kind": "place",
      "text": "Отрыв от второго места — 52.78 балла",
-     "kind": "place"
+     "who": "Jakub Tykal"
     },
     {
      "who": "Jakub Tykal",
@@ -75469,9 +75469,9 @@
      "kind": "score"
     },
     {
-     "who": "Jakub Tykal",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 189.30 (был 172.88)",
-     "kind": "score"
+     "who": "Jakub Tykal"
     }
    ],
    "proto": "gs_skate-celje.json"
@@ -75503,7 +75503,27 @@
     "Ulla Nieminen"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Melisa Basturk — 49.95\n\nНачало: 16:00 МСК",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Ula Zadnikar",
+     "nation": "SLO",
+     "points": "97.52"
+    },
+    {
+     "place": 2,
+     "name": "Ana Sofia Beschea",
+     "nation": "ROU",
+     "points": "84.60"
+    },
+    {
+     "place": 3,
+     "name": "Ulla Nieminen",
+     "nation": "FIN",
+     "points": "77.53"
+    }
+   ],
+   "desc": "Промежуточные итоги:\n1. Ula Zadnikar — 97.52\n2. Ana Sofia Beschea — 84.60\n3. Ulla Nieminen — 77.53\n\nНачало: 16:00 МСК",
    "field": [
     {
      "name": "Alexandra Feigin",
@@ -75511,11 +75531,15 @@
     },
     {
      "name": "Ana Scepanovic",
-     "nation": "SRB"
+     "nation": "SRB",
+     "place": 4,
+     "points": "77.15"
     },
     {
      "name": "Ana Sofia Beschea",
-     "nation": "ROU"
+     "nation": "ROU",
+     "place": 2,
+     "points": "84.60"
     },
     {
      "name": "Barbora Tykalova",
@@ -75523,7 +75547,9 @@
     },
     {
      "name": "Dunja Tresnjic",
-     "nation": "SRB"
+     "nation": "SRB",
+     "place": 6,
+     "points": "63.01"
     },
     {
      "name": "Julija Lovrencic",
@@ -75531,52 +75557,50 @@
     },
     {
      "name": "Mariia Kryzhova",
-     "nation": "SRB"
+     "nation": "SRB",
+     "place": 5,
+     "points": "64.75"
     },
     {
      "name": "Melisa Basturk",
      "nation": "TUR",
-     "place": 1,
+     "place": 7,
      "points": "49.95"
     },
     {
      "name": "Ula Zadnikar",
-     "nation": "SLO"
+     "nation": "SLO",
+     "place": 1,
+     "points": "97.52"
     },
     {
      "name": "Ulla Nieminen",
-     "nation": "FIN"
+     "nation": "FIN",
+     "place": 3,
+     "points": "77.53"
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://dev.mbit.si/EC/skcel2026/index.htm",
     "seg": "https://dev.mbit.si/EC/skcel2026/SEG004.htm",
     "cat": "https://dev.mbit.si/EC/skcel2026/CAT002RS.htm",
     "first": "https://dev.mbit.si/EC/skcel2026/SEG003.htm",
     "names": {
-     "Melisa BASTURK": "Melisa Basturk",
-     "Dunja TRESNJIC": "Dunja Tresnjic",
-     "Mariia KRYZHOVA": "Mariia Kryzhova",
-     "Ana Sofia BESCHEA": "Ana Sofia Beschea",
-     "Ana SCEPANOVIC": "Ana Scepanovic",
      "Ula ZADNIKAR": "Ula Zadnikar",
+     "Ana Sofia BESCHEA": "Ana Sofia Beschea",
      "Ulla NIEMINEN": "Ulla Nieminen",
+     "Ana SCEPANOVIC": "Ana Scepanovic",
+     "Mariia KRYZHOVA": "Mariia Kryzhova",
+     "Dunja TRESNJIC": "Dunja Tresnjic",
+     "Melisa BASTURK": "Melisa Basturk",
      "Julija LOVRENCIC": "Julija Lovrencic",
      "Barbora TYKALOVA": "Barbora Tykalova",
      "Alexandra FEIGIN": "Alexandra Feigin"
     },
     "basis": null
    },
-   "proto": "gs_skate-celje.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Melisa Basturk",
-     "nation": "TUR",
-     "points": "49.95"
-    }
-   ],
-   "provisional": true
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:dance-junior-pt",
@@ -75616,6 +75640,26 @@
     {
      "name": "VK Видео",
      "url": "https://vkvideo.ru/live-213287096_456239538"
+    }
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Алиса Кремер / Илья Целковский",
+     "nation": "",
+     "points": "91.95"
+    },
+    {
+     "place": 2,
+     "name": "Полина Пунегова / Дмитрий Кашубин",
+     "nation": "",
+     "points": "86.33"
+    },
+    {
+     "place": 3,
+     "name": "Маргарита Сырова / Илья Павлинов",
+     "nation": "",
+     "points": "84.32"
     }
    ],
    "desc": "Промежуточные итоги:\n1. Алиса Кремер / Илья Целковский — 91.95\n2. Полина Пунегова / Дмитрий Кашубин — 86.33\n3. Маргарита Сырова / Илья Павлинов — 84.32\n\nНачало: 16:30 МСК\nТрансляция: VK Видео",
@@ -75741,6 +75785,7 @@
      "points": "91.95"
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://fsperm.ru/2627/281126/",
     "seg": "https://fsperm.ru/2627/281126/SEG014.HTM",
@@ -75765,28 +75810,7 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Алиса Кремер / Илья Целковский",
-     "nation": "",
-     "points": "91.95"
-    },
-    {
-     "place": 2,
-     "name": "Полина Пунегова / Дмитрий Кашубин",
-     "nation": "",
-     "points": "86.33"
-    },
-    {
-     "place": 3,
-     "name": "Маргарита Сырова / Илья Павлинов",
-     "nation": "",
-     "points": "84.32"
-    }
-   ],
-   "provisional": true
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
   },
   {
    "id": "gs:skate-celje:men-senior-pp",
@@ -75909,36 +75933,52 @@
    "desc": "Начало: 19:05 МСК\nТрансляция: VK Видео",
    "field": [
     {
-     "name": "Александра Прокопец / Александр Васькович",
-     "nation": ""
-    },
-    {
-     "name": "Алиса Крайнюкова / Семен Нетсев",
-     "nation": ""
+     "name": "Ирина Кузнецова / Андрей Тихомиров",
+     "nation": "",
+     "no": 1,
+     "warmup": null
     },
     {
      "name": "Ангелина Сенько / Вадим Кайзер",
-     "nation": ""
-    },
-    {
-     "name": "Анна Смирнова / Богдан Шамков",
-     "nation": ""
-    },
-    {
-     "name": "Валерия Бугаевская / Егор Козлов",
-     "nation": ""
+     "nation": "",
+     "no": 2,
+     "warmup": null
     },
     {
      "name": "Диана Арнет / Мирон Суслов",
-     "nation": ""
+     "nation": "",
+     "no": 3,
+     "warmup": null
     },
     {
-     "name": "Ирина Кузнецова / Андрей Тихомиров",
-     "nation": ""
+     "name": "Валерия Бугаевская / Егор Козлов",
+     "nation": "",
+     "no": 4,
+     "warmup": null
+    },
+    {
+     "name": "Анна Смирнова / Богдан Шамков",
+     "nation": "",
+     "no": 5,
+     "warmup": null
+    },
+    {
+     "name": "Алиса Крайнюкова / Семен Нетсев",
+     "nation": "",
+     "no": 6,
+     "warmup": null
     },
     {
      "name": "Мария Иванова / Олег Мориц",
-     "nation": ""
+     "nation": "",
+     "no": 7,
+     "warmup": null
+    },
+    {
+     "name": "Александра Прокопец / Александр Васькович",
+     "nation": "",
+     "no": 8,
+     "warmup": null
     }
    ],
    "live": {
@@ -75947,14 +75987,14 @@
     "cat": "https://fsperm.ru/2627/281126/CAT008RS.HTM",
     "first": "https://fsperm.ru/2627/281126/SEG015.HTM",
     "names": {
+     "Александра Викторовна ПРОКОПЕЦ / Александр Ильич ВАСЬКОВИЧ": "Александра Прокопец / Александр Васькович",
      "Алиса Константиновна КРАЙНЮКОВА / Семен Романович НЕТСЕВ": "Алиса Крайнюкова / Семен Нетсев",
      "Анна Алексеевна СМИРНОВА / Богдан Алексеевич ШАМКОВ": "Анна Смирнова / Богдан Шамков",
      "Валерия Олеговна БУГАЕВСКАЯ / Егор Петрович КОЗЛОВ": "Валерия Бугаевская / Егор Козлов",
+     "Мария Валерьевна ИВАНОВА / Олег Станиславович МОРИЦ": "Мария Иванова / Олег Мориц",
      "Ирина Игоревна КУЗНЕЦОВА / Андрей Станиславович ТИХОМИРОВ": "Ирина Кузнецова / Андрей Тихомиров",
      "Диана Артуровна АРНЕТ / Мирон Игоревич СУСЛОВ": "Диана Арнет / Мирон Суслов",
-     "Ангелина Дмитриевна СЕНЬКО / Вадим Павлович КАЙЗЕР": "Ангелина Сенько / Вадим Кайзер",
-     "Мария Валерьевна ИВАНОВА / Олег Станиславович МОРИЦ": "Мария Иванова / Олег Мориц",
-     "Александра Викторовна ПРОКОПЕЦ / Александр Ильич ВАСЬКОВИЧ": "Александра Прокопец / Александр Васькович"
+     "Ангелина Дмитриевна СЕНЬКО / Вадим Павлович КАЙЗЕР": "Ангелина Сенько / Вадим Кайзер"
     },
     "basis": null
    },
@@ -75969,7 +76009,7 @@
    "seg": "ПП",
    "title": "Посвященные государственности Удмуртии — женщины ПП",
    "start": "2026-11-29T20:40:00+03:00",
-   "end": "2026-11-29T23:10:00+03:00",
+   "end": "2026-11-29T23:00:00+03:00",
    "venue": "г. Глазов, СКК «Прогресс» «Глазов Арена», Удмуртская Республика",
    "intl": false,
    "broadcast": [
@@ -75980,7 +76020,6 @@
     "Александра Пискотина",
     "Анастасия Шигина",
     "Ангелина Грачева",
-    "Анжелика Евтушенко",
     "Валерия Мельникова",
     "Вероника Попова",
     "Виктория Русеева",
@@ -76012,10 +76051,6 @@
     },
     {
      "name": "Ангелина Грачева",
-     "nation": ""
-    },
-    {
-     "name": "Анжелика Евтушенко",
      "nation": ""
     },
     {
@@ -76070,20 +76105,19 @@
     "first": "https://fsperm.ru/2627/281126/SEG005.HTM",
     "names": {
      "Милана Андреевна АРХИПОВА": "Милана Архипова",
-     "Екатерина Олеговна ГАЙДУКОВА": "Екатерина Гайдукова",
-     "Ангелина Олеговна ГРАЧЕВА": "Ангелина Грачева",
-     "Диана Викторовна ЕВЛАХИНА": "Диана Евлахина",
-     "Анжелика Павловна ЕВТУШЕНКО": "Анжелика Евтушенко",
-     "Мария Алексеевна КРАСНОЖЕНОВА": "Мария Красноженова",
-     "Валерия Павловна МЕЛЬНИКОВА": "Валерия Мельникова",
-     "Мария Витальевна ПАРАМОНОВА": "Мария Парамонова",
-     "Александра Дмитриевна ПИСКОТИНА": "Александра Пискотина",
-     "Вероника Владимировна ПОПОВА": "Вероника Попова",
-     "Виктория Сергеевна РУСЕЕВА": "Виктория Русеева",
-     "Полина Сергеевна ТИМОШЕНКО": "Полина Тимошенко",
      "Ульяна Олеговна ТРЕТЬЯКОВА": "Ульяна Третьякова",
+     "Екатерина Олеговна ГАЙДУКОВА": "Екатерина Гайдукова",
      "Полина Александровна ЦУРИКОВА": "Полина Цурикова",
-     "Анастасия Сергеевна ШИГИНА": "Анастасия Шигина"
+     "Ангелина Олеговна ГРАЧЕВА": "Ангелина Грачева",
+     "Полина Сергеевна ТИМОШЕНКО": "Полина Тимошенко",
+     "Александра Дмитриевна ПИСКОТИНА": "Александра Пискотина",
+     "Мария Витальевна ПАРАМОНОВА": "Мария Парамонова",
+     "Вероника Владимировна ПОПОВА": "Вероника Попова",
+     "Диана Викторовна ЕВЛАХИНА": "Диана Евлахина",
+     "Анастасия Сергеевна ШИГИНА": "Анастасия Шигина",
+     "Валерия Павловна МЕЛЬНИКОВА": "Валерия Мельникова",
+     "Мария Алексеевна КРАСНОЖЕНОВА": "Мария Красноженова",
+     "Виктория Сергеевна РУСЕЕВА": "Виктория Русеева"
     },
     "basis": null
    },
@@ -95394,7 +95428,9 @@
   {
    "n": "Анжелика Евтушенко",
    "c": "RUS",
-   "k": "w",
+   "k": "",
+   "was": "W",
+   "y": "2025/26",
    "p": "4d68ec7601b7"
   },
   {
@@ -127946,5 +127982,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "3a2725576315af92"
+ "rev": "7abe83cfd592fd32"
 }
