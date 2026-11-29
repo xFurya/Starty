@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T10:42:43+03:00",
- "checked": "2026-11-29T08:42:03.814150+00:00",
+ "checked": "2026-11-29T08:46:05.708856+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74495,7 +74495,9 @@
      "nation": "ROU",
      "time": "11:37",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "66.18"
     },
     {
      "name": "Angel Delevaque",
@@ -74524,7 +74526,7 @@
      "time": "11:08",
      "no": 6,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "57.25"
     },
     {
@@ -74556,7 +74558,7 @@
      "time": "11:01",
      "no": 5,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "59.82"
     },
     {
@@ -74606,7 +74608,7 @@
     {
      "name": "Liana Smrekar",
      "nation": "SLO",
-     "place": 8,
+     "place": 9,
      "points": "59.77",
      "time": "10:36",
      "no": 1,
@@ -74653,7 +74655,7 @@
      "time": "11:18",
      "no": 7,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "60.63"
     },
     {
@@ -74743,7 +74745,7 @@
      "time": "10:55",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "64.73"
     }
    ],
@@ -127585,5 +127587,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "9e44be9300a3297d"
+ "rev": "b8dd92d19b4addf5"
 }
