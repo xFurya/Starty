@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T14:58:45+03:00",
- "checked": "2026-11-29T12:42:03.179773+00:00",
+ "checked": "2026-11-29T12:46:02.942071+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -75352,7 +75352,7 @@
     "Marian Klus"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Jan Vrsek — 82.72\n2. Marian Klus — 67.04\n\nНачало: 15:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Jan Vrsek — 82.72\n2. Marian Klus — 67.04\n3. Jakub Tykal — 0.00\n\nНачало: 15:15 МСК",
    "field": [
     {
      "name": "Marian Klus",
@@ -75377,7 +75377,9 @@
      "nation": "CZE",
      "time": "15:34",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "0.00"
     }
    ],
    "live": {
@@ -75405,6 +75407,12 @@
      "name": "Marian Klus",
      "nation": "CZE",
      "points": "67.04"
+    },
+    {
+     "place": 3,
+     "name": "Jakub Tykal",
+     "nation": "CZE",
+     "points": "0.00"
     }
    ],
    "provisional": true
@@ -127817,5 +127825,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "a57aff05157a3ffb"
+ "rev": "814a7295ff635404"
 }
