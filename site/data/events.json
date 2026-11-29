@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T18:35:10+03:00",
- "checked": "2026-11-29T16:02:34.126970+00:00",
+ "checked": "2026-11-29T16:06:33.727878+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -76101,55 +76101,71 @@
      "url": "https://vkvideo.ru/live-213287096_456239538"
     }
    ],
-   "desc": "Начало: 19:05 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Александра Прокопец / Александр Васькович — 100.02\n2. Алиса Крайнюкова / Семен Нетсев — 88.36\n3. Анна Смирнова / Богдан Шамков — 85.18\n\nНачало: 19:05 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Ирина Кузнецова / Андрей Тихомиров",
      "nation": "",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 6,
+     "points": "78.14"
     },
     {
      "name": "Ангелина Сенько / Вадим Кайзер",
      "nation": "",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 8,
+     "points": "72.50"
     },
     {
      "name": "Диана Арнет / Мирон Суслов",
      "nation": "",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 7,
+     "points": "75.76"
     },
     {
      "name": "Валерия Бугаевская / Егор Козлов",
      "nation": "",
      "no": 4,
-     "warmup": null
+     "warmup": null,
+     "place": 4,
+     "points": "84.73"
     },
     {
      "name": "Анна Смирнова / Богдан Шамков",
      "nation": "",
      "no": 5,
-     "warmup": null
+     "warmup": null,
+     "place": 3,
+     "points": "85.18"
     },
     {
      "name": "Алиса Крайнюкова / Семен Нетсев",
      "nation": "",
      "no": 6,
-     "warmup": null
+     "warmup": null,
+     "place": 2,
+     "points": "88.36"
     },
     {
      "name": "Мария Иванова / Олег Мориц",
      "nation": "",
      "no": 7,
-     "warmup": null
+     "warmup": null,
+     "place": 5,
+     "points": "84.30"
     },
     {
      "name": "Александра Прокопец / Александр Васькович",
      "nation": "",
      "no": 8,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "100.02"
     }
    ],
    "live": {
@@ -76169,7 +76185,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Александра Прокопец / Александр Васькович",
+     "nation": "",
+     "points": "100.02"
+    },
+    {
+     "place": 2,
+     "name": "Алиса Крайнюкова / Семен Нетсев",
+     "nation": "",
+     "points": "88.36"
+    },
+    {
+     "place": 3,
+     "name": "Анна Смирнова / Богдан Шамков",
+     "nation": "",
+     "points": "85.18"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:women-senior-pp",
@@ -128154,5 +128191,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "fdca43da8a262bea"
+ "rev": "e40993a60cfb7cef"
 }
