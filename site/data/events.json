@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T12:50:46+03:00",
- "checked": "2026-11-29T10:50:03.724844+00:00",
+ "checked": "2026-11-29T10:58:03.027239+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74878,7 +74878,7 @@
     "Zhasmin Shlaga"
    ],
    "src": "https://pzlf-wyniki.pl/2627/CSPOL2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Adelija Matjunina — 62.43\n2. Julia Fennell — 57.11\n3. Sofiia Hryhorenko — 56.90\n\nНачало: 13:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Paula Belevica — 72.19\n2. Adelija Matjunina — 62.43\n3. Julia Fennell — 57.11\n\nНачало: 13:10 МСК",
    "field": [
     {
      "name": "Julia Fennell",
@@ -74886,7 +74886,7 @@
      "time": "13:17",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "57.11"
     },
     {
@@ -74895,7 +74895,7 @@
      "time": "13:25",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "62.43"
     },
     {
@@ -74904,7 +74904,7 @@
      "time": "13:32",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "56.90"
     },
     {
@@ -74913,7 +74913,7 @@
      "time": "13:40",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "53.43"
     },
     {
@@ -74921,7 +74921,9 @@
      "nation": "LAT",
      "time": "13:47",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "72.19"
     },
     {
      "name": "Laura Szczesna",
@@ -75190,21 +75192,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Paula Belevica",
+     "nation": "LAT",
+     "points": "72.19"
+    },
+    {
+     "place": 2,
      "name": "Adelija Matjunina",
      "nation": "LAT",
      "points": "62.43"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Julia Fennell",
      "nation": "ISR",
      "points": "57.11"
-    },
-    {
-     "place": 3,
-     "name": "Sofiia Hryhorenko",
-     "nation": "UKR",
-     "points": "56.90"
     }
    ],
    "provisional": true
@@ -127644,5 +127646,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "b0d8b510efa60b1e"
+ "rev": "bab9cd89fc578258"
 }
