@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T13:54:53+03:00",
- "checked": "2026-11-29T11:46:03.427124+00:00",
+ "checked": "2026-11-29T11:50:03.797828+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74481,7 +74481,9 @@
      "nation": "POL",
      "time": "14:35",
      "no": 31,
-     "warmup": 6
+     "warmup": 6,
+     "place": 27,
+     "points": "62.67"
     },
     {
      "name": "Alica Lengyelova",
@@ -74527,7 +74529,7 @@
     {
      "name": "Diana Marjanovic",
      "nation": "SRB",
-     "place": 30,
+     "place": 31,
      "points": "57.25",
      "time": "11:08",
      "no": 6,
@@ -74563,7 +74565,7 @@
     {
      "name": "Jazlynn Höppener",
      "nation": "NED",
-     "place": 28,
+     "place": 29,
      "points": "59.82",
      "time": "11:01",
      "no": 5,
@@ -74624,7 +74626,7 @@
     {
      "name": "Liana Smrekar",
      "nation": "SLO",
-     "place": 29,
+     "place": 30,
      "points": "59.77",
      "time": "10:36",
      "no": 1,
@@ -74676,7 +74678,7 @@
     {
      "name": "Neza Lusic",
      "nation": "SLO",
-     "place": 27,
+     "place": 28,
      "points": "60.63",
      "time": "11:18",
      "no": 7,
@@ -127668,5 +127670,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "96dc378712cc7b67"
+ "rev": "4eef17623a0a5dc2"
 }
