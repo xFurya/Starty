@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T16:02:44+03:00",
- "checked": "2026-11-29T13:26:03.721478+00:00",
+ "checked": "2026-11-29T13:30:04.001707+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -75004,7 +75004,7 @@
     {
      "name": "Adelija Matjunina",
      "nation": "LAT",
-     "place": 15,
+     "place": 16,
      "points": "62.43",
      "time": "13:25",
      "no": 2,
@@ -75066,7 +75066,7 @@
     {
      "name": "Julia Fennell",
      "nation": "ISR",
-     "place": 16,
+     "place": 17,
      "points": "57.11",
      "time": "13:17",
      "no": 1,
@@ -75075,7 +75075,7 @@
     {
      "name": "Julia Kasprzyk",
      "nation": "POL",
-     "place": 8,
+     "place": 9,
      "points": "74.87",
      "time": "15:47",
      "no": 17,
@@ -75112,7 +75112,7 @@
     {
      "name": "Laura Szczesna",
      "nation": "POL",
-     "place": 18,
+     "place": 19,
      "points": "56.68",
      "time": "13:55",
      "no": 6,
@@ -75121,7 +75121,7 @@
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
-     "place": 19,
+     "place": 20,
      "points": "53.43",
      "time": "13:40",
      "no": 4,
@@ -75155,7 +75155,7 @@
     {
      "name": "Milana Mozeiko",
      "nation": "FRA",
-     "place": 12,
+     "place": 13,
      "points": "72.14",
      "time": "14:32",
      "no": 10,
@@ -75180,7 +75180,7 @@
     {
      "name": "Olesja Leonova",
      "nation": "EST",
-     "place": 9,
+     "place": 10,
      "points": "74.65",
      "time": "14:17",
      "no": 8,
@@ -75198,12 +75198,14 @@
      "nation": "POL",
      "time": "16:17",
      "no": 20,
-     "warmup": 4
+     "warmup": 4,
+     "place": 8,
+     "points": "80.18"
     },
     {
      "name": "Ophelie Clerc",
      "nation": "SUI",
-     "place": 14,
+     "place": 15,
      "points": "65.72",
      "time": "14:25",
      "no": 9,
@@ -75212,7 +75214,7 @@
     {
      "name": "Paula Belevica",
      "nation": "LAT",
-     "place": 11,
+     "place": 12,
      "points": "72.19",
      "time": "13:47",
      "no": 5,
@@ -75244,7 +75246,7 @@
     {
      "name": "Sofiia Ekzarkhova",
      "nation": "UKR",
-     "place": 10,
+     "place": 11,
      "points": "73.50",
      "time": "14:47",
      "no": 12,
@@ -75253,7 +75255,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 17,
+     "place": 18,
      "points": "56.90",
      "time": "13:32",
      "no": 3,
@@ -75269,7 +75271,7 @@
     {
      "name": "Yelyzaveta Surova",
      "nation": "POL",
-     "place": 13,
+     "place": 14,
      "points": "67.57",
      "time": "14:10",
      "no": 7,
@@ -75491,7 +75493,7 @@
     "Ulla Nieminen"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Начало: 16:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Melisa Basturk — 49.95\n\nНачало: 16:00 МСК",
    "field": [
     {
      "name": "Alexandra Feigin",
@@ -75523,7 +75525,9 @@
     },
     {
      "name": "Melisa Basturk",
-     "nation": "TUR"
+     "nation": "TUR",
+     "place": 1,
+     "points": "49.95"
     },
     {
      "name": "Ula Zadnikar",
@@ -75553,7 +75557,16 @@
     },
     "basis": null
    },
-   "proto": "gs_skate-celje.json"
+   "proto": "gs_skate-celje.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Melisa Basturk",
+     "nation": "TUR",
+     "points": "49.95"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:dance-junior-pt",
@@ -75595,97 +75608,127 @@
      "url": "https://vkvideo.ru/live-213287096_456239538"
     }
    ],
-   "desc": "Начало: 16:30 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Алиса Кремер / Илья Целковский — 91.95\n2. Полина Пунегова / Дмитрий Кашубин — 86.33\n3. Маргарита Сырова / Илья Павлинов — 84.32\n\nНачало: 16:30 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Полина Каныгина / Никита Максимов",
      "nation": "",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 15,
+     "points": "63.63"
     },
     {
      "name": "Екатерина Соболева / Вячеслав Безумов",
      "nation": "",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 13,
+     "points": "69.57"
     },
     {
      "name": "Алиса Борисова / Дмитрий Гладнев",
      "nation": "",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 14,
+     "points": "68.78"
     },
     {
      "name": "Варвара Стерлядева / Владислав Мухин",
      "nation": "",
      "no": 4,
-     "warmup": null
+     "warmup": null,
+     "place": 12,
+     "points": "70.59"
     },
     {
      "name": "Полина Афанасьева / Максим Кузнецов",
      "nation": "",
      "no": 5,
-     "warmup": null
+     "warmup": null,
+     "place": 7,
+     "points": "79.66"
     },
     {
      "name": "Любовь Скрябина / Григорий Матвеев",
      "nation": "",
      "no": 6,
-     "warmup": null
+     "warmup": null,
+     "place": 11,
+     "points": "73.15"
     },
     {
      "name": "Любовь Аникина / Степан Котельников",
      "nation": "",
      "no": 7,
-     "warmup": null
+     "warmup": null,
+     "place": 9,
+     "points": "75.08"
     },
     {
      "name": "Арина Кочурова / Иван Карелин",
      "nation": "",
      "no": 8,
-     "warmup": null
+     "warmup": null,
+     "place": 10,
+     "points": "74.74"
     },
     {
      "name": "Екатерина Богданова / Ярослав Черняев",
      "nation": "",
      "no": 9,
-     "warmup": null
+     "warmup": null,
+     "place": 6,
+     "points": "80.29"
     },
     {
      "name": "Мария Семёнова / Илья Ивкин",
      "nation": "",
      "no": 10,
-     "warmup": null
+     "warmup": null,
+     "place": 8,
+     "points": "78.13"
     },
     {
      "name": "Полина Пунегова / Дмитрий Кашубин",
      "nation": "",
      "no": 11,
-     "warmup": null
+     "warmup": null,
+     "place": 2,
+     "points": "86.33"
     },
     {
      "name": "Маргарита Сырова / Илья Павлинов",
      "nation": "",
      "no": 12,
-     "warmup": null
+     "warmup": null,
+     "place": 3,
+     "points": "84.32"
     },
     {
      "name": "Милана Чегемова / Кирилл Евграфов",
      "nation": "",
      "no": 13,
-     "warmup": null
+     "warmup": null,
+     "place": 5,
+     "points": "82.26"
     },
     {
      "name": "Анна Соболева / Матвей Чураков",
      "nation": "",
      "no": 14,
-     "warmup": null
+     "warmup": null,
+     "place": 4,
+     "points": "83.66"
     },
     {
      "name": "Алиса Кремер / Илья Целковский",
      "nation": "",
      "no": 15,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "91.95"
     }
    ],
    "live": {
@@ -75712,7 +75755,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Алиса Кремер / Илья Целковский",
+     "nation": "",
+     "points": "91.95"
+    },
+    {
+     "place": 2,
+     "name": "Полина Пунегова / Дмитрий Кашубин",
+     "nation": "",
+     "points": "86.33"
+    },
+    {
+     "place": 3,
+     "name": "Маргарита Сырова / Илья Павлинов",
+     "nation": "",
+     "points": "84.32"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "gs:skate-celje:men-senior-pp",
@@ -127872,5 +127936,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "8d67538f543f463a"
+ "rev": "a990474774c3461f"
 }
