@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T17:32:09+03:00",
- "checked": "2026-11-29T15:30:34.012377+00:00",
+ "checked": "2026-11-29T15:38:33.746215+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -75004,7 +75004,7 @@
     {
      "name": "Adelija Matjunina",
      "nation": "LAT",
-     "place": 27,
+     "place": 28,
      "points": "62.43",
      "time": "13:25",
      "no": 2,
@@ -75072,7 +75072,7 @@
     {
      "name": "Julia Fennell",
      "nation": "ISR",
-     "place": 29,
+     "place": 30,
      "points": "57.11",
      "time": "13:17",
      "no": 1,
@@ -75081,7 +75081,7 @@
     {
      "name": "Julia Kasprzyk",
      "nation": "POL",
-     "place": 20,
+     "place": 21,
      "points": "74.87",
      "time": "15:47",
      "no": 17,
@@ -75101,7 +75101,9 @@
      "nation": "POL",
      "time": "18:25",
      "no": 33,
-     "warmup": 6
+     "warmup": 6,
+     "place": 16,
+     "points": "81.08"
     },
     {
      "name": "Katerina Hanusova",
@@ -75109,7 +75111,7 @@
      "time": "17:47",
      "no": 29,
      "warmup": 5,
-     "place": 18,
+     "place": 19,
      "points": "79.66"
     },
     {
@@ -75124,7 +75126,7 @@
     {
      "name": "Laura Szczesna",
      "nation": "POL",
-     "place": 31,
+     "place": 32,
      "points": "56.68",
      "time": "13:55",
      "no": 6,
@@ -75133,7 +75135,7 @@
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
-     "place": 32,
+     "place": 33,
      "points": "53.43",
      "time": "13:40",
      "no": 4,
@@ -75142,7 +75144,7 @@
     {
      "name": "Mariia Dmitrieva",
      "nation": "ISR",
-     "place": 28,
+     "place": 29,
      "points": "59.82",
      "time": "16:47",
      "no": 24,
@@ -75160,7 +75162,7 @@
     {
      "name": "Michaela Malkova",
      "nation": "CZE",
-     "place": 16,
+     "place": 17,
      "points": "80.74",
      "time": "15:55",
      "no": 18,
@@ -75169,7 +75171,7 @@
     {
      "name": "Milana Mozeiko",
      "nation": "FRA",
-     "place": 24,
+     "place": 25,
      "points": "72.14",
      "time": "14:32",
      "no": 10,
@@ -75196,7 +75198,7 @@
     {
      "name": "Olesja Leonova",
      "nation": "EST",
-     "place": 21,
+     "place": 22,
      "points": "74.65",
      "time": "14:17",
      "no": 8,
@@ -75212,7 +75214,7 @@
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
-     "place": 17,
+     "place": 18,
      "points": "80.18",
      "time": "16:17",
      "no": 20,
@@ -75221,7 +75223,7 @@
     {
      "name": "Ophelie Clerc",
      "nation": "SUI",
-     "place": 26,
+     "place": 27,
      "points": "65.72",
      "time": "14:25",
      "no": 9,
@@ -75230,7 +75232,7 @@
     {
      "name": "Paula Belevica",
      "nation": "LAT",
-     "place": 23,
+     "place": 24,
      "points": "72.19",
      "time": "13:47",
      "no": 5,
@@ -75257,7 +75259,7 @@
     {
      "name": "Selma Valitalo",
      "nation": "FIN",
-     "place": 19,
+     "place": 20,
      "points": "78.83",
      "time": "16:25",
      "no": 21,
@@ -75266,7 +75268,7 @@
     {
      "name": "Sofiia Ekzarkhova",
      "nation": "UKR",
-     "place": 22,
+     "place": 23,
      "points": "73.50",
      "time": "14:47",
      "no": 12,
@@ -75275,7 +75277,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 30,
+     "place": 31,
      "points": "56.90",
      "time": "13:32",
      "no": 3,
@@ -75293,7 +75295,7 @@
     {
      "name": "Yelyzaveta Surova",
      "nation": "POL",
-     "place": 25,
+     "place": 26,
      "points": "67.57",
      "time": "14:10",
      "no": 7,
@@ -128074,5 +128076,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "b4291eb346fcaf85"
+ "rev": "a9df8b1bc2ae5436"
 }
