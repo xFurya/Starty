@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T22:33:03+03:00",
- "checked": "2026-11-29T22:33:03+03:00",
+ "checked": "2026-11-29T20:15:00.896062+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -76529,31 +76529,39 @@
      "url": "https://vkvideo.ru/live-213287096_456239538"
     }
    ],
-   "desc": "Начало: 23:15 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Иван Макиев — 137.69\n2. Егор Баулин — 129.53\n3. Дмитрий Железняк — 128.15\n\nНачало: 23:15 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Станислав Гунтасов",
      "nation": "",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 4,
+     "points": "102.68"
     },
     {
      "name": "Дмитрий Железняк",
      "nation": "",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 3,
+     "points": "128.15"
     },
     {
      "name": "Егор Баулин",
      "nation": "",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 2,
+     "points": "129.53"
     },
     {
      "name": "Иван Макиев",
      "nation": "",
      "no": 4,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "137.69"
     }
    ],
    "live": {
@@ -76569,7 +76577,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Иван Макиев",
+     "nation": "",
+     "points": "137.69"
+    },
+    {
+     "place": 2,
+     "name": "Егор Баулин",
+     "nation": "",
+     "points": "129.53"
+    },
+    {
+     "place": 3,
+     "name": "Дмитрий Железняк",
+     "nation": "",
+     "points": "128.15"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:women-junior-kp",
@@ -128368,5 +128397,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "390ca80d8bc8ee5f"
+ "rev": "435e291605638a1d"
 }
