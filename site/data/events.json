@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-29T17:32:09+03:00",
- "checked": "2026-11-29T15:54:33.691547+00:00",
- "complete": true,
+ "generated": "2026-11-29T18:35:10+03:00",
+ "checked": "2026-11-29T18:35:10+03:00",
+ "complete": false,
  "epoch": 1,
  "facts_version": "9",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "ok",
+  "Golden Skate": "fail",
   "ФФКМ": "ok",
   "Самара": "ok"
  },
@@ -75004,7 +75004,7 @@
     {
      "name": "Adelija Matjunina",
      "nation": "LAT",
-     "place": 30,
+     "place": 29,
      "points": "62.43",
      "time": "13:25",
      "no": 2,
@@ -75013,7 +75013,7 @@
     {
      "name": "Ariadna Gupta Espada",
      "nation": "ESP",
-     "place": 15,
+     "place": 14,
      "points": "87.60",
      "time": "16:40",
      "no": 23,
@@ -75038,15 +75038,17 @@
     {
      "name": "Evelina Stavickyte",
      "nation": "LTU",
+     "place": 6,
+     "points": "95.94",
      "time": "17:55",
      "no": 30,
-     "warmup": 5,
-     "place": 7,
-     "points": "95.94"
+     "warmup": 5
     },
     {
      "name": "Gioia Fiori",
      "nation": "ITA",
+     "place": 10,
+     "points": "92.43",
      "time": "18:32",
      "no": 34,
      "warmup": 6,
@@ -75056,16 +75058,16 @@
     {
      "name": "Janna Jyrkinen",
      "nation": "FIN",
+     "place": 4,
+     "points": "98.53",
      "time": "17:40",
      "no": 28,
-     "warmup": 5,
-     "place": 5,
-     "points": "98.53"
+     "warmup": 5
     },
     {
      "name": "Jolanda Vos",
      "nation": "NED",
-     "place": 14,
+     "place": 13,
      "points": "88.47",
      "time": "15:32",
      "no": 15,
@@ -75074,7 +75076,7 @@
     {
      "name": "Julia Fennell",
      "nation": "ISR",
-     "place": 32,
+     "place": 31,
      "points": "57.11",
      "time": "13:17",
      "no": 1,
@@ -75083,7 +75085,7 @@
     {
      "name": "Julia Kasprzyk",
      "nation": "POL",
-     "place": 23,
+     "place": 22,
      "points": "74.87",
      "time": "15:47",
      "no": 17,
@@ -75101,6 +75103,8 @@
     {
      "name": "Karolina Bialas",
      "nation": "POL",
+     "place": 17,
+     "points": "81.08",
      "time": "18:25",
      "no": 33,
      "warmup": 6,
@@ -75110,25 +75114,25 @@
     {
      "name": "Katerina Hanusova",
      "nation": "CZE",
+     "place": 20,
+     "points": "79.66",
      "time": "17:47",
      "no": 29,
-     "warmup": 5,
-     "place": 21,
-     "points": "79.66"
+     "warmup": 5
     },
     {
      "name": "Kristina Lisovskaja",
      "nation": "EST",
+     "place": 8,
+     "points": "93.27",
      "time": "18:10",
      "no": 31,
-     "warmup": 6,
-     "place": 9,
-     "points": "93.27"
+     "warmup": 6
     },
     {
      "name": "Laura Szczesna",
      "nation": "POL",
-     "place": 34,
+     "place": 33,
      "points": "56.68",
      "time": "13:55",
      "no": 6,
@@ -75137,7 +75141,7 @@
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
-     "place": 35,
+     "place": 34,
      "points": "53.43",
      "time": "13:40",
      "no": 4,
@@ -75146,7 +75150,7 @@
     {
      "name": "Mariia Dmitrieva",
      "nation": "ISR",
-     "place": 31,
+     "place": 30,
      "points": "59.82",
      "time": "16:47",
      "no": 24,
@@ -75155,7 +75159,7 @@
     {
      "name": "Meda Variakojyte",
      "nation": "LTU",
-     "place": 12,
+     "place": 11,
      "points": "91.73",
      "time": "15:17",
      "no": 13,
@@ -75164,7 +75168,7 @@
     {
      "name": "Michaela Malkova",
      "nation": "CZE",
-     "place": 19,
+     "place": 18,
      "points": "80.74",
      "time": "15:55",
      "no": 18,
@@ -75173,7 +75177,7 @@
     {
      "name": "Milana Mozeiko",
      "nation": "FRA",
-     "place": 27,
+     "place": 26,
      "points": "72.14",
      "time": "14:32",
      "no": 10,
@@ -75200,7 +75204,7 @@
     {
      "name": "Olesja Leonova",
      "nation": "EST",
-     "place": 24,
+     "place": 23,
      "points": "74.65",
      "time": "14:17",
      "no": 8,
@@ -75218,7 +75222,7 @@
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
-     "place": 20,
+     "place": 19,
      "points": "80.18",
      "time": "16:17",
      "no": 20,
@@ -75227,7 +75231,7 @@
     {
      "name": "Ophelie Clerc",
      "nation": "SUI",
-     "place": 29,
+     "place": 28,
      "points": "65.72",
      "time": "14:25",
      "no": 9,
@@ -75236,7 +75240,7 @@
     {
      "name": "Paula Belevica",
      "nation": "LAT",
-     "place": 26,
+     "place": 25,
      "points": "72.19",
      "time": "13:47",
      "no": 5,
@@ -75245,16 +75249,16 @@
     {
      "name": "Polina Dzsumanyijazova",
      "nation": "HUN",
+     "place": 7,
+     "points": "93.85",
      "time": "18:17",
      "no": 32,
-     "warmup": 6,
-     "place": 8,
-     "points": "93.85"
+     "warmup": 6
     },
     {
      "name": "Sayra Bessire",
      "nation": "SUI",
-     "place": 17,
+     "place": 16,
      "points": "83.24",
      "time": "14:40",
      "no": 11,
@@ -75263,7 +75267,7 @@
     {
      "name": "Selma Valitalo",
      "nation": "FIN",
-     "place": 22,
+     "place": 21,
      "points": "78.83",
      "time": "16:25",
      "no": 21,
@@ -75272,7 +75276,7 @@
     {
      "name": "Sofiia Ekzarkhova",
      "nation": "UKR",
-     "place": 25,
+     "place": 24,
      "points": "73.50",
      "time": "14:47",
      "no": 12,
@@ -75281,7 +75285,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 33,
+     "place": 32,
      "points": "56.90",
      "time": "13:32",
      "no": 3,
@@ -75299,7 +75303,7 @@
     {
      "name": "Yelyzaveta Surova",
      "nation": "POL",
-     "place": 28,
+     "place": 27,
      "points": "67.57",
      "time": "14:10",
      "no": 7,
@@ -75308,7 +75312,7 @@
     {
      "name": "Yu-Feng Tsai",
      "nation": "TPE",
-     "place": 13,
+     "place": 12,
      "points": "90.33",
      "time": "16:10",
      "no": 19,
@@ -75317,7 +75321,7 @@
     {
      "name": "Zhasmin Shlaga",
      "nation": "KGZ",
-     "place": 16,
+     "place": 15,
      "points": "84.10",
      "time": "16:32",
      "no": 22,
@@ -75333,14 +75337,21 @@
     "names": {
      "Julia van DIJK": "Julia van Dijk",
      "Minja PELTONEN": "Minja Peltonen",
+     "Janna JYRKINEN": "Janna Jyrkinen",
+     "Polina DZSUMANYIJAZOVA": "Polina Dzsumanyijazova",
+     "Gioia FIORI": "Gioia Fiori",
+     "Evelina STAVICKYTE": "Evelina Stavickyte",
+     "Kristina LISOVSKAJA": "Kristina Lisovskaja",
      "Barbora VRANKOVA": "Barbora Vrankova",
      "Sofiia RYMSHYNA": "Sofiia Rymshyna",
      "Nataly LANGERBAUR": "Nataly Langerbaur",
      "Yu-Feng TSAI": "Yu-Feng Tsai",
+     "Karolina BIALAS": "Karolina Bialas",
      "Ariadna GUPTA ESPADA": "Ariadna Gupta Espada",
      "Meda VARIAKOJYTE": "Meda Variakojyte",
      "Jolanda VOS": "Jolanda Vos",
      "Zhasmin SHLAGA": "Zhasmin Shlaga",
+     "Katerina HANUSOVA": "Katerina Hanusova",
      "Michaela MALKOVA": "Michaela Malkova",
      "Oliwia STROKOSZ": "Oliwia Strokosz",
      "Selma VALITALO": "Selma Valitalo",
@@ -75358,13 +75369,6 @@
      "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
      "Linda DZERVE": "Linda Dzerve",
      "Julia FENNELL": "Julia Fennell",
-     "Janna JYRKINEN": "Janna Jyrkinen",
-     "Katerina HANUSOVA": "Katerina Hanusova",
-     "Evelina STAVICKYTE": "Evelina Stavickyte",
-     "Kristina LISOVSKAJA": "Kristina Lisovskaja",
-     "Polina DZSUMANYIJAZOVA": "Polina Dzsumanyijazova",
-     "Karolina BIALAS": "Karolina Bialas",
-     "Gioia FIORI": "Gioia Fiori",
      "Olivia LENGYELOVA": "Olivia Lengyelova",
      "Ekaterina KURAKOVA": "Ekaterina Kurakova"
     },
@@ -76201,18 +76205,18 @@
     "cat": "https://fsperm.ru/2627/281126/CAT003RS.HTM",
     "first": "https://fsperm.ru/2627/281126/SEG005.HTM",
     "names": {
+     "Валерия Павловна МЕЛЬНИКОВА": "Валерия Мельникова",
+     "Анастасия Сергеевна ШИГИНА": "Анастасия Шигина",
+     "Мария Витальевна ПАРАМОНОВА": "Мария Парамонова",
+     "Диана Викторовна ЕВЛАХИНА": "Диана Евлахина",
+     "Вероника Владимировна ПОПОВА": "Вероника Попова",
      "Ангелина Олеговна ГРАЧЕВА": "Ангелина Грачева",
      "Полина Александровна ЦУРИКОВА": "Полина Цурикова",
      "Полина Сергеевна ТИМОШЕНКО": "Полина Тимошенко",
+     "Александра Дмитриевна ПИСКОТИНА": "Александра Пискотина",
      "Милана Андреевна АРХИПОВА": "Милана Архипова",
      "Ульяна Олеговна ТРЕТЬЯКОВА": "Ульяна Третьякова",
      "Екатерина Олеговна ГАЙДУКОВА": "Екатерина Гайдукова",
-     "Александра Дмитриевна ПИСКОТИНА": "Александра Пискотина",
-     "Мария Витальевна ПАРАМОНОВА": "Мария Парамонова",
-     "Вероника Владимировна ПОПОВА": "Вероника Попова",
-     "Диана Викторовна ЕВЛАХИНА": "Диана Евлахина",
-     "Анастасия Сергеевна ШИГИНА": "Анастасия Шигина",
-     "Валерия Павловна МЕЛЬНИКОВА": "Валерия Мельникова",
      "Мария Алексеевна КРАСНОЖЕНОВА": "Мария Красноженова",
      "Виктория Сергеевна РУСЕЕВА": "Виктория Русеева"
     },
@@ -128080,5 +128084,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "cbadd174a53a4f16"
+ "rev": "00b8deda76ba3087"
 }
