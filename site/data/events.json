@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T10:42:43+03:00",
- "checked": "2026-11-29T10:42:43+03:00",
+ "checked": "2026-11-29T08:10:03.424050+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74463,12 +74463,18 @@
     },
     {
      "place": 2,
-     "name": "Liana Smrekar",
+     "name": "Roos Harkema",
+     "nation": "NED",
+     "points": "67.17"
+    },
+    {
+     "place": 3,
+     "name": "Zala Kas",
      "nation": "SLO",
-     "points": "59.77"
+     "points": "64.73"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Hanna Elteto — 70.46\n2. Liana Smrekar — 59.77\n\nНачало: 10:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Hanna Elteto — 70.46\n2. Roos Harkema — 67.17\n3. Zala Kas — 64.73\n\nНачало: 10:30 МСК",
    "field": [
     {
      "name": "Aleksandra Janikowska",
@@ -74540,16 +74546,16 @@
      "points": "70.46",
      "time": "10:42",
      "no": 2,
-     "warmup": 1,
-     "place": 1,
-     "points": "70.46"
+     "warmup": 1
     },
     {
      "name": "Jazlynn Höppener",
      "nation": "NED",
      "time": "11:01",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 4,
+     "points": "59.82"
     },
     {
      "name": "Julia Subocz",
@@ -74596,7 +74602,7 @@
     {
      "name": "Liana Smrekar",
      "nation": "SLO",
-     "place": 2,
+     "place": 5,
      "points": "59.77",
      "time": "10:36",
      "no": 1,
@@ -74656,7 +74662,9 @@
      "nation": "NED",
      "time": "10:49",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "67.17"
     },
     {
      "name": "Summer Wijkhuizen",
@@ -74726,7 +74734,9 @@
      "nation": "SLO",
      "time": "10:55",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "64.73"
     }
    ],
    "provisional": true,
@@ -74775,28 +74785,7 @@
     },
     "basis": null
    },
-   "proto": "gs_skate-celje.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Hanna Elteto",
-     "nation": "HUN",
-     "points": "70.46"
-    },
-    {
-     "place": 2,
-     "name": "Roos Harkema",
-     "nation": "NED",
-     "points": "67.17"
-    },
-    {
-     "place": 3,
-     "name": "Zala Kas",
-     "nation": "SLO",
-     "points": "64.73"
-    }
-   ],
-   "provisional": true
+   "proto": "gs_skate-celje.json"
   },
   {
    "id": "isu:isu-cs-pge-warsaw-cup-2026:women-senior-pp",
@@ -127588,5 +127577,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "43f34f7092ec25de"
+ "rev": "b7e7b4604f104ec2"
 }
