@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T16:02:44+03:00",
- "checked": "2026-11-29T13:50:33.777231+00:00",
+ "checked": "2026-11-29T13:58:33.455655+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -75068,7 +75068,7 @@
     {
      "name": "Julia Fennell",
      "nation": "ISR",
-     "place": 20,
+     "place": 21,
      "points": "57.11",
      "time": "13:17",
      "no": 1,
@@ -75114,7 +75114,7 @@
     {
      "name": "Laura Szczesna",
      "nation": "POL",
-     "place": 22,
+     "place": 23,
      "points": "56.68",
      "time": "13:55",
      "no": 6,
@@ -75123,7 +75123,7 @@
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
-     "place": 23,
+     "place": 24,
      "points": "53.43",
      "time": "13:40",
      "no": 4,
@@ -75134,7 +75134,9 @@
      "nation": "ISR",
      "time": "16:47",
      "no": 24,
-     "warmup": 4
+     "warmup": 4,
+     "place": 20,
+     "points": "59.82"
     },
     {
      "name": "Meda Variakojyte",
@@ -75259,7 +75261,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 21,
+     "place": 22,
      "points": "56.90",
      "time": "13:32",
      "no": 3,
@@ -127942,5 +127944,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "eda8781db9e1fb13"
+ "rev": "d221f23dddbfc38b"
 }
