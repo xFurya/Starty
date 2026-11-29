@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T13:54:53+03:00",
- "checked": "2026-11-29T11:18:03.586083+00:00",
+ "checked": "2026-11-29T11:22:03.716353+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74893,23 +74893,23 @@
     },
     {
      "place": 2,
-     "name": "Adelija Matjunina",
-     "nation": "LAT",
-     "points": "62.43"
+     "name": "Yelyzaveta Surova",
+     "nation": "POL",
+     "points": "67.57"
     },
     {
      "place": 3,
-     "name": "Julia Fennell",
-     "nation": "ISR",
-     "points": "57.11"
+     "name": "Adelija Matjunina",
+     "nation": "LAT",
+     "points": "62.43"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Paula Belevica — 72.19\n2. Adelija Matjunina — 62.43\n3. Julia Fennell — 57.11\n\nНачало: 13:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Paula Belevica — 72.19\n2. Yelyzaveta Surova — 67.57\n3. Adelija Matjunina — 62.43\n\nНачало: 13:10 МСК",
    "field": [
     {
      "name": "Adelija Matjunina",
      "nation": "LAT",
-     "place": 2,
+     "place": 3,
      "points": "62.43",
      "time": "13:25",
      "no": 2,
@@ -74967,7 +74967,7 @@
     {
      "name": "Julia Fennell",
      "nation": "ISR",
-     "place": 3,
+     "place": 4,
      "points": "57.11",
      "time": "13:17",
      "no": 1,
@@ -75014,13 +75014,13 @@
      "time": "13:55",
      "no": 6,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "56.68"
     },
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
-     "place": 6,
+     "place": 7,
      "points": "53.43",
      "time": "13:40",
      "no": 4,
@@ -75136,7 +75136,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 4,
+     "place": 5,
      "points": "56.90",
      "time": "13:32",
      "no": 3,
@@ -75154,7 +75154,9 @@
      "nation": "POL",
      "time": "14:10",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "67.57"
     },
     {
      "name": "Yu-Feng Tsai",
@@ -127654,5 +127656,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "f393a7f1343c1076"
+ "rev": "5e3b84613360ed52"
 }
