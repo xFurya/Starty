@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T14:58:45+03:00",
- "checked": "2026-11-29T13:06:03.564692+00:00",
+ "checked": "2026-11-29T13:10:02.870848+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -75358,7 +75358,7 @@
     "Marian Klus"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Jan Vrsek — 82.72\n2. Marian Klus — 67.04\n3. Jakub Tykal — 0.00\n\nНачало: 15:15 МСК",
+   "desc": "Итог:\n1. Jakub Tykal — 117.24\n2. Jan Vrsek — 82.72\n3. Marian Klus — 67.04\n\nИтог турнира:\n1. Jakub Tykal — 189.30\n2. Jan Vrsek — 136.52\n3. Marian Klus — 119.90\n\nПримечательное:\n• Jakub Tykal — Личный рекорд за ПП: 117.24 (был 117.13)\n• Jakub Tykal — Личный рекорд по сумме: 189.30 (был 172.88)\n• Jakub Tykal — Отрыв от второго места — 52.78 балла\n\nНачало: 15:15 МСК",
    "field": [
     {
      "name": "Marian Klus",
@@ -75366,8 +75366,9 @@
      "time": "15:21",
      "no": 1,
      "warmup": 1,
-     "place": 2,
-     "points": "67.04"
+     "place": 3,
+     "points": "67.04",
+     "final": 3
     },
     {
      "name": "Jan Vrsek",
@@ -75375,8 +75376,9 @@
      "time": "15:27",
      "no": 2,
      "warmup": 1,
-     "place": 1,
-     "points": "82.72"
+     "place": 2,
+     "points": "82.72",
+     "final": 2
     },
     {
      "name": "Jakub Tykal",
@@ -75384,8 +75386,9 @@
      "time": "15:34",
      "no": 3,
      "warmup": 1,
-     "place": 3,
-     "points": "0.00"
+     "place": 1,
+     "points": "117.24",
+     "final": 1
     }
    ],
    "live": {
@@ -75398,30 +75401,66 @@
      "Jan VRSEK": "Jan Vrsek",
      "Jakub TYKAL": "Jakub Tykal"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "gs_skate-celje.json",
    "podium": [
     {
      "place": 1,
+     "name": "Jakub Tykal",
+     "nation": "CZE",
+     "points": "117.24"
+    },
+    {
+     "place": 2,
      "name": "Jan Vrsek",
      "nation": "CZE",
      "points": "82.72"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Marian Klus",
      "nation": "CZE",
      "points": "67.04"
+    }
+   ],
+   "facts": [
+    {
+     "who": "Jakub Tykal",
+     "text": "Личный рекорд за ПП: 117.24 (был 117.13)",
+     "kind": "score"
+    },
+    {
+     "who": "Jakub Tykal",
+     "text": "Личный рекорд по сумме: 189.30 (был 172.88)",
+     "kind": "score"
+    },
+    {
+     "who": "Jakub Tykal",
+     "text": "Отрыв от второго места — 52.78 балла",
+     "kind": "place"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Jakub Tykal",
+     "nation": "CZE",
+     "points": "189.30"
+    },
+    {
+     "place": 2,
+     "name": "Jan Vrsek",
+     "nation": "CZE",
+     "points": "136.52"
     },
     {
      "place": 3,
-     "name": "Jakub Tykal",
+     "name": "Marian Klus",
      "nation": "CZE",
-     "points": "0.00"
+     "points": "119.90"
     }
-   ],
-   "provisional": true
+   ]
   },
   {
    "id": "gs:skate-celje:women-senior-pp",
@@ -127831,5 +127870,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "da5af0db3ca467da"
+ "rev": "1886d7d03216a887"
 }
