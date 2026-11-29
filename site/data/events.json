@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T14:58:45+03:00",
- "checked": "2026-11-29T12:30:03.804714+00:00",
+ "checked": "2026-11-29T12:38:03.203033+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -74982,29 +74982,29 @@
    "podium": [
     {
      "place": 1,
+     "name": "Nataly Langerbaur",
+     "nation": "EST",
+     "points": "97.87"
+    },
+    {
+     "place": 2,
      "name": "Meda Variakojyte",
      "nation": "LTU",
      "points": "91.73"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Sayra Bessire",
      "nation": "SUI",
      "points": "83.24"
-    },
-    {
-     "place": 3,
-     "name": "Olesja Leonova",
-     "nation": "EST",
-     "points": "74.65"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Meda Variakojyte — 91.73\n2. Sayra Bessire — 83.24\n3. Olesja Leonova — 74.65\n\nНачало: 13:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Nataly Langerbaur — 97.87\n2. Meda Variakojyte — 91.73\n3. Sayra Bessire — 83.24\n\nНачало: 13:10 МСК",
    "field": [
     {
      "name": "Adelija Matjunina",
      "nation": "LAT",
-     "place": 9,
+     "place": 10,
      "points": "62.43",
      "time": "13:25",
      "no": 2,
@@ -75062,7 +75062,7 @@
     {
      "name": "Julia Fennell",
      "nation": "ISR",
-     "place": 10,
+     "place": 11,
      "points": "57.11",
      "time": "13:17",
      "no": 1,
@@ -75106,7 +75106,7 @@
     {
      "name": "Laura Szczesna",
      "nation": "POL",
-     "place": 12,
+     "place": 13,
      "points": "56.68",
      "time": "13:55",
      "no": 6,
@@ -75115,7 +75115,7 @@
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
-     "place": 13,
+     "place": 14,
      "points": "53.43",
      "time": "13:40",
      "no": 4,
@@ -75134,7 +75134,7 @@
      "time": "15:17",
      "no": 13,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "91.73"
     },
     {
@@ -75147,7 +75147,7 @@
     {
      "name": "Milana Mozeiko",
      "nation": "FRA",
-     "place": 6,
+     "place": 7,
      "points": "72.14",
      "time": "14:32",
      "no": 10,
@@ -75165,12 +75165,14 @@
      "nation": "EST",
      "time": "15:25",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "97.87"
     },
     {
      "name": "Olesja Leonova",
      "nation": "EST",
-     "place": 3,
+     "place": 4,
      "points": "74.65",
      "time": "14:17",
      "no": 8,
@@ -75193,7 +75195,7 @@
     {
      "name": "Ophelie Clerc",
      "nation": "SUI",
-     "place": 8,
+     "place": 9,
      "points": "65.72",
      "time": "14:25",
      "no": 9,
@@ -75202,7 +75204,7 @@
     {
      "name": "Paula Belevica",
      "nation": "LAT",
-     "place": 5,
+     "place": 6,
      "points": "72.19",
      "time": "13:47",
      "no": 5,
@@ -75218,7 +75220,7 @@
     {
      "name": "Sayra Bessire",
      "nation": "SUI",
-     "place": 2,
+     "place": 3,
      "points": "83.24",
      "time": "14:40",
      "no": 11,
@@ -75234,7 +75236,7 @@
     {
      "name": "Sofiia Ekzarkhova",
      "nation": "UKR",
-     "place": 4,
+     "place": 5,
      "points": "73.50",
      "time": "14:47",
      "no": 12,
@@ -75243,7 +75245,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 11,
+     "place": 12,
      "points": "56.90",
      "time": "13:32",
      "no": 3,
@@ -75259,7 +75261,7 @@
     {
      "name": "Yelyzaveta Surova",
      "nation": "POL",
-     "place": 7,
+     "place": 8,
      "points": "67.57",
      "time": "14:10",
      "no": 7,
@@ -75348,14 +75350,16 @@
     "Marian Klus"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Начало: 15:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Marian Klus — 67.04\n\nНачало: 15:15 МСК",
    "field": [
     {
      "name": "Marian Klus",
      "nation": "CZE",
      "time": "15:21",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "67.04"
     },
     {
      "name": "Jan Vrsek",
@@ -75384,7 +75388,16 @@
     },
     "basis": null
    },
-   "proto": "gs_skate-celje.json"
+   "proto": "gs_skate-celje.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Marian Klus",
+     "nation": "CZE",
+     "points": "67.04"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "gs:skate-celje:women-senior-pp",
@@ -127794,5 +127807,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "a43ef83cae0e50a0"
+ "rev": "5ee90637ec5b202d"
 }
