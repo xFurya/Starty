@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T09:37:47+03:00",
- "checked": "2026-11-29T07:58:03.445755+00:00",
+ "checked": "2026-11-29T08:06:02.900181+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -74454,7 +74454,7 @@
     "Zala Kas"
    ],
    "src": "https://dev.mbit.si/EC/skcel2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Hanna Elteto — 70.46\n2. Roos Harkema — 67.17\n3. Liana Smrekar — 59.77\n\nНачало: 10:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Hanna Elteto — 70.46\n2. Roos Harkema — 67.17\n3. Zala Kas — 64.73\n\nНачало: 10:30 МСК",
    "field": [
     {
      "name": "Liana Smrekar",
@@ -74462,7 +74462,7 @@
      "time": "10:36",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "59.77"
     },
     {
@@ -74488,7 +74488,9 @@
      "nation": "SLO",
      "time": "10:55",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "64.73"
     },
     {
      "name": "Jazlynn Höppener",
@@ -74776,9 +74778,9 @@
     },
     {
      "place": 3,
-     "name": "Liana Smrekar",
+     "name": "Zala Kas",
      "nation": "SLO",
-     "points": "59.77"
+     "points": "64.73"
     }
    ],
    "provisional": true
@@ -127573,5 +127575,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "a29d554442da6234"
+ "rev": "13a960068550ecfe"
 }
