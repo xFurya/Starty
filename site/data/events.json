@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-29T11:46:41+03:00",
- "checked": "2026-11-29T10:14:03.871274+00:00",
- "complete": false,
+ "generated": "2026-11-29T12:50:46+03:00",
+ "checked": "2026-11-29T12:50:46+03:00",
+ "complete": true,
  "epoch": 1,
  "facts_version": "9",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "fail",
+  "Golden Skate": "ok",
   "ФФКМ": "ok",
   "Самара": "ok"
  },
@@ -74468,13 +74468,19 @@
      "points": "76.51"
     },
     {
-     "place": 3,
+     "place": 2,
      "name": "Vita Kas",
      "nation": "SLO",
      "points": "74.67"
+    },
+    {
+     "place": 3,
+     "name": "Milena Velcheva",
+     "nation": "BUL",
+     "points": "72.63"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Anna Sannikova — 94.89\n2. Katarina Fedorova Coelho — 76.51\n3. Vita Kas — 74.67\n\nНачало: 10:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Katarina Fedorova Coelho — 76.51\n2. Vita Kas — 74.67\n3. Milena Velcheva — 72.63\n\nНачало: 10:30 МСК",
    "field": [
     {
      "name": "Aleksandra Janikowska",
@@ -74493,11 +74499,11 @@
     {
      "name": "Andreea Cristiana Maria Lazar",
      "nation": "ROU",
+     "place": 10,
+     "points": "66.18",
      "time": "11:37",
      "no": 10,
-     "warmup": 2,
-     "place": 12,
-     "points": "66.18"
+     "warmup": 2
     },
     {
      "name": "Angel Delevaque",
@@ -74525,11 +74531,11 @@
     {
      "name": "Diana Marjanovic",
      "nation": "SRB",
+     "place": 18,
+     "points": "57.25",
      "time": "11:08",
      "no": 6,
-     "warmup": 1,
-     "place": 20,
-     "points": "57.25"
+     "warmup": 1
     },
     {
      "name": "Ekaterina Balaganskaia",
@@ -74548,7 +74554,7 @@
     {
      "name": "Hanna Elteto",
      "nation": "HUN",
-     "place": 7,
+     "place": 5,
      "points": "70.46",
      "time": "10:42",
      "no": 2,
@@ -74557,20 +74563,20 @@
     {
      "name": "Jazlynn Höppener",
      "nation": "NED",
+     "place": 16,
+     "points": "59.82",
      "time": "11:01",
      "no": 5,
-     "warmup": 1,
-     "place": 18,
-     "points": "59.82"
+     "warmup": 1
     },
     {
      "name": "Julia Subocz",
      "nation": "POL",
+     "place": 8,
+     "points": "67.12",
      "time": "11:24",
      "no": 8,
-     "warmup": 2,
-     "place": 10,
-     "points": "67.12"
+     "warmup": 2
     },
     {
      "name": "Julia Vaha-ruohola",
@@ -74582,11 +74588,11 @@
     {
      "name": "Katarina Fedorova Coelho",
      "nation": "POR",
+     "place": 1,
+     "points": "76.51",
      "time": "12:21",
      "no": 14,
-     "warmup": 3,
-     "place": 2,
-     "points": "76.51"
+     "warmup": 3
     },
     {
      "name": "Ketevan Makharadze",
@@ -74598,11 +74604,11 @@
     {
      "name": "Lajla Mucic",
      "nation": "BIH",
+     "place": 14,
+     "points": "62.79",
      "time": "12:27",
      "no": 15,
-     "warmup": 3,
-     "place": 16,
-     "points": "62.79"
+     "warmup": 3
     },
     {
      "name": "Lara Achermann",
@@ -74614,7 +74620,7 @@
     {
      "name": "Liana Smrekar",
      "nation": "SLO",
-     "place": 19,
+     "place": 17,
      "points": "59.77",
      "time": "10:36",
      "no": 1,
@@ -74637,6 +74643,8 @@
     {
      "name": "Mariia Sannikova",
      "nation": "KAZ",
+     "place": 12,
+     "points": "64.92",
      "time": "12:46",
      "no": 18,
      "warmup": 3,
@@ -74646,11 +74654,11 @@
     {
      "name": "Milena Velcheva",
      "nation": "BUL",
+     "place": 3,
+     "points": "72.63",
      "time": "11:50",
      "no": 12,
-     "warmup": 2,
-     "place": 4,
-     "points": "72.63"
+     "warmup": 2
     },
     {
      "name": "Neea Haapala",
@@ -74662,38 +74670,38 @@
     {
      "name": "Neza Lusic",
      "nation": "SLO",
+     "place": 15,
+     "points": "60.63",
      "time": "11:18",
      "no": 7,
-     "warmup": 2,
-     "place": 17,
-     "points": "60.63"
+     "warmup": 2
     },
     {
      "name": "Polina Bykova",
      "nation": "SLO",
+     "place": 9,
+     "points": "66.50",
      "time": "12:34",
      "no": 16,
-     "warmup": 3,
-     "place": 11,
-     "points": "66.50"
+     "warmup": 3
     },
     {
      "name": "Roos Harkema",
      "nation": "NED",
+     "place": 7,
+     "points": "67.17",
      "time": "10:49",
      "no": 3,
-     "warmup": 1,
-     "place": 9,
-     "points": "67.17"
+     "warmup": 1
     },
     {
      "name": "Summer Wijkhuizen",
      "nation": "NED",
+     "place": 11,
+     "points": "65.68",
      "time": "11:43",
      "no": 11,
-     "warmup": 2,
-     "place": 13,
-     "points": "65.68"
+     "warmup": 2
     },
     {
      "name": "Teresa Naia Eder",
@@ -74721,11 +74729,11 @@
     {
      "name": "Varvara Poder",
      "nation": "EST",
+     "place": 6,
+     "points": "68.37",
      "time": "12:15",
      "no": 13,
-     "warmup": 3,
-     "place": 8,
-     "points": "68.37"
+     "warmup": 3
     },
     {
      "name": "Veronika Taubeova",
@@ -74737,15 +74745,17 @@
     {
      "name": "Victoria Yonemori",
      "nation": "AUT",
+     "place": 4,
+     "points": "70.98",
      "time": "11:31",
      "no": 9,
-     "warmup": 2,
-     "place": 6,
-     "points": "70.98"
+     "warmup": 2
     },
     {
      "name": "Vita Kas",
      "nation": "SLO",
+     "place": 2,
+     "points": "74.67",
      "time": "12:40",
      "no": 17,
      "warmup": 3,
@@ -74762,11 +74772,11 @@
     {
      "name": "Zala Kas",
      "nation": "SLO",
+     "place": 13,
+     "points": "64.73",
      "time": "10:55",
      "no": 4,
-     "warmup": 1,
-     "place": 15,
-     "points": "64.73"
+     "warmup": 1
     }
    ],
    "provisional": true,
@@ -74776,24 +74786,24 @@
     "cat": "https://dev.mbit.si/EC/skcel2026/CAT004RS.htm",
     "first": "https://dev.mbit.si/EC/skcel2026/SEG007.htm",
     "names": {
+     "Katarina FEDOROVA COELHO": "Katarina Fedorova Coelho",
+     "Vita KAS": "Vita Kas",
+     "Milena VELCHEVA": "Milena Velcheva",
+     "Victoria YONEMORI": "Victoria Yonemori",
+     "Varvara PODER": "Varvara Poder",
+     "Polina BYKOVA": "Polina Bykova",
+     "Mariia SANNIKOVA": "Mariia Sannikova",
+     "Summer WIJKHUIZEN": "Summer Wijkhuizen",
+     "Andreea Cristiana Maria LAZAR": "Andreea Cristiana Maria Lazar",
      "Hanna ELTETO": "Hanna Elteto",
-     "Liana SMREKAR": "Liana Smrekar",
+     "Julia SUBOCZ": "Julia Subocz",
+     "Lajla MUCIC": "Lajla Mucic",
      "Roos HARKEMA": "Roos Harkema",
      "Zala KAS": "Zala Kas",
+     "Neza LUSIC": "Neza Lusic",
      "Jazlynn HÖPPENER": "Jazlynn Höppener",
      "Diana MARJANOVIC": "Diana Marjanovic",
-     "Neza LUSIC": "Neza Lusic",
-     "Julia SUBOCZ": "Julia Subocz",
-     "Victoria YONEMORI": "Victoria Yonemori",
-     "Andreea Cristiana Maria LAZAR": "Andreea Cristiana Maria Lazar",
-     "Summer WIJKHUIZEN": "Summer Wijkhuizen",
-     "Milena VELCHEVA": "Milena Velcheva",
-     "Varvara PODER": "Varvara Poder",
-     "Katarina FEDOROVA COELHO": "Katarina Fedorova Coelho",
-     "Lajla MUCIC": "Lajla Mucic",
-     "Polina BYKOVA": "Polina Bykova",
-     "Vita KAS": "Vita Kas",
-     "Mariia SANNIKOVA": "Mariia Sannikova",
+     "Liana SMREKAR": "Liana Smrekar",
      "Anna SANNIKOVA": "Anna Sannikova",
      "Teresa Naia EDER": "Teresa Naia Eder",
      "Tereza HAVRANKOVA": "Tereza Havrankova",
@@ -75430,21 +75440,21 @@
     "cat": "https://fsperm.ru/2627/281126/CAT007RS.HTM",
     "first": "https://fsperm.ru/2627/281126/SEG013.HTM",
     "names": {
-     "Любовь Александровна АНИКИНА / Степан Андреевич КОТЕЛЬНИКОВ": "Любовь Аникина / Степан Котельников",
-     "Полина Димитриевна АФАНАСЬЕВА / Максим Сергеевич КУЗНЕЦОВ": "Полина Афанасьева / Максим Кузнецов",
-     "Екатерина Алексеевна БОГДАНОВА / Ярослав Васильевич ЧЕРНЯЕВ": "Екатерина Богданова / Ярослав Черняев",
-     "Алиса Андреевна БОРИСОВА / Дмитрий Александрович ГЛАДНЕВ": "Алиса Борисова / Дмитрий Гладнев",
-     "Полина Сергеевна КАНЫГИНА / Никита Андреевич МАКСИМОВ": "Полина Каныгина / Никита Максимов",
-     "Арина Константиновна КОЧУРОВА / Иван Яковлевич КАРЕЛИН": "Арина Кочурова / Иван Карелин",
-     "Алиса Максимовна КРЕМЕР / Илья Валерьевич ЦЕЛКОВСКИЙ": "Алиса Кремер / Илья Целковский",
-     "Полина Владимировна ПУНЕГОВА / Дмитрий Александрович КАШУБИН": "Полина Пунегова / Дмитрий Кашубин",
-     "Мария Александровна СЕМЁНОВА / Илья Андреевич ИВКИН": "Мария Семёнова / Илья Ивкин",
-     "Любовь Сергеевна СКРЯБИНА / Григорий Дмитриевич МАТВЕЕВ": "Любовь Скрябина / Григорий Матвеев",
-     "Анна Александровна СОБОЛЕВА / Матвей Игоревич ЧУРАКОВ": "Анна Соболева / Матвей Чураков",
      "Екатерина Александровна СОБОЛЕВА / Вячеслав Романович БЕЗУМОВ": "Екатерина Соболева / Вячеслав Безумов",
+     "Полина Сергеевна КАНЫГИНА / Никита Андреевич МАКСИМОВ": "Полина Каныгина / Никита Максимов",
+     "Алиса Андреевна БОРИСОВА / Дмитрий Александрович ГЛАДНЕВ": "Алиса Борисова / Дмитрий Гладнев",
      "Варвара Сергеевна СТЕРЛЯДЕВА / Владислав Денисович МУХИН": "Варвара Стерлядева / Владислав Мухин",
+     "Полина Димитриевна АФАНАСЬЕВА / Максим Сергеевич КУЗНЕЦОВ": "Полина Афанасьева / Максим Кузнецов",
+     "Любовь Сергеевна СКРЯБИНА / Григорий Дмитриевич МАТВЕЕВ": "Любовь Скрябина / Григорий Матвеев",
+     "Любовь Александровна АНИКИНА / Степан Андреевич КОТЕЛЬНИКОВ": "Любовь Аникина / Степан Котельников",
+     "Арина Константиновна КОЧУРОВА / Иван Яковлевич КАРЕЛИН": "Арина Кочурова / Иван Карелин",
+     "Екатерина Алексеевна БОГДАНОВА / Ярослав Васильевич ЧЕРНЯЕВ": "Екатерина Богданова / Ярослав Черняев",
+     "Мария Александровна СЕМЁНОВА / Илья Андреевич ИВКИН": "Мария Семёнова / Илья Ивкин",
+     "Полина Владимировна ПУНЕГОВА / Дмитрий Александрович КАШУБИН": "Полина Пунегова / Дмитрий Кашубин",
      "Маргарита Иннокентьева СЫРОВА / Илья Петрович ПАВЛИНОВ": "Маргарита Иннокентьева Сырова / Илья Павлинов",
-     "Милана Муратовна ЧЕГЕМОВА / Кирилл Сергеевич ЕВГРАФОВ": "Милана Чегемова / Кирилл Евграфов"
+     "Милана Муратовна ЧЕГЕМОВА / Кирилл Сергеевич ЕВГРАФОВ": "Милана Чегемова / Кирилл Евграфов",
+     "Анна Александровна СОБОЛЕВА / Матвей Игоревич ЧУРАКОВ": "Анна Соболева / Матвей Чураков",
+     "Алиса Максимовна КРЕМЕР / Илья Валерьевич ЦЕЛКОВСКИЙ": "Алиса Кремер / Илья Целковский"
     },
     "basis": null
    },
@@ -127607,5 +127617,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "52259ed9af848da8"
+ "rev": "d6b84e73d4f55a1c"
 }
