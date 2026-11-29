@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T10:42:43+03:00",
- "checked": "2026-11-29T08:34:03.199259+00:00",
+ "checked": "2026-11-29T08:42:03.814150+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74457,24 +74457,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Victoria Yonemori",
+     "nation": "AUT",
+     "points": "70.98"
+    },
+    {
+     "place": 2,
      "name": "Hanna Elteto",
      "nation": "HUN",
      "points": "70.46"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Roos Harkema",
      "nation": "NED",
      "points": "67.17"
-    },
-    {
-     "place": 3,
-     "name": "Julia Subocz",
-     "nation": "POL",
-     "points": "67.12"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Hanna Elteto — 70.46\n2. Roos Harkema — 67.17\n3. Julia Subocz — 67.12\n\nНачало: 10:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Victoria Yonemori — 70.98\n2. Hanna Elteto — 70.46\n3. Roos Harkema — 67.17\n\nНачало: 10:30 МСК",
    "field": [
     {
      "name": "Aleksandra Janikowska",
@@ -74524,7 +74524,7 @@
      "time": "11:08",
      "no": 6,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "57.25"
     },
     {
@@ -74544,7 +74544,7 @@
     {
      "name": "Hanna Elteto",
      "nation": "HUN",
-     "place": 1,
+     "place": 2,
      "points": "70.46",
      "time": "10:42",
      "no": 2,
@@ -74556,7 +74556,7 @@
      "time": "11:01",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "59.82"
     },
     {
@@ -74565,7 +74565,7 @@
      "time": "11:24",
      "no": 8,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "67.12"
     },
     {
@@ -74606,7 +74606,7 @@
     {
      "name": "Liana Smrekar",
      "nation": "SLO",
-     "place": 7,
+     "place": 8,
      "points": "59.77",
      "time": "10:36",
      "no": 1,
@@ -74653,7 +74653,7 @@
      "time": "11:18",
      "no": 7,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "60.63"
     },
     {
@@ -74669,7 +74669,7 @@
      "time": "10:49",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "67.17"
     },
     {
@@ -74719,7 +74719,9 @@
      "nation": "AUT",
      "time": "11:31",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "70.98"
     },
     {
      "name": "Vita Kas",
@@ -74741,7 +74743,7 @@
      "time": "10:55",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "64.73"
     }
    ],
@@ -127583,5 +127585,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "70afdf6e6f5c8194"
+ "rev": "9e44be9300a3297d"
 }
