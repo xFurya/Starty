@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T00:46:11+03:00",
- "checked": "2026-11-29T00:46:11+03:00",
+ "generated": "2026-11-29T08:32:43+03:00",
+ "checked": "2026-11-29T08:32:43+03:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74004,19 +74004,19 @@
    },
    "facts": [
     {
-     "who": "Alexandra Feigin",
+     "kind": "score",
      "text": "Личный рекорд за КП: 62.63 (был 60.90)",
-     "kind": "score"
+     "who": "Alexandra Feigin"
     },
     {
-     "who": "Barbora Tykalova",
+     "kind": "score",
      "text": "Личный рекорд за КП: 60.57 (был 54.16)",
-     "kind": "score"
+     "who": "Barbora Tykalova"
     },
     {
-     "who": "Julija Lovrencic",
+     "kind": "score",
      "text": "Личный рекорд за КП: 54.62 (был 51.94)",
-     "kind": "score"
+     "who": "Julija Lovrencic"
     }
    ],
    "proto": "gs_skate-celje.json"
@@ -74384,19 +74384,19 @@
    },
    "facts": [
     {
-     "who": "David Sedej",
+     "kind": "score",
      "text": "Личный рекорд за КП: 70.40 (был 62.81)",
-     "kind": "score"
+     "who": "David Sedej"
     },
     {
-     "who": "Макар Николаев",
+     "kind": "score",
      "text": "Личный рекорд за КП: 68.51 (был 66.52)",
-     "kind": "score"
+     "who": "Макар Николаев"
     },
     {
-     "who": "Mikayel Salazaryan",
+     "kind": "score",
      "text": "Личный рекорд за КП: 63.14 (был 62.35)",
-     "kind": "score"
+     "who": "Mikayel Salazaryan"
     }
    ],
    "proto": "gs_skate-celje.json"
@@ -77252,14 +77252,14 @@
    "intl": false,
    "tier": "regional",
    "region": "Самарская область",
-   "broadcast": [
-    "VK Видео"
-   ],
    "watch": [
     {
      "name": "VK Видео",
      "url": "https://vkvideo.ru/live-171234363_456239691"
     }
+   ],
+   "broadcast": [
+    "VK Видео"
    ]
   },
   {
@@ -113480,17 +113480,17 @@
    "n": "Sofia Tridello / Alberto Tommasi",
    "c": "RUS",
    "k": "",
+   "p": "1ad50adc5965",
    "was": "p",
-   "y": "2026/27",
-   "p": "1ad50adc5965"
+   "y": "2026/27"
   },
   {
    "n": "Oliwia Strokosz",
    "c": "RUS",
    "k": "",
+   "p": "3f122e725680",
    "was": "w",
-   "y": "2026/27",
-   "p": "3f122e725680"
+   "y": "2026/27"
   },
   {
    "n": "Kendall Erne",
@@ -113524,9 +113524,9 @@
    "n": "Lena Zerinvary-simon / Huba Gallai",
    "c": "HUN",
    "k": "",
+   "p": "aa784a9d1ef6",
    "was": "D",
-   "y": "2026/27",
-   "p": "aa784a9d1ef6"
+   "y": "2026/27"
   },
   {
    "n": "Rose Anne Marie Bordet / Hugo Tomas",
@@ -113611,9 +113611,9 @@
    "n": "Lidiia Tsukanova",
    "c": "FIN",
    "k": "",
+   "p": "403e7db80ec8",
    "was": "W",
-   "y": "2026/27",
-   "p": "403e7db80ec8"
+   "y": "2026/27"
   },
   {
    "n": "Maria Smaranda",
@@ -113648,9 +113648,9 @@
    "n": "Alexandra Rouskova / Lukas Toman",
    "c": "CZE",
    "k": "",
+   "p": "c25093820695",
    "was": "D",
-   "y": "2026/27",
-   "p": "c25093820695"
+   "y": "2026/27"
   },
   {
    "n": "Alessandro Liberatore",
@@ -113684,9 +113684,9 @@
    "n": "Varvara Poder",
    "c": "EST",
    "k": "",
+   "p": "b41e34649469",
    "was": "W",
-   "y": "2026/27",
-   "p": "b41e34649469"
+   "y": "2026/27"
   },
   {
    "n": "Anastassiya Engelgardt",
@@ -113706,9 +113706,9 @@
    "n": "Hedda Hedstrom",
    "c": "SWE",
    "k": "",
+   "p": "825cc70eb4a6",
    "was": "W",
-   "y": "2026/27",
-   "p": "825cc70eb4a6"
+   "y": "2026/27"
   },
   {
    "n": "Siloe Nayeli Clai. Desbois-renaudin / Enzo Tomas",
@@ -113749,137 +113749,137 @@
    "n": "Melania Valentina Blecic",
    "c": "CRO",
    "k": "",
+   "p": "facdf82b510d",
    "was": "W",
-   "y": "2026/27",
-   "p": "facdf82b510d"
+   "y": "2026/27"
   },
   {
    "n": "Martina Lucchi",
    "c": "ITA",
    "k": "",
+   "p": "873de4f0d803",
    "was": "W",
-   "y": "2026/27",
-   "p": "873de4f0d803"
+   "y": "2026/27"
   },
   {
    "n": "Stefania Zagorovskaja",
    "c": "EST",
    "k": "",
+   "p": "83035ea06d40",
    "was": "W",
-   "y": "2026/27",
-   "p": "83035ea06d40"
+   "y": "2026/27"
   },
   {
    "n": "Vilena Ivannikova",
    "c": "EST",
    "k": "",
+   "p": "5595ae3464b9",
    "was": "W",
-   "y": "2026/27",
-   "p": "5595ae3464b9"
+   "y": "2026/27"
   },
   {
    "n": "Alice Westling",
    "c": "SWE",
    "k": "",
+   "p": "f9b27aaec0e8",
    "was": "W",
-   "y": "2026/27",
-   "p": "f9b27aaec0e8"
+   "y": "2026/27"
   },
   {
    "n": "Alina Shavela",
    "c": "EST",
    "k": "",
+   "p": "69c249dcd531",
    "was": "W",
-   "y": "2026/27",
-   "p": "69c249dcd531"
+   "y": "2026/27"
   },
   {
    "n": "Eleonora Ciferri",
    "c": "ITA",
    "k": "",
+   "p": "871cb28edd59",
    "was": "W",
-   "y": "2026/27",
-   "p": "871cb28edd59"
+   "y": "2026/27"
   },
   {
    "n": "Natalie Tieva",
    "c": "FIN",
    "k": "",
+   "p": "2298a98de906",
    "was": "W",
-   "y": "2026/27",
-   "p": "2298a98de906"
+   "y": "2026/27"
   },
   {
    "n": "Pinja Peltola",
    "c": "FIN",
    "k": "",
+   "p": "5be1f127b474",
    "was": "W",
-   "y": "2026/27",
-   "p": "5be1f127b474"
+   "y": "2026/27"
   },
   {
    "n": "Sofia Gaddo",
    "c": "ITA",
    "k": "",
+   "p": "33ad82b2a1ec",
    "was": "W",
-   "y": "2026/27",
-   "p": "33ad82b2a1ec"
+   "y": "2026/27"
   },
   {
    "n": "Saaga Volkova",
    "c": "FIN",
    "k": "",
+   "p": "811f8f02578c",
    "was": "W",
-   "y": "2026/27",
-   "p": "811f8f02578c"
+   "y": "2026/27"
   },
   {
    "n": "Annabel Jaamu",
    "c": "EST",
    "k": "",
+   "p": "a49092ab6fc5",
    "was": "W",
-   "y": "2026/27",
-   "p": "a49092ab6fc5"
+   "y": "2026/27"
   },
   {
    "n": "Marina Sekulovski",
    "c": "SUI",
    "k": "",
+   "p": "400077b737f7",
    "was": "W",
-   "y": "2026/27",
-   "p": "400077b737f7"
+   "y": "2026/27"
   },
   {
    "n": "Nella Andelin",
    "c": "FIN",
    "k": "",
+   "p": "22e2145b83e2",
    "was": "W",
-   "y": "2026/27",
-   "p": "22e2145b83e2"
+   "y": "2026/27"
   },
   {
    "n": "Sophia Jonsson Zhou",
    "c": "SWE",
    "k": "",
+   "p": "b14e1c315be3",
    "was": "W",
-   "y": "2026/27",
-   "p": "b14e1c315be3"
+   "y": "2026/27"
   },
   {
    "n": "Alessandro Giuliano",
    "c": "ITA",
    "k": "",
+   "p": "6196489188e5",
    "was": "M",
-   "y": "2026/27",
-   "p": "6196489188e5"
+   "y": "2026/27"
   },
   {
    "n": "Tomas Strazds",
    "c": "LAT",
    "k": "",
+   "p": "7ba178974b00",
    "was": "M",
-   "y": "2026/27",
-   "p": "7ba178974b00"
+   "y": "2026/27"
   },
   {
    "n": "Ярослав Евгеньевич Овчинников",
@@ -113955,17 +113955,17 @@
    "n": "Naomie Ismaili / Leo Rouvrais",
    "c": "FRA",
    "k": "",
+   "p": "25ec80dcd7c7",
    "was": "P",
-   "y": "2026/27",
-   "p": "25ec80dcd7c7"
+   "y": "2026/27"
   },
   {
    "n": "Jolena Grohne / Manuel Rossi",
    "c": "ITA",
    "k": "",
+   "p": "8987c7dcf620",
    "was": "P",
-   "y": "2026/27",
-   "p": "8987c7dcf620"
+   "y": "2026/27"
   },
   {
    "n": "Екатерина Гайдукова",
@@ -116798,9 +116798,9 @@
    "n": "Наталья Лагутова / Николай Дубинин",
    "c": "RUS",
    "k": "",
+   "p": "3ffe8a496bfe",
    "was": "d",
-   "y": "2026/27",
-   "p": "3ffe8a496bfe"
+   "y": "2026/27"
   },
   {
    "n": "Aniela Zielinska",
@@ -118375,9 +118375,9 @@
    "n": "Ophelie Clerc",
    "c": "SUI",
    "k": "",
+   "p": "358cd26e48e8",
    "was": "w",
-   "y": "2025/26",
-   "p": "358cd26e48e8"
+   "y": "2025/26"
   },
   {
    "n": "Pavel Haudzis",
@@ -118881,9 +118881,9 @@
    "n": "Sayra Bessire",
    "c": "SUI",
    "k": "",
+   "p": "ae3e75d938dc",
    "was": "W",
-   "y": "2025/26",
-   "p": "ae3e75d938dc"
+   "y": "2025/26"
   },
   {
    "n": "Natalia Lipinska",
@@ -127546,5 +127546,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "da75f55e246d8428"
+ "rev": "6a71ca7c57cd8b02"
 }
