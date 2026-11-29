@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T13:54:53+03:00",
- "checked": "2026-11-29T12:06:03.476805+00:00",
+ "checked": "2026-11-29T12:10:03.699920+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74455,24 +74455,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Lucca Dijkhuizen",
+     "nation": "NED",
+     "points": "109.95"
+    },
+    {
+     "place": 2,
      "name": "Angel Delevaque",
      "nation": "NED",
      "points": "109.81"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Varvara Abramkina",
      "nation": "BUL",
      "points": "96.19"
-    },
-    {
-     "place": 3,
-     "name": "Anna Sannikova",
-     "nation": "KAZ",
-     "points": "94.89"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Angel Delevaque — 109.81\n2. Varvara Abramkina — 96.19\n3. Anna Sannikova — 94.89\n\nНачало: 10:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Lucca Dijkhuizen — 109.95\n2. Angel Delevaque — 109.81\n3. Varvara Abramkina — 96.19\n\nНачало: 10:30 МСК",
    "field": [
     {
      "name": "Aleksandra Janikowska",
@@ -74480,7 +74480,7 @@
      "time": "14:35",
      "no": 31,
      "warmup": 6,
-     "place": 29,
+     "place": 30,
      "points": "62.67"
     },
     {
@@ -74493,7 +74493,7 @@
     {
      "name": "Andreea Cristiana Maria Lazar",
      "nation": "ROU",
-     "place": 24,
+     "place": 25,
      "points": "66.18",
      "time": "11:37",
      "no": 10,
@@ -74505,13 +74505,13 @@
      "time": "14:25",
      "no": 30,
      "warmup": 5,
-     "place": 1,
+     "place": 2,
      "points": "109.81"
     },
     {
      "name": "Anna Sannikova",
      "nation": "KAZ",
-     "place": 3,
+     "place": 4,
      "points": "94.89",
      "time": "12:57",
      "no": 19,
@@ -74527,7 +74527,7 @@
     {
      "name": "Diana Marjanovic",
      "nation": "SRB",
-     "place": 33,
+     "place": 34,
      "points": "57.25",
      "time": "11:08",
      "no": 6,
@@ -74539,7 +74539,7 @@
      "time": "13:53",
      "no": 25,
      "warmup": 5,
-     "place": 10,
+     "place": 11,
      "points": "81.00"
     },
     {
@@ -74548,13 +74548,13 @@
      "time": "14:12",
      "no": 28,
      "warmup": 5,
-     "place": 6,
+     "place": 7,
      "points": "88.55"
     },
     {
      "name": "Hanna Elteto",
      "nation": "HUN",
-     "place": 19,
+     "place": 20,
      "points": "70.46",
      "time": "10:42",
      "no": 2,
@@ -74563,7 +74563,7 @@
     {
      "name": "Jazlynn Höppener",
      "nation": "NED",
-     "place": 31,
+     "place": 32,
      "points": "59.82",
      "time": "11:01",
      "no": 5,
@@ -74572,7 +74572,7 @@
     {
      "name": "Julia Subocz",
      "nation": "POL",
-     "place": 22,
+     "place": 23,
      "points": "67.12",
      "time": "11:24",
      "no": 8,
@@ -74584,13 +74584,13 @@
      "time": "14:48",
      "no": 33,
      "warmup": 6,
-     "place": 8,
+     "place": 9,
      "points": "86.54"
     },
     {
      "name": "Katarina Fedorova Coelho",
      "nation": "POR",
-     "place": 12,
+     "place": 13,
      "points": "76.51",
      "time": "12:21",
      "no": 14,
@@ -74602,13 +74602,13 @@
      "time": "14:06",
      "no": 27,
      "warmup": 5,
-     "place": 5,
+     "place": 6,
      "points": "90.54"
     },
     {
      "name": "Lajla Mucic",
      "nation": "BIH",
-     "place": 28,
+     "place": 29,
      "points": "62.79",
      "time": "12:27",
      "no": 15,
@@ -74620,13 +74620,13 @@
      "time": "14:18",
      "no": 29,
      "warmup": 5,
-     "place": 11,
+     "place": 12,
      "points": "78.32"
     },
     {
      "name": "Liana Smrekar",
      "nation": "SLO",
-     "place": 32,
+     "place": 33,
      "points": "59.77",
      "time": "10:36",
      "no": 1,
@@ -74637,12 +74637,14 @@
      "nation": "NED",
      "time": "14:54",
      "no": 34,
-     "warmup": 6
+     "warmup": 6,
+     "place": 1,
+     "points": "109.95"
     },
     {
      "name": "Luna Rozman",
      "nation": "SLO",
-     "place": 9,
+     "place": 10,
      "points": "84.39",
      "time": "13:28",
      "no": 24,
@@ -74651,7 +74653,7 @@
     {
      "name": "Mariia Sannikova",
      "nation": "KAZ",
-     "place": 26,
+     "place": 27,
      "points": "64.92",
      "time": "12:46",
      "no": 18,
@@ -74660,7 +74662,7 @@
     {
      "name": "Milena Velcheva",
      "nation": "BUL",
-     "place": 16,
+     "place": 17,
      "points": "72.63",
      "time": "11:50",
      "no": 12,
@@ -74672,13 +74674,13 @@
      "time": "13:59",
      "no": 26,
      "warmup": 5,
-     "place": 4,
+     "place": 5,
      "points": "90.74"
     },
     {
      "name": "Neza Lusic",
      "nation": "SLO",
-     "place": 30,
+     "place": 31,
      "points": "60.63",
      "time": "11:18",
      "no": 7,
@@ -74687,7 +74689,7 @@
     {
      "name": "Polina Bykova",
      "nation": "SLO",
-     "place": 23,
+     "place": 24,
      "points": "66.50",
      "time": "12:34",
      "no": 16,
@@ -74696,7 +74698,7 @@
     {
      "name": "Roos Harkema",
      "nation": "NED",
-     "place": 21,
+     "place": 22,
      "points": "67.17",
      "time": "10:49",
      "no": 3,
@@ -74705,7 +74707,7 @@
     {
      "name": "Summer Wijkhuizen",
      "nation": "NED",
-     "place": 25,
+     "place": 26,
      "points": "65.68",
      "time": "11:43",
      "no": 11,
@@ -74714,7 +74716,7 @@
     {
      "name": "Teresa Naia Eder",
      "nation": "AUT",
-     "place": 17,
+     "place": 18,
      "points": "72.57",
      "time": "13:03",
      "no": 20,
@@ -74723,7 +74725,7 @@
     {
      "name": "Tereza Havrankova",
      "nation": "CZE",
-     "place": 15,
+     "place": 16,
      "points": "72.69",
      "time": "13:09",
      "no": 21,
@@ -74735,13 +74737,13 @@
      "time": "14:41",
      "no": 32,
      "warmup": 6,
-     "place": 2,
+     "place": 3,
      "points": "96.19"
     },
     {
      "name": "Varvara Poder",
      "nation": "EST",
-     "place": 20,
+     "place": 21,
      "points": "68.37",
      "time": "12:15",
      "no": 13,
@@ -74750,7 +74752,7 @@
     {
      "name": "Veronika Taubeova",
      "nation": "CZE",
-     "place": 7,
+     "place": 8,
      "points": "88.03",
      "time": "13:22",
      "no": 23,
@@ -74759,7 +74761,7 @@
     {
      "name": "Victoria Yonemori",
      "nation": "AUT",
-     "place": 18,
+     "place": 19,
      "points": "70.98",
      "time": "11:31",
      "no": 9,
@@ -74768,7 +74770,7 @@
     {
      "name": "Vita Kas",
      "nation": "SLO",
-     "place": 13,
+     "place": 14,
      "points": "74.67",
      "time": "12:40",
      "no": 17,
@@ -74777,7 +74779,7 @@
     {
      "name": "Zala Grum",
      "nation": "SLO",
-     "place": 14,
+     "place": 15,
      "points": "73.80",
      "time": "13:16",
      "no": 22,
@@ -74786,7 +74788,7 @@
     {
      "name": "Zala Kas",
      "nation": "SLO",
-     "place": 27,
+     "place": 28,
      "points": "64.73",
      "time": "10:55",
      "no": 4,
@@ -127676,5 +127678,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "9472993789b0da09"
+ "rev": "93938e18cd670fba"
 }
