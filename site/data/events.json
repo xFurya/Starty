@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29T16:02:44+03:00",
- "checked": "2026-11-29T13:58:33.455655+00:00",
+ "checked": "2026-11-29T14:26:34.095990+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -74982,29 +74982,29 @@
    "podium": [
     {
      "place": 1,
+     "name": "Minja Peltonen",
+     "nation": "FIN",
+     "points": "101.14"
+    },
+    {
+     "place": 2,
      "name": "Barbora Vrankova",
      "nation": "CZE",
      "points": "98.86"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Nataly Langerbaur",
      "nation": "EST",
      "points": "97.87"
-    },
-    {
-     "place": 3,
-     "name": "Meda Variakojyte",
-     "nation": "LTU",
-     "points": "91.73"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Barbora Vrankova — 98.86\n2. Nataly Langerbaur — 97.87\n3. Meda Variakojyte — 91.73\n\nНачало: 13:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Minja Peltonen — 101.14\n2. Barbora Vrankova — 98.86\n3. Nataly Langerbaur — 97.87\n\nНачало: 13:10 МСК",
    "field": [
     {
      "name": "Adelija Matjunina",
      "nation": "LAT",
-     "place": 19,
+     "place": 20,
      "points": "62.43",
      "time": "13:25",
      "no": 2,
@@ -75016,13 +75016,13 @@
      "time": "16:40",
      "no": 23,
      "warmup": 4,
-     "place": 6,
+     "place": 7,
      "points": "87.60"
     },
     {
      "name": "Barbora Vrankova",
      "nation": "CZE",
-     "place": 1,
+     "place": 2,
      "points": "98.86",
      "time": "15:40",
      "no": 16,
@@ -75059,7 +75059,7 @@
     {
      "name": "Jolanda Vos",
      "nation": "NED",
-     "place": 5,
+     "place": 6,
      "points": "88.47",
      "time": "15:32",
      "no": 15,
@@ -75068,7 +75068,7 @@
     {
      "name": "Julia Fennell",
      "nation": "ISR",
-     "place": 21,
+     "place": 22,
      "points": "57.11",
      "time": "13:17",
      "no": 1,
@@ -75077,7 +75077,7 @@
     {
      "name": "Julia Kasprzyk",
      "nation": "POL",
-     "place": 12,
+     "place": 13,
      "points": "74.87",
      "time": "15:47",
      "no": 17,
@@ -75114,7 +75114,7 @@
     {
      "name": "Laura Szczesna",
      "nation": "POL",
-     "place": 23,
+     "place": 24,
      "points": "56.68",
      "time": "13:55",
      "no": 6,
@@ -75123,7 +75123,7 @@
     {
      "name": "Linda Dzerve",
      "nation": "LAT",
-     "place": 24,
+     "place": 25,
      "points": "53.43",
      "time": "13:40",
      "no": 4,
@@ -75135,13 +75135,13 @@
      "time": "16:47",
      "no": 24,
      "warmup": 4,
-     "place": 20,
+     "place": 21,
      "points": "59.82"
     },
     {
      "name": "Meda Variakojyte",
      "nation": "LTU",
-     "place": 3,
+     "place": 4,
      "points": "91.73",
      "time": "15:17",
      "no": 13,
@@ -75150,7 +75150,7 @@
     {
      "name": "Michaela Malkova",
      "nation": "CZE",
-     "place": 9,
+     "place": 10,
      "points": "80.74",
      "time": "15:55",
      "no": 18,
@@ -75159,7 +75159,7 @@
     {
      "name": "Milana Mozeiko",
      "nation": "FRA",
-     "place": 16,
+     "place": 17,
      "points": "72.14",
      "time": "14:32",
      "no": 10,
@@ -75170,12 +75170,14 @@
      "nation": "FIN",
      "time": "17:17",
      "no": 25,
-     "warmup": 5
+     "warmup": 5,
+     "place": 1,
+     "points": "101.14"
     },
     {
      "name": "Nataly Langerbaur",
      "nation": "EST",
-     "place": 2,
+     "place": 3,
      "points": "97.87",
      "time": "15:25",
      "no": 14,
@@ -75184,7 +75186,7 @@
     {
      "name": "Olesja Leonova",
      "nation": "EST",
-     "place": 13,
+     "place": 14,
      "points": "74.65",
      "time": "14:17",
      "no": 8,
@@ -75203,13 +75205,13 @@
      "time": "16:17",
      "no": 20,
      "warmup": 4,
-     "place": 10,
+     "place": 11,
      "points": "80.18"
     },
     {
      "name": "Ophelie Clerc",
      "nation": "SUI",
-     "place": 18,
+     "place": 19,
      "points": "65.72",
      "time": "14:25",
      "no": 9,
@@ -75218,7 +75220,7 @@
     {
      "name": "Paula Belevica",
      "nation": "LAT",
-     "place": 15,
+     "place": 16,
      "points": "72.19",
      "time": "13:47",
      "no": 5,
@@ -75234,7 +75236,7 @@
     {
      "name": "Sayra Bessire",
      "nation": "SUI",
-     "place": 8,
+     "place": 9,
      "points": "83.24",
      "time": "14:40",
      "no": 11,
@@ -75246,13 +75248,13 @@
      "time": "16:25",
      "no": 21,
      "warmup": 4,
-     "place": 11,
+     "place": 12,
      "points": "78.83"
     },
     {
      "name": "Sofiia Ekzarkhova",
      "nation": "UKR",
-     "place": 14,
+     "place": 15,
      "points": "73.50",
      "time": "14:47",
      "no": 12,
@@ -75261,7 +75263,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 22,
+     "place": 23,
      "points": "56.90",
      "time": "13:32",
      "no": 3,
@@ -75277,7 +75279,7 @@
     {
      "name": "Yelyzaveta Surova",
      "nation": "POL",
-     "place": 17,
+     "place": 18,
      "points": "67.57",
      "time": "14:10",
      "no": 7,
@@ -75289,7 +75291,7 @@
      "time": "16:10",
      "no": 19,
      "warmup": 4,
-     "place": 4,
+     "place": 5,
      "points": "90.33"
     },
     {
@@ -75298,7 +75300,7 @@
      "time": "16:32",
      "no": 22,
      "warmup": 4,
-     "place": 7,
+     "place": 8,
      "points": "84.10"
     }
    ],
@@ -127944,5 +127946,5 @@
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": ""
  },
- "rev": "d221f23dddbfc38b"
+ "rev": "3a2725576315af92"
 }
