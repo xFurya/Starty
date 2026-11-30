@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-29T22:33:03+03:00",
- "checked": "2026-11-29T20:15:00.896062+00:00",
- "complete": true,
+ "generated": "2026-11-30T06:34:34+03:00",
+ "checked": "2026-11-30T06:34:34+03:00",
+ "complete": false,
  "epoch": 1,
  "facts_version": "9",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "ok",
+  "Golden Skate": "fail",
   "ФФКМ": "ok",
   "Самара": "ok"
  },
@@ -55151,7 +55151,7 @@
      "points": "69.21"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Таисия Гусева / Даниил Овчинников — 76.00\n2. Полина Сажина / Алексей Белкин — 71.03\n3. Полина Шешелева / Егор Карнаухов — 69.21\n\nНачало: 17:05 МСК",
+   "desc": "Итог:\n1. Таисия Гусева / Даниил Овчинников — 76.00\n2. Полина Сажина / Алексей Белкин — 71.03\n3. Полина Шешелева / Егор Карнаухов — 69.21\n\nНачало: 17:05 МСК",
    "field": [
     {
      "name": "Зоя Ковязина / Дмитрий Родионов",
@@ -55226,7 +55226,6 @@
      "points": "54.42"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://figureskatingresults.ru/F.A.Klimov-Trophy.17-19.11.2026/index.htm",
     "seg": "https://figureskatingresults.ru/F.A.Klimov-Trophy.17-19.11.2026/SEG011.HTM",
@@ -57647,7 +57646,27 @@
      "points": "121.15"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Глеб Дудченко — 135.06\n2. Павел Шин — 132.68\n3. Артём Кошутин — 121.15\n\nИтог турнира:\n1. Глеб Дудченко — 208.16\n2. Павел Шин — 194.07\n3. Артём Кошутин — 184.83\n\nНачало: 12:35 МСК",
+   "total": [
+    {
+     "place": 1,
+     "name": "Глеб Дудченко",
+     "nation": "МОБ",
+     "points": "208.16"
+    },
+    {
+     "place": 2,
+     "name": "Павел Шин",
+     "nation": "МОС",
+     "points": "194.07"
+    },
+    {
+     "place": 3,
+     "name": "Артём Кошутин",
+     "nation": "ВЛГ",
+     "points": "184.83"
+    }
+   ],
+   "desc": "Итог:\n1. Глеб Дудченко — 135.06\n2. Павел Шин — 132.68\n3. Артём Кошутин — 121.15\n\nИтог турнира:\n1. Глеб Дудченко — 208.16\n2. Павел Шин — 194.07\n3. Артём Кошутин — 184.83\n\nНачало: 12:35 МСК",
    "field": [
     {
      "name": "Артем Шевнин",
@@ -57740,7 +57759,6 @@
      "final": 1
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://figureskatingresults.ru/F.A.Klimov-Trophy.17-19.11.2026/index.htm",
     "seg": "https://figureskatingresults.ru/F.A.Klimov-Trophy.17-19.11.2026/SEG010.HTM",
@@ -57760,26 +57778,6 @@
     },
     "basis": "judges"
    },
-   "total": [
-    {
-     "place": 1,
-     "name": "Глеб Дудченко",
-     "nation": "МОБ",
-     "points": "208.16"
-    },
-    {
-     "place": 2,
-     "name": "Павел Шин",
-     "nation": "МОС",
-     "points": "194.07"
-    },
-    {
-     "place": 3,
-     "name": "Артём Кошутин",
-     "nation": "ВЛГ",
-     "points": "184.83"
-    }
-   ],
    "proto": "fsr_vserossijskie-sorevnovaniya-na-prizy-olimpijskogo-chempiona-f-a-klimova-2026.json"
   },
   {
@@ -76529,6 +76527,26 @@
      "url": "https://vkvideo.ru/live-213287096_456239538"
     }
    ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Иван Макиев",
+     "nation": "",
+     "points": "137.69"
+    },
+    {
+     "place": 2,
+     "name": "Егор Баулин",
+     "nation": "",
+     "points": "129.53"
+    },
+    {
+     "place": 3,
+     "name": "Дмитрий Железняк",
+     "nation": "",
+     "points": "128.15"
+    }
+   ],
    "desc": "Промежуточные итоги:\n1. Иван Макиев — 137.69\n2. Егор Баулин — 129.53\n3. Дмитрий Железняк — 128.15\n\nНачало: 23:15 МСК\nТрансляция: VK Видео",
    "field": [
     {
@@ -76564,6 +76582,7 @@
      "points": "137.69"
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://fsperm.ru/2627/281126/",
     "seg": "https://fsperm.ru/2627/281126/SEG008.HTM",
@@ -76577,28 +76596,7 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Иван Макиев",
-     "nation": "",
-     "points": "137.69"
-    },
-    {
-     "place": 2,
-     "name": "Егор Баулин",
-     "nation": "",
-     "points": "129.53"
-    },
-    {
-     "place": 3,
-     "name": "Дмитрий Железняк",
-     "nation": "",
-     "points": "128.15"
-    }
-   ],
-   "provisional": true
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:women-junior-kp",
@@ -78090,25 +78088,6 @@
   }
  ],
  "upcoming": [
-  {
-   "tid": "samara:1-etap-kubka-rossii-vs-i-vfm-samarochka-vfm-novoe-pokolenie-ii-etap-",
-   "name": "1 этап Кубка России, ВС и ВФМ \"Самарочка\", ВФМ \"Новое поколение\" (II этап)",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "venue": "",
-   "intl": false,
-   "tier": "regional",
-   "region": "Самарская область",
-   "broadcast": [
-    "VK Видео"
-   ],
-   "watch": [
-    {
-     "name": "VK Видео",
-     "url": "https://vkvideo.ru/live-171234363_456239691"
-    }
-   ]
-  },
   {
    "tid": "isu:isu-cs-golden-spin-of-zagreb",
    "name": "CS Golden Spin of Zagreb",
@@ -128397,5 +128376,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "435e291605638a1d"
+ "rev": "93092a1994127a12"
 }
