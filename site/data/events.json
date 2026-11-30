@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-30T14:05:50+03:00",
- "checked": "2026-11-30T12:21:24.456234+00:00",
+ "checked": "2026-11-30T12:25:23.790998+00:00",
  "complete": true,
  "epoch": 1,
  "facts_version": "9",
@@ -76666,7 +76666,7 @@
      "nation": "",
      "no": 1,
      "warmup": null,
-     "place": 24,
+     "place": 25,
      "points": "47.18"
     },
     {
@@ -76698,7 +76698,7 @@
      "nation": "",
      "no": 5,
      "warmup": null,
-     "place": 28,
+     "place": 29,
      "points": "45.56"
     },
     {
@@ -76706,7 +76706,7 @@
      "nation": "",
      "no": 6,
      "warmup": null,
-     "place": 25,
+     "place": 26,
      "points": "47.02"
     },
     {
@@ -76714,7 +76714,7 @@
      "nation": "",
      "no": 7,
      "warmup": null,
-     "place": 31,
+     "place": 32,
      "points": "39.31"
     },
     {
@@ -76762,7 +76762,7 @@
      "nation": "",
      "no": 13,
      "warmup": null,
-     "place": 30,
+     "place": 31,
      "points": "40.21"
     },
     {
@@ -76778,7 +76778,7 @@
      "nation": "",
      "no": 15,
      "warmup": null,
-     "place": 27,
+     "place": 28,
      "points": "45.87"
     },
     {
@@ -76794,7 +76794,7 @@
      "nation": "",
      "no": 17,
      "warmup": null,
-     "place": 22,
+     "place": 23,
      "points": "47.90"
     },
     {
@@ -76826,7 +76826,7 @@
      "nation": "",
      "no": 21,
      "warmup": null,
-     "place": 29,
+     "place": 30,
      "points": "44.26"
     },
     {
@@ -76842,7 +76842,7 @@
      "nation": "",
      "no": 23,
      "warmup": null,
-     "place": 32,
+     "place": 33,
      "points": "35.73"
     },
     {
@@ -76856,7 +76856,7 @@
     {
      "name": "Арина Бойцова",
      "nation": "",
-     "place": 21,
+     "place": 22,
      "points": "48.78"
     },
     {
@@ -76890,7 +76890,7 @@
     {
      "name": "Любовь Измайлова",
      "nation": "",
-     "place": 26,
+     "place": 27,
      "points": "46.86"
     },
     {
@@ -76910,12 +76910,14 @@
     {
      "name": "София Коваленко",
      "nation": "",
-     "place": 23,
+     "place": 24,
      "points": "47.68"
     },
     {
      "name": "Юлиана Новиченкова",
-     "nation": ""
+     "nation": "",
+     "place": 21,
+     "points": "48.99"
     }
    ],
    "live": {
@@ -128971,5 +128973,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "652d948be3af0251"
+ "rev": "eb30399e754e357a"
 }
