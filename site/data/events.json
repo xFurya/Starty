@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-30T16:14:46+03:00",
- "checked": "2026-11-30T16:14:46+03:00",
+ "checked": "2026-11-30T16:58:02.993509+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -77055,61 +77055,85 @@
      "url": "https://vkvideo.ru/live-213287096_456239539"
     }
    ],
-   "desc": "Начало: 19:55 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Глеб Дудченко — 66.63\n2. Матвей Шнайдер — 66.36\n3. Сергей Фролов — 65.72\n\nНачало: 19:55 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Максим Дубинин",
      "nation": "",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 11,
+     "points": "44.81"
     },
     {
      "name": "Макар Ушаков",
      "nation": "",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 12,
+     "points": "44.26"
     },
     {
      "name": "Глеб Дудченко",
      "nation": "",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "66.63"
     },
     {
      "name": "Артем Ермолаев",
-     "nation": ""
+     "nation": "",
+     "place": 9,
+     "points": "51.63"
     },
     {
      "name": "Денис Никитин",
-     "nation": ""
+     "nation": "",
+     "place": 10,
+     "points": "46.39"
     },
     {
      "name": "Денис Яшин",
-     "nation": ""
+     "nation": "",
+     "place": 4,
+     "points": "62.07"
     },
     {
      "name": "Кирилл Лутошкин",
-     "nation": ""
+     "nation": "",
+     "place": 6,
+     "points": "59.72"
     },
     {
      "name": "Лев Бобык",
-     "nation": ""
+     "nation": "",
+     "place": 5,
+     "points": "60.17"
     },
     {
      "name": "Матвей Шнайдер",
-     "nation": ""
+     "nation": "",
+     "place": 2,
+     "points": "66.36"
     },
     {
      "name": "Роман Железняк",
-     "nation": ""
+     "nation": "",
+     "place": 7,
+     "points": "59.40"
     },
     {
      "name": "Сергей Фролов",
-     "nation": ""
+     "nation": "",
+     "place": 3,
+     "points": "65.72"
     },
     {
      "name": "Яромир Фураев",
-     "nation": ""
+     "nation": "",
+     "place": 8,
+     "points": "55.21"
     }
    ],
    "live": {
@@ -77133,7 +77157,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Глеб Дудченко",
+     "nation": "",
+     "points": "66.63"
+    },
+    {
+     "place": 2,
+     "name": "Матвей Шнайдер",
+     "nation": "",
+     "points": "66.36"
+    },
+    {
+     "place": 3,
+     "name": "Сергей Фролов",
+     "nation": "",
+     "points": "65.72"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:women-junior-pp",
@@ -129047,5 +129092,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "ad8af50734a2b33f"
+ "rev": "02fa2c9a0bb3041b"
 }
