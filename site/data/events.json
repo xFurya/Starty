@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-30T06:34:34+03:00",
- "checked": "2026-11-30T06:34:34+03:00",
- "complete": false,
+ "generated": "2026-11-30T07:40:18+03:00",
+ "checked": "2026-11-30T07:40:18+03:00",
+ "complete": true,
  "epoch": 1,
  "facts_version": "9",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "fail",
+  "Golden Skate": "ok",
   "ФФКМ": "ok",
   "Самара": "ok"
  },
@@ -74904,9 +74904,9 @@
    },
    "facts": [
     {
-     "who": "Arina Gertsog",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Arina Gertsog"
     },
     {
      "kind": "place",
@@ -74914,14 +74914,14 @@
      "who": "Angel Delevaque"
     },
     {
-     "who": "Lucca Dijkhuizen",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 109.95 (был 107.02)",
-     "kind": "score"
+     "who": "Lucca Dijkhuizen"
     },
     {
-     "who": "Angel Delevaque",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 109.81 (был 105.58)",
-     "kind": "score"
+     "who": "Angel Delevaque"
     },
     {
      "kind": "score",
@@ -75563,9 +75563,9 @@
      "who": "Jakub Tykal"
     },
     {
-     "who": "Jakub Tykal",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 117.24 (был 117.13)",
-     "kind": "score"
+     "who": "Jakub Tykal"
     },
     {
      "kind": "score",
@@ -128376,5 +128376,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "93092a1994127a12"
+ "rev": "9debbdb698704876"
 }
