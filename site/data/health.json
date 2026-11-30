@@ -1,9 +1,17 @@
 {
  "v": 1,
- "at": "2026-11-30T20:25:02+03:00",
+ "at": "2026-12-01T00:43:56.729423+03:00",
  "ok": false,
  "season": "2026-07-01",
  "problems": [
+  {
+   "kind": "no_starts",
+   "source": "ISU",
+   "where": "CS Golden Spin of Zagreb",
+   "detail": "турнир начинается завтра, а стартов у него нет",
+   "key": "no_starts:isu:isu-cs-golden-spin-of-zagreb",
+   "since": "2026-12-01T00:43:56.729423+03:00"
+  },
   {
    "kind": "schedule_unparsed",
    "source": "ФФККР",
