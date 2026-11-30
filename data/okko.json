@@ -7,6 +7,13 @@
    "season": "2026/2027",
    "stages": [
     {
+     "n": null,
+     "final": true,
+     "city": "Чунцин",
+     "country": "Китай",
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
+    },
+    {
      "n": 6,
      "final": false,
      "city": "Токио",
@@ -40,13 +47,6 @@
      "city": "Келоуна",
      "country": "Канада",
      "url": "https://okko.sport/sport_collection/skate-canada-international-2026"
-    },
-    {
-     "n": 1,
-     "final": false,
-     "city": "Анже",
-     "country": "Франция",
-     "url": "https://okko.sport/sport_collection/grand-prix-de-france-2026"
     }
    ]
   },
@@ -257,5 +257,5 @@
    "url": "https://okko.sport/tournament/1tv-cup"
   }
  ],
- "fetched": "2026-11-26"
+ "fetched": "2026-11-30"
 }

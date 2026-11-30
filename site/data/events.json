@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T16:14:46+03:00",
- "checked": "2026-11-30T16:58:02.993509+00:00",
+ "generated": "2026-11-30T20:25:02+03:00",
+ "checked": "2026-11-30T20:25:02+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -77055,6 +77055,26 @@
      "url": "https://vkvideo.ru/live-213287096_456239539"
     }
    ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Глеб Дудченко",
+     "nation": "",
+     "points": "66.63"
+    },
+    {
+     "place": 2,
+     "name": "Матвей Шнайдер",
+     "nation": "",
+     "points": "66.36"
+    },
+    {
+     "place": 3,
+     "name": "Сергей Фролов",
+     "nation": "",
+     "points": "65.72"
+    }
+   ],
    "desc": "Промежуточные итоги:\n1. Глеб Дудченко — 66.63\n2. Матвей Шнайдер — 66.36\n3. Сергей Фролов — 65.72\n\nНачало: 19:55 МСК\nТрансляция: VK Видео",
    "field": [
     {
@@ -77082,60 +77102,79 @@
      "points": "66.63"
     },
     {
-     "name": "Артем Ермолаев",
-     "nation": "",
-     "place": 9,
-     "points": "51.63"
-    },
-    {
-     "name": "Денис Никитин",
-     "nation": "",
-     "place": 10,
-     "points": "46.39"
-    },
-    {
-     "name": "Денис Яшин",
-     "nation": "",
-     "place": 4,
-     "points": "62.07"
-    },
-    {
-     "name": "Кирилл Лутошкин",
-     "nation": "",
-     "place": 6,
-     "points": "59.72"
-    },
-    {
-     "name": "Лев Бобык",
-     "nation": "",
-     "place": 5,
-     "points": "60.17"
-    },
-    {
-     "name": "Матвей Шнайдер",
-     "nation": "",
-     "place": 2,
-     "points": "66.36"
-    },
-    {
-     "name": "Роман Железняк",
-     "nation": "",
-     "place": 7,
-     "points": "59.40"
-    },
-    {
      "name": "Сергей Фролов",
      "nation": "",
+     "no": 4,
+     "warmup": null,
      "place": 3,
      "points": "65.72"
     },
     {
+     "name": "Денис Яшин",
+     "nation": "",
+     "no": 5,
+     "warmup": null,
+     "place": 4,
+     "points": "62.07"
+    },
+    {
+     "name": "Денис Никитин",
+     "nation": "",
+     "no": 6,
+     "warmup": null,
+     "place": 10,
+     "points": "46.39"
+    },
+    {
      "name": "Яромир Фураев",
      "nation": "",
+     "no": 7,
+     "warmup": null,
      "place": 8,
      "points": "55.21"
+    },
+    {
+     "name": "Роман Железняк",
+     "nation": "",
+     "no": 8,
+     "warmup": null,
+     "place": 7,
+     "points": "59.40"
+    },
+    {
+     "name": "Матвей Шнайдер",
+     "nation": "",
+     "no": 9,
+     "warmup": null,
+     "place": 2,
+     "points": "66.36"
+    },
+    {
+     "name": "Лев Бобык",
+     "nation": "",
+     "no": 10,
+     "warmup": null,
+     "place": 5,
+     "points": "60.17"
+    },
+    {
+     "name": "Артем Ермолаев",
+     "nation": "",
+     "no": 11,
+     "warmup": null,
+     "place": 9,
+     "points": "51.63"
+    },
+    {
+     "name": "Кирилл Лутошкин",
+     "nation": "",
+     "no": 12,
+     "warmup": null,
+     "place": 6,
+     "points": "59.72"
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://fsperm.ru/2627/281126/",
     "seg": "https://fsperm.ru/2627/281126/SEG003.HTM",
@@ -77143,42 +77182,21 @@
     "first": null,
     "names": {
      "Глеб Юрьевич ДУДЧЕНКО": "Глеб Дудченко",
-     "Максим Сергеевич ДУБИНИН": "Максим Дубинин",
-     "Макар Сергеевич УШАКОВ": "Макар Ушаков",
+     "Матвей Вадимович ШНАЙДЕР": "Матвей Шнайдер",
      "Сергей Сергеевич ФРОЛОВ": "Сергей Фролов",
      "Денис Игоревич ЯШИН": "Денис Яшин",
-     "Денис Алексеевич НИКИТИН": "Денис Никитин",
-     "Яромир Борисович ФУРАЕВ": "Яромир Фураев",
-     "Роман Сергеевич ЖЕЛЕЗНЯК": "Роман Железняк",
-     "Матвей Вадимович ШНАЙДЕР": "Матвей Шнайдер",
      "Лев Сергеевич БОБЫК": "Лев Бобык",
+     "Кирилл Андреевич ЛУТОШКИН": "Кирилл Лутошкин",
+     "Роман Сергеевич ЖЕЛЕЗНЯК": "Роман Железняк",
+     "Яромир Борисович ФУРАЕВ": "Яромир Фураев",
      "Артем Владимирович ЕРМОЛАЕВ": "Артем Ермолаев",
-     "Кирилл Андреевич ЛУТОШКИН": "Кирилл Лутошкин"
+     "Денис Алексеевич НИКИТИН": "Денис Никитин",
+     "Максим Сергеевич ДУБИНИН": "Максим Дубинин",
+     "Макар Сергеевич УШАКОВ": "Макар Ушаков"
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Глеб Дудченко",
-     "nation": "",
-     "points": "66.63"
-    },
-    {
-     "place": 2,
-     "name": "Матвей Шнайдер",
-     "nation": "",
-     "points": "66.36"
-    },
-    {
-     "place": 3,
-     "name": "Сергей Фролов",
-     "nation": "",
-     "points": "65.72"
-    }
-   ],
-   "provisional": true
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026:women-junior-pp",
@@ -77188,8 +77206,8 @@
    "level": "junior",
    "seg": "ПП",
    "title": "Посвященные государственности Удмуртии — девушки ПП",
-   "start": "2026-12-01T15:30:00+03:00",
-   "end": "2026-12-01T21:15:00+03:00",
+   "start": "2026-12-01T14:30:00+03:00",
+   "end": "2026-12-01T20:15:00+03:00",
    "venue": "г. Глазов, СКК «Прогресс» «Глазов Арена», Удмуртская Республика",
    "intl": false,
    "broadcast": [
@@ -77241,7 +77259,7 @@
      "url": "https://vkvideo.ru/live-213287096_456239540"
     }
    ],
-   "desc": "Начало: 15:30 МСК\nТрансляция: VK Видео",
+   "desc": "Начало: 14:30 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Агния Хазова",
@@ -77481,8 +77499,8 @@
    "level": "junior",
    "seg": "ПП",
    "title": "Посвященные государственности Удмуртии — юноши ПП",
-   "start": "2026-12-01T18:55:00+03:00",
-   "end": "2026-12-01T20:40:00+03:00",
+   "start": "2026-12-01T17:55:00+03:00",
+   "end": "2026-12-01T19:40:00+03:00",
    "venue": "г. Глазов, СКК «Прогресс» «Глазов Арена», Удмуртская Республика",
    "intl": false,
    "broadcast": [
@@ -77510,7 +77528,7 @@
      "url": "https://vkvideo.ru/live-213287096_456239540"
     }
    ],
-   "desc": "Начало: 18:55 МСК\nТрансляция: VK Видео",
+   "desc": "Начало: 17:55 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Артем Ермолаев",
@@ -77622,7 +77640,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/tournament/isu-grand-prix-of-figure-skating-26-27"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     },
     {
      "name": "YouTube ISU",
@@ -77693,7 +77711,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/tournament/isu-grand-prix-of-figure-skating-26-27"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     },
     {
      "name": "YouTube ISU",
@@ -77764,7 +77782,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/tournament/isu-grand-prix-of-figure-skating-26-27"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     },
     {
      "name": "YouTube ISU",
@@ -77829,7 +77847,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/sport_collection/figure-skating"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     }
    ],
    "desc": "Начало: 13:05 МСК\nТрансляция: Okko",
@@ -77894,7 +77912,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/sport_collection/figure-skating"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     }
    ],
    "desc": "Россияне:\n• Александра Трусова\n\nНачало: 14:10 МСК\nТрансляция: Okko",
@@ -77960,7 +77978,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/tournament/isu-grand-prix-of-figure-skating-26-27"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     },
     {
      "name": "YouTube ISU",
@@ -78025,7 +78043,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/sport_collection/figure-skating"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     }
    ],
    "desc": "Начало: 16:30 МСК\nТрансляция: Okko",
@@ -78095,7 +78113,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/tournament/isu-grand-prix-of-figure-skating-26-27"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     },
     {
      "name": "YouTube ISU",
@@ -78166,7 +78184,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/tournament/isu-grand-prix-of-figure-skating-26-27"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     },
     {
      "name": "YouTube ISU",
@@ -78237,7 +78255,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/tournament/isu-grand-prix-of-figure-skating-26-27"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     },
     {
      "name": "YouTube ISU",
@@ -78302,7 +78320,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/sport_collection/figure-skating"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     }
    ],
    "desc": "Начало: 13:40 МСК\nТрансляция: Okko",
@@ -78362,7 +78380,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/sport_collection/figure-skating"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     }
    ],
    "desc": "Начало: 14:55 МСК\nТрансляция: Okko",
@@ -78422,7 +78440,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/sport_collection/figure-skating"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     }
    ],
    "desc": "Начало: 16:10 МСК\nТрансляция: Okko",
@@ -78488,7 +78506,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/tournament/isu-grand-prix-of-figure-skating-26-27"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     },
     {
      "name": "YouTube ISU",
@@ -78553,7 +78571,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/sport_collection/figure-skating"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     }
    ],
    "desc": "Начало: 12:35 МСК\nТрансляция: Okko",
@@ -78618,7 +78636,7 @@
    "watch": [
     {
      "name": "Okko",
-     "url": "https://okko.sport/sport_collection/figure-skating"
+     "url": "https://okko.sport/sport_collection/grand-prix-final-2026"
     }
    ],
    "desc": "Россияне:\n• Александра Трусова\n\nНачало: 14:25 МСК\nТрансляция: Okko",
@@ -78831,12 +78849,10 @@
     "Ana Scepanovic",
     "Arlet Levandi",
     "Barbora Vrankova",
-    "Christina Carreira / Anthony Ponomarenko",
     "Corey Circelli",
     "Davide Lewton Brain",
     "Elena Agostinelli",
     "Eugenia Sekulovski",
-    "Euken Alberdi",
     "Flora Marie Schaller",
     "Gabriel Martinez",
     "Gabriela Palomeque / Tanner White",
@@ -78846,7 +78862,6 @@
     "Iida Karhunen",
     "Jolanda Vos",
     "Katerina Mrazkova / Daniel Mrazek",
-    "Kristina Dobroserdova / Ярослав Нечаев",
     "Leah Neset / Artem Markelov",
     "Lev Vinokur",
     "Livia Kaiser",
@@ -129092,5 +129107,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "02fa2c9a0bb3041b"
+ "rev": "c906047775417400"
 }
