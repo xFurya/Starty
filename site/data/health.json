@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-01T16:16:08+03:00",
+ "at": "2026-12-02T00:19:46.676787+03:00",
  "ok": false,
  "season": "2026-07-01",
  "problems": [
@@ -11,6 +11,14 @@
    "detail": "не ответил 13 полных сбора подряд: fail",
    "key": "source_down:Golden Skate",
    "since": "2026-12-01T03:20:06+03:00"
+  },
+  {
+   "kind": "no_starts",
+   "source": "ФФККР",
+   "where": "Памяти Панина-Коломенкина",
+   "detail": "турнир начинается завтра, а стартов у него нет",
+   "key": "no_starts:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "since": "2026-12-02T00:19:46.676787+03:00"
   },
   {
    "kind": "schedule_unparsed",
