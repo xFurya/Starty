@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T16:16:08+03:00",
- "checked": "2026-12-01T14:55:30.768217+00:00",
+ "generated": "2026-12-02T00:20:22+03:00",
+ "checked": "2026-12-02T00:20:22+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -77573,6 +77573,26 @@
      "url": "https://vkvideo.ru/live-213287096_456239540"
     }
    ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Матвей Шнайдер",
+     "nation": "",
+     "points": "126.90"
+    },
+    {
+     "place": 2,
+     "name": "Денис Яшин",
+     "nation": "",
+     "points": "119.63"
+    },
+    {
+     "place": 3,
+     "name": "Глеб Дудченко",
+     "nation": "",
+     "points": "118.20"
+    }
+   ],
    "desc": "Промежуточные итоги:\n1. Матвей Шнайдер — 126.90\n2. Денис Яшин — 119.63\n3. Глеб Дудченко — 118.20\n\nНачало: 17:55 МСК\nТрансляция: VK Видео",
    "field": [
     {
@@ -77672,6 +77692,7 @@
      "points": "118.20"
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://fsperm.ru/2627/281126/",
     "seg": "https://fsperm.ru/2627/281126/SEG004.HTM",
@@ -77693,28 +77714,7 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Матвей Шнайдер",
-     "nation": "",
-     "points": "126.90"
-    },
-    {
-     "place": 2,
-     "name": "Денис Яшин",
-     "nation": "",
-     "points": "119.63"
-    },
-    {
-     "place": 3,
-     "name": "Глеб Дудченко",
-     "nation": "",
-     "points": "118.20"
-    }
-   ],
-   "provisional": true
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
   },
   {
    "id": "isu:isu-grand-prix-final-2026:pairs-junior-kp",
@@ -78945,16 +78945,6 @@
    "intl": false,
    "broadcast": [],
    "watch": []
-  },
-  {
-   "tid": "samara:vs-i-vfm-kubok-povolzhya-2026-",
-   "name": "ВС и ВФМ Кубок Поволжья 2026",
-   "start": "2026-12-06",
-   "end": "2026-12-09",
-   "venue": "",
-   "intl": false,
-   "tier": "regional",
-   "region": "Самарская область"
   },
   {
    "tid": "fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026",
@@ -129094,5 +129084,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "c7ed30cb0c13b11a"
+ "rev": "0192b537aa3d8fbb"
 }
