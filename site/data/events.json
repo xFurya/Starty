@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-01T16:16:08+03:00",
- "checked": "2026-12-01T16:16:08+03:00",
+ "checked": "2026-12-01T14:55:30.768217+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -77573,79 +77573,103 @@
      "url": "https://vkvideo.ru/live-213287096_456239540"
     }
    ],
-   "desc": "Начало: 17:55 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Матвей Шнайдер — 126.90\n2. Денис Яшин — 119.63\n3. Глеб Дудченко — 118.20\n\nНачало: 17:55 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Макар Ушаков",
      "nation": "",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 12,
+     "points": "88.08"
     },
     {
      "name": "Максим Дубинин",
      "nation": "",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 10,
+     "points": "90.99"
     },
     {
      "name": "Денис Никитин",
      "nation": "",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 11,
+     "points": "89.33"
     },
     {
      "name": "Артем Ермолаев",
      "nation": "",
      "no": 4,
-     "warmup": null
+     "warmup": null,
+     "place": 7,
+     "points": "105.48"
     },
     {
      "name": "Яромир Фураев",
      "nation": "",
      "no": 5,
-     "warmup": null
+     "warmup": null,
+     "place": 9,
+     "points": "94.37"
     },
     {
      "name": "Роман Железняк",
      "nation": "",
      "no": 6,
-     "warmup": null
+     "warmup": null,
+     "place": 5,
+     "points": "115.46"
     },
     {
      "name": "Кирилл Лутошкин",
      "nation": "",
      "no": 7,
-     "warmup": null
+     "warmup": null,
+     "place": 8,
+     "points": "96.35"
     },
     {
      "name": "Лев Бобык",
      "nation": "",
      "no": 8,
-     "warmup": null
+     "warmup": null,
+     "place": 4,
+     "points": "117.65"
     },
     {
      "name": "Денис Яшин",
      "nation": "",
      "no": 9,
-     "warmup": null
+     "warmup": null,
+     "place": 2,
+     "points": "119.63"
     },
     {
      "name": "Сергей Фролов",
      "nation": "",
      "no": 10,
-     "warmup": null
+     "warmup": null,
+     "place": 6,
+     "points": "106.06"
     },
     {
      "name": "Матвей Шнайдер",
      "nation": "",
      "no": 11,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "126.90"
     },
     {
      "name": "Глеб Дудченко",
      "nation": "",
      "no": 12,
-     "warmup": null
+     "warmup": null,
+     "place": 3,
+     "points": "118.20"
     }
    ],
    "live": {
@@ -77669,7 +77693,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Матвей Шнайдер",
+     "nation": "",
+     "points": "126.90"
+    },
+    {
+     "place": 2,
+     "name": "Денис Яшин",
+     "nation": "",
+     "points": "119.63"
+    },
+    {
+     "place": 3,
+     "name": "Глеб Дудченко",
+     "nation": "",
+     "points": "118.20"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:pairs-junior-kp",
@@ -129049,5 +129094,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "660409b15d983e50"
+ "rev": "c7ed30cb0c13b11a"
 }
