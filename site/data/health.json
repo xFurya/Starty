@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-01T09:46:48+03:00",
+ "at": "2026-12-01T10:52:40+03:00",
  "ok": false,
  "season": "2026-07-01",
  "problems": [
@@ -8,17 +8,9 @@
    "kind": "source_down",
    "source": "Golden Skate",
    "where": "",
-   "detail": "не ответил 7 полных сбора подряд: fail",
+   "detail": "не ответил 8 полных сбора подряд: fail",
    "key": "source_down:Golden Skate",
    "since": "2026-12-01T03:20:06+03:00"
-  },
-  {
-   "kind": "no_starts",
-   "source": "ISU",
-   "where": "CS Golden Spin of Zagreb",
-   "detail": "турнир начинается завтра, а стартов у него нет",
-   "key": "no_starts:isu:isu-cs-golden-spin-of-zagreb",
-   "since": "2026-12-01T00:43:56.729423+03:00"
   },
   {
    "kind": "schedule_unparsed",
@@ -36,7 +28,7 @@
   "ФФКМ": 18
  },
  "fails": {
-  "Golden Skate": 7,
+  "Golden Skate": 8,
   "ISU": 0,
   "Самара": 0,
   "ФФККР": 0,
