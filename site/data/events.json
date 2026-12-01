@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T13:04:23+03:00",
- "checked": "2026-12-01T13:04:23+03:00",
+ "generated": "2026-12-01T14:09:29+03:00",
+ "checked": "2026-12-01T14:09:29+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -77250,100 +77250,148 @@
    "desc": "Начало: 14:30 МСК\nТрансляция: VK Видео",
    "field": [
     {
-     "name": "Агния Хазова",
-     "nation": ""
-    },
-    {
-     "name": "Анастасия Гирбасова",
-     "nation": ""
-    },
-    {
-     "name": "Анастасия Жуланова",
-     "nation": ""
-    },
-    {
-     "name": "Анна Видилина",
-     "nation": ""
-    },
-    {
      "name": "Арина Бойцова",
-     "nation": ""
-    },
-    {
-     "name": "Валерия Колтакова",
-     "nation": ""
-    },
-    {
-     "name": "Вероника Пенькова",
-     "nation": ""
-    },
-    {
-     "name": "Дарья Балясникова",
-     "nation": ""
-    },
-    {
-     "name": "Диана Сашина",
-     "nation": ""
-    },
-    {
-     "name": "Ева Вачасова",
-     "nation": ""
-    },
-    {
-     "name": "Екатерина Комарова",
-     "nation": ""
-    },
-    {
-     "name": "Елизавета Андреева",
-     "nation": ""
-    },
-    {
-     "name": "Катерина Новикова",
-     "nation": ""
-    },
-    {
-     "name": "Кира Савченко",
-     "nation": ""
-    },
-    {
-     "name": "Ксения Бородина",
-     "nation": ""
-    },
-    {
-     "name": "Лизавета Мельникова",
-     "nation": ""
-    },
-    {
-     "name": "Маргарита Дудкина",
-     "nation": ""
-    },
-    {
-     "name": "Мария Кудряшова",
-     "nation": ""
-    },
-    {
-     "name": "Мирослава Кривцанова",
-     "nation": ""
-    },
-    {
-     "name": "Полина Косова",
-     "nation": ""
-    },
-    {
-     "name": "Ульяна Коренькова",
-     "nation": ""
-    },
-    {
-     "name": "Ульяна Семиглазова",
-     "nation": ""
+     "nation": "",
+     "no": 1,
+     "warmup": null
     },
     {
      "name": "Юлиана Новиченкова",
-     "nation": ""
+     "nation": "",
+     "no": 2,
+     "warmup": null
+    },
+    {
+     "name": "Мирослава Кривцанова",
+     "nation": "",
+     "no": 3,
+     "warmup": null
+    },
+    {
+     "name": "Дарья Балясникова",
+     "nation": "",
+     "no": 4,
+     "warmup": null
+    },
+    {
+     "name": "Анастасия Жуланова",
+     "nation": "",
+     "no": 5,
+     "warmup": null
+    },
+    {
+     "name": "Полина Косова",
+     "nation": "",
+     "no": 6,
+     "warmup": null
+    },
+    {
+     "name": "Валерия Колтакова",
+     "nation": "",
+     "no": 7,
+     "warmup": null
+    },
+    {
+     "name": "Кира Савченко",
+     "nation": "",
+     "no": 8,
+     "warmup": null
+    },
+    {
+     "name": "Ульяна Семиглазова",
+     "nation": "",
+     "no": 9,
+     "warmup": null
+    },
+    {
+     "name": "Ульяна Коренькова",
+     "nation": "",
+     "no": 10,
+     "warmup": null
+    },
+    {
+     "name": "Ева Вачасова",
+     "nation": "",
+     "no": 11,
+     "warmup": null
+    },
+    {
+     "name": "Маргарита Дудкина",
+     "nation": "",
+     "no": 12,
+     "warmup": null
+    },
+    {
+     "name": "Агния Хазова",
+     "nation": "",
+     "no": 13,
+     "warmup": null
+    },
+    {
+     "name": "Елизавета Андреева",
+     "nation": "",
+     "no": 14,
+     "warmup": null
+    },
+    {
+     "name": "Вероника Пенькова",
+     "nation": "",
+     "no": 15,
+     "warmup": null
+    },
+    {
+     "name": "Анастасия Гирбасова",
+     "nation": "",
+     "no": 16,
+     "warmup": null
+    },
+    {
+     "name": "Анна Видилина",
+     "nation": "",
+     "no": 17,
+     "warmup": null
+    },
+    {
+     "name": "Екатерина Комарова",
+     "nation": "",
+     "no": 18,
+     "warmup": null
+    },
+    {
+     "name": "Катерина Новикова",
+     "nation": "",
+     "no": 19,
+     "warmup": null
     },
     {
      "name": "Ярослава Баринова",
-     "nation": ""
+     "nation": "",
+     "no": 20,
+     "warmup": null
+    },
+    {
+     "name": "Мария Кудряшова",
+     "nation": "",
+     "no": 21,
+     "warmup": null
+    },
+    {
+     "name": "Ксения Бородина",
+     "nation": "",
+     "no": 22,
+     "warmup": null
+    },
+    {
+     "name": "Диана Сашина",
+     "nation": "",
+     "no": 23,
+     "warmup": null
+    },
+    {
+     "name": "Лизавета Мельникова",
+     "nation": "",
+     "no": 24,
+     "warmup": null
     }
    ],
    "absences": {
@@ -77390,30 +77438,30 @@
     "cat": "https://fsperm.ru/2627/281126/CAT001RS.HTM",
     "first": "https://fsperm.ru/2627/281126/SEG001.HTM",
     "names": {
+     "Диана Александровна САШИНА": "Диана Сашина",
      "Агния Руслановна ХАЗОВА": "Агния Хазова",
+     "Лизавета Сергеевна МЕЛЬНИКОВА": "Лизавета Мельникова",
      "Катерина Максимовна НОВИКОВА": "Катерина Новикова",
-     "Ярослава Алексеевна БАРИНОВА": "Ярослава Баринова",
      "Вероника Дмитриевна ПЕНЬКОВА": "Вероника Пенькова",
+     "Мария Александровна КУДРЯШОВА": "Мария Кудряшова",
+     "Ярослава Алексеевна БАРИНОВА": "Ярослава Баринова",
      "Елизавета Витальевна АНДРЕЕВА": "Елизавета Андреева",
-     "Анна Андреевна ВИДИЛИНА": "Анна Видилина",
      "Кира Михайловна САВЧЕНКО": "Кира Савченко",
+     "Ксения Константиновна БОРОДИНА": "Ксения Бородина",
+     "Анна Андреевна ВИДИЛИНА": "Анна Видилина",
      "Ева Владимировна ВАЧАСОВА": "Ева Вачасова",
-     "Анастасия Юрьевна ГИРБАСОВА": "Анастасия Гирбасова",
      "Юлиана Валерьевна НОВИЧЕНКОВА": "Юлиана Новиченкова",
-     "Екатерина Евгеньевна КОМАРОВА": "Екатерина Комарова",
      "Арина Станиславовна БОЙЦОВА": "Арина Бойцова",
-     "Ульяна Юрьевна СЕМИГЛАЗОВА": "Ульяна Семиглазова",
+     "Анастасия Юрьевна ГИРБАСОВА": "Анастасия Гирбасова",
+     "Екатерина Евгеньевна КОМАРОВА": "Екатерина Комарова",
      "Дарья Сергеевна БАЛЯСНИКОВА": "Дарья Балясникова",
+     "Ульяна Юрьевна СЕМИГЛАЗОВА": "Ульяна Семиглазова",
      "Ульяна Романовна КОРЕНЬКОВА": "Ульяна Коренькова",
      "Маргарита Алексеевна ДУДКИНА": "Маргарита Дудкина",
      "Анастасия Юрьевна ЖУЛАНОВА": "Анастасия Жуланова",
      "Мирослава Александровна КРИВЦАНОВА": "Мирослава Кривцанова",
      "Полина Валерьевна КОСОВА": "Полина Косова",
-     "Валерия Романовна КОЛТАКОВА": "Валерия Колтакова",
-     "Мария Александровна КУДРЯШОВА": "Мария Кудряшова",
-     "Ксения Константиновна БОРОДИНА": "Ксения Бородина",
-     "Диана Александровна САШИНА": "Диана Сашина",
-     "Лизавета Сергеевна МЕЛЬНИКОВА": "Лизавета Мельникова"
+     "Валерия Романовна КОЛТАКОВА": "Валерия Колтакова"
     },
     "basis": null
    },
@@ -77513,18 +77561,18 @@
     "cat": "https://fsperm.ru/2627/281126/CAT002RS.HTM",
     "first": "https://fsperm.ru/2627/281126/SEG003.HTM",
     "names": {
-     "Лев Сергеевич БОБЫК": "Лев Бобык",
      "Максим Сергеевич ДУБИНИН": "Максим Дубинин",
-     "Глеб Юрьевич ДУДЧЕНКО": "Глеб Дудченко",
+     "Макар Сергеевич УШАКОВ": "Макар Ушаков",
+     "Денис Алексеевич НИКИТИН": "Денис Никитин",
      "Артем Владимирович ЕРМОЛАЕВ": "Артем Ермолаев",
+     "Яромир Борисович ФУРАЕВ": "Яромир Фураев",
      "Роман Сергеевич ЖЕЛЕЗНЯК": "Роман Железняк",
      "Кирилл Андреевич ЛУТОШКИН": "Кирилл Лутошкин",
-     "Денис Алексеевич НИКИТИН": "Денис Никитин",
-     "Макар Сергеевич УШАКОВ": "Макар Ушаков",
+     "Лев Сергеевич БОБЫК": "Лев Бобык",
+     "Денис Игоревич ЯШИН": "Денис Яшин",
      "Сергей Сергеевич ФРОЛОВ": "Сергей Фролов",
-     "Яромир Борисович ФУРАЕВ": "Яромир Фураев",
      "Матвей Вадимович ШНАЙДЕР": "Матвей Шнайдер",
-     "Денис Игоревич ЯШИН": "Денис Яшин"
+     "Глеб Юрьевич ДУДЧЕНКО": "Глеб Дудченко"
     },
     "basis": null
    },
@@ -78611,7 +78659,7 @@
    "broadcast": [],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_revised.pdf",
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_upd.pdf",
    "desc": "Начало: 12:30 МСК",
    "proto": null
   },
@@ -78630,7 +78678,7 @@
    "broadcast": [],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_revised.pdf",
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_upd.pdf",
    "desc": "Начало: 15:30 МСК",
    "proto": null
   },
@@ -78649,7 +78697,7 @@
    "broadcast": [],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_revised.pdf",
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_upd.pdf",
    "desc": "Начало: 15:00 МСК",
    "proto": null
   },
@@ -78668,7 +78716,7 @@
    "broadcast": [],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_revised.pdf",
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_upd.pdf",
    "desc": "Начало: 17:45 МСК",
    "proto": null
   },
@@ -78687,7 +78735,7 @@
    "broadcast": [],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_revised.pdf",
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_upd.pdf",
    "desc": "Начало: 12:30 МСК",
    "proto": null
   },
@@ -78706,7 +78754,7 @@
    "broadcast": [],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_revised.pdf",
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_upd.pdf",
    "desc": "Начало: 15:00 МСК",
    "proto": null
   },
@@ -78725,7 +78773,7 @@
    "broadcast": [],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_revised.pdf",
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_upd.pdf",
    "desc": "Начало: 17:45 МСК",
    "proto": null
   },
@@ -78744,7 +78792,7 @@
    "broadcast": [],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_revised.pdf",
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/rusnat2627_competition_schedule_upd.pdf",
    "desc": "Начало: 12:30 МСК",
    "proto": null
   }
@@ -128908,5 +128956,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "4c5939fe59fd1302"
+ "rev": "60710021f41a8f43"
 }
