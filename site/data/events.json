@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T20:50:07+03:00",
- "checked": "2026-12-03T18:45:56.007424+00:00",
+ "checked": "2026-12-03T18:49:56.187102+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79967,7 +79967,7 @@
      "nation": "BLR",
      "no": 11,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "110.88"
     },
     {
@@ -79975,7 +79975,7 @@
      "nation": "BLR",
      "no": 12,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "124.35"
     }
    ],
@@ -80004,23 +80004,23 @@
     },
     {
      "place": 2,
-     "name": "Nikita Starostin",
-     "nation": "GER",
-     "points": "140.02"
+     "name": "Gabriele Frangipani",
+     "nation": "ITA",
+     "points": "154.03"
     },
     {
      "place": 3,
-     "name": "Алекс Лабович",
-     "nation": "BLR",
-     "points": "124.35"
+     "name": "Nikita Starostin",
+     "nation": "GER",
+     "points": "140.02"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Donovan Carrillo — 160.00\n2. Nikita Starostin — 140.02\n3. Алекс Лабович — 124.35\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
+   "desc": "Промежуточные итоги:\n1. Donovan Carrillo — 160.00\n2. Gabriele Frangipani — 154.03\n3. Nikita Starostin — 140.02\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
    "field": [
     {
      "name": "Alessandro Liberatore",
      "nation": "SLO",
-     "place": 10,
+     "place": 11,
      "points": "97.48",
      "no": 6,
      "warmup": 2
@@ -80028,7 +80028,7 @@
     {
      "name": "Daniel Rouco Morcillo",
      "nation": "ESP",
-     "place": 8,
+     "place": 9,
      "points": "101.48",
      "no": 5,
      "warmup": 2
@@ -80036,7 +80036,7 @@
     {
      "name": "Dillon Judge",
      "nation": "IRL",
-     "place": 12,
+     "place": 13,
      "points": "86.94",
      "no": 1,
      "warmup": 1
@@ -80053,12 +80053,14 @@
      "name": "Gabriele Frangipani",
      "nation": "ITA",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 2,
+     "points": "154.03"
     },
     {
      "name": "Iker Oyarzabal Albas",
      "nation": "ESP",
-     "place": 7,
+     "place": 8,
      "points": "106.52",
      "no": 7,
      "warmup": 2
@@ -80066,7 +80068,7 @@
     {
      "name": "Jan Valtera",
      "nation": "CZE",
-     "place": 6,
+     "place": 7,
      "points": "106.70",
      "no": 8,
      "warmup": 2
@@ -80074,7 +80076,7 @@
     {
      "name": "Larry Loupolover",
      "nation": "BUL",
-     "place": 11,
+     "place": 12,
      "points": "94.92",
      "no": 4,
      "warmup": 1
@@ -80082,7 +80084,7 @@
     {
      "name": "Mehmet Cenkay Karlikli",
      "nation": "TUR",
-     "place": 4,
+     "place": 5,
      "points": "121.45",
      "no": 9,
      "warmup": 2
@@ -80092,13 +80094,13 @@
      "nation": "GER",
      "no": 13,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "140.02"
     },
     {
      "name": "Raul Garcia Shibinskiy",
      "nation": "AND",
-     "place": 9,
+     "place": 10,
      "points": "99.98",
      "no": 3,
      "warmup": 1
@@ -80108,7 +80110,7 @@
      "nation": "BLR",
      "no": 12,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "124.35"
     },
     {
@@ -80116,7 +80118,7 @@
      "nation": "BLR",
      "no": 11,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "110.88"
     }
    ],
@@ -136259,5 +136261,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "d6173fa21ff7e34c"
+ "rev": "a34302e7146a150e"
 }
