@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T18:30:31+03:00",
- "checked": "2026-12-03T16:45:57.727276+00:00",
+ "checked": "2026-12-03T16:49:58.661575+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79792,7 +79792,9 @@
      "nation": "RUS",
      "time": "19:43",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "74.24"
     },
     {
      "name": "Таисия Щербинина / Артём Петров",
@@ -79820,7 +79822,7 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Debora Anna Cohen / Lukas Vochozka — 55.03\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Екатерина Чикмарёва / Матвей Янченков — 74.24\n2. Debora Anna Cohen / Lukas Vochozka — 55.03\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
@@ -79828,7 +79830,7 @@
      "time": "19:36",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "55.03"
     },
     {
@@ -79836,7 +79838,9 @@
      "nation": "RUS",
      "time": "19:43",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "74.24"
     },
     {
      "name": "Irma Caldara / Riccardo Maglio",
@@ -79902,6 +79906,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS",
+     "points": "74.24"
+    },
+    {
+     "place": 2,
      "name": "Debora Anna Cohen / Lukas Vochozka",
      "nation": "CZE",
      "points": "55.03"
@@ -135978,5 +135988,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "294e167601f86d9c"
+ "rev": "e5b18d7959d90af4"
 }
