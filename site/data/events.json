@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T11:21:20.237215+00:00",
+ "checked": "2026-12-03T11:25:19.641323+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78440,7 +78440,7 @@
      "nation": "КЛЖ",
      "no": 5,
      "warmup": null,
-     "place": 12,
+     "place": 13,
      "points": "50.82"
     },
     {
@@ -78448,7 +78448,7 @@
      "nation": "КРЛ",
      "no": 6,
      "warmup": null,
-     "place": 16,
+     "place": 17,
      "points": "43.20"
     },
     {
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 17,
+     "place": 18,
      "points": "38.42"
     },
     {
@@ -78488,7 +78488,7 @@
      "nation": "КРЛ",
      "no": 11,
      "warmup": null,
-     "place": 14,
+     "place": 15,
      "points": "45.52"
     },
     {
@@ -78496,7 +78496,7 @@
      "nation": "ТУЛ",
      "no": 12,
      "warmup": null,
-     "place": 11,
+     "place": 12,
      "points": "52.24"
     },
     {
@@ -78536,7 +78536,7 @@
     {
      "name": "Амалия Кустова",
      "nation": "КРЛ",
-     "place": 13,
+     "place": 14,
      "points": "45.68"
     },
     {
@@ -78550,7 +78550,7 @@
     {
      "name": "Валерия Колтакова",
      "nation": "КЛЖ",
-     "place": 15,
+     "place": 16,
      "points": "44.30"
     },
     {
@@ -78635,7 +78635,9 @@
     },
     {
      "name": "Маргарита Котенёва",
-     "nation": "МЭЛ"
+     "nation": "МЭЛ",
+     "place": 11,
+     "points": "52.44"
     },
     {
      "name": "Мария Жукова",
@@ -135481,5 +135483,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "40bc964303e2ee53"
+ "rev": "df406893cf73433d"
 }
