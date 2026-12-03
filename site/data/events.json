@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T16:49:33+03:00",
- "checked": "2026-12-03T15:33:20.618716+00:00",
+ "checked": "2026-12-03T15:37:20.098959+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79465,14 +79465,16 @@
      "nation": "RUS",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "58.21"
     },
     {
      "name": "Ксения Синицына",
      "nation": "RUS",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "73.09"
     }
    ],
    "athletes": [
@@ -79489,14 +79491,14 @@
     "Ксения Синицына"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Алиса Двоеглазова — 58.21\n2. Marketa Sukupova — 36.63\n\nРоссияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Ксения Синицына — 73.09\n2. Алиса Двоеглазова — 58.21\n3. Marketa Sukupova — 36.63\n\nРоссияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Marketa Sukupova",
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "36.63"
     },
     {
@@ -79504,14 +79506,16 @@
      "nation": "RUS",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "58.21"
     },
     {
      "name": "Ксения Синицына",
      "nation": "RUS",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "73.09"
     },
     {
      "name": "Michaela Vrastakova",
@@ -79586,12 +79590,18 @@
    "podium": [
     {
      "place": 1,
+     "name": "Ксения Синицына",
+     "nation": "RUS",
+     "points": "73.09"
+    },
+    {
+     "place": 2,
      "name": "Алиса Двоеглазова",
      "nation": "RUS",
      "points": "58.21"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Marketa Sukupova",
      "nation": "CZE",
      "points": "36.63"
@@ -135833,5 +135843,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "4be6ff1836fac00f"
+ "rev": "9bf0e7b0b82de111"
 }
