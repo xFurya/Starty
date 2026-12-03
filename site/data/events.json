@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T13:01:20.262190+00:00",
+ "checked": "2026-12-03T13:05:20.418853+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78877,7 +78877,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "40.18"
     },
     {
@@ -78893,14 +78893,16 @@
      "nation": "ESP",
      "no": 9,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "42.96"
     },
     {
      "name": "Igor Gyula Kind",
      "nation": "HUN",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 7,
+     "points": "44.10"
     },
     {
      "name": "Robert Wildt",
@@ -135544,5 +135546,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "9f613c1da69cd9fc"
+ "rev": "d66c80e0125e1a37"
 }
