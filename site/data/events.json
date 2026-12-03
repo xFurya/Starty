@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T19:34:20+03:00",
- "checked": "2026-12-03T17:21:56.079025+00:00",
+ "checked": "2026-12-03T17:29:56.415012+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79863,7 +79863,9 @@
      "nation": "ITA",
      "time": "20:22",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "54.85"
     },
     {
      "name": "Irma Caldara / Riccardo Maglio",
@@ -79887,7 +79889,7 @@
      "time": "20:15",
      "no": 6,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "50.36"
     },
     {
@@ -79896,7 +79898,7 @@
      "time": "19:56",
      "no": 4,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "42.90"
     },
     {
@@ -79982,14 +79984,14 @@
     "Георгий Козловский"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Raul Garcia Shibinskiy — 99.98\n2. Larry Loupolover — 94.92\n3. Dillon Judge — 86.94\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
+   "desc": "Промежуточные итоги:\n1. Daniel Rouco Morcillo — 101.48\n2. Raul Garcia Shibinskiy — 99.98\n3. Larry Loupolover — 94.92\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
    "field": [
     {
      "name": "Dillon Judge",
      "nation": "IRL",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "86.94"
     },
     {
@@ -80003,7 +80005,7 @@
      "nation": "AND",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "99.98"
     },
     {
@@ -80011,14 +80013,16 @@
      "nation": "BUL",
      "no": 4,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "94.92"
     },
     {
      "name": "Daniel Rouco Morcillo",
      "nation": "ESP",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "101.48"
     },
     {
      "name": "Alessandro Liberatore",
@@ -80102,21 +80106,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Daniel Rouco Morcillo",
+     "nation": "ESP",
+     "points": "101.48"
+    },
+    {
+     "place": 2,
      "name": "Raul Garcia Shibinskiy",
      "nation": "AND",
      "points": "99.98"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Larry Loupolover",
      "nation": "BUL",
      "points": "94.92"
-    },
-    {
-     "place": 3,
-     "name": "Dillon Judge",
-     "nation": "IRL",
-     "points": "86.94"
     }
    ],
    "provisional": true
@@ -136144,5 +136148,5 @@
   "Nils Felix Brenner": "photos/f37999c4b1663acb.jpg",
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg"
  },
- "rev": "14d3498a165192fc"
+ "rev": "1e191048d19aa9c2"
 }
