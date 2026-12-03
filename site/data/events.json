@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T00:38:42+03:00",
- "checked": "2026-12-04T00:38:42+03:00",
+ "checked": "2026-12-03T22:28:27.111595+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80329,7 +80329,7 @@
      "nation": "СПБ",
      "no": 4,
      "warmup": null,
-     "place": 8,
+     "place": 9,
      "points": "48.51"
     },
     {
@@ -80337,7 +80337,7 @@
      "nation": "КИР",
      "no": 5,
      "warmup": null,
-     "place": 6,
+     "place": 7,
      "points": "50.99"
     },
     {
@@ -80345,7 +80345,7 @@
      "nation": "СПБ",
      "no": 6,
      "warmup": null,
-     "place": 7,
+     "place": 8,
      "points": "50.41"
     },
     {
@@ -80361,7 +80361,7 @@
      "nation": "КИР",
      "no": 8,
      "warmup": null,
-     "place": 5,
+     "place": 6,
      "points": "52.26"
     },
     {
@@ -80369,13 +80369,15 @@
      "nation": "КИР",
      "no": 9,
      "warmup": null,
-     "place": 9,
+     "place": 10,
      "points": "47.44"
     },
     {
      "name": "Мария Чередниченко / Эмиль Хисамов",
      "nation": "СПБ",
-     "no": 10
+     "no": 10,
+     "place": 5,
+     "points": "53.85"
     }
    ],
    "live": {
@@ -80395,7 +80397,7 @@
      "Кристина Вячеславовна КЛАБУКОВА / Михаил Дмитриевич ХРАБРЫХ": "Кристина Клабукова / Михаил Храбрых",
      "Мария Денисовна ЧЕРЕДНИЧЕНКО / Эмиль Наилевич ХИСАМОВ": "Мария Чередниченко / Эмиль Хисамов"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
@@ -136702,5 +136704,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "c04bd4b383aab0d0"
+ "rev": "c334a75110164565"
 }
