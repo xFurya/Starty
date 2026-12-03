@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T12:05:19.873845+00:00",
+ "checked": "2026-12-03T12:09:20.492921+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78432,7 +78432,7 @@
      "nation": "СПБ",
      "no": 4,
      "warmup": null,
-     "place": 14,
+     "place": 15,
      "points": "54.30"
     },
     {
@@ -78440,7 +78440,7 @@
      "nation": "КЛЖ",
      "no": 5,
      "warmup": null,
-     "place": 17,
+     "place": 18,
      "points": "50.82"
     },
     {
@@ -78448,7 +78448,7 @@
      "nation": "КРЛ",
      "no": 6,
      "warmup": null,
-     "place": 21,
+     "place": 22,
      "points": "43.20"
     },
     {
@@ -78456,7 +78456,7 @@
      "nation": "СПБ",
      "no": 7,
      "warmup": null,
-     "place": 10,
+     "place": 11,
      "points": "58.27"
     },
     {
@@ -78464,7 +78464,7 @@
      "nation": "СПБ",
      "no": 8,
      "warmup": null,
-     "place": 12,
+     "place": 13,
      "points": "54.82"
     },
     {
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 23,
+     "place": 24,
      "points": "38.42"
     },
     {
@@ -78488,7 +78488,7 @@
      "nation": "КРЛ",
      "no": 11,
      "warmup": null,
-     "place": 19,
+     "place": 20,
      "points": "45.52"
     },
     {
@@ -78496,7 +78496,7 @@
      "nation": "ТУЛ",
      "no": 12,
      "warmup": null,
-     "place": 16,
+     "place": 17,
      "points": "52.24"
     },
     {
@@ -78528,7 +78528,7 @@
     {
      "name": "Алиса Мильто",
      "nation": "МСК",
-     "place": 9,
+     "place": 10,
      "points": "62.18"
     },
     {
@@ -78538,7 +78538,7 @@
     {
      "name": "Амалия Кустова",
      "nation": "КРЛ",
-     "place": 18,
+     "place": 19,
      "points": "45.68"
     },
     {
@@ -78552,7 +78552,7 @@
     {
      "name": "Валерия Колтакова",
      "nation": "КЛЖ",
-     "place": 20,
+     "place": 21,
      "points": "44.30"
     },
     {
@@ -78562,13 +78562,13 @@
     {
      "name": "Варвара Водопьянова",
      "nation": "СПБ",
-     "place": 11,
+     "place": 12,
      "points": "56.83"
     },
     {
      "name": "Варвара Гарибян",
      "nation": "НВГ",
-     "place": 13,
+     "place": 14,
      "points": "54.62"
     },
     {
@@ -78607,7 +78607,9 @@
     },
     {
      "name": "Екатерина Щербина",
-     "nation": "РСТ"
+     "nation": "РСТ",
+     "place": 8,
+     "points": "62.83"
     },
     {
      "name": "Елизавета Белова",
@@ -78632,7 +78634,7 @@
     {
      "name": "Кристина Двуреченская",
      "nation": "ОРЕ",
-     "place": 8,
+     "place": 9,
      "points": "62.41"
     },
     {
@@ -78644,7 +78646,7 @@
     {
      "name": "Маргарита Котенёва",
      "nation": "МЭЛ",
-     "place": 15,
+     "place": 16,
      "points": "52.44"
     },
     {
@@ -78666,7 +78668,7 @@
     {
      "name": "Полина Карпова",
      "nation": "МУР",
-     "place": 22,
+     "place": 23,
      "points": "38.74"
     },
     {
@@ -78816,13 +78818,15 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
+   "desc": "Промежуточные итоги:\n1. Leon Lo — 56.39\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
    "field": [
     {
      "name": "Leon Lo",
      "nation": "NED",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "56.39"
     },
     {
      "name": "Marian Klus",
@@ -78996,7 +79000,16 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Leon Lo",
+     "nation": "NED",
+     "points": "56.39"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-cs-golden-spin-of-zagreb:men-senior-kp",
@@ -135493,5 +135506,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "3072820455f9d400"
+ "rev": "b88c9a50115f6c07"
 }
