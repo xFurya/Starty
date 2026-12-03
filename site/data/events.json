@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T19:34:20+03:00",
- "checked": "2026-12-03T17:57:56.402689+00:00",
+ "generated": "2026-12-03T20:50:07+03:00",
+ "checked": "2026-12-03T20:50:07+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79783,7 +79783,7 @@
    "seg": "КП",
    "title": "CS Golden Spin of Zagreb — пары КП",
    "start": "2026-12-03T19:30:00+03:00",
-   "end": "2026-12-03T20:36:00+03:00",
+   "end": "2026-12-03T20:40:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -79793,20 +79793,20 @@
     {
      "name": "Екатерина Чикмарёва / Матвей Янченков",
      "nation": "RUS",
-     "time": "19:43",
      "no": 2,
      "warmup": 1,
      "place": 1,
-     "points": "74.24"
+     "points": "74.24",
+     "time": "19:43"
     },
     {
      "name": "Таисия Щербинина / Артём Петров",
      "nation": "RUS",
-     "time": "20:09",
      "no": 5,
      "warmup": 2,
      "place": 2,
-     "points": "69.35"
+     "points": "69.35",
+     "time": "20:09"
     }
    ],
    "athletes": [
@@ -79859,67 +79859,67 @@
      "time": "19:36"
     },
     {
-     "name": "Irina Napolitano / Edoardo Comi",
-     "nation": "ITA",
-     "time": "20:22",
-     "no": 7,
-     "warmup": 2,
-     "place": 5,
-     "points": "54.85"
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS",
+     "no": 2,
+     "warmup": 1,
+     "place": 1,
+     "points": "74.24",
+     "time": "19:43"
     },
     {
      "name": "Irma Caldara / Riccardo Maglio",
      "nation": "ITA",
-     "time": "19:49",
      "no": 3,
      "warmup": 1,
      "place": 3,
-     "points": "58.10"
-    },
-    {
-     "name": "Julia Lang / Filippo Clerici",
-     "nation": "HUN",
-     "time": "20:28",
-     "no": 8,
-     "warmup": 2,
-     "place": 8,
-     "points": "41.85"
-    },
-    {
-     "name": "Laura Gauch / Linus Mager",
-     "nation": "SUI",
-     "time": "20:15",
-     "no": 6,
-     "warmup": 2,
-     "place": 6,
-     "points": "50.36"
+     "points": "58.10",
+     "time": "19:49"
     },
     {
      "name": "Vivienne Contarino / Maxim Knorr",
      "nation": "ITA",
-     "time": "19:56",
      "no": 4,
      "warmup": 1,
      "place": 7,
-     "points": "42.90"
-    },
-    {
-     "name": "Екатерина Чикмарёва / Матвей Янченков",
-     "nation": "RUS",
-     "time": "19:43",
-     "no": 2,
-     "warmup": 1,
-     "place": 1,
-     "points": "74.24"
+     "points": "42.90",
+     "time": "19:56"
     },
     {
      "name": "Таисия Щербинина / Артём Петров",
      "nation": "RUS",
-     "time": "20:09",
      "no": 5,
      "warmup": 2,
      "place": 2,
-     "points": "69.35"
+     "points": "69.35",
+     "time": "20:09"
+    },
+    {
+     "name": "Laura Gauch / Linus Mager",
+     "nation": "SUI",
+     "no": 6,
+     "warmup": 2,
+     "place": 6,
+     "points": "50.36",
+     "time": "20:15"
+    },
+    {
+     "name": "Irina Napolitano / Edoardo Comi",
+     "nation": "ITA",
+     "no": 7,
+     "warmup": 2,
+     "place": 5,
+     "points": "54.85",
+     "time": "20:22"
+    },
+    {
+     "name": "Julia Lang / Filippo Clerici",
+     "nation": "HUN",
+     "no": 8,
+     "warmup": 2,
+     "place": 8,
+     "points": "41.85",
+     "time": "20:28"
     }
    ],
    "live": {
@@ -79928,25 +79928,25 @@
     "cat": null,
     "first": null,
     "names": {
-     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
      "Ekaterina CHIKMAREVA / Matvei IANCHENKOV": "Екатерина Чикмарёва / Матвей Янченков",
-     "Irma CALDARA / Riccardo MAGLIO": "Irma Caldara / Riccardo Maglio",
-     "Vivienne CONTARINO / Maxim KNORR": "Vivienne Contarino / Maxim Knorr",
      "Taisiia SHCHERBININA / Artem PETROV": "Таисия Щербинина / Артём Петров",
-     "Laura GAUCH / Linus MAGER": "Laura Gauch / Linus Mager",
+     "Irma CALDARA / Riccardo MAGLIO": "Irma Caldara / Riccardo Maglio",
+     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
      "Irina NAPOLITANO / Edoardo COMI": "Irina Napolitano / Edoardo Comi",
+     "Laura GAUCH / Linus MAGER": "Laura Gauch / Linus Mager",
+     "Vivienne CONTARINO / Maxim KNORR": "Vivienne Contarino / Maxim Knorr",
      "Julia LANG / Filippo CLERICI": "Julia Lang / Filippo Clerici"
     },
     "basis": "judges"
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
    "facts": [
     {
      "who": "Екатерина Чикмарёва / Матвей Янченков",
      "text": "Личный рекорд за КП: 74.24 (был 74.00)",
      "kind": "score"
     }
-   ]
+   ],
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
    "id": "isu:santa-claus-cup-3:men-senior-pp",
@@ -79957,7 +79957,7 @@
    "seg": "ПП",
    "title": "Ice Classic — мужчины ПП",
    "start": "2026-12-03T19:48:00+03:00",
-   "end": "2026-12-03T22:08:00+03:00",
+   "end": "2026-12-03T22:03:00+03:00",
    "venue": "Budapest, Hungary",
    "intl": true,
    "broadcast": [],
@@ -79983,7 +79983,6 @@
     "Gabriele Frangipani",
     "Iker Oyarzabal Albas",
     "Jan Valtera",
-    "Kai Kovar",
     "Larry Loupolover",
     "Mehmet Cenkay Karlikli",
     "Nikita Starostin",
@@ -79992,133 +79991,6 @@
     "Георгий Козловский"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Mehmet Cenkay Karlikli — 121.45\n2. Jan Valtera — 106.70\n3. Iker Oyarzabal Albas — 106.52\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
-   "field": [
-    {
-     "name": "Dillon Judge",
-     "nation": "IRL",
-     "no": 1,
-     "warmup": 1,
-     "place": 8,
-     "points": "86.94"
-    },
-    {
-     "name": "Kai Kovar",
-     "nation": "USA",
-     "no": 2,
-     "warmup": 1
-    },
-    {
-     "name": "Raul Garcia Shibinskiy",
-     "nation": "AND",
-     "no": 3,
-     "warmup": 1,
-     "place": 5,
-     "points": "99.98"
-    },
-    {
-     "name": "Larry Loupolover",
-     "nation": "BUL",
-     "no": 4,
-     "warmup": 1,
-     "place": 7,
-     "points": "94.92"
-    },
-    {
-     "name": "Daniel Rouco Morcillo",
-     "nation": "ESP",
-     "no": 5,
-     "warmup": 2,
-     "place": 4,
-     "points": "101.48"
-    },
-    {
-     "name": "Alessandro Liberatore",
-     "nation": "SLO",
-     "no": 6,
-     "warmup": 2,
-     "place": 6,
-     "points": "97.48"
-    },
-    {
-     "name": "Iker Oyarzabal Albas",
-     "nation": "ESP",
-     "no": 7,
-     "warmup": 2,
-     "place": 3,
-     "points": "106.52"
-    },
-    {
-     "name": "Jan Valtera",
-     "nation": "CZE",
-     "no": 8,
-     "warmup": 2,
-     "place": 2,
-     "points": "106.70"
-    },
-    {
-     "name": "Mehmet Cenkay Karlikli",
-     "nation": "TUR",
-     "no": 9,
-     "warmup": 2,
-     "place": 1,
-     "points": "121.45"
-    },
-    {
-     "name": "Donovan Carrillo",
-     "nation": "MEX",
-     "no": 10,
-     "warmup": 3
-    },
-    {
-     "name": "Георгий Козловский",
-     "nation": "BLR",
-     "no": 11,
-     "warmup": 3
-    },
-    {
-     "name": "Алекс Лабович",
-     "nation": "BLR",
-     "no": 12,
-     "warmup": 3
-    },
-    {
-     "name": "Nikita Starostin",
-     "nation": "GER",
-     "no": 13,
-     "warmup": 3
-    },
-    {
-     "name": "Gabriele Frangipani",
-     "nation": "ITA",
-     "no": 14,
-     "warmup": 3
-    }
-   ],
-   "live": {
-    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG002.htm",
-    "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT001RS.htm",
-    "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG001.htm",
-    "names": {
-     "Dillon JUDGE": "Dillon Judge",
-     "Kai KOVAR": "Kai Kovar",
-     "Raul GARCIA SHIBINSKIY": "Raul Garcia Shibinskiy",
-     "Larry LOUPOLOVER": "Larry Loupolover",
-     "Daniel ROUCO MORCILLO": "Daniel Rouco Morcillo",
-     "Alessandro LIBERATORE": "Alessandro Liberatore",
-     "Iker OYARZABAL ALBAS": "Iker Oyarzabal Albas",
-     "Jan VALTERA": "Jan Valtera",
-     "Mehmet Cenkay KARLIKLI": "Mehmet Cenkay Karlikli",
-     "Donovan CARRILLO": "Donovan Carrillo",
-     "Heorhi KAZLOUSKI": "Георгий Козловский",
-     "Alex LABOVICH": "Алекс Лабович",
-     "Nikita STAROSTIN": "Nikita Starostin",
-     "Gabriele FRANGIPANI": "Gabriele Frangipani"
-    },
-    "basis": null
-   },
-   "proto": "isu_santa-claus-cup-3.json",
    "podium": [
     {
      "place": 1,
@@ -80139,7 +80011,134 @@
      "points": "106.52"
     }
    ],
-   "provisional": true
+   "desc": "Промежуточные итоги:\n1. Mehmet Cenkay Karlikli — 121.45\n2. Jan Valtera — 106.70\n3. Iker Oyarzabal Albas — 106.52\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
+   "field": [
+    {
+     "name": "Alessandro Liberatore",
+     "nation": "SLO",
+     "place": 6,
+     "points": "97.48",
+     "no": 6,
+     "warmup": 2,
+     "place": 6,
+     "points": "97.48"
+    },
+    {
+     "name": "Daniel Rouco Morcillo",
+     "nation": "ESP",
+     "place": 4,
+     "points": "101.48",
+     "no": 5,
+     "warmup": 2
+    },
+    {
+     "name": "Dillon Judge",
+     "nation": "IRL",
+     "place": 8,
+     "points": "86.94",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Donovan Carrillo",
+     "nation": "MEX",
+     "no": 10,
+     "warmup": 3
+    },
+    {
+     "name": "Gabriele Frangipani",
+     "nation": "ITA",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Iker Oyarzabal Albas",
+     "nation": "ESP",
+     "place": 3,
+     "points": "106.52",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Jan Valtera",
+     "nation": "CZE",
+     "place": 2,
+     "points": "106.70",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Larry Loupolover",
+     "nation": "BUL",
+     "place": 7,
+     "points": "94.92",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Mehmet Cenkay Karlikli",
+     "nation": "TUR",
+     "place": 1,
+     "points": "121.45",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Nikita Starostin",
+     "nation": "GER",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Raul Garcia Shibinskiy",
+     "nation": "AND",
+     "place": 5,
+     "points": "99.98",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Алекс Лабович",
+     "nation": "BLR",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Георгий Козловский",
+     "nation": "BLR",
+     "no": 11,
+     "warmup": 3
+    }
+   ],
+   "absences": {
+    "Kai Kovar": {
+     "status": "WD"
+    }
+   },
+   "provisional": true,
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG002.htm",
+    "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT001RS.htm",
+    "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG001.htm",
+    "names": {
+     "Mehmet Cenkay KARLIKLI": "Mehmet Cenkay Karlikli",
+     "Jan VALTERA": "Jan Valtera",
+     "Iker OYARZABAL ALBAS": "Iker Oyarzabal Albas",
+     "Alessandro LIBERATORE": "Alessandro Liberatore",
+     "Daniel ROUCO MORCILLO": "Daniel Rouco Morcillo",
+     "Raul GARCIA SHIBINSKIY": "Raul Garcia Shibinskiy",
+     "Larry LOUPOLOVER": "Larry Loupolover",
+     "Dillon JUDGE": "Dillon Judge",
+     "Donovan CARRILLO": "Donovan Carrillo",
+     "Heorhi KAZLOUSKI": "Георгий Козловский",
+     "Alex LABOVICH": "Алекс Лабович",
+     "Nikita STAROSTIN": "Nikita Starostin",
+     "Gabriele FRANGIPANI": "Gabriele Frangipani"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-junior-rt",
@@ -80726,22 +80725,28 @@
    "seg": "ПП",
    "title": "Ice Classic — юноши ПП",
    "start": "2026-12-04T15:32:00+03:00",
-   "end": "2026-12-04T19:42:00+03:00",
+   "end": "2026-12-04T19:17:00+03:00",
    "venue": "Budapest, Hungary",
    "intl": true,
    "broadcast": [],
    "ours": [
     {
+     "name": "Павел Гавдис",
+     "nation": "BLR",
+     "no": 8,
+     "warmup": 2
+    },
+    {
      "name": "Василий Бараховский",
-     "nation": "BLR"
+     "nation": "BLR",
+     "no": 23,
+     "warmup": 4
     },
     {
      "name": "Ильяс Халиуллин",
-     "nation": "RUS"
-    },
-    {
-     "name": "Павел Гавдис",
-     "nation": "BLR"
+     "nation": "RUS",
+     "no": 24,
+     "warmup": 4
     }
    ],
    "athletes": [
@@ -80749,7 +80754,6 @@
     "Anton Erkama",
     "Arturo Alonso Fernandez",
     "David Escribano Salvador",
-    "Denis Krouglov",
     "Dominik Drnzik",
     "Felix Haoyu Zeng",
     "Igor Gyula Kind",
@@ -80772,107 +80776,151 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Василий Бараховский\n• Ильяс Халиуллин\n• Павел Гавдис\n\nНачало: 15:32 МСК",
+   "desc": "Россияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
    "field": [
     {
-     "name": "Alek Tankovic",
-     "nation": "BIH"
-    },
-    {
-     "name": "Anton Erkama",
-     "nation": "FIN"
-    },
-    {
-     "name": "Arturo Alonso Fernandez",
-     "nation": "ESP"
-    },
-    {
-     "name": "David Escribano Salvador",
-     "nation": "ESP"
-    },
-    {
-     "name": "Denis Krouglov",
-     "nation": "BEL"
-    },
-    {
-     "name": "Dominik Drnzik",
-     "nation": "SVK"
-    },
-    {
-     "name": "Felix Haoyu Zeng",
-     "nation": "GER"
-    },
-    {
-     "name": "Igor Gyula Kind",
-     "nation": "HUN"
-    },
-    {
-     "name": "Kaan Sanal",
-     "nation": "TUR"
-    },
-    {
-     "name": "Konstantin Smirnov",
-     "nation": "ARM"
-    },
-    {
-     "name": "Leon Lo",
-     "nation": "NED"
-    },
-    {
-     "name": "Louis Mallane",
-     "nation": "USA"
-    },
-    {
-     "name": "Marian Klus",
-     "nation": "CZE"
-    },
-    {
-     "name": "Matias Heinonen",
-     "nation": "FIN"
-    },
-    {
      "name": "Mehmet Uraz Ertas",
-     "nation": "TUR"
-    },
-    {
-     "name": "Michelangelo Caprano",
-     "nation": "GER"
-    },
-    {
-     "name": "Nils Felix Brenner",
-     "nation": "SUI"
+     "nation": "TUR",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Oleksii Naidenko",
-     "nation": "UKR"
-    },
-    {
-     "name": "Oscar Oliver",
-     "nation": "POL"
+     "nation": "UKR",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Pablo Bueno Garcia",
-     "nation": "ESP"
+     "nation": "ESP",
+     "no": 3,
+     "warmup": 1
     },
     {
-     "name": "Robert Wildt",
-     "nation": "GER"
+     "name": "Igor Gyula Kind",
+     "nation": "HUN",
+     "no": 4,
+     "warmup": 1
     },
     {
-     "name": "Venni Pitko",
-     "nation": "FIN"
+     "name": "Marian Klus",
+     "nation": "CZE",
+     "no": 5,
+     "warmup": 1
     },
     {
-     "name": "Василий Бараховский",
-     "nation": "BLR"
+     "name": "Nils Felix Brenner",
+     "nation": "SUI",
+     "no": 6,
+     "warmup": 1
     },
     {
-     "name": "Ильяс Халиуллин",
-     "nation": "RUS"
+     "name": "Arturo Alonso Fernandez",
+     "nation": "ESP",
+     "no": 7,
+     "warmup": 2
     },
     {
      "name": "Павел Гавдис",
-     "nation": "BLR"
+     "nation": "BLR",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Anton Erkama",
+     "nation": "FIN",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Venni Pitko",
+     "nation": "FIN",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "David Escribano Salvador",
+     "nation": "ESP",
+     "no": 11,
+     "warmup": 2
+    },
+    {
+     "name": "Dominik Drnzik",
+     "nation": "SVK",
+     "no": 12,
+     "warmup": 2
+    },
+    {
+     "name": "Robert Wildt",
+     "nation": "GER",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Louis Mallane",
+     "nation": "USA",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Oscar Oliver",
+     "nation": "POL",
+     "no": 15,
+     "warmup": 3
+    },
+    {
+     "name": "Leon Lo",
+     "nation": "NED",
+     "no": 16,
+     "warmup": 3
+    },
+    {
+     "name": "Alek Tankovic",
+     "nation": "BIH",
+     "no": 17,
+     "warmup": 3
+    },
+    {
+     "name": "Michelangelo Caprano",
+     "nation": "GER",
+     "no": 18,
+     "warmup": 3
+    },
+    {
+     "name": "Konstantin Smirnov",
+     "nation": "ARM",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Felix Haoyu Zeng",
+     "nation": "GER",
+     "no": 20,
+     "warmup": 4
+    },
+    {
+     "name": "Matias Heinonen",
+     "nation": "FIN",
+     "no": 21,
+     "warmup": 4
+    },
+    {
+     "name": "Kaan Sanal",
+     "nation": "TUR",
+     "no": 22,
+     "warmup": 4
+    },
+    {
+     "name": "Василий Бараховский",
+     "nation": "BLR",
+     "no": 23,
+     "warmup": 4
+    },
+    {
+     "name": "Ильяс Халиуллин",
+     "nation": "RUS",
+     "no": 24,
+     "warmup": 4
     }
    ],
    "live": {
@@ -80881,31 +80929,30 @@
     "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT004RS.htm",
     "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG007.htm",
     "names": {
-     "Vasil BARAKHOUSKI": "Василий Бараховский",
-     "Pavel GAVDIS": "Павел Гавдис",
-     "Ilias KHALIULLIN": "Ильяс Халиуллин",
-     "Konstantin SMIRNOV": "Konstantin Smirnov",
-     "Denis KROUGLOV": "Denis Krouglov",
-     "Alek TANKOVIC": "Alek Tankovic",
-     "Marian KLUS": "Marian Klus",
-     "Arturo ALONSO FERNANDEZ": "Arturo Alonso Fernandez",
-     "Pablo BUENO GARCIA": "Pablo Bueno Garcia",
-     "David ESCRIBANO SALVADOR": "David Escribano Salvador",
-     "Anton ERKAMA": "Anton Erkama",
-     "Matias HEINONEN": "Matias Heinonen",
-     "Venni PITKO": "Venni Pitko",
-     "Michelangelo CAPRANO": "Michelangelo Caprano",
-     "Robert WILDT": "Robert Wildt",
-     "Felix Haoyu ZENG": "Felix Haoyu Zeng",
-     "Igor Gyula KIND": "Igor Gyula Kind",
-     "Leon LO": "Leon Lo",
-     "Oscar OLIVER": "Oscar Oliver",
-     "Nils Felix BRENNER": "Nils Felix Brenner",
-     "Dominik DRNZIK": "Dominik Drnzik",
      "Mehmet Uraz ERTAS": "Mehmet Uraz Ertas",
-     "Kaan SANAL": "Kaan Sanal",
      "Oleksii NAIDENKO": "Oleksii Naidenko",
-     "Louis MALLANE": "Louis Mallane"
+     "Pablo BUENO GARCIA": "Pablo Bueno Garcia",
+     "Igor Gyula KIND": "Igor Gyula Kind",
+     "Marian KLUS": "Marian Klus",
+     "Nils Felix BRENNER": "Nils Felix Brenner",
+     "Arturo ALONSO FERNANDEZ": "Arturo Alonso Fernandez",
+     "Pavel GAVDIS": "Павел Гавдис",
+     "Anton ERKAMA": "Anton Erkama",
+     "Venni PITKO": "Venni Pitko",
+     "David ESCRIBANO SALVADOR": "David Escribano Salvador",
+     "Dominik DRNZIK": "Dominik Drnzik",
+     "Robert WILDT": "Robert Wildt",
+     "Louis MALLANE": "Louis Mallane",
+     "Oscar OLIVER": "Oscar Oliver",
+     "Leon LO": "Leon Lo",
+     "Alek TANKOVIC": "Alek Tankovic",
+     "Michelangelo CAPRANO": "Michelangelo Caprano",
+     "Konstantin SMIRNOV": "Konstantin Smirnov",
+     "Felix Haoyu ZENG": "Felix Haoyu Zeng",
+     "Matias HEINONEN": "Matias Heinonen",
+     "Kaan SANAL": "Kaan Sanal",
+     "Vasil BARAKHOUSKI": "Василий Бараховский",
+     "Ilias KHALIULLIN": "Ильяс Халиуллин"
     },
     "basis": null
    },
@@ -81572,7 +81619,7 @@
    "seg": "ПП",
    "title": "CS Golden Spin of Zagreb — пары ПП",
    "start": "2026-12-04T20:30:00+03:00",
-   "end": "2026-12-04T21:50:00+03:00",
+   "end": "2026-12-04T21:46:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -81580,12 +81627,18 @@
    ],
    "ours": [
     {
-     "name": "Екатерина Чикмарёва / Матвей Янченков",
-     "nation": "RUS"
+     "name": "Таисия Щербинина / Артём Петров",
+     "nation": "RUS",
+     "time": "21:30",
+     "no": 7,
+     "warmup": 2
     },
     {
-     "name": "Таисия Щербинина / Артём Петров",
-     "nation": "RUS"
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS",
+     "time": "21:37",
+     "no": 8,
+     "warmup": 2
     }
    ],
    "athletes": [
@@ -81606,39 +81659,63 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Екатерина Чикмарёва / Матвей Янченков\n• Таисия Щербинина / Артём Петров\n\nНачало: 20:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Россияне:\n• Таисия Щербинина / Артём Петров — 21:30\n• Екатерина Чикмарёва / Матвей Янченков — 21:37\n\nНачало: 20:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
-     "name": "Debora Anna Cohen / Lukas Vochozka",
-     "nation": "CZE"
-    },
-    {
-     "name": "Irina Napolitano / Edoardo Comi",
-     "nation": "ITA"
-    },
-    {
-     "name": "Irma Caldara / Riccardo Maglio",
-     "nation": "ITA"
-    },
-    {
      "name": "Julia Lang / Filippo Clerici",
-     "nation": "HUN"
-    },
-    {
-     "name": "Laura Gauch / Linus Mager",
-     "nation": "SUI"
+     "nation": "HUN",
+     "time": "20:36",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Vivienne Contarino / Maxim Knorr",
-     "nation": "ITA"
+     "nation": "ITA",
+     "time": "20:44",
+     "no": 2,
+     "warmup": 1
     },
     {
-     "name": "Екатерина Чикмарёва / Матвей Янченков",
-     "nation": "RUS"
+     "name": "Laura Gauch / Linus Mager",
+     "nation": "SUI",
+     "time": "20:52",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Irina Napolitano / Edoardo Comi",
+     "nation": "ITA",
+     "time": "21:00",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Debora Anna Cohen / Lukas Vochozka",
+     "nation": "CZE",
+     "time": "21:14",
+     "no": 5,
+     "warmup": 2
+    },
+    {
+     "name": "Irma Caldara / Riccardo Maglio",
+     "nation": "ITA",
+     "time": "21:22",
+     "no": 6,
+     "warmup": 2
     },
     {
      "name": "Таисия Щербинина / Артём Петров",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "21:30",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS",
+     "time": "21:37",
+     "no": 8,
+     "warmup": 2
     }
    ],
    "live": {
@@ -81647,14 +81724,14 @@
     "cat": "https://www.croskate.hr/cscro2026/CAT003RS.htm",
     "first": "https://www.croskate.hr/cscro2026/SEG005.htm",
     "names": {
-     "Ekaterina CHIKMAREVA / Matvei IANCHENKOV": "Екатерина Чикмарёва / Матвей Янченков",
-     "Taisiia SHCHERBININA / Artem PETROV": "Таисия Щербинина / Артём Петров",
-     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
      "Julia LANG / Filippo CLERICI": "Julia Lang / Filippo Clerici",
-     "Irma CALDARA / Riccardo MAGLIO": "Irma Caldara / Riccardo Maglio",
      "Vivienne CONTARINO / Maxim KNORR": "Vivienne Contarino / Maxim Knorr",
+     "Laura GAUCH / Linus MAGER": "Laura Gauch / Linus Mager",
      "Irina NAPOLITANO / Edoardo COMI": "Irina Napolitano / Edoardo Comi",
-     "Laura GAUCH / Linus MAGER": "Laura Gauch / Linus Mager"
+     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
+     "Irma CALDARA / Riccardo MAGLIO": "Irma Caldara / Riccardo Maglio",
+     "Taisiia SHCHERBININA / Artem PETROV": "Таисия Щербинина / Артём Петров",
+     "Ekaterina CHIKMAREVA / Matvei IANCHENKOV": "Екатерина Чикмарёва / Матвей Янченков"
     },
     "basis": null
    },
@@ -108063,9 +108140,9 @@
    "n": "Александра Кузнецова",
    "c": "RUS",
    "k": "",
+   "p": "ec69e24cde5d",
    "was": "W",
-   "y": "",
-   "p": "ec69e24cde5d"
+   "y": ""
   },
   {
    "n": "Злата Маврова",
@@ -133037,27 +133114,6 @@
    "y": "2026/27"
   },
   {
-   "n": "Salma Agamova",
-   "c": "TUR",
-   "k": "",
-   "was": "w",
-   "y": "2026/27"
-  },
-  {
-   "n": "Daniil Murzin",
-   "c": "USA",
-   "k": "",
-   "was": "m",
-   "y": "2023/24"
-  },
-  {
-   "n": "Veronika Zhilina",
-   "c": "AZE",
-   "k": "",
-   "was": "w",
-   "y": "2026/27"
-  },
-  {
    "n": "Pablo Bueno Garcia",
    "c": "ESP",
    "k": "",
@@ -133079,6 +133135,41 @@
    "y": "2026/27"
   },
   {
+   "n": "Venni Pitko",
+   "c": "FIN",
+   "k": "",
+   "was": "M",
+   "y": "2026/27"
+  },
+  {
+   "n": "Salma Agamova",
+   "c": "TUR",
+   "k": "",
+   "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Daniil Murzin",
+   "c": "USA",
+   "k": "",
+   "was": "m",
+   "y": "2023/24"
+  },
+  {
+   "n": "Veronika Zhilina",
+   "c": "AZE",
+   "k": "",
+   "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Guiu Oliver",
+   "c": "ESP",
+   "k": "",
+   "was": "m",
+   "y": "2026/27"
+  },
+  {
    "n": "Genrikh Gartung",
    "c": "GER",
    "k": "",
@@ -133097,13 +133188,6 @@
    "c": "CAN",
    "k": "",
    "was": "w",
-   "y": "2026/27"
-  },
-  {
-   "n": "Venni Pitko",
-   "c": "FIN",
-   "k": "",
-   "was": "M",
    "y": "2026/27"
   }
  ],
@@ -136162,7 +136246,8 @@
   "Julia van Dijk": "photos/337303eecffca969.jpg",
   "Pablo Bueno Garcia": "photos/cd98c6b927e13deb.jpg",
   "Nils Felix Brenner": "photos/f37999c4b1663acb.jpg",
-  "Venni Pitko": "photos/bc50e35ca35e63d0.jpg"
+  "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
+  "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "2043b44d8c560386"
+ "rev": "6348aa362a0b5773"
 }
