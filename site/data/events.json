@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T13:29:20.000539+00:00",
+ "checked": "2026-12-03T13:33:19.896090+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78607,7 +78607,9 @@
     },
     {
      "name": "Ева Носкова",
-     "nation": "ТВЕ"
+     "nation": "ТВЕ",
+     "place": 34,
+     "points": "36.91"
     },
     {
      "name": "Екатерина Щербина",
@@ -78795,7 +78797,7 @@
      "nation": "BLR",
      "no": 8,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "49.27"
     },
     {
@@ -78845,7 +78847,7 @@
      "nation": "NED",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "56.39"
     },
     {
@@ -78853,7 +78855,7 @@
      "nation": "CZE",
      "no": 2,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "45.17"
     },
     {
@@ -78861,7 +78863,7 @@
      "nation": "SUI",
      "no": 3,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "45.94"
     },
     {
@@ -78877,7 +78879,7 @@
      "nation": "SVK",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "53.40"
     },
     {
@@ -78885,7 +78887,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 12,
+     "place": 13,
      "points": "40.18"
     },
     {
@@ -78893,7 +78895,7 @@
      "nation": "BLR",
      "no": 8,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "49.27"
     },
     {
@@ -78901,7 +78903,7 @@
      "nation": "ESP",
      "no": 9,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "42.96"
     },
     {
@@ -78909,7 +78911,7 @@
      "nation": "HUN",
      "no": 10,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "44.10"
     },
     {
@@ -78917,7 +78919,7 @@
      "nation": "GER",
      "no": 11,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "54.27"
     },
     {
@@ -78940,7 +78942,9 @@
      "name": "Alek Tankovic",
      "nation": "BIH",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 4,
+     "points": "58.51"
     },
     {
      "name": "Oscar Oliver",
@@ -79118,14 +79122,14 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Макар Николаев — 67.70\n2. Raffaele Francesco Zich — 63.14\n3. David Gouveia — 55.20\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Patrick Blackwell — 81.14\n2. Макар Николаев — 67.70\n3. Raffaele Francesco Zich — 63.14\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "David Gouveia",
      "nation": "POR",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "55.20"
     },
     {
@@ -79133,7 +79137,7 @@
      "nation": "ITA",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.14"
     },
     {
@@ -79141,14 +79145,16 @@
      "nation": "GEO",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "67.70"
     },
     {
      "name": "Patrick Blackwell",
      "nation": "USA",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "81.14"
     },
     {
      "name": "Николай Угожаев",
@@ -79280,21 +79286,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Patrick Blackwell",
+     "nation": "USA",
+     "points": "81.14"
+    },
+    {
+     "place": 2,
      "name": "Макар Николаев",
      "nation": "GEO",
      "points": "67.70"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Raffaele Francesco Zich",
      "nation": "ITA",
      "points": "63.14"
-    },
-    {
-     "place": 3,
-     "name": "David Gouveia",
-     "nation": "POR",
-     "points": "55.20"
     }
    ],
    "provisional": true
@@ -135587,5 +135593,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "3283040166e2861f"
+ "rev": "52645b943a410258"
 }
