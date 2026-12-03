@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T13:09:19.984960+00:00",
+ "checked": "2026-12-03T13:13:20.367214+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78789,7 +78789,7 @@
      "nation": "BLR",
      "no": 8,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "49.27"
     },
     {
@@ -78832,7 +78832,7 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Konstantin Smirnov — 60.35\n2. Leon Lo — 56.39\n3. Dominik Drnzik — 53.40\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
+   "desc": "Промежуточные итоги:\n1. Konstantin Smirnov — 60.35\n2. Leon Lo — 56.39\n3. Robert Wildt — 54.27\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
    "field": [
     {
      "name": "Leon Lo",
@@ -78847,7 +78847,7 @@
      "nation": "CZE",
      "no": 2,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "45.17"
     },
     {
@@ -78855,7 +78855,7 @@
      "nation": "SUI",
      "no": 3,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "45.94"
     },
     {
@@ -78871,7 +78871,7 @@
      "nation": "SVK",
      "no": 5,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "53.40"
     },
     {
@@ -78879,7 +78879,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "40.18"
     },
     {
@@ -78887,7 +78887,7 @@
      "nation": "BLR",
      "no": 8,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "49.27"
     },
     {
@@ -78895,7 +78895,7 @@
      "nation": "ESP",
      "no": 9,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "42.96"
     },
     {
@@ -78903,14 +78903,16 @@
      "nation": "HUN",
      "no": 10,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "44.10"
     },
     {
      "name": "Robert Wildt",
      "nation": "GER",
      "no": 11,
-     "warmup": 3
+     "warmup": 3,
+     "place": 3,
+     "points": "54.27"
     },
     {
      "name": "Felix Haoyu Zeng",
@@ -79046,9 +79048,9 @@
     },
     {
      "place": 3,
-     "name": "Dominik Drnzik",
-     "nation": "SVK",
-     "points": "53.40"
+     "name": "Robert Wildt",
+     "nation": "GER",
+     "points": "54.27"
     }
    ],
    "provisional": true
@@ -135548,5 +135550,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "651694510702a45e"
+ "rev": "1ff843edb8adfb28"
 }
