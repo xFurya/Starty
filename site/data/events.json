@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T18:30:31+03:00",
- "checked": "2026-12-03T16:57:57.615023+00:00",
+ "generated": "2026-12-03T19:34:20+03:00",
+ "checked": "2026-12-03T19:34:20+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -55151,7 +55151,7 @@
      "points": "69.21"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Таисия Гусева / Даниил Овчинников — 76.00\n2. Полина Сажина / Алексей Белкин — 71.03\n3. Полина Шешелева / Егор Карнаухов — 69.21\n\nНачало: 17:05 МСК",
+   "desc": "Итог:\n1. Таисия Гусева / Даниил Овчинников — 76.00\n2. Полина Сажина / Алексей Белкин — 71.03\n3. Полина Шешелева / Егор Карнаухов — 69.21\n\nНачало: 17:05 МСК",
    "field": [
     {
      "name": "Зоя Ковязина / Дмитрий Родионов",
@@ -55226,7 +55226,6 @@
      "points": "54.42"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://figureskatingresults.ru/F.A.Klimov-Trophy.17-19.11.2026/index.htm",
     "seg": "https://figureskatingresults.ru/F.A.Klimov-Trophy.17-19.11.2026/SEG011.HTM",
@@ -57647,7 +57646,27 @@
      "points": "121.15"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Глеб Дудченко — 135.06\n2. Павел Шин — 132.68\n3. Артём Кошутин — 121.15\n\nИтог турнира:\n1. Глеб Дудченко — 208.16\n2. Павел Шин — 194.07\n3. Артём Кошутин — 184.83\n\nНачало: 12:35 МСК",
+   "total": [
+    {
+     "place": 1,
+     "name": "Глеб Дудченко",
+     "nation": "МОБ",
+     "points": "208.16"
+    },
+    {
+     "place": 2,
+     "name": "Павел Шин",
+     "nation": "МОС",
+     "points": "194.07"
+    },
+    {
+     "place": 3,
+     "name": "Артём Кошутин",
+     "nation": "ВЛГ",
+     "points": "184.83"
+    }
+   ],
+   "desc": "Итог:\n1. Глеб Дудченко — 135.06\n2. Павел Шин — 132.68\n3. Артём Кошутин — 121.15\n\nИтог турнира:\n1. Глеб Дудченко — 208.16\n2. Павел Шин — 194.07\n3. Артём Кошутин — 184.83\n\nНачало: 12:35 МСК",
    "field": [
     {
      "name": "Артем Шевнин",
@@ -57740,7 +57759,6 @@
      "final": 1
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://figureskatingresults.ru/F.A.Klimov-Trophy.17-19.11.2026/index.htm",
     "seg": "https://figureskatingresults.ru/F.A.Klimov-Trophy.17-19.11.2026/SEG010.HTM",
@@ -57760,26 +57778,6 @@
     },
     "basis": "judges"
    },
-   "total": [
-    {
-     "place": 1,
-     "name": "Глеб Дудченко",
-     "nation": "МОБ",
-     "points": "208.16"
-    },
-    {
-     "place": 2,
-     "name": "Павел Шин",
-     "nation": "МОС",
-     "points": "194.07"
-    },
-    {
-     "place": 3,
-     "name": "Артём Кошутин",
-     "nation": "ВЛГ",
-     "points": "184.83"
-    }
-   ],
    "proto": "fsr_vserossijskie-sorevnovaniya-na-prizy-olimpijskogo-chempiona-f-a-klimova-2026.json"
   },
   {
@@ -78313,7 +78311,7 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — девушки КП",
    "start": "2026-12-03T12:00:00+03:00",
-   "end": "2026-12-03T19:55:00+03:00",
+   "end": "2026-12-03T19:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -78383,6 +78381,7 @@
      "url": "https://vkvideo.ru/video-78970490_456241336"
     }
    ],
+   "desc": "Итог:\n1. Дарья Царегородцева — 72.32\n2. Софья Федотова — 69.81\n3. Полина Бершадская — 69.46\n\nНачало: 12:00 МСК\nТрансляция: VK Видео",
    "podium": [
     {
      "place": 1,
@@ -78403,7 +78402,6 @@
      "points": "69.46"
     }
    ],
-   "desc": "Итог:\n1. Дарья Царегородцева — 72.32\n2. Софья Федотова — 69.81\n3. Полина Бершадская — 69.46\n\nНачало: 12:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Валерия Федотова",
@@ -79232,7 +79230,7 @@
    "seg": "КП",
    "title": "CS Golden Spin of Zagreb — мужчины КП",
    "start": "2026-12-03T16:00:00+03:00",
-   "end": "2026-12-03T18:51:00+03:00",
+   "end": "2026-12-03T18:55:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -79467,6 +79465,7 @@
     "cat": null,
     "first": null,
     "names": {
+     "Lukas BRITSCHGI": "Lukas Britschgi",
      "Patrick BLACKWELL": "Patrick Blackwell",
      "Nikolai UGOZHAEV": "Николай Угожаев",
      "Maksim VARAKIN": "Maksim Varakin",
@@ -79475,6 +79474,7 @@
      "Corey CIRCELLI": "Corey Circelli",
      "Lev VINOKUR": "Lev Vinokur",
      "Makar NIKOLAEV": "Макар Николаев",
+     "Nico STEFFEN": "Nico Steffen",
      "Davide LEWTON BRAIN": "Davide Lewton Brain",
      "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
      "Oleg MELNIKOV": "Oleg Melnikov",
@@ -79483,21 +79483,19 @@
      "David GOUVEIA": "David Gouveia",
      "Pablo GARCIA": "Pablo Garcia",
      "Oliver PRAETORIUS": "Oliver Praetorius",
-     "Noah BODENSTEIN": "Noah Bodenstein",
      "Guiu OLIVER": "Guiu Oliver",
-     "Lukas BRITSCHGI": "Lukas Britschgi",
-     "Nico STEFFEN": "Nico Steffen"
+     "Noah BODENSTEIN": "Noah Bodenstein"
     },
     "basis": "judges"
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
    "facts": [
     {
-     "who": "Patrick Blackwell",
+     "kind": "score",
      "text": "Личный рекорд за КП: 81.14 (был 78.44)",
-     "kind": "score"
+     "who": "Patrick Blackwell"
     }
-   ]
+   ],
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
    "id": "isu:santa-claus-cup-3:women-senior-kp",
@@ -79615,6 +79613,14 @@
      "points": "44.50"
     },
     {
+     "name": "Valentina Andrianova",
+     "nation": "GER",
+     "no": 8,
+     "warmup": 2,
+     "place": 8,
+     "points": "47.38"
+    },
+    {
      "name": "Brooke Gewalt",
      "nation": "USA",
      "no": 9,
@@ -79631,14 +79637,6 @@
      "points": "50.26"
     },
     {
-     "name": "Sofiia Rymshyna",
-     "nation": "UKR",
-     "no": 12,
-     "warmup": 2,
-     "place": 3,
-     "points": "58.08"
-    },
-    {
      "name": "Terezia Pocsova",
      "nation": "SVK",
      "no": 11,
@@ -79647,14 +79645,19 @@
      "points": "49.35"
     },
     {
-     "name": "Valentina Andrianova",
-     "nation": "GER",
-     "no": 8,
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "no": 12,
      "warmup": 2,
-     "place": 8,
-     "points": "47.38"
+     "place": 3,
+     "points": "58.08"
     }
    ],
+   "absences": {
+    "Oliwia Strokosz": {
+     "status": "WD"
+    }
+   },
    "live": {
     "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
     "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG003.htm",
@@ -79663,26 +79666,26 @@
     "names": {
      "Kseniia SINITSYNA": "Ксения Синицына",
      "Alisa DVOEGLAZOVA": "Алиса Двоеглазова",
-     "Michaela VRASTAKOVA": "Michaela Vrastakova",
-     "Marketa SUKUPOVA": "Marketa Sukupova",
-     "Andrea MONTESINOS CANTU": "Andrea Montesinos Cantu",
-     "Anna Elizabeth GREKUL": "Anna Elizabeth Grekul",
-     "Valentina ANDRIANOVA": "Valentina Andrianova",
+     "Sofiia RYMSHYNA": "Sofiia Rymshyna",
      "Brooke GEWALT": "Brooke Gewalt",
+     "Michaela VRASTAKOVA": "Michaela Vrastakova",
      "Julija LOVRENCIC": "Julija Lovrencic",
      "Terezia POCSOVA": "Terezia Pocsova",
-     "Sofiia RYMSHYNA": "Sofiia Rymshyna"
+     "Valentina ANDRIANOVA": "Valentina Andrianova",
+     "Andrea MONTESINOS CANTU": "Andrea Montesinos Cantu",
+     "Anna Elizabeth GREKUL": "Anna Elizabeth Grekul",
+     "Marketa SUKUPOVA": "Marketa Sukupova"
     },
     "basis": "judges"
    },
-   "proto": "isu_santa-claus-cup-3.json",
    "facts": [
     {
-     "who": "Sofiia Rymshyna",
+     "kind": "score",
      "text": "Личный рекорд за КП: 58.08 (был 53.08)",
-     "kind": "score"
+     "who": "Sofiia Rymshyna"
     }
-   ]
+   ],
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-junior-kp",
@@ -79693,7 +79696,7 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — юниорские пары КП",
    "start": "2026-12-03T19:15:00+03:00",
-   "end": "2026-12-03T20:05:00+03:00",
+   "end": "2026-12-03T20:45:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -79822,25 +79825,31 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Екатерина Чикмарёва / Матвей Янченков — 74.24\n2. Irma Caldara / Riccardo Maglio — 58.10\n3. Debora Anna Cohen / Lukas Vochozka — 55.03\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Debora Anna Cohen / Lukas Vochozka",
+     "nation": "CZE",
+     "points": "55.03"
+    }
+   ],
+   "desc": "Промежуточные итоги:\n1. Debora Anna Cohen / Lukas Vochozka — 55.03\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
      "nation": "CZE",
-     "time": "19:36",
      "no": 1,
      "warmup": 1,
-     "place": 3,
-     "points": "55.03"
+     "place": 1,
+     "points": "55.03",
+     "time": "19:36"
     },
     {
-     "name": "Екатерина Чикмарёва / Матвей Янченков",
-     "nation": "RUS",
-     "time": "19:43",
-     "no": 2,
-     "warmup": 1,
-     "place": 1,
-     "points": "74.24"
+     "name": "Irina Napolitano / Edoardo Comi",
+     "nation": "ITA",
+     "time": "20:22",
+     "no": 7,
+     "warmup": 2
     },
     {
      "name": "Irma Caldara / Riccardo Maglio",
@@ -79852,17 +79861,10 @@
      "points": "58.10"
     },
     {
-     "name": "Vivienne Contarino / Maxim Knorr",
-     "nation": "ITA",
-     "time": "19:56",
-     "no": 4,
-     "warmup": 1
-    },
-    {
-     "name": "Таисия Щербинина / Артём Петров",
-     "nation": "RUS",
-     "time": "20:09",
-     "no": 5,
+     "name": "Julia Lang / Filippo Clerici",
+     "nation": "HUN",
+     "time": "20:28",
+     "no": 8,
      "warmup": 2
     },
     {
@@ -79873,20 +79875,28 @@
      "warmup": 2
     },
     {
-     "name": "Irina Napolitano / Edoardo Comi",
+     "name": "Vivienne Contarino / Maxim Knorr",
      "nation": "ITA",
-     "time": "20:22",
-     "no": 7,
-     "warmup": 2
+     "time": "19:56",
+     "no": 4,
+     "warmup": 1
     },
     {
-     "name": "Julia Lang / Filippo Clerici",
-     "nation": "HUN",
-     "time": "20:28",
-     "no": 8,
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS",
+     "time": "19:43",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Таисия Щербинина / Артём Петров",
+     "nation": "RUS",
+     "time": "20:09",
+     "no": 5,
      "warmup": 2
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://www.croskate.hr/cscro2026/index.htm",
     "seg": "https://www.croskate.hr/cscro2026/SEG005.htm",
@@ -80092,7 +80102,7 @@
    "seg": "РТ",
    "title": "Памяти Панина-Коломенкина — юниорские танцы РТ",
    "start": "2026-12-03T21:00:00+03:00",
-   "end": "2026-12-03T22:15:00+03:00",
+   "end": "2026-12-03T23:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -80354,7 +80364,7 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — юноши КП",
    "start": "2026-12-04T10:00:00+03:00",
-   "end": "2026-12-04T14:20:00+03:00",
+   "end": "2026-12-04T14:15:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -80633,7 +80643,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — девушки ПП",
    "start": "2026-12-04T14:30:00+03:00",
-   "end": "2026-12-04T17:00:00+03:00",
+   "end": "2026-12-04T17:30:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -80649,7 +80659,6 @@
     }
    ],
    "desc": "Начало: 14:30 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG002.HTM",
@@ -81179,7 +81188,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — юниорские пары ПП",
    "start": "2026-12-04T17:45:00+03:00",
-   "end": "2026-12-04T20:15:00+03:00",
+   "end": "2026-12-04T19:15:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -81195,7 +81204,6 @@
     }
    ],
    "desc": "Начало: 17:45 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG004.HTM",
@@ -81481,7 +81489,7 @@
    "seg": "ПТ",
    "title": "Памяти Панина-Коломенкина — юниорские танцы ПТ",
    "start": "2026-12-04T19:30:00+03:00",
-   "end": "2026-12-04T21:40:00+03:00",
+   "end": "2026-12-04T21:30:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -81497,7 +81505,6 @@
     }
    ],
    "desc": "Начало: 19:30 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG006.HTM",
@@ -81721,7 +81728,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — юноши ПП",
    "start": "2026-12-05T09:00:00+03:00",
-   "end": "2026-12-05T11:30:00+03:00",
+   "end": "2026-12-05T12:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -81737,7 +81744,6 @@
     }
    ],
    "desc": "Начало: 09:00 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG008.HTM",
@@ -81757,18 +81763,22 @@
    "seg": "ПП",
    "title": "Ice Classic — женщины ПП",
    "start": "2026-12-05T12:00:00+03:00",
-   "end": "2026-12-05T13:45:00+03:00",
+   "end": "2026-12-05T13:35:00+03:00",
    "venue": "Budapest, Hungary",
    "intl": true,
    "broadcast": [],
    "ours": [
     {
      "name": "Алиса Двоеглазова",
-     "nation": "RUS"
+     "nation": "RUS",
+     "no": 10,
+     "warmup": 2
     },
     {
      "name": "Ксения Синицына",
-     "nation": "RUS"
+     "nation": "RUS",
+     "no": 11,
+     "warmup": 2
     }
    ],
    "athletes": [
@@ -81778,7 +81788,6 @@
     "Julija Lovrencic",
     "Marketa Sukupova",
     "Michaela Vrastakova",
-    "Oliwia Strokosz",
     "Sofiia Rymshyna",
     "Terezia Pocsova",
     "Valentina Andrianova",
@@ -81786,55 +81795,73 @@
     "Ксения Синицына"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Алиса Двоеглазова\n• Ксения Синицына\n\nНачало: 12:00 МСК",
+   "desc": "Россияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
    "field": [
     {
-     "name": "Andrea Montesinos Cantu",
-     "nation": "MEX"
+     "name": "Marketa Sukupova",
+     "nation": "CZE",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Anna Elizabeth Grekul",
-     "nation": "GER"
+     "nation": "GER",
+     "no": 2,
+     "warmup": 1
     },
     {
-     "name": "Brooke Gewalt",
-     "nation": "USA"
-    },
-    {
-     "name": "Julija Lovrencic",
-     "nation": "SLO"
-    },
-    {
-     "name": "Marketa Sukupova",
-     "nation": "CZE"
-    },
-    {
-     "name": "Michaela Vrastakova",
-     "nation": "CZE"
-    },
-    {
-     "name": "Oliwia Strokosz",
-     "nation": "POL"
-    },
-    {
-     "name": "Sofiia Rymshyna",
-     "nation": "UKR"
-    },
-    {
-     "name": "Terezia Pocsova",
-     "nation": "SVK"
+     "name": "Andrea Montesinos Cantu",
+     "nation": "MEX",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Valentina Andrianova",
-     "nation": "GER"
+     "nation": "GER",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Terezia Pocsova",
+     "nation": "SVK",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Julija Lovrencic",
+     "nation": "SLO",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Michaela Vrastakova",
+     "nation": "CZE",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Brooke Gewalt",
+     "nation": "USA",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "no": 9,
+     "warmup": 2
     },
     {
      "name": "Алиса Двоеглазова",
-     "nation": "RUS"
+     "nation": "RUS",
+     "no": 10,
+     "warmup": 2
     },
     {
      "name": "Ксения Синицына",
-     "nation": "RUS"
+     "nation": "RUS",
+     "no": 11,
+     "warmup": 2
     }
    ],
    "live": {
@@ -81843,18 +81870,17 @@
     "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT002RS.htm",
     "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG003.htm",
     "names": {
-     "Alisa DVOEGLAZOVA": "Алиса Двоеглазова",
-     "Kseniia SINITSYNA": "Ксения Синицына",
      "Marketa SUKUPOVA": "Marketa Sukupova",
-     "Michaela VRASTAKOVA": "Michaela Vrastakova",
-     "Valentina ANDRIANOVA": "Valentina Andrianova",
      "Anna Elizabeth GREKUL": "Anna Elizabeth Grekul",
      "Andrea MONTESINOS CANTU": "Andrea Montesinos Cantu",
-     "Oliwia STROKOSZ": "Oliwia Strokosz",
-     "Julija LOVRENCIC": "Julija Lovrencic",
+     "Valentina ANDRIANOVA": "Valentina Andrianova",
      "Terezia POCSOVA": "Terezia Pocsova",
+     "Julija LOVRENCIC": "Julija Lovrencic",
+     "Michaela VRASTAKOVA": "Michaela Vrastakova",
+     "Brooke GEWALT": "Brooke Gewalt",
      "Sofiia RYMSHYNA": "Sofiia Rymshyna",
-     "Brooke GEWALT": "Brooke Gewalt"
+     "Alisa DVOEGLAZOVA": "Алиса Двоеглазова",
+     "Kseniia SINITSYNA": "Ксения Синицына"
     },
     "basis": null
    },
@@ -81869,7 +81895,7 @@
    "seg": "РТ",
    "title": "Памяти Панина-Коломенкина — танцы РТ",
    "start": "2026-12-05T12:30:00+03:00",
-   "end": "2026-12-05T14:20:00+03:00",
+   "end": "2026-12-05T13:30:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -81885,7 +81911,6 @@
     }
    ],
    "desc": "Начало: 12:30 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG009.HTM",
@@ -81905,7 +81930,7 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — женщины КП",
    "start": "2026-12-05T13:45:00+03:00",
-   "end": "2026-12-05T15:45:00+03:00",
+   "end": "2026-12-05T17:45:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -81921,7 +81946,6 @@
     }
    ],
    "desc": "Начало: 13:45 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG011.HTM",
@@ -82164,7 +82188,7 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — пары КП",
    "start": "2026-12-05T18:00:00+03:00",
-   "end": "2026-12-05T20:00:00+03:00",
+   "end": "2026-12-05T19:30:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -82180,7 +82204,6 @@
     }
    ],
    "desc": "Начало: 18:00 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG013.HTM",
@@ -82352,7 +82375,6 @@
     }
    ],
    "desc": "Начало: 19:45 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG015.HTM",
@@ -82372,7 +82394,7 @@
    "seg": "ПП",
    "title": "CS Golden Spin of Zagreb — мужчины ПП",
    "start": "2026-12-05T21:00:00+03:00",
-   "end": "2026-12-06T00:15:00+03:00",
+   "end": "2026-12-06T00:17:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -82381,7 +82403,10 @@
    "ours": [
     {
      "name": "Николай Угожаев",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "23:54",
+     "no": 18,
+     "warmup": 4
     }
    ],
    "athletes": [
@@ -82414,87 +82439,147 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Николай Угожаев\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Россияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
-     "name": "Arlet Levandi",
-     "nation": "EST"
-    },
-    {
-     "name": "Corey Circelli",
-     "nation": "ITA"
-    },
-    {
-     "name": "David Gouveia",
-     "nation": "POR"
-    },
-    {
-     "name": "Davide Lewton Brain",
-     "nation": "MON"
-    },
-    {
-     "name": "Guiu Oliver",
-     "nation": "ESP"
-    },
-    {
-     "name": "Lev Vinokur",
-     "nation": "ISR"
-    },
-    {
-     "name": "Lucas Broussard",
-     "nation": "USA"
+     "name": "Patrick Blackwell",
+     "nation": "USA",
+     "time": "00:02",
+     "no": 19,
+     "warmup": 4
     },
     {
      "name": "Lukas Britschgi",
-     "nation": "SUI"
-    },
-    {
-     "name": "Maksim Varakin",
-     "nation": "CRO"
-    },
-    {
-     "name": "Mikayel Salazaryan",
-     "nation": "ARM"
-    },
-    {
-     "name": "Nico Steffen",
-     "nation": "SUI"
+     "nation": "SUI",
+     "time": "00:09",
+     "no": 20,
+     "warmup": 4
     },
     {
      "name": "Noah Bodenstein",
-     "nation": "SUI"
+     "nation": "SUI",
+     "time": "21:06",
+     "no": 1,
+     "warmup": 1
     },
     {
-     "name": "Oleg Melnikov",
-     "nation": "KAZ"
+     "name": "Guiu Oliver",
+     "nation": "ESP",
+     "time": "21:14",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Oliver Praetorius",
-     "nation": "SWE"
+     "nation": "SWE",
+     "time": "21:22",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Pablo Garcia",
-     "nation": "ESP"
+     "nation": "ESP",
+     "time": "21:30",
+     "no": 4,
+     "warmup": 1
     },
     {
-     "name": "Patrick Blackwell",
-     "nation": "USA"
+     "name": "David Gouveia",
+     "nation": "POR",
+     "time": "21:37",
+     "no": 5,
+     "warmup": 1
     },
     {
-     "name": "Raffaele Francesco Zich",
-     "nation": "ITA"
+     "name": "Mikayel Salazaryan",
+     "nation": "ARM",
+     "time": "21:52",
+     "no": 6,
+     "warmup": 2
     },
     {
      "name": "Xavier Vauclin",
-     "nation": "FRA"
+     "nation": "FRA",
+     "time": "22:00",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Oleg Melnikov",
+     "nation": "KAZ",
+     "time": "22:07",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Raffaele Francesco Zich",
+     "nation": "ITA",
+     "time": "22:15",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Davide Lewton Brain",
+     "nation": "MON",
+     "time": "22:23",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "Nico Steffen",
+     "nation": "SUI",
+     "time": "22:52",
+     "no": 11,
+     "warmup": 3
     },
     {
      "name": "Макар Николаев",
-     "nation": "GEO"
+     "nation": "GEO",
+     "time": "23:00",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Lev Vinokur",
+     "nation": "ISR",
+     "time": "23:08",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Corey Circelli",
+     "nation": "ITA",
+     "time": "23:16",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Lucas Broussard",
+     "nation": "USA",
+     "time": "23:24",
+     "no": 15,
+     "warmup": 3
+    },
+    {
+     "name": "Arlet Levandi",
+     "nation": "EST",
+     "time": "23:38",
+     "no": 16,
+     "warmup": 4
+    },
+    {
+     "name": "Maksim Varakin",
+     "nation": "CRO",
+     "time": "23:46",
+     "no": 17,
+     "warmup": 4
     },
     {
      "name": "Николай Угожаев",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "23:54",
+     "no": 18,
+     "warmup": 4
     }
    ],
    "live": {
@@ -82503,26 +82588,26 @@
     "cat": "https://www.croskate.hr/cscro2026/CAT001RS.htm",
     "first": "https://www.croskate.hr/cscro2026/SEG001.htm",
     "names": {
-     "Nikolai UGOZHAEV": "Николай Угожаев",
-     "Mikayel SALAZARYAN": "Mikayel Salazaryan",
-     "Maksim VARAKIN": "Maksim Varakin",
-     "Pablo GARCIA": "Pablo Garcia",
+     "Noah BODENSTEIN": "Noah Bodenstein",
      "Guiu OLIVER": "Guiu Oliver",
-     "Arlet LEVANDI": "Arlet Levandi",
+     "Oliver PRAETORIUS": "Oliver Praetorius",
+     "Pablo GARCIA": "Pablo Garcia",
+     "David GOUVEIA": "David Gouveia",
+     "Mikayel SALAZARYAN": "Mikayel Salazaryan",
      "Xavier VAUCLIN": "Xavier Vauclin",
+     "Oleg MELNIKOV": "Oleg Melnikov",
+     "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
+     "Davide LEWTON BRAIN": "Davide Lewton Brain",
+     "Nico STEFFEN": "Nico Steffen",
      "Makar NIKOLAEV": "Макар Николаев",
      "Lev VINOKUR": "Lev Vinokur",
      "Corey CIRCELLI": "Corey Circelli",
-     "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
-     "Oleg MELNIKOV": "Oleg Melnikov",
-     "Davide LEWTON BRAIN": "Davide Lewton Brain",
-     "David GOUVEIA": "David Gouveia",
-     "Noah BODENSTEIN": "Noah Bodenstein",
-     "Lukas BRITSCHGI": "Lukas Britschgi",
-     "Nico STEFFEN": "Nico Steffen",
-     "Oliver PRAETORIUS": "Oliver Praetorius",
+     "Lucas BROUSSARD": "Lucas Broussard",
+     "Arlet LEVANDI": "Arlet Levandi",
+     "Maksim VARAKIN": "Maksim Varakin",
+     "Nikolai UGOZHAEV": "Николай Угожаев",
      "Patrick BLACKWELL": "Patrick Blackwell",
-     "Lucas BROUSSARD": "Lucas Broussard"
+     "Lukas BRITSCHGI": "Lukas Britschgi"
     },
     "basis": null
    },
@@ -82679,7 +82764,7 @@
    "seg": "ПТ",
    "title": "Памяти Панина-Коломенкина — танцы ПТ",
    "start": "2026-12-06T10:00:00+03:00",
-   "end": "2026-12-06T12:10:00+03:00",
+   "end": "2026-12-06T11:15:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -82695,7 +82780,6 @@
     }
    ],
    "desc": "Начало: 10:00 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG010.HTM",
@@ -82715,7 +82799,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — женщины ПП",
    "start": "2026-12-06T11:30:00+03:00",
-   "end": "2026-12-06T14:00:00+03:00",
+   "end": "2026-12-06T14:15:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -82731,7 +82815,6 @@
     }
    ],
    "desc": "Начало: 11:30 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG012.HTM",
@@ -82751,7 +82834,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — пары ПП",
    "start": "2026-12-06T14:30:00+03:00",
-   "end": "2026-12-06T17:00:00+03:00",
+   "end": "2026-12-06T16:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -82767,7 +82850,6 @@
     }
    ],
    "desc": "Начало: 14:30 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG014.HTM",
@@ -82787,7 +82869,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — мужчины ПП",
    "start": "2026-12-06T16:15:00+03:00",
-   "end": "2026-12-06T18:45:00+03:00",
+   "end": "2026-12-06T19:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -82803,7 +82885,6 @@
     }
    ],
    "desc": "Начало: 16:15 МСК\nТрансляция: VK Видео",
-   "field": [],
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG016.HTM",
@@ -107935,7 +108016,8 @@
    "c": "RUS",
    "k": "",
    "was": "W",
-   "y": ""
+   "y": "",
+   "p": "ec69e24cde5d"
   },
   {
    "n": "Злата Маврова",
@@ -125411,9 +125493,9 @@
    "n": "Marian Klus",
    "c": "CZE",
    "k": "",
+   "p": "e273b54f18e9",
    "was": "M",
-   "y": "2025/26",
-   "p": "e273b54f18e9"
+   "y": "2025/26"
   },
   {
    "n": "Viktoriia Lopusova / Asaf Kazimov",
@@ -132900,6 +132982,13 @@
    "y": "2026/27"
   },
   {
+   "n": "Mehmet Uraz Ertas",
+   "c": "TUR",
+   "k": "",
+   "was": "M",
+   "y": "2026/27"
+  },
+  {
    "n": "Salma Agamova",
    "c": "TUR",
    "k": "",
@@ -132921,6 +133010,27 @@
    "y": "2026/27"
   },
   {
+   "n": "Pablo Bueno Garcia",
+   "c": "ESP",
+   "k": "",
+   "was": "M",
+   "y": "2026/27"
+  },
+  {
+   "n": "Oleksii Naidenko",
+   "c": "UKR",
+   "k": "",
+   "was": "M",
+   "y": "2026/27"
+  },
+  {
+   "n": "Nils Felix Brenner",
+   "c": "SUI",
+   "k": "",
+   "was": "M",
+   "y": "2026/27"
+  },
+  {
    "n": "Genrikh Gartung",
    "c": "GER",
    "k": "",
@@ -132939,6 +133049,13 @@
    "c": "CAN",
    "k": "",
    "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Venni Pitko",
+   "c": "FIN",
+   "k": "",
+   "was": "M",
    "y": "2026/27"
   }
  ],
@@ -135994,7 +136111,10 @@
   "Яна Анашкина": "",
   "Ярослав Нечаев": "photos/df55625c66ca78c1.jpg",
   "Ясмина Кадырова": "",
-  "Julia van Dijk": "photos/337303eecffca969.jpg"
+  "Julia van Dijk": "photos/337303eecffca969.jpg",
+  "Pablo Bueno Garcia": "photos/cd98c6b927e13deb.jpg",
+  "Nils Felix Brenner": "photos/f37999c4b1663acb.jpg",
+  "Venni Pitko": "photos/bc50e35ca35e63d0.jpg"
  },
- "rev": "bf366320efd8f6d3"
+ "rev": "4b4681ccc4c85795"
 }
