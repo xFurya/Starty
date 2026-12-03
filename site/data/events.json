@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T12:53:20.046200+00:00",
+ "checked": "2026-12-03T12:57:19.799268+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78448,7 +78448,7 @@
      "nation": "КРЛ",
      "no": 6,
      "warmup": null,
-     "place": 24,
+     "place": 25,
      "points": "43.20"
     },
     {
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 27,
+     "place": 28,
      "points": "38.42"
     },
     {
@@ -78488,7 +78488,7 @@
      "nation": "КРЛ",
      "no": 11,
      "warmup": null,
-     "place": 22,
+     "place": 23,
      "points": "45.52"
     },
     {
@@ -78538,7 +78538,7 @@
     {
      "name": "Амалия Кустова",
      "nation": "КРЛ",
-     "place": 21,
+     "place": 22,
      "points": "45.68"
     },
     {
@@ -78552,7 +78552,7 @@
     {
      "name": "Валерия Колтакова",
      "nation": "КЛЖ",
-     "place": 23,
+     "place": 24,
      "points": "44.30"
     },
     {
@@ -78616,7 +78616,7 @@
     {
      "name": "Елизавета Белова",
      "nation": "МОБ",
-     "place": 25,
+     "place": 26,
      "points": "41.04"
     },
     {
@@ -78625,7 +78625,9 @@
     },
     {
      "name": "Елизавета Смольянинова",
-     "nation": "ЛОБ"
+     "nation": "ЛОБ",
+     "place": 21,
+     "points": "49.24"
     },
     {
      "name": "Ирина Гаращук",
@@ -78674,7 +78676,7 @@
     {
      "name": "Полина Карпова",
      "nation": "МУР",
-     "place": 26,
+     "place": 27,
      "points": "38.74"
     },
     {
@@ -78873,7 +78875,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "40.18"
     },
     {
@@ -78888,7 +78890,9 @@
      "name": "Pablo Bueno Garcia",
      "nation": "ESP",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "place": 7,
+     "points": "42.96"
     },
     {
      "name": "Igor Gyula Kind",
@@ -135538,5 +135542,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "5f73c4eb0052d0b5"
+ "rev": "f638ebc0f0467814"
 }
