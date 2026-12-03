@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T08:43:09+03:00",
- "checked": "2026-12-03T08:43:09+03:00",
+ "generated": "2026-12-03T13:20:39+03:00",
+ "checked": "2026-12-03T13:20:39+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -77717,6 +77717,438 @@
    "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
   },
   {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-junior-kp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "women",
+   "level": "junior",
+   "seg": "КП",
+   "title": "Памяти Панина-Коломенкина — девушки КП",
+   "start": "2026-12-03T12:00:00+03:00",
+   "end": "2026-12-03T19:00:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241336"
+    }
+   ],
+   "desc": "Начало: 12:00 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-junior-kp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "pairs",
+   "level": "junior",
+   "seg": "КП",
+   "title": "Памяти Панина-Коломенкина — юниорские пары КП",
+   "start": "2026-12-03T19:15:00+03:00",
+   "end": "2026-12-03T20:45:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241336"
+    }
+   ],
+   "desc": "Начало: 19:15 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-junior-rt",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "dance",
+   "level": "junior",
+   "seg": "РТ",
+   "title": "Памяти Панина-Коломенкина — юниорские танцы РТ",
+   "start": "2026-12-03T21:00:00+03:00",
+   "end": "2026-12-03T23:00:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241336"
+    }
+   ],
+   "desc": "Начало: 21:00 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-junior-kp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "men",
+   "level": "junior",
+   "seg": "КП",
+   "title": "Памяти Панина-Коломенкина — юноши КП",
+   "start": "2026-12-04T10:00:00+03:00",
+   "end": "2026-12-04T14:15:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241337"
+    }
+   ],
+   "desc": "Начало: 10:00 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-junior-pp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "women",
+   "level": "junior",
+   "seg": "ПП",
+   "title": "Памяти Панина-Коломенкина — девушки ПП",
+   "start": "2026-12-04T14:30:00+03:00",
+   "end": "2026-12-04T17:30:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241337"
+    }
+   ],
+   "desc": "Начало: 14:30 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-junior-pp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "pairs",
+   "level": "junior",
+   "seg": "ПП",
+   "title": "Памяти Панина-Коломенкина — юниорские пары ПП",
+   "start": "2026-12-04T17:45:00+03:00",
+   "end": "2026-12-04T19:15:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241337"
+    }
+   ],
+   "desc": "Начало: 17:45 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-junior-pt",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "dance",
+   "level": "junior",
+   "seg": "ПТ",
+   "title": "Памяти Панина-Коломенкина — юниорские танцы ПТ",
+   "start": "2026-12-04T19:30:00+03:00",
+   "end": "2026-12-04T21:30:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241337"
+    }
+   ],
+   "desc": "Начало: 19:30 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-junior-pp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "men",
+   "level": "junior",
+   "seg": "ПП",
+   "title": "Памяти Панина-Коломенкина — юноши ПП",
+   "start": "2026-12-05T09:00:00+03:00",
+   "end": "2026-12-05T12:00:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241338"
+    }
+   ],
+   "desc": "Начало: 09:00 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-rt",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "dance",
+   "level": "senior",
+   "seg": "РТ",
+   "title": "Памяти Панина-Коломенкина — танцы РТ",
+   "start": "2026-12-05T12:30:00+03:00",
+   "end": "2026-12-05T13:30:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241338"
+    }
+   ],
+   "desc": "Начало: 12:30 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-senior-kp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "women",
+   "level": "senior",
+   "seg": "КП",
+   "title": "Памяти Панина-Коломенкина — женщины КП",
+   "start": "2026-12-05T13:45:00+03:00",
+   "end": "2026-12-05T17:45:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241338"
+    }
+   ],
+   "desc": "Начало: 13:45 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-senior-kp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "pairs",
+   "level": "senior",
+   "seg": "КП",
+   "title": "Памяти Панина-Коломенкина — пары КП",
+   "start": "2026-12-05T18:00:00+03:00",
+   "end": "2026-12-05T19:30:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241338"
+    }
+   ],
+   "desc": "Начало: 18:00 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-senior-kp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "men",
+   "level": "senior",
+   "seg": "КП",
+   "title": "Памяти Панина-Коломенкина — мужчины КП",
+   "start": "2026-12-05T19:45:00+03:00",
+   "end": "2026-12-05T21:45:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241338"
+    }
+   ],
+   "desc": "Начало: 19:45 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-pt",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "dance",
+   "level": "senior",
+   "seg": "ПТ",
+   "title": "Памяти Панина-Коломенкина — танцы ПТ",
+   "start": "2026-12-06T10:00:00+03:00",
+   "end": "2026-12-06T11:15:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241339"
+    }
+   ],
+   "desc": "Начало: 10:00 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-senior-pp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "women",
+   "level": "senior",
+   "seg": "ПП",
+   "title": "Памяти Панина-Коломенкина — женщины ПП",
+   "start": "2026-12-06T11:30:00+03:00",
+   "end": "2026-12-06T14:15:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241339"
+    }
+   ],
+   "desc": "Начало: 11:30 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-senior-pp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "pairs",
+   "level": "senior",
+   "seg": "ПП",
+   "title": "Памяти Панина-Коломенкина — пары ПП",
+   "start": "2026-12-06T14:30:00+03:00",
+   "end": "2026-12-06T16:00:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241339"
+    }
+   ],
+   "desc": "Начало: 14:30 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
+   "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-senior-pp",
+   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
+   "tournament": "Памяти Панина-Коломенкина",
+   "kind": "men",
+   "level": "senior",
+   "seg": "ПП",
+   "title": "Памяти Панина-Коломенкина — мужчины ПП",
+   "start": "2026-12-06T16:15:00+03:00",
+   "end": "2026-12-06T19:00:00+03:00",
+   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
+   "intl": false,
+   "broadcast": [
+    "VK Видео"
+   ],
+   "ours": [],
+   "athletes": [],
+   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/video-78970490_456241339"
+    }
+   ],
+   "desc": "Начало: 16:15 МСК\nТрансляция: VK Видео",
+   "proto": null
+  },
+  {
    "id": "isu:isu-grand-prix-final-2026:pairs-junior-kp",
    "tid": "isu:isu-grand-prix-final-2026",
    "tournament": "Финал Гран-при",
@@ -80256,16 +80688,6 @@
   }
  ],
  "upcoming": [
-  {
-   "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
-   "name": "Памяти Панина-Коломенкина",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
   {
    "tid": "fsr:chempionat-i-pervenstvo-szfo-2027-01-13",
    "name": "Чемпионат и первенство СЗФО",
@@ -130389,5 +130811,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "8bdaaf61d1b1fa87"
+ "rev": "b8918f10ad035ba2"
 }

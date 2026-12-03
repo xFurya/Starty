@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-c
+ hempiona-n-a-panina-kolomenkina-2026:dance-junior-rt@starty
+DTSTAMP:20261203T102039Z
+DTSTART;TZID=Europe/Moscow:20261203T210000
+DTEND;TZID=Europe/Moscow:20261203T230000
+SUMMARY:Памяти Панина-Коломенкина — юниорск
+ ие танцы РТ
+DESCRIPTION:Начало: 21:00 МСК\nТрансляция: VK Видео
+LOCATION:СПб ГБУ ДО СШОР «Академия фигурного 
+ катания»\, Санкт-Петербург
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-pamy
+ ati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:da
+ nce-junior-rt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Памяти Панина-Коломенкина — юниор
+ ские танцы РТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

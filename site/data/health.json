@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-03T08:43:09+03:00",
+ "at": "2026-12-03T13:20:39+03:00",
  "ok": false,
  "season": "2026-07-01",
  "problems": [
@@ -8,35 +8,19 @@
    "kind": "source_down",
    "source": "Golden Skate",
    "where": "",
-   "detail": "не ответил 18 полных сбора подряд: fail",
+   "detail": "не ответил 19 полных сбора подряд: fail",
    "key": "source_down:Golden Skate",
    "since": "2026-12-01T03:20:06+03:00"
-  },
-  {
-   "kind": "no_starts",
-   "source": "ФФККР",
-   "where": "Памяти Панина-Коломенкина",
-   "detail": "турнир идёт, а стартов у него нет",
-   "key": "no_starts:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
-   "since": "2026-12-02T00:20:22+03:00"
-  },
-  {
-   "kind": "schedule_unparsed",
-   "source": "ФФККР",
-   "where": "Памяти Панина-Коломенкина (https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf)",
-   "detail": "расписание найдено, разобрано строк: 0",
-   "key": "schedule_unparsed:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
-   "since": "2026-11-26T07:49:02+03:00"
   }
  ],
  "counts": {
   "Golden Skate": 39,
   "ISU": 164,
-  "ФФККР": 138,
+  "ФФККР": 154,
   "ФФКМ": 18
  },
  "fails": {
-  "Golden Skate": 18,
+  "Golden Skate": 19,
   "ISU": 0,
   "Самара": 0,
   "ФФККР": 0,
@@ -45,7 +29,7 @@
  "ref": {
   "Golden Skate": 39,
   "ISU": 164,
-  "ФФККР": 138,
+  "ФФККР": 154,
   "ФФКМ": 18
  },
  "accepted": {},
