@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T16:49:33+03:00",
- "checked": "2026-12-03T15:49:20.278267+00:00",
+ "checked": "2026-12-03T15:53:20.264487+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79211,7 +79211,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "80.91"
     }
    ],
@@ -79248,31 +79248,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Lukas Britschgi",
+     "nation": "SUI",
+     "points": "91.23"
+    },
+    {
+     "place": 2,
      "name": "Patrick Blackwell",
      "nation": "USA",
      "points": "81.14"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Николай Угожаев",
      "nation": "RUS",
      "points": "80.91"
-    },
-    {
-     "place": 3,
-     "name": "Maksim Varakin",
-     "nation": "CRO",
-     "points": "80.14"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Patrick Blackwell — 81.14\n2. Николай Угожаев — 80.91\n3. Maksim Varakin — 80.14\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Lukas Britschgi — 91.23\n2. Patrick Blackwell — 81.14\n3. Николай Угожаев — 80.91\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "David Gouveia",
      "nation": "POR",
      "no": 1,
      "warmup": 1,
-     "place": 14,
+     "place": 15,
      "points": "55.20"
     },
     {
@@ -79280,7 +79280,7 @@
      "nation": "ITA",
      "no": 2,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "63.14"
     },
     {
@@ -79288,7 +79288,7 @@
      "nation": "GEO",
      "no": 3,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "67.70"
     },
     {
@@ -79296,7 +79296,7 @@
      "nation": "USA",
      "no": 4,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "81.14"
     },
     {
@@ -79304,7 +79304,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "80.91"
     },
     {
@@ -79312,7 +79312,7 @@
      "nation": "FRA",
      "no": 6,
      "warmup": 2,
-     "place": 12,
+     "place": 13,
      "points": "57.88"
     },
     {
@@ -79320,7 +79320,7 @@
      "nation": "EST",
      "no": 9,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "79.02"
     },
     {
@@ -79328,7 +79328,7 @@
      "nation": "ITA",
      "no": 8,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "69.49"
     },
     {
@@ -79336,7 +79336,7 @@
      "nation": "MON",
      "no": 11,
      "warmup": 3,
-     "place": 9,
+     "place": 10,
      "points": "64.27"
     },
     {
@@ -79344,7 +79344,7 @@
      "nation": "ESP",
      "no": 18,
      "warmup": 4,
-     "place": 17,
+     "place": 18,
      "points": "43.01"
     },
     {
@@ -79352,7 +79352,7 @@
      "nation": "ISR",
      "no": 14,
      "warmup": 3,
-     "place": 7,
+     "place": 8,
      "points": "68.19"
     },
     {
@@ -79360,21 +79360,23 @@
      "nation": "USA",
      "no": 13,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "71.53"
     },
     {
      "name": "Lukas Britschgi",
      "nation": "SUI",
      "no": 19,
-     "warmup": 4
+     "warmup": 4,
+     "place": 1,
+     "points": "91.23"
     },
     {
      "name": "Maksim Varakin",
      "nation": "CRO",
      "no": 12,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "80.14"
     },
     {
@@ -79382,7 +79384,7 @@
      "nation": "ARM",
      "no": 15,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "55.83"
     },
     {
@@ -79396,7 +79398,7 @@
      "nation": "SUI",
      "no": 17,
      "warmup": 4,
-     "place": 18,
+     "place": 19,
      "points": "42.19"
     },
     {
@@ -79404,7 +79406,7 @@
      "nation": "KAZ",
      "no": 16,
      "warmup": 4,
-     "place": 11,
+     "place": 12,
      "points": "58.84"
     },
     {
@@ -79412,7 +79414,7 @@
      "nation": "SWE",
      "no": 7,
      "warmup": 2,
-     "place": 16,
+     "place": 17,
      "points": "45.36"
     },
     {
@@ -79420,7 +79422,7 @@
      "nation": "ESP",
      "no": 10,
      "warmup": 2,
-     "place": 15,
+     "place": 16,
      "points": "52.75"
     }
    ],
@@ -135857,5 +135859,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "64e685ea50709c02"
+ "rev": "c16aa64becaf258c"
 }
