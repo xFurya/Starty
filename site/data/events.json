@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T14:05:20.170277+00:00",
+ "checked": "2026-12-03T14:09:20.599163+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79132,14 +79132,14 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Patrick Blackwell — 81.14\n2. Николай Угожаев — 80.91\n3. Макар Николаев — 67.70\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Patrick Blackwell — 81.14\n2. Николай Угожаев — 80.91\n3. Corey Circelli — 69.49\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "David Gouveia",
      "nation": "POR",
      "no": 1,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "55.20"
     },
     {
@@ -79147,7 +79147,7 @@
      "nation": "ITA",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "63.14"
     },
     {
@@ -79155,7 +79155,7 @@
      "nation": "GEO",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "67.70"
     },
     {
@@ -79179,7 +79179,7 @@
      "nation": "FRA",
      "no": 6,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "57.88"
     },
     {
@@ -79187,14 +79187,16 @@
      "nation": "SWE",
      "no": 7,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "45.36"
     },
     {
      "name": "Corey Circelli",
      "nation": "ITA",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "69.49"
     },
     {
      "name": "Arlet Levandi",
@@ -79314,9 +79316,9 @@
     },
     {
      "place": 3,
-     "name": "Макар Николаев",
-     "nation": "GEO",
-     "points": "67.70"
+     "name": "Corey Circelli",
+     "nation": "ITA",
+     "points": "69.49"
     }
    ],
    "provisional": true
@@ -135609,5 +135611,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "2038379726355715"
+ "rev": "aa18ce297dc120c3"
 }
