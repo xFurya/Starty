@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T19:34:20+03:00",
- "checked": "2026-12-03T17:45:55.913851+00:00",
+ "checked": "2026-12-03T17:49:55.988510+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79992,14 +79992,14 @@
     "Георгий Козловский"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Iker Oyarzabal Albas — 106.52\n2. Daniel Rouco Morcillo — 101.48\n3. Raul Garcia Shibinskiy — 99.98\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
+   "desc": "Промежуточные итоги:\n1. Jan Valtera — 106.70\n2. Iker Oyarzabal Albas — 106.52\n3. Daniel Rouco Morcillo — 101.48\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
    "field": [
     {
      "name": "Dillon Judge",
      "nation": "IRL",
      "no": 1,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "86.94"
     },
     {
@@ -80013,7 +80013,7 @@
      "nation": "AND",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "99.98"
     },
     {
@@ -80021,7 +80021,7 @@
      "nation": "BUL",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "94.92"
     },
     {
@@ -80029,7 +80029,7 @@
      "nation": "ESP",
      "no": 5,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "101.48"
     },
     {
@@ -80037,7 +80037,7 @@
      "nation": "SLO",
      "no": 6,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "97.48"
     },
     {
@@ -80045,14 +80045,16 @@
      "nation": "ESP",
      "no": 7,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "106.52"
     },
     {
      "name": "Jan Valtera",
      "nation": "CZE",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "106.70"
     },
     {
      "name": "Mehmet Cenkay Karlikli",
@@ -80118,21 +80120,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Jan Valtera",
+     "nation": "CZE",
+     "points": "106.70"
+    },
+    {
+     "place": 2,
      "name": "Iker Oyarzabal Albas",
      "nation": "ESP",
      "points": "106.52"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Daniel Rouco Morcillo",
      "nation": "ESP",
      "points": "101.48"
-    },
-    {
-     "place": 3,
-     "name": "Raul Garcia Shibinskiy",
-     "nation": "AND",
-     "points": "99.98"
     }
    ],
    "provisional": true
@@ -136160,5 +136162,5 @@
   "Nils Felix Brenner": "photos/f37999c4b1663acb.jpg",
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg"
  },
- "rev": "b79399f92f5f4c3f"
+ "rev": "4353101987128908"
 }
