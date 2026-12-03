@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T14:09:20.599163+00:00",
+ "generated": "2026-12-03T16:49:33+03:00",
+ "checked": "2026-12-03T16:49:33+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78070,19 +78070,19 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "",
+     "kind": "place",
      "text": "Весь пьедестал — россияне и белорусы",
-     "kind": "place"
+     "who": ""
     },
     {
-     "who": "Варвара Стахович",
+     "kind": "score",
      "text": "Личный рекорд за КП: 71.27 (был 61.01)",
-     "kind": "score"
+     "who": "Варвара Стахович"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -78295,9 +78295,9 @@
    },
    "facts": [
     {
-     "who": "Алекс Лабович",
+     "kind": "score",
      "text": "Личный рекорд за КП: 68.89 (был 61.26)",
-     "kind": "score"
+     "who": "Алекс Лабович"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -78500,18 +78500,204 @@
      "points": "52.24"
     },
     {
+     "name": "Алиса Мильто",
+     "nation": "МСК",
+     "no": 13,
+     "warmup": null,
+     "place": 13,
+     "points": "62.18"
+    },
+    {
+     "name": "Варвара Гарибян",
+     "nation": "НВГ",
+     "no": 14,
+     "warmup": null,
+     "place": 18,
+     "points": "54.62"
+    },
+    {
+     "name": "Валерия Колтакова",
+     "nation": "КЛЖ",
+     "no": 15,
+     "warmup": null,
+     "place": 30,
+     "points": "44.30"
+    },
+    {
+     "name": "Варвара Водопьянова",
+     "nation": "СПБ",
+     "no": 16,
+     "warmup": null,
+     "place": 16,
+     "points": "56.83"
+    },
+    {
+     "name": "Амалия Кустова",
+     "nation": "КРЛ",
+     "no": 17,
+     "warmup": null,
+     "place": 28,
+     "points": "45.68"
+    },
+    {
+     "name": "Маргарита Котенёва",
+     "nation": "МЭЛ",
+     "no": 18,
+     "warmup": null,
+     "place": 21,
+     "points": "52.44"
+    },
+    {
+     "name": "Дарья Царегородцева",
+     "nation": "СПБ",
+     "no": 19,
+     "warmup": null,
+     "place": 1,
+     "points": "72.32"
+    },
+    {
+     "name": "Кристина Двуреченская",
+     "nation": "ОРЕ",
+     "no": 20,
+     "warmup": null,
+     "place": 12,
+     "points": "62.41"
+    },
+    {
+     "name": "Полина Карпова",
+     "nation": "МУР",
+     "no": 21,
+     "warmup": null,
+     "place": 34,
+     "points": "38.74"
+    },
+    {
+     "name": "Алиса Заикина",
+     "nation": "МСК",
+     "no": 22,
+     "warmup": null,
+     "place": 7,
+     "points": "65.97"
+    },
+    {
+     "name": "Лидия Голубова",
+     "nation": "СПБ",
+     "no": 23,
+     "warmup": null,
+     "place": 6,
+     "points": "65.97"
+    },
+    {
+     "name": "Екатерина Щербина",
+     "nation": "РСТ",
+     "no": 24,
+     "warmup": null,
+     "place": 11,
+     "points": "62.83"
+    },
+    {
+     "name": "Кира Кузьмина",
+     "nation": "СПБ",
+     "no": 25,
+     "warmup": null,
+     "place": 14,
+     "points": "61.57"
+    },
+    {
+     "name": "Елизавета Белова",
+     "nation": "МОБ",
+     "no": 26,
+     "warmup": null,
+     "place": 33,
+     "points": "41.04"
+    },
+    {
+     "name": "Валерия Шарапова",
+     "nation": "СПБ",
+     "no": 27,
+     "warmup": null,
+     "place": 5,
+     "points": "66.14"
+    },
+    {
+     "name": "Елизавета Смольянинова",
+     "nation": "ЛОБ",
+     "no": 28,
+     "warmup": null,
+     "place": 26,
+     "points": "49.24"
+    },
+    {
+     "name": "Вероника Кровцова",
+     "nation": "СПБ",
+     "no": 29,
+     "warmup": null,
+     "place": 19,
+     "points": "54.30"
+    },
+    {
+     "name": "Мирослава Лезина",
+     "nation": "МОБ",
+     "no": 30,
+     "warmup": null,
+     "place": 3,
+     "points": "67.85"
+    },
+    {
+     "name": "Тамара Антонова",
+     "nation": "ЛОБ",
+     "no": 31,
+     "warmup": null,
+     "place": 31,
+     "points": "43.47"
+    },
+    {
+     "name": "Маруся Канаева",
+     "nation": "МОБ",
+     "no": 32,
+     "warmup": null,
+     "place": 25,
+     "points": "49.65"
+    },
+    {
+     "name": "Елизавета Раздувалова",
+     "nation": "НВГ",
+     "no": 33,
+     "warmup": null,
+     "place": 27,
+     "points": "47.00"
+    },
+    {
+     "name": "Ева Носкова",
+     "nation": "ТВЕ",
+     "no": 34,
+     "warmup": null,
+     "place": 36,
+     "points": "36.91"
+    },
+    {
+     "name": "Анна Докукина",
+     "nation": "МСК",
+     "no": 35,
+     "warmup": null,
+     "place": 4,
+     "points": "67.59"
+    },
+    {
+     "name": "Алена Болдырева",
+     "nation": "ЯРС",
+     "no": 36,
+     "warmup": null,
+     "place": 24,
+     "points": "50.56"
+    },
+    {
      "name": "Августина Устинова",
      "nation": "ТУЛ"
     },
     {
      "name": "Александра Кузнецова",
      "nation": "ОРЛ"
-    },
-    {
-     "name": "Алена Болдырева",
-     "nation": "ЯРС",
-     "place": 24,
-     "points": "50.56"
     },
     {
      "name": "Алена Галкина",
@@ -78522,70 +78708,16 @@
      "nation": "ЯРС"
     },
     {
-     "name": "Алиса Заикина",
-     "nation": "МСК",
-     "place": 7,
-     "points": "65.97"
-    },
-    {
-     "name": "Алиса Мильто",
-     "nation": "МСК",
-     "place": 13,
-     "points": "62.18"
-    },
-    {
      "name": "Алёна Клопова",
      "nation": "СПБ"
-    },
-    {
-     "name": "Амалия Кустова",
-     "nation": "КРЛ",
-     "place": 28,
-     "points": "45.68"
-    },
-    {
-     "name": "Анна Докукина",
-     "nation": "МСК",
-     "place": 4,
-     "points": "67.59"
     },
     {
      "name": "Арина Чернобавская",
      "nation": "ИВН"
     },
     {
-     "name": "Валерия Колтакова",
-     "nation": "КЛЖ",
-     "place": 30,
-     "points": "44.30"
-    },
-    {
-     "name": "Валерия Шарапова",
-     "nation": "СПБ",
-     "place": 5,
-     "points": "66.14"
-    },
-    {
-     "name": "Варвара Водопьянова",
-     "nation": "СПБ",
-     "place": 16,
-     "points": "56.83"
-    },
-    {
-     "name": "Варвара Гарибян",
-     "nation": "НВГ",
-     "place": 18,
-     "points": "54.62"
-    },
-    {
      "name": "Варвара Кондратьева",
      "nation": "СПБ"
-    },
-    {
-     "name": "Вероника Кровцова",
-     "nation": "СПБ",
-     "place": 19,
-     "points": "54.30"
     },
     {
      "name": "Дарья Загуменная",
@@ -78604,104 +78736,20 @@
      "nation": "ЛИП"
     },
     {
-     "name": "Дарья Царегородцева",
-     "nation": "СПБ",
-     "place": 1,
-     "points": "72.32"
-    },
-    {
-     "name": "Ева Носкова",
-     "nation": "ТВЕ",
-     "place": 36,
-     "points": "36.91"
-    },
-    {
-     "name": "Екатерина Щербина",
-     "nation": "РСТ",
-     "place": 11,
-     "points": "62.83"
-    },
-    {
-     "name": "Елизавета Белова",
-     "nation": "МОБ",
-     "place": 33,
-     "points": "41.04"
-    },
-    {
-     "name": "Елизавета Раздувалова",
-     "nation": "НВГ",
-     "place": 27,
-     "points": "47.00"
-    },
-    {
-     "name": "Елизавета Смольянинова",
-     "nation": "ЛОБ",
-     "place": 26,
-     "points": "49.24"
-    },
-    {
      "name": "Ирина Гаращук",
      "nation": "МОР"
-    },
-    {
-     "name": "Кира Кузьмина",
-     "nation": "СПБ",
-     "place": 14,
-     "points": "61.57"
-    },
-    {
-     "name": "Кристина Двуреченская",
-     "nation": "ОРЕ",
-     "place": 12,
-     "points": "62.41"
-    },
-    {
-     "name": "Лидия Голубова",
-     "nation": "СПБ",
-     "place": 6,
-     "points": "65.97"
-    },
-    {
-     "name": "Маргарита Котенёва",
-     "nation": "МЭЛ",
-     "place": 21,
-     "points": "52.44"
     },
     {
      "name": "Мария Жукова",
      "nation": "НЖГ"
     },
     {
-     "name": "Маруся Канаева",
-     "nation": "МОБ",
-     "place": 25,
-     "points": "49.65"
-    },
-    {
-     "name": "Мирослава Лезина",
-     "nation": "МОБ",
-     "place": 3,
-     "points": "67.85"
-    },
-    {
      "name": "Полина Бершадская",
      "nation": "СПБ"
     },
     {
-     "name": "Полина Карпова",
-     "nation": "МУР",
-     "place": 34,
-     "points": "38.74"
-    },
-    {
      "name": "София Пашко",
      "nation": "СПБ"
-    },
-    {
-     "name": "Тамара Антонова",
-     "nation": "ЛОБ",
-     "place": 31,
-     "points": "43.47"
     },
     {
      "name": "Ульяна Бессонова",
@@ -78723,42 +78771,42 @@
     "cat": null,
     "first": null,
     "names": {
+     "Дарья Денисовна ЦАРЕГОРОДЦЕВА": "Дарья Царегородцева",
      "Софья Дмитриевна ФЕДОТОВА": "Софья Федотова",
+     "Мирослава Дмитриевна ЛЕЗИНА": "Мирослава Лезина",
+     "Анна Андреевна ДОКУКИНА": "Анна Докукина",
+     "Валерия Артемовна ШАРАПОВА": "Валерия Шарапова",
+     "Лидия Александровна ГОЛУБОВА": "Лидия Голубова",
+     "Алиса Степановна ЗАИКИНА": "Алиса Заикина",
      "Елизавета Александровна КРЫЛОВА": "Елизавета Крылова",
      "Диана Вадимовна МИЛЬТО": "Диана Мильто",
      "Валерия Алексеевна ФЕДОТОВА": "Валерия Федотова",
+     "Екатерина Ивановна ЩЕРБИНА": "Екатерина Щербина",
+     "Кристина Алексеевна ДВУРЕЧЕНСКАЯ": "Кристина Двуреченская",
+     "Алиса Вадимовна МИЛЬТО": "Алиса Мильто",
+     "Кира Дмитриевна КУЗЬМИНА": "Кира Кузьмина",
      "Маргарита Максимовна РУЧИНА": "Маргарита Ручина",
+     "Варвара Вячеславовна ВОДОПЬЯНОВА": "Варвара Водопьянова",
      "Юлия Вячеславовна КУЛЕШОВА": "Юлия Кулешова",
+     "Варвара Владимировна ГАРИБЯН": "Варвара Гарибян",
+     "Вероника Владимировна КРОВЦОВА": "Вероника Кровцова",
      "Карина Игоревна СОБОЛЕВА": "Карина Соболева",
+     "Маргарита Антоновна КОТЕНЁВА": "Маргарита Котенёва",
      "Ирина Андреевна ЩЕГЛОВА": "Ирина Щеглова",
      "Екатерина Алексеевна ЧИЧИЛИМОВА": "Екатерина Чичилимова",
-     "Елизавета Константиновна ПОЛЯКОВА": "Елизавета Полякова",
-     "Ульяна Денисовна КРЫЛОВА": "Ульяна Крылова",
-     "София Васильевна САМУЙЛИК": "София Самуйлик",
-     "Алиса Вадимовна МИЛЬТО": "Алиса Мильто",
-     "Варвара Владимировна ГАРИБЯН": "Варвара Гарибян",
-     "Валерия Романовна КОЛТАКОВА": "Валерия Колтакова",
-     "Варвара Вячеславовна ВОДОПЬЯНОВА": "Варвара Водопьянова",
-     "Амалия Дмитриевна КУСТОВА": "Амалия Кустова",
-     "Маргарита Антоновна КОТЕНЁВА": "Маргарита Котенёва",
-     "Дарья Денисовна ЦАРЕГОРОДЦЕВА": "Дарья Царегородцева",
-     "Кристина Алексеевна ДВУРЕЧЕНСКАЯ": "Кристина Двуреченская",
-     "Полина Алексеевна КАРПОВА": "Полина Карпова",
-     "Алиса Степановна ЗАИКИНА": "Алиса Заикина",
-     "Лидия Александровна ГОЛУБОВА": "Лидия Голубова",
-     "Екатерина Ивановна ЩЕРБИНА": "Екатерина Щербина",
-     "Кира Дмитриевна КУЗЬМИНА": "Кира Кузьмина",
-     "Елизавета Антоновна БЕЛОВА": "Елизавета Белова",
-     "Валерия Артемовна ШАРАПОВА": "Валерия Шарапова",
-     "Елизавета Дмитриевна СМОЛЬЯНИНОВА": "Елизавета Смольянинова",
-     "Вероника Владимировна КРОВЦОВА": "Вероника Кровцова",
-     "Мирослава Дмитриевна ЛЕЗИНА": "Мирослава Лезина",
-     "Тамара Александровна АНТОНОВА": "Тамара Антонова",
-     "Маруся Романовна КАНАЕВА": "Маруся Канаева",
-     "Елизавета Валерьевна РАЗДУВАЛОВА": "Елизавета Раздувалова",
-     "Ева Евгеньевна НОСКОВА": "Ева Носкова",
-     "Анна Андреевна ДОКУКИНА": "Анна Докукина",
      "Алена Евгеньевна БОЛДЫРЕВА": "Алена Болдырева",
+     "Маруся Романовна КАНАЕВА": "Маруся Канаева",
+     "Елизавета Дмитриевна СМОЛЬЯНИНОВА": "Елизавета Смольянинова",
+     "Елизавета Валерьевна РАЗДУВАЛОВА": "Елизавета Раздувалова",
+     "Амалия Дмитриевна КУСТОВА": "Амалия Кустова",
+     "Елизавета Константиновна ПОЛЯКОВА": "Елизавета Полякова",
+     "Валерия Романовна КОЛТАКОВА": "Валерия Колтакова",
+     "Тамара Александровна АНТОНОВА": "Тамара Антонова",
+     "Ульяна Денисовна КРЫЛОВА": "Ульяна Крылова",
+     "Елизавета Антоновна БЕЛОВА": "Елизавета Белова",
+     "Полина Алексеевна КАРПОВА": "Полина Карпова",
+     "София Васильевна САМУЙЛИК": "София Самуйлик",
+     "Ева Евгеньевна НОСКОВА": "Ева Носкова",
      "Мария Михайловна ЖУКОВА": "Мария Жукова",
      "Арина Владимировна ЧЕРНОБАВСКАЯ": "Арина Чернобавская",
      "Дарья Михайловна ЗАГУМЕННАЯ": "Дарья Загуменная",
@@ -78844,6 +78892,26 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Felix Haoyu Zeng",
+     "nation": "GER",
+     "points": "60.68"
+    },
+    {
+     "place": 2,
+     "name": "Konstantin Smirnov",
+     "nation": "ARM",
+     "points": "60.35"
+    },
+    {
+     "place": 3,
+     "name": "Michelangelo Caprano",
+     "nation": "GER",
+     "points": "59.50"
+    }
+   ],
    "desc": "Промежуточные итоги:\n1. Felix Haoyu Zeng — 60.68\n2. Konstantin Smirnov — 60.35\n3. Michelangelo Caprano — 59.50\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
    "field": [
     {
@@ -78959,48 +79027,22 @@
      "points": "55.30"
     },
     {
-     "name": "David Escribano Salvador",
-     "nation": "ESP",
-     "no": 16,
-     "warmup": 4,
-     "place": 9,
-     "points": "51.43"
-    },
-    {
      "name": "Anton Erkama",
      "nation": "FIN",
      "no": 17,
      "warmup": 4
     },
     {
-     "name": "Louis Mallane",
-     "nation": "USA",
-     "no": 18,
-     "warmup": 4
-    },
-    {
-     "name": "Ильяс Халиуллин",
-     "nation": "RUS",
-     "no": 19,
-     "warmup": 4
-    },
-    {
-     "name": "Venni Pitko",
-     "nation": "FIN",
-     "no": 20,
-     "warmup": 4
-    },
-    {
-     "name": "Mehmet Uraz Ertas",
-     "nation": "TUR",
-     "no": 21,
+     "name": "Arturo Alonso Fernandez",
+     "nation": "ESP",
+     "no": 25,
      "warmup": 5
     },
     {
-     "name": "Matias Heinonen",
-     "nation": "FIN",
-     "no": 22,
-     "warmup": 5
+     "name": "David Escribano Salvador",
+     "nation": "ESP",
+     "no": 16,
+     "warmup": 4
     },
     {
      "name": "Kaan Sanal",
@@ -79009,38 +79051,68 @@
      "warmup": 5
     },
     {
+     "name": "Louis Mallane",
+     "nation": "USA",
+     "no": 18,
+     "warmup": 4
+    },
+    {
+     "name": "Matias Heinonen",
+     "nation": "FIN",
+     "no": 22,
+     "warmup": 5
+    },
+    {
+     "name": "Mehmet Uraz Ertas",
+     "nation": "TUR",
+     "no": 21,
+     "warmup": 5
+    },
+    {
+     "name": "Venni Pitko",
+     "nation": "FIN",
+     "no": 20,
+     "warmup": 4
+    },
+    {
      "name": "Василий Бараховский",
      "nation": "BLR",
      "no": 24,
      "warmup": 5
     },
     {
-     "name": "Arturo Alonso Fernandez",
-     "nation": "ESP",
-     "no": 25,
-     "warmup": 5
+     "name": "Ильяс Халиуллин",
+     "nation": "RUS",
+     "no": 19,
+     "warmup": 4
     }
    ],
+   "absences": {
+    "Denis Krouglov": {
+     "status": "WD"
+    }
+   },
+   "provisional": true,
    "live": {
     "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
     "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG007.htm",
     "cat": null,
     "first": null,
     "names": {
-     "Leon LO": "Leon Lo",
-     "Marian KLUS": "Marian Klus",
-     "Nils Felix BRENNER": "Nils Felix Brenner",
-     "Konstantin SMIRNOV": "Konstantin Smirnov",
-     "Dominik DRNZIK": "Dominik Drnzik",
-     "Oleksii NAIDENKO": "Oleksii Naidenko",
-     "Pavel GAVDIS": "Павел Гавдис",
-     "Pablo BUENO GARCIA": "Pablo Bueno Garcia",
-     "Igor Gyula KIND": "Igor Gyula Kind",
-     "Robert WILDT": "Robert Wildt",
      "Felix Haoyu ZENG": "Felix Haoyu Zeng",
+     "Konstantin SMIRNOV": "Konstantin Smirnov",
      "Michelangelo CAPRANO": "Michelangelo Caprano",
      "Alek TANKOVIC": "Alek Tankovic",
+     "Leon LO": "Leon Lo",
      "Oscar OLIVER": "Oscar Oliver",
+     "Robert WILDT": "Robert Wildt",
+     "Dominik DRNZIK": "Dominik Drnzik",
+     "Pavel GAVDIS": "Павел Гавдис",
+     "Nils Felix BRENNER": "Nils Felix Brenner",
+     "Marian KLUS": "Marian Klus",
+     "Igor Gyula KIND": "Igor Gyula Kind",
+     "Pablo BUENO GARCIA": "Pablo Bueno Garcia",
+     "Oleksii NAIDENKO": "Oleksii Naidenko",
      "David ESCRIBANO SALVADOR": "David Escribano Salvador",
      "Anton ERKAMA": "Anton Erkama",
      "Louis MALLANE": "Louis Mallane",
@@ -79054,28 +79126,7 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Felix Haoyu Zeng",
-     "nation": "GER",
-     "points": "60.68"
-    },
-    {
-     "place": 2,
-     "name": "Konstantin Smirnov",
-     "nation": "ARM",
-     "points": "60.35"
-    },
-    {
-     "place": 3,
-     "name": "Michelangelo Caprano",
-     "nation": "GER",
-     "points": "59.50"
-    }
-   ],
-   "provisional": true
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "isu:isu-cs-golden-spin-of-zagreb:men-senior-kp",
@@ -79086,7 +79137,7 @@
    "seg": "КП",
    "title": "CS Golden Spin of Zagreb — мужчины КП",
    "start": "2026-12-03T16:00:00+03:00",
-   "end": "2026-12-03T18:55:00+03:00",
+   "end": "2026-12-03T18:51:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -79132,14 +79183,34 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Patrick Blackwell — 81.14\n2. Николай Угожаев — 80.91\n3. Corey Circelli — 69.49\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Patrick Blackwell",
+     "nation": "USA",
+     "points": "81.14"
+    },
+    {
+     "place": 2,
+     "name": "Николай Угожаев",
+     "nation": "RUS",
+     "points": "80.91"
+    },
+    {
+     "place": 3,
+     "name": "Макар Николаев",
+     "nation": "GEO",
+     "points": "67.70"
+    }
+   ],
+   "desc": "Промежуточные итоги:\n1. Patrick Blackwell — 81.14\n2. Николай Угожаев — 80.91\n3. Макар Николаев — 67.70\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "David Gouveia",
      "nation": "POR",
      "no": 1,
      "warmup": 1,
-     "place": 7,
+     "place": 6,
      "points": "55.20"
     },
     {
@@ -79179,16 +79250,14 @@
      "nation": "FRA",
      "no": 6,
      "warmup": 2,
-     "place": 6,
+     "place": 5,
      "points": "57.88"
     },
     {
-     "name": "Oliver Praetorius",
-     "nation": "SWE",
-     "no": 7,
-     "warmup": 2,
-     "place": 8,
-     "points": "45.36"
+     "name": "Arlet Levandi",
+     "nation": "EST",
+     "no": 9,
+     "warmup": 2
     },
     {
      "name": "Corey Circelli",
@@ -79199,27 +79268,21 @@
      "points": "69.49"
     },
     {
-     "name": "Arlet Levandi",
-     "nation": "EST",
-     "no": 9,
-     "warmup": 2
-    },
-    {
-     "name": "Pablo Garcia",
-     "nation": "ESP",
-     "no": 10,
-     "warmup": 2
-    },
-    {
      "name": "Davide Lewton Brain",
      "nation": "MON",
      "no": 11,
      "warmup": 3
     },
     {
-     "name": "Maksim Varakin",
-     "nation": "CRO",
-     "no": 12,
+     "name": "Guiu Oliver",
+     "nation": "ESP",
+     "no": 18,
+     "warmup": 4
+    },
+    {
+     "name": "Lev Vinokur",
+     "nation": "ISR",
+     "no": 14,
      "warmup": 3
     },
     {
@@ -79229,9 +79292,15 @@
      "warmup": 3
     },
     {
-     "name": "Lev Vinokur",
-     "nation": "ISR",
-     "no": 14,
+     "name": "Lukas Britschgi",
+     "nation": "SUI",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Maksim Varakin",
+     "nation": "CRO",
+     "no": 12,
      "warmup": 3
     },
     {
@@ -79241,9 +79310,9 @@
      "warmup": 3
     },
     {
-     "name": "Oleg Melnikov",
-     "nation": "KAZ",
-     "no": 16,
+     "name": "Nico Steffen",
+     "nation": "SUI",
+     "no": 20,
      "warmup": 4
     },
     {
@@ -79253,36 +79322,37 @@
      "warmup": 4
     },
     {
-     "name": "Guiu Oliver",
+     "name": "Oleg Melnikov",
+     "nation": "KAZ",
+     "no": 16,
+     "warmup": 4
+    },
+    {
+     "name": "Oliver Praetorius",
+     "nation": "SWE",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Pablo Garcia",
      "nation": "ESP",
-     "no": 18,
-     "warmup": 4
-    },
-    {
-     "name": "Lukas Britschgi",
-     "nation": "SUI",
-     "no": 19,
-     "warmup": 4
-    },
-    {
-     "name": "Nico Steffen",
-     "nation": "SUI",
-     "no": 20,
-     "warmup": 4
+     "no": 10,
+     "warmup": 2
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://www.croskate.hr/cscro2026/index.htm",
     "seg": "https://www.croskate.hr/cscro2026/SEG001.htm",
     "cat": null,
     "first": null,
     "names": {
-     "David GOUVEIA": "David Gouveia",
-     "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
-     "Makar NIKOLAEV": "Макар Николаев",
      "Patrick BLACKWELL": "Patrick Blackwell",
      "Nikolai UGOZHAEV": "Николай Угожаев",
+     "Makar NIKOLAEV": "Макар Николаев",
+     "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
      "Xavier VAUCLIN": "Xavier Vauclin",
+     "David GOUVEIA": "David Gouveia",
      "Oliver PRAETORIUS": "Oliver Praetorius",
      "Corey CIRCELLI": "Corey Circelli",
      "Arlet LEVANDI": "Arlet Levandi",
@@ -79300,28 +79370,7 @@
     },
     "basis": null
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Patrick Blackwell",
-     "nation": "USA",
-     "points": "81.14"
-    },
-    {
-     "place": 2,
-     "name": "Николай Угожаев",
-     "nation": "RUS",
-     "points": "80.91"
-    },
-    {
-     "place": 3,
-     "name": "Corey Circelli",
-     "nation": "ITA",
-     "points": "69.49"
-    }
-   ],
-   "provisional": true
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
    "id": "isu:santa-claus-cup-3:women-senior-kp",
@@ -79551,7 +79600,7 @@
    "seg": "КП",
    "title": "CS Golden Spin of Zagreb — пары КП",
    "start": "2026-12-03T19:30:00+03:00",
-   "end": "2026-12-03T20:40:00+03:00",
+   "end": "2026-12-03T20:36:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -79561,12 +79610,14 @@
     {
      "name": "Екатерина Чикмарёва / Матвей Янченков",
      "nation": "RUS",
+     "time": "19:43",
      "no": 2,
      "warmup": 1
     },
     {
      "name": "Таисия Щербинина / Артём Петров",
      "nation": "RUS",
+     "time": "20:09",
      "no": 5,
      "warmup": 2
     }
@@ -79589,53 +79640,61 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Екатерина Чикмарёва / Матвей Янченков — 2-й (разминка 1)\n• Таисия Щербинина / Артём Петров — 5-й (разминка 2)\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Россияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
      "nation": "CZE",
+     "time": "19:36",
      "no": 1,
      "warmup": 1
     },
     {
      "name": "Екатерина Чикмарёва / Матвей Янченков",
      "nation": "RUS",
+     "time": "19:43",
      "no": 2,
      "warmup": 1
     },
     {
      "name": "Irma Caldara / Riccardo Maglio",
      "nation": "ITA",
+     "time": "19:49",
      "no": 3,
      "warmup": 1
     },
     {
      "name": "Vivienne Contarino / Maxim Knorr",
      "nation": "ITA",
+     "time": "19:56",
      "no": 4,
      "warmup": 1
     },
     {
      "name": "Таисия Щербинина / Артём Петров",
      "nation": "RUS",
+     "time": "20:09",
      "no": 5,
      "warmup": 2
     },
     {
      "name": "Laura Gauch / Linus Mager",
      "nation": "SUI",
+     "time": "20:15",
      "no": 6,
      "warmup": 2
     },
     {
      "name": "Irina Napolitano / Edoardo Comi",
      "nation": "ITA",
+     "time": "20:22",
      "no": 7,
      "warmup": 2
     },
     {
      "name": "Julia Lang / Filippo Clerici",
      "nation": "HUN",
+     "time": "20:28",
      "no": 8,
      "warmup": 2
     }
@@ -79943,7 +80002,7 @@
    "seg": "РТ",
    "title": "CS Golden Spin of Zagreb — танцы РТ",
    "start": "2026-12-03T22:30:00+03:00",
-   "end": "2026-12-03T23:40:00+03:00",
+   "end": "2026-12-03T23:41:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -79953,18 +80012,21 @@
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
+     "time": "23:14",
      "no": 6,
      "warmup": 2
     },
     {
      "name": "Милана Кузьмина / Дмитрий Студеникин",
      "nation": "RUS",
+     "time": "23:21",
      "no": 7,
      "warmup": 2
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
+     "time": "23:27",
      "no": 8,
      "warmup": 2
     }
@@ -79988,59 +80050,68 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Анна Щербакова / Егор Гончаров — 6-й (разминка 2)\n• Милана Кузьмина / Дмитрий Студеникин — 7-й (разминка 2)\n• Елизавета Шичина / Павел Дрозд — 8-й (разминка 2)\n\nНачало: 22:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Россияне:\n• Анна Щербакова / Егор Гончаров — 23:14\n• Милана Кузьмина / Дмитрий Студеникин — 23:21\n• Елизавета Шичина / Павел Дрозд — 23:27\n\nНачало: 22:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Milla Ruud Reitan / Nikolaj Majorov",
      "nation": "SWE",
+     "time": "22:35",
      "no": 1,
      "warmup": 1
     },
     {
      "name": "Oona Brown / Gage Brown",
      "nation": "USA",
+     "time": "22:42",
      "no": 2,
      "warmup": 1
     },
     {
      "name": "Leah Neset / Artem Markelov",
      "nation": "USA",
+     "time": "22:48",
      "no": 3,
      "warmup": 1
     },
     {
      "name": "Mariia Ignateva / Danijil Leonyidovics Szemko",
      "nation": "HUN",
+     "time": "22:55",
      "no": 4,
      "warmup": 1
     },
     {
      "name": "Gabriela Palomeque / Tanner White",
      "nation": "ECU",
+     "time": "23:07",
      "no": 5,
      "warmup": 2
     },
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
+     "time": "23:14",
      "no": 6,
      "warmup": 2
     },
     {
      "name": "Милана Кузьмина / Дмитрий Студеникин",
      "nation": "RUS",
+     "time": "23:21",
      "no": 7,
      "warmup": 2
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
+     "time": "23:27",
      "no": 8,
      "warmup": 2
     },
     {
      "name": "Marie-Jade Lauriault / Romain le Gac",
      "nation": "CAN",
+     "time": "23:34",
      "no": 9,
      "warmup": 2
     }
@@ -80583,7 +80654,7 @@
    "seg": "КП",
    "title": "CS Golden Spin of Zagreb — женщины КП",
    "start": "2026-12-04T15:45:00+03:00",
-   "end": "2026-12-04T20:00:00+03:00",
+   "end": "2026-12-04T19:56:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -80593,12 +80664,14 @@
     {
      "name": "Анна Фролова",
      "nation": "RUS",
+     "time": "16:04",
      "no": 3,
      "warmup": 1
     },
     {
      "name": "Камилла Нелюбова",
      "nation": "RUS",
+     "time": "18:36",
      "no": 21,
      "warmup": 4
     }
@@ -80642,179 +80715,208 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Анна Фролова — 3-й (разминка 1)\n• Камилла Нелюбова — 21-й (разминка 4)\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Россияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Yelyzaveta Babenko",
      "nation": "UKR",
+     "time": "15:51",
      "no": 1,
      "warmup": 1
     },
     {
      "name": "Maxine Bautista",
      "nation": "PHI",
+     "time": "15:58",
      "no": 2,
      "warmup": 1
     },
     {
      "name": "Анна Фролова",
      "nation": "RUS",
+     "time": "16:04",
      "no": 3,
      "warmup": 1
     },
     {
      "name": "Ana Scepanovic",
      "nation": "SRB",
+     "time": "16:11",
      "no": 4,
      "warmup": 1
     },
     {
      "name": "Selma Valitalo",
      "nation": "FIN",
+     "time": "16:17",
      "no": 5,
      "warmup": 1
     },
     {
      "name": "Lucia Jackova",
      "nation": "SVK",
+     "time": "16:30",
      "no": 6,
      "warmup": 2
     },
     {
      "name": "Iida Karhunen",
      "nation": "FIN",
+     "time": "16:37",
      "no": 7,
      "warmup": 2
     },
     {
      "name": "Livia Kaiser",
      "nation": "SUI",
+     "time": "16:43",
      "no": 8,
      "warmup": 2
     },
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
+     "time": "16:50",
      "no": 9,
      "warmup": 2
     },
     {
      "name": "Ula Zadnikar",
      "nation": "SLO",
+     "time": "16:56",
      "no": 10,
      "warmup": 2
     },
     {
      "name": "Sarina Joos",
      "nation": "ITA",
+     "time": "17:03",
      "no": 11,
      "warmup": 2
     },
     {
      "name": "Nataly Langerbaur",
      "nation": "EST",
+     "time": "17:31",
      "no": 12,
      "warmup": 3
     },
     {
      "name": "Jolanda Vos",
      "nation": "NED",
+     "time": "17:37",
      "no": 13,
      "warmup": 3
     },
     {
      "name": "Sarah Everhardt",
      "nation": "USA",
+     "time": "17:44",
      "no": 14,
      "warmup": 3
     },
     {
      "name": "Mariia Arutiunian",
      "nation": "ARM",
+     "time": "17:50",
      "no": 15,
      "warmup": 3
     },
     {
      "name": "Michelle Dicicco",
      "nation": "ARG",
+     "time": "17:57",
      "no": 16,
      "warmup": 3
     },
     {
      "name": "Gioia Fiori",
      "nation": "ITA",
+     "time": "18:03",
      "no": 17,
      "warmup": 3
     },
     {
      "name": "Olga Mikutina",
      "nation": "AUT",
+     "time": "18:16",
      "no": 18,
      "warmup": 4
     },
     {
      "name": "Flora Marie Schaller",
      "nation": "AUT",
+     "time": "18:23",
      "no": 19,
      "warmup": 4
     },
     {
      "name": "Elena Agostinelli",
      "nation": "ITA",
+     "time": "18:29",
      "no": 20,
      "warmup": 4
     },
     {
      "name": "Камилла Нелюбова",
      "nation": "RUS",
+     "time": "18:36",
      "no": 21,
      "warmup": 4
     },
     {
      "name": "Michelle Edgina Axille",
      "nation": "INA",
+     "time": "18:42",
      "no": 22,
      "warmup": 4
     },
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
+     "time": "18:49",
      "no": 23,
      "warmup": 4
     },
     {
      "name": "Sara Franzi",
      "nation": "SUI",
+     "time": "19:17",
      "no": 24,
      "warmup": 5
     },
     {
      "name": "Eugenia Sekulovski",
      "nation": "SUI",
+     "time": "19:23",
      "no": 25,
      "warmup": 5
     },
     {
      "name": "Mariia Kryzhova",
      "nation": "SRB",
+     "time": "19:30",
      "no": 26,
      "warmup": 5
     },
     {
      "name": "Marietta Atkins",
      "nation": "POL",
+     "time": "19:36",
      "no": 27,
      "warmup": 5
     },
     {
      "name": "Oona Ounasvuori",
      "nation": "FIN",
+     "time": "19:43",
      "no": 28,
      "warmup": 5
     },
     {
      "name": "Zala Grum",
      "nation": "SLO",
+     "time": "19:49",
      "no": 29,
      "warmup": 5
     }
@@ -107547,7 +107649,8 @@
   {
    "n": "Ярослава Князева",
    "c": "BLR",
-   "k": "W"
+   "k": "W",
+   "p": "12d2fa1204f7"
   },
   {
    "n": "Ясмина Кадырова",
@@ -121619,7 +121722,8 @@
    "c": "CZE",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "781b6838e10c"
   },
   {
    "n": "Mayuka Sueess",
@@ -121698,7 +121802,8 @@
    "c": "HUN",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "a8be2bbed4cb"
   },
   {
    "n": "Temirlan Yakiyaev",
@@ -121772,7 +121877,8 @@
    "c": "RUS",
    "k": "",
    "was": "m",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "3f82e493d1fe"
   },
   {
    "n": "Anna Ruis / Andrew Cayden Evert",
@@ -132536,6 +132642,20 @@
    "y": "2026/27"
   },
   {
+   "n": "Leonora Victoria Krueger",
+   "c": "SUI",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
+   "n": "Dot Bervoets",
+   "c": "BEL",
+   "k": "",
+   "was": "W",
+   "y": "2026/27"
+  },
+  {
    "n": "Genrikh Gartung",
    "c": "GER",
    "k": "",
@@ -132554,6 +132674,13 @@
    "c": "CAN",
    "k": "",
    "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Agnessa Matisen",
+   "c": "EST",
+   "k": "",
+   "was": "W",
    "y": "2026/27"
   }
  ],
@@ -135611,5 +135738,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "aa18ce297dc120c3"
+ "rev": "d9b89195a4d8a037"
 }
