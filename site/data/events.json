@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T19:34:20+03:00",
- "checked": "2026-12-03T17:09:57.048437+00:00",
+ "checked": "2026-12-03T17:17:56.176672+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79804,7 +79804,9 @@
      "nation": "RUS",
      "time": "20:09",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "69.35"
     }
    ],
    "athletes": [
@@ -79834,25 +79836,25 @@
     },
     {
      "place": 2,
-     "name": "Irma Caldara / Riccardo Maglio",
-     "nation": "ITA",
-     "points": "58.10"
+     "name": "Таисия Щербинина / Артём Петров",
+     "nation": "RUS",
+     "points": "69.35"
     },
     {
      "place": 3,
-     "name": "Debora Anna Cohen / Lukas Vochozka",
-     "nation": "CZE",
-     "points": "55.03"
+     "name": "Irma Caldara / Riccardo Maglio",
+     "nation": "ITA",
+     "points": "58.10"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Екатерина Чикмарёва / Матвей Янченков — 74.24\n2. Irma Caldara / Riccardo Maglio — 58.10\n3. Debora Anna Cohen / Lukas Vochozka — 55.03\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Екатерина Чикмарёва / Матвей Янченков — 74.24\n2. Таисия Щербинина / Артём Петров — 69.35\n3. Irma Caldara / Riccardo Maglio — 58.10\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "55.03",
      "time": "19:36"
     },
@@ -79869,7 +79871,7 @@
      "time": "19:49",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "58.10"
     },
     {
@@ -79892,7 +79894,7 @@
      "time": "19:56",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "42.90"
     },
     {
@@ -79909,7 +79911,9 @@
      "nation": "RUS",
      "time": "20:09",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "69.35"
     }
    ],
    "provisional": true,
@@ -79976,14 +79980,14 @@
     "Георгий Козловский"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Raul Garcia Shibinskiy — 99.98\n2. Dillon Judge — 86.94\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
+   "desc": "Промежуточные итоги:\n1. Raul Garcia Shibinskiy — 99.98\n2. Larry Loupolover — 94.92\n3. Dillon Judge — 86.94\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
    "field": [
     {
      "name": "Dillon Judge",
      "nation": "IRL",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "86.94"
     },
     {
@@ -80004,7 +80008,9 @@
      "name": "Larry Loupolover",
      "nation": "BUL",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "94.92"
     },
     {
      "name": "Daniel Rouco Morcillo",
@@ -80100,6 +80106,12 @@
     },
     {
      "place": 2,
+     "name": "Larry Loupolover",
+     "nation": "BUL",
+     "points": "94.92"
+    },
+    {
+     "place": 3,
      "name": "Dillon Judge",
      "nation": "IRL",
      "points": "86.94"
@@ -136130,5 +136142,5 @@
   "Nils Felix Brenner": "photos/f37999c4b1663acb.jpg",
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg"
  },
- "rev": "82e16e11db0aa377"
+ "rev": "8f33c86fdd6985a4"
 }
