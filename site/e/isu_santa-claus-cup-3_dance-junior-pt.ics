@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:dance-junior-pt@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261206T182000
+DTEND;TZID=Europe/Moscow:20261206T210000
+SUMMARY:Ice Classic — юниорские танцы ПТ
+DESCRIPTION:Россияне:\n• Милана Жабина / Вениам
+ ин Башуров\n• Полина Тихонова / Матвей Лы
+ сов\n\nНачало: 18:20 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:dance-junior-p
+ t
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — юниорские танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

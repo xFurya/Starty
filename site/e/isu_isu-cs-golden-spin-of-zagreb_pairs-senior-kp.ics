@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:pairs-senior-kp@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261203T193000
+DTEND;TZID=Europe/Moscow:20261203T204000
+SUMMARY:CS Golden Spin of Zagreb — пары КП
+DESCRIPTION:Россияне:\n• Екатерина Чикмарёва / 
+ Матвей Янченков — 2-й (разминка 1)\n• Таис
+ ия Щербинина / Артём Петров — 5-й (разминк
+ а 2)\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:pai
+ rs-senior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — пары КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

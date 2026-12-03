@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T13:20:39+03:00",
- "checked": "2026-12-03T13:20:39+03:00",
+ "generated": "2026-12-03T13:45:41+03:00",
+ "checked": "2026-12-03T13:45:41+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -77717,6 +77717,592 @@
    "proto": "fsr_vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmurtii-2026.json"
   },
   {
+   "id": "isu:santa-claus-cup-3:women-junior-kp",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "women",
+   "level": "junior",
+   "seg": "КП",
+   "title": "Ice Classic — девушки КП",
+   "start": "2026-12-02T17:38:00+03:00",
+   "end": "2026-12-02T21:38:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Виктория Стрельцова",
+     "nation": "RUS",
+     "no": 12,
+     "warmup": null,
+     "place": 1,
+     "points": "73.83"
+    },
+    {
+     "name": "Ярослава Князева",
+     "nation": "BLR",
+     "no": 20,
+     "warmup": null,
+     "place": 3,
+     "points": "65.85"
+    },
+    {
+     "name": "Варвара Стахович",
+     "nation": "BLR",
+     "no": 24,
+     "warmup": null,
+     "place": 2,
+     "points": "71.27"
+    }
+   ],
+   "athletes": [
+    "Adelina Voroteliak",
+    "Agnessa Matisen",
+    "Angela Urvashi Norin",
+    "Annika Pellonmaa",
+    "Catherine Pinkerton",
+    "Dorina Szigeti",
+    "Dot Bervoets",
+    "Elen Krivankova",
+    "Elisabeth Dibbern",
+    "Eloisa Merino-sola",
+    "Emma Cerkalova",
+    "Hanna Elteto",
+    "Lajla Mucic",
+    "Lelle Agota Molnar",
+    "Leonora Victoria Krueger",
+    "Leyla Cetin",
+    "Lilou Remeysen",
+    "Marissa Schulz",
+    "Mariya Sosnovskaya",
+    "Rachel Samiri",
+    "Saoirse O'sullivan",
+    "Teresa Naia Eder",
+    "Zlata Saprina",
+    "Амалия Насыбуллина",
+    "Варвара Стахович",
+    "Виктория Стрельцова",
+    "Ярослава Князева"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Виктория Стрельцова",
+     "nation": "RUS",
+     "points": "73.83"
+    },
+    {
+     "place": 2,
+     "name": "Варвара Стахович",
+     "nation": "BLR",
+     "points": "71.27"
+    },
+    {
+     "place": 3,
+     "name": "Ярослава Князева",
+     "nation": "BLR",
+     "points": "65.85"
+    }
+   ],
+   "desc": "Итог:\n1. Виктория Стрельцова — 73.83\n2. Варвара Стахович — 71.27\n3. Ярослава Князева — 65.85\n\nПримечательное:\n• Виктория Стрельцова — Тройной аксель\n• Варвара Стахович — Личный рекорд за КП: 71.27 (был 61.01)\n• Весь пьедестал — россияне и белорусы\n\nРоссияне:\n• Виктория Стрельцова — 12-й\n• Ярослава Князева — 20-й\n• Варвара Стахович — 24-й\n\nНачало: 17:38 МСК",
+   "field": [
+    {
+     "name": "Mariya Sosnovskaya",
+     "nation": "KAZ",
+     "no": 1,
+     "warmup": null,
+     "place": 16,
+     "points": "43.66"
+    },
+    {
+     "name": "Emma Cerkalova",
+     "nation": "SVK",
+     "no": 2,
+     "warmup": null,
+     "place": 11,
+     "points": "52.49"
+    },
+    {
+     "name": "Zlata Saprina",
+     "nation": "KGZ",
+     "no": 4,
+     "warmup": null,
+     "place": 6,
+     "points": "57.12"
+    },
+    {
+     "name": "Elen Krivankova",
+     "nation": "CZE",
+     "no": 5,
+     "warmup": null,
+     "place": 17,
+     "points": "43.17"
+    },
+    {
+     "name": "Hanna Elteto",
+     "nation": "HUN",
+     "no": 6,
+     "warmup": null,
+     "place": 20,
+     "points": "36.75"
+    },
+    {
+     "name": "Lilou Remeysen",
+     "nation": "BEL",
+     "no": 7,
+     "warmup": null,
+     "place": 4,
+     "points": "60.10"
+    },
+    {
+     "name": "Leonora Victoria Krueger",
+     "nation": "SUI",
+     "no": 8,
+     "warmup": null,
+     "place": 14,
+     "points": "47.56"
+    },
+    {
+     "name": "Adelina Voroteliak",
+     "nation": "GER",
+     "no": 9,
+     "warmup": null,
+     "place": 7,
+     "points": "56.90"
+    },
+    {
+     "name": "Lajla Mucic",
+     "nation": "BIH",
+     "no": 10,
+     "warmup": null,
+     "place": 22,
+     "points": "35.40"
+    },
+    {
+     "name": "Elisabeth Dibbern",
+     "nation": "SUI",
+     "no": 11,
+     "warmup": null,
+     "place": 10,
+     "points": "53.76"
+    },
+    {
+     "name": "Виктория Стрельцова",
+     "nation": "RUS",
+     "no": 12,
+     "warmup": null,
+     "place": 1,
+     "points": "73.83"
+    },
+    {
+     "name": "Annika Pellonmaa",
+     "nation": "FIN",
+     "no": 13,
+     "warmup": null,
+     "place": 5,
+     "points": "59.90"
+    },
+    {
+     "name": "Angela Urvashi Norin",
+     "nation": "THA",
+     "no": 14,
+     "warmup": null,
+     "place": 21,
+     "points": "35.45"
+    },
+    {
+     "name": "Lelle Agota Molnar",
+     "nation": "ROU",
+     "no": 16,
+     "warmup": null,
+     "place": 19,
+     "points": "37.25"
+    },
+    {
+     "name": "Catherine Pinkerton",
+     "nation": "IRL",
+     "no": 17,
+     "warmup": null,
+     "place": 27,
+     "points": "27.07"
+    },
+    {
+     "name": "Dot Bervoets",
+     "nation": "BEL",
+     "no": 18,
+     "warmup": null,
+     "place": 25,
+     "points": "33.63"
+    },
+    {
+     "name": "Rachel Samiri",
+     "nation": "USA",
+     "no": 19,
+     "warmup": null,
+     "place": 12,
+     "points": "51.87"
+    },
+    {
+     "name": "Ярослава Князева",
+     "nation": "BLR",
+     "no": 20,
+     "warmup": null,
+     "place": 3,
+     "points": "65.85"
+    },
+    {
+     "name": "Agnessa Matisen",
+     "nation": "EST",
+     "no": 21,
+     "warmup": null,
+     "place": 23,
+     "points": "34.03"
+    },
+    {
+     "name": "Амалия Насыбуллина",
+     "nation": "GEO",
+     "no": 22,
+     "warmup": null,
+     "place": 8,
+     "points": "56.31"
+    },
+    {
+     "name": "Leyla Cetin",
+     "nation": "TUR",
+     "no": 23,
+     "warmup": null,
+     "place": 9,
+     "points": "56.30"
+    },
+    {
+     "name": "Варвара Стахович",
+     "nation": "BLR",
+     "no": 24,
+     "warmup": null,
+     "place": 2,
+     "points": "71.27"
+    },
+    {
+     "name": "Dorina Szigeti",
+     "nation": "HUN",
+     "no": 25,
+     "warmup": null,
+     "place": 18,
+     "points": "40.50"
+    },
+    {
+     "name": "Marissa Schulz",
+     "nation": "GER",
+     "no": 26,
+     "warmup": null,
+     "place": 24,
+     "points": "33.84"
+    },
+    {
+     "name": "Teresa Naia Eder",
+     "nation": "AUT",
+     "no": 27,
+     "warmup": null,
+     "place": 13,
+     "points": "49.55"
+    },
+    {
+     "name": "Saoirse O'sullivan",
+     "nation": "IRL",
+     "no": 28,
+     "warmup": null,
+     "place": 26,
+     "points": "30.91"
+    },
+    {
+     "name": "Eloisa Merino-sola",
+     "nation": "ESP",
+     "no": 29,
+     "warmup": null,
+     "place": 15,
+     "points": "43.88"
+    }
+   ],
+   "absences": {
+    "Chloe Xin Yao Ng": {
+     "status": "WD"
+    },
+    "Zofia Bochenek": {
+     "status": "WD"
+    }
+   },
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG009.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Viktoriia STRELTSOVA": "Виктория Стрельцова",
+     "Varvara STAHOVICH": "Варвара Стахович",
+     "Yaraslava KNIAZEVA": "Ярослава Князева",
+     "Lilou REMEYSEN": "Lilou Remeysen",
+     "Annika PELLONMAA": "Annika Pellonmaa",
+     "Zlata SAPRINA": "Zlata Saprina",
+     "Adelina VOROTELIAK": "Adelina Voroteliak",
+     "Amaliia NASYBULLINA": "Амалия Насыбуллина",
+     "Leyla CETIN": "Leyla Cetin",
+     "Elisabeth DIBBERN": "Elisabeth Dibbern",
+     "Emma CERKALOVA": "Emma Cerkalova",
+     "Rachel SAMIRI": "Rachel Samiri",
+     "Teresa Naia EDER": "Teresa Naia Eder",
+     "Leonora Victoria KRUEGER": "Leonora Victoria Krueger",
+     "Eloisa MERINO-SOLA": "Eloisa Merino-sola",
+     "Mariya SOSNOVSKAYA": "Mariya Sosnovskaya",
+     "Elen KRIVANKOVA": "Elen Krivankova",
+     "Dorina SZIGETI": "Dorina Szigeti",
+     "Lelle Agota MOLNAR": "Lelle Agota Molnar",
+     "Hanna ELTETO": "Hanna Elteto",
+     "Angela Urvashi NORIN": "Angela Urvashi Norin",
+     "Lajla MUCIC": "Lajla Mucic",
+     "Agnessa MATISEN": "Agnessa Matisen",
+     "Marissa SCHULZ": "Marissa Schulz",
+     "Dot BERVOETS": "Dot Bervoets",
+     "Saoirse O'SULLIVAN": "Saoirse O'sullivan",
+     "Catherine PINKERTON": "Catherine Pinkerton"
+    },
+    "basis": "judges"
+   },
+   "facts": [
+    {
+     "who": "Виктория Стрельцова",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "",
+     "text": "Весь пьедестал — россияне и белорусы",
+     "kind": "place"
+    },
+    {
+     "who": "Варвара Стахович",
+     "text": "Личный рекорд за КП: 71.27 (был 61.01)",
+     "kind": "score"
+    }
+   ],
+   "proto": "isu_santa-claus-cup-3.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:men-senior-kp",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "men",
+   "level": "senior",
+   "seg": "КП",
+   "title": "Ice Classic — мужчины КП",
+   "start": "2026-12-02T21:33:00+03:00",
+   "end": "2026-12-02T23:38:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Георгий Козловский",
+     "nation": "BLR",
+     "no": 8,
+     "warmup": null,
+     "place": 4,
+     "points": "68.43"
+    },
+    {
+     "name": "Алекс Лабович",
+     "nation": "BLR",
+     "no": 13,
+     "warmup": null,
+     "place": 3,
+     "points": "68.89"
+    }
+   ],
+   "athletes": [
+    "Alessandro Liberatore",
+    "Daniel Rouco Morcillo",
+    "Dillon Judge",
+    "Donovan Carrillo",
+    "Gabriele Frangipani",
+    "Iker Oyarzabal Albas",
+    "Jan Valtera",
+    "Kai Kovar",
+    "Larry Loupolover",
+    "Mehmet Cenkay Karlikli",
+    "Nikita Starostin",
+    "Raul Garcia Shibinskiy",
+    "Алекс Лабович",
+    "Георгий Козловский"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Gabriele Frangipani",
+     "nation": "ITA",
+     "points": "83.70"
+    },
+    {
+     "place": 2,
+     "name": "Nikita Starostin",
+     "nation": "GER",
+     "points": "75.03"
+    },
+    {
+     "place": 3,
+     "name": "Алекс Лабович",
+     "nation": "BLR",
+     "points": "68.89"
+    }
+   ],
+   "desc": "Итог:\n1. Gabriele Frangipani — 83.70\n2. Nikita Starostin — 75.03\n3. Алекс Лабович — 68.89\n\nПримечательное:\n• Алекс Лабович — Личный рекорд за КП: 68.89 (был 61.26)\n\nРоссияне:\n• Георгий Козловский — 8-й\n• Алекс Лабович — 13-й\n\nНачало: 21:33 МСК",
+   "field": [
+    {
+     "name": "Jan Valtera",
+     "nation": "CZE",
+     "no": 1,
+     "warmup": null,
+     "place": 7,
+     "points": "58.91"
+    },
+    {
+     "name": "Gabriele Frangipani",
+     "nation": "ITA",
+     "no": 2,
+     "warmup": null,
+     "place": 1,
+     "points": "83.70"
+    },
+    {
+     "name": "Raul Garcia Shibinskiy",
+     "nation": "AND",
+     "no": 3,
+     "warmup": null,
+     "place": 12,
+     "points": "46.88"
+    },
+    {
+     "name": "Dillon Judge",
+     "nation": "IRL",
+     "no": 4,
+     "warmup": null,
+     "place": 14,
+     "points": "44.11"
+    },
+    {
+     "name": "Larry Loupolover",
+     "nation": "BUL",
+     "no": 5,
+     "warmup": null,
+     "place": 11,
+     "points": "47.28"
+    },
+    {
+     "name": "Mehmet Cenkay Karlikli",
+     "nation": "TUR",
+     "no": 6,
+     "warmup": null,
+     "place": 6,
+     "points": "63.92"
+    },
+    {
+     "name": "Nikita Starostin",
+     "nation": "GER",
+     "no": 7,
+     "warmup": null,
+     "place": 2,
+     "points": "75.03"
+    },
+    {
+     "name": "Георгий Козловский",
+     "nation": "BLR",
+     "no": 8,
+     "warmup": null,
+     "place": 4,
+     "points": "68.43"
+    },
+    {
+     "name": "Kai Kovar",
+     "nation": "USA",
+     "no": 9,
+     "warmup": null,
+     "place": 13,
+     "points": "44.48"
+    },
+    {
+     "name": "Iker Oyarzabal Albas",
+     "nation": "ESP",
+     "no": 10,
+     "warmup": null,
+     "place": 8,
+     "points": "56.75"
+    },
+    {
+     "name": "Alessandro Liberatore",
+     "nation": "SLO",
+     "no": 11,
+     "warmup": null,
+     "place": 9,
+     "points": "52.60"
+    },
+    {
+     "name": "Daniel Rouco Morcillo",
+     "nation": "ESP",
+     "no": 12,
+     "warmup": null,
+     "place": 10,
+     "points": "48.44"
+    },
+    {
+     "name": "Алекс Лабович",
+     "nation": "BLR",
+     "no": 13,
+     "warmup": null,
+     "place": 3,
+     "points": "68.89"
+    },
+    {
+     "name": "Donovan Carrillo",
+     "nation": "MEX",
+     "no": 14,
+     "warmup": null,
+     "place": 5,
+     "points": "64.73"
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG001.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Gabriele FRANGIPANI": "Gabriele Frangipani",
+     "Nikita STAROSTIN": "Nikita Starostin",
+     "Alex LABOVICH": "Алекс Лабович",
+     "Heorhi KAZLOUSKI": "Георгий Козловский",
+     "Donovan CARRILLO": "Donovan Carrillo",
+     "Mehmet Cenkay KARLIKLI": "Mehmet Cenkay Karlikli",
+     "Jan VALTERA": "Jan Valtera",
+     "Iker OYARZABAL ALBAS": "Iker Oyarzabal Albas",
+     "Alessandro LIBERATORE": "Alessandro Liberatore",
+     "Daniel ROUCO MORCILLO": "Daniel Rouco Morcillo",
+     "Larry LOUPOLOVER": "Larry Loupolover",
+     "Raul GARCIA SHIBINSKIY": "Raul Garcia Shibinskiy",
+     "Kai KOVAR": "Kai Kovar",
+     "Dillon JUDGE": "Dillon Judge"
+    },
+    "basis": "judges"
+   },
+   "facts": [
+    {
+     "who": "Алекс Лабович",
+     "text": "Личный рекорд за КП: 68.89 (был 61.26)",
+     "kind": "score"
+    }
+   ],
+   "proto": "isu_santa-claus-cup-3.json"
+  },
+  {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-junior-kp",
    "tid": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026",
    "tournament": "Памяти Панина-Коломенкина",
@@ -77725,23 +78311,1009 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — девушки КП",
    "start": "2026-12-03T12:00:00+03:00",
-   "end": "2026-12-03T19:00:00+03:00",
+   "end": "2026-12-03T19:55:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
     "VK Видео"
    ],
    "ours": [],
-   "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "athletes": [
+    "Августина Устинова",
+    "Александра Кузнецова",
+    "Алена Болдырева",
+    "Алена Галкина",
+    "Алеся Тиуртьева",
+    "Алиса Заикина",
+    "Алиса Мильто",
+    "Алёна Клопова",
+    "Амалия Кустова",
+    "Анна Докукина",
+    "Арина Чернобавская",
+    "Валерия Колтакова",
+    "Валерия Федотова",
+    "Валерия Шарапова",
+    "Варвара Водопьянова",
+    "Варвара Гарибян",
+    "Варвара Кондратьева",
+    "Вероника Кровцова",
+    "Дарья Загуменная",
+    "Дарья Лебедева",
+    "Дарья Рубцова",
+    "Дарья Сергач",
+    "Дарья Царегородцева",
+    "Диана Мильто",
+    "Ева Носкова",
+    "Екатерина Чичилимова",
+    "Екатерина Щербина",
+    "Елизавета Белова",
+    "Елизавета Крылова",
+    "Елизавета Полякова",
+    "Елизавета Раздувалова",
+    "Елизавета Смольянинова",
+    "Ирина Гаращук",
+    "Ирина Щеглова",
+    "Карина Соболева",
+    "Кира Кузьмина",
+    "Кристина Двуреченская",
+    "Лидия Голубова",
+    "Маргарита Котенёва",
+    "Маргарита Ручина",
+    "Мария Жукова",
+    "Маруся Канаева",
+    "Мирослава Лезина",
+    "Полина Бершадская",
+    "Полина Карпова",
+    "София Пашко",
+    "София Самуйлик",
+    "Софья Федотова",
+    "Тамара Антонова",
+    "Ульяна Бессонова",
+    "Ульяна Крылова",
+    "Ульяна Пономарева",
+    "Ульяна Попова",
+    "Юлия Кулешова"
+   ],
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
      "url": "https://vkvideo.ru/video-78970490_456241336"
     }
    ],
-   "desc": "Начало: 12:00 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "podium": [
+    {
+     "place": 1,
+     "name": "Софья Федотова",
+     "nation": "СПБ",
+     "points": "69.81"
+    },
+    {
+     "place": 2,
+     "name": "Елизавета Крылова",
+     "nation": "СПБ",
+     "points": "65.00"
+    },
+    {
+     "place": 3,
+     "name": "Диана Мильто",
+     "nation": "МСК",
+     "points": "63.27"
+    }
+   ],
+   "desc": "Промежуточные итоги:\n1. Софья Федотова — 69.81\n2. Елизавета Крылова — 65.00\n3. Диана Мильто — 63.27\n\nНачало: 12:00 МСК\nТрансляция: VK Видео",
+   "field": [
+    {
+     "name": "Валерия Федотова",
+     "nation": "СПБ",
+     "no": 1,
+     "warmup": null,
+     "place": 4,
+     "points": "62.94"
+    },
+    {
+     "name": "Елизавета Крылова",
+     "nation": "СПБ",
+     "no": 2,
+     "warmup": null,
+     "place": 2,
+     "points": "65.00"
+    },
+    {
+     "name": "Диана Мильто",
+     "nation": "МСК",
+     "no": 3,
+     "warmup": null,
+     "place": 3,
+     "points": "63.27"
+    },
+    {
+     "name": "Карина Соболева",
+     "nation": "СПБ",
+     "no": 4,
+     "warmup": null,
+     "place": 7,
+     "points": "54.30"
+    },
+    {
+     "name": "Екатерина Чичилимова",
+     "nation": "КЛЖ",
+     "no": 5,
+     "warmup": null,
+     "place": 9,
+     "points": "50.82"
+    },
+    {
+     "name": "Ульяна Крылова",
+     "nation": "КРЛ",
+     "no": 6,
+     "warmup": null,
+     "place": 11,
+     "points": "43.20"
+    },
+    {
+     "name": "Маргарита Ручина",
+     "nation": "СПБ",
+     "no": 7,
+     "warmup": null,
+     "place": 5,
+     "points": "58.27"
+    },
+    {
+     "name": "Юлия Кулешова",
+     "nation": "СПБ",
+     "no": 8,
+     "warmup": null,
+     "place": 6,
+     "points": "54.82"
+    },
+    {
+     "name": "София Самуйлик",
+     "nation": "СТВ",
+     "no": 9,
+     "warmup": null,
+     "place": 12,
+     "points": "38.42"
+    },
+    {
+     "name": "Софья Федотова",
+     "nation": "СПБ",
+     "no": 10,
+     "warmup": null,
+     "place": 1,
+     "points": "69.81"
+    },
+    {
+     "name": "Елизавета Полякова",
+     "nation": "КРЛ",
+     "no": 11,
+     "warmup": null,
+     "place": 10,
+     "points": "45.52"
+    },
+    {
+     "name": "Ирина Щеглова",
+     "nation": "ТУЛ",
+     "no": 12,
+     "warmup": null,
+     "place": 8,
+     "points": "52.24"
+    },
+    {
+     "name": "Августина Устинова",
+     "nation": "ТУЛ"
+    },
+    {
+     "name": "Александра Кузнецова",
+     "nation": "ОРЛ"
+    },
+    {
+     "name": "Алена Болдырева",
+     "nation": "ЯРС"
+    },
+    {
+     "name": "Алена Галкина",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Алеся Тиуртьева",
+     "nation": "ЯРС"
+    },
+    {
+     "name": "Алиса Заикина",
+     "nation": "МСК"
+    },
+    {
+     "name": "Алиса Мильто",
+     "nation": "МСК"
+    },
+    {
+     "name": "Алёна Клопова",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Амалия Кустова",
+     "nation": "КРЛ"
+    },
+    {
+     "name": "Анна Докукина",
+     "nation": "МСК"
+    },
+    {
+     "name": "Арина Чернобавская",
+     "nation": "ИВН"
+    },
+    {
+     "name": "Валерия Колтакова",
+     "nation": "КЛЖ"
+    },
+    {
+     "name": "Валерия Шарапова",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Варвара Водопьянова",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Варвара Гарибян",
+     "nation": "НВГ"
+    },
+    {
+     "name": "Варвара Кондратьева",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Вероника Кровцова",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Дарья Загуменная",
+     "nation": "ЛОБ"
+    },
+    {
+     "name": "Дарья Лебедева",
+     "nation": "МСК"
+    },
+    {
+     "name": "Дарья Рубцова",
+     "nation": "ОРЕ"
+    },
+    {
+     "name": "Дарья Сергач",
+     "nation": "ЛИП"
+    },
+    {
+     "name": "Дарья Царегородцева",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Ева Носкова",
+     "nation": "ТВЕ"
+    },
+    {
+     "name": "Екатерина Щербина",
+     "nation": "РСТ"
+    },
+    {
+     "name": "Елизавета Белова",
+     "nation": "МОБ"
+    },
+    {
+     "name": "Елизавета Раздувалова",
+     "nation": "НВГ"
+    },
+    {
+     "name": "Елизавета Смольянинова",
+     "nation": "ЛОБ"
+    },
+    {
+     "name": "Ирина Гаращук",
+     "nation": "МОР"
+    },
+    {
+     "name": "Кира Кузьмина",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Кристина Двуреченская",
+     "nation": "ОРЕ"
+    },
+    {
+     "name": "Лидия Голубова",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Маргарита Котенёва",
+     "nation": "МЭЛ"
+    },
+    {
+     "name": "Мария Жукова",
+     "nation": "НЖГ"
+    },
+    {
+     "name": "Маруся Канаева",
+     "nation": "МОБ"
+    },
+    {
+     "name": "Мирослава Лезина",
+     "nation": "МОБ"
+    },
+    {
+     "name": "Полина Бершадская",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Полина Карпова",
+     "nation": "МУР"
+    },
+    {
+     "name": "София Пашко",
+     "nation": "СПБ"
+    },
+    {
+     "name": "Тамара Антонова",
+     "nation": "ЛОБ"
+    },
+    {
+     "name": "Ульяна Бессонова",
+     "nation": "АСТ"
+    },
+    {
+     "name": "Ульяна Пономарева",
+     "nation": "НВГ"
+    },
+    {
+     "name": "Ульяна Попова",
+     "nation": "ЛИП"
+    }
+   ],
+   "provisional": true,
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG001.HTM",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Софья Дмитриевна ФЕДОТОВА": "Софья Федотова",
+     "Елизавета Александровна КРЫЛОВА": "Елизавета Крылова",
+     "Диана Вадимовна МИЛЬТО": "Диана Мильто",
+     "Валерия Алексеевна ФЕДОТОВА": "Валерия Федотова",
+     "Маргарита Максимовна РУЧИНА": "Маргарита Ручина",
+     "Юлия Вячеславовна КУЛЕШОВА": "Юлия Кулешова",
+     "Карина Игоревна СОБОЛЕВА": "Карина Соболева",
+     "Ирина Андреевна ЩЕГЛОВА": "Ирина Щеглова",
+     "Екатерина Алексеевна ЧИЧИЛИМОВА": "Екатерина Чичилимова",
+     "Елизавета Константиновна ПОЛЯКОВА": "Елизавета Полякова",
+     "Ульяна Денисовна КРЫЛОВА": "Ульяна Крылова",
+     "София Васильевна САМУЙЛИК": "София Самуйлик",
+     "Алиса Вадимовна МИЛЬТО": "Алиса Мильто",
+     "Варвара Владимировна ГАРИБЯН": "Варвара Гарибян",
+     "Валерия Романовна КОЛТАКОВА": "Валерия Колтакова",
+     "Варвара Вячеславовна ВОДОПЬЯНОВА": "Варвара Водопьянова",
+     "Амалия Дмитриевна КУСТОВА": "Амалия Кустова",
+     "Маргарита Антоновна КОТЕНЁВА": "Маргарита Котенёва",
+     "Дарья Денисовна ЦАРЕГОРОДЦЕВА": "Дарья Царегородцева",
+     "Кристина Алексеевна ДВУРЕЧЕНСКАЯ": "Кристина Двуреченская",
+     "Полина Алексеевна КАРПОВА": "Полина Карпова",
+     "Алиса Степановна ЗАИКИНА": "Алиса Заикина",
+     "Лидия Александровна ГОЛУБОВА": "Лидия Голубова",
+     "Екатерина Ивановна ЩЕРБИНА": "Екатерина Щербина",
+     "Кира Дмитриевна КУЗЬМИНА": "Кира Кузьмина",
+     "Елизавета Антоновна БЕЛОВА": "Елизавета Белова",
+     "Валерия Артемовна ШАРАПОВА": "Валерия Шарапова",
+     "Елизавета Дмитриевна СМОЛЬЯНИНОВА": "Елизавета Смольянинова",
+     "Вероника Владимировна КРОВЦОВА": "Вероника Кровцова",
+     "Мирослава Дмитриевна ЛЕЗИНА": "Мирослава Лезина",
+     "Тамара Александровна АНТОНОВА": "Тамара Антонова",
+     "Маруся Романовна КАНАЕВА": "Маруся Канаева",
+     "Елизавета Валерьевна РАЗДУВАЛОВА": "Елизавета Раздувалова",
+     "Ева Евгеньевна НОСКОВА": "Ева Носкова",
+     "Анна Андреевна ДОКУКИНА": "Анна Докукина",
+     "Алена Евгеньевна БОЛДЫРЕВА": "Алена Болдырева",
+     "Мария Михайловна ЖУКОВА": "Мария Жукова",
+     "Арина Владимировна ЧЕРНОБАВСКАЯ": "Арина Чернобавская",
+     "Дарья Михайловна ЗАГУМЕННАЯ": "Дарья Загуменная",
+     "Дарья Евгеньевна ЛЕБЕДЕВА": "Дарья Лебедева",
+     "Варвара Андреевна КОНДРАТЬЕВА": "Варвара Кондратьева",
+     "Ульяна Ивановна ПОПОВА": "Ульяна Попова",
+     "София Владиславовна ПАШКО": "София Пашко",
+     "Александра Константиновна КУЗНЕЦОВА": "Александра Кузнецова",
+     "Ульяна Сергеевна БЕССОНОВА": "Ульяна Бессонова",
+     "Дарья Александровна РУБЦОВА": "Дарья Рубцова",
+     "Полина Алексеевна БЕРШАДСКАЯ": "Полина Бершадская",
+     "Августина Вадимовна УСТИНОВА": "Августина Устинова",
+     "Ирина Романовна ГАРАЩУК": "Ирина Гаращук",
+     "Алеся Андреевна ТИУРТЬЕВА": "Алеся Тиуртьева",
+     "Дарья Вячеславовна СЕРГАЧ": "Дарья Сергач",
+     "Алёна Андреевна КЛОПОВА": "Алёна Клопова",
+     "Ульяна Александровна ПОНОМАРЕВА": "Ульяна Пономарева",
+     "Алена Максимовна ГАЛКИНА": "Алена Галкина"
+    },
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:men-junior-kp",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "men",
+   "level": "junior",
+   "seg": "КП",
+   "title": "Ice Classic — юноши КП",
+   "start": "2026-12-03T14:57:00+03:00",
+   "end": "2026-12-03T18:17:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Павел Гавдис",
+     "nation": "BLR",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Ильяс Халиуллин",
+     "nation": "RUS",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Василий Бараховский",
+     "nation": "BLR",
+     "no": 24,
+     "warmup": 5
+    }
+   ],
+   "athletes": [
+    "Alek Tankovic",
+    "Anton Erkama",
+    "Arturo Alonso Fernandez",
+    "David Escribano Salvador",
+    "Dominik Drnzik",
+    "Felix Haoyu Zeng",
+    "Igor Gyula Kind",
+    "Kaan Sanal",
+    "Konstantin Smirnov",
+    "Leon Lo",
+    "Louis Mallane",
+    "Marian Klus",
+    "Matias Heinonen",
+    "Mehmet Uraz Ertas",
+    "Michelangelo Caprano",
+    "Nils Felix Brenner",
+    "Oleksii Naidenko",
+    "Oscar Oliver",
+    "Pablo Bueno Garcia",
+    "Robert Wildt",
+    "Venni Pitko",
+    "Василий Бараховский",
+    "Ильяс Халиуллин",
+    "Павел Гавдис"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
+   "field": [
+    {
+     "name": "Leon Lo",
+     "nation": "NED",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Marian Klus",
+     "nation": "CZE",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Nils Felix Brenner",
+     "nation": "SUI",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Konstantin Smirnov",
+     "nation": "ARM",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Dominik Drnzik",
+     "nation": "SVK",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Oleksii Naidenko",
+     "nation": "UKR",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Павел Гавдис",
+     "nation": "BLR",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Pablo Bueno Garcia",
+     "nation": "ESP",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Igor Gyula Kind",
+     "nation": "HUN",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "Robert Wildt",
+     "nation": "GER",
+     "no": 11,
+     "warmup": 3
+    },
+    {
+     "name": "Felix Haoyu Zeng",
+     "nation": "GER",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Michelangelo Caprano",
+     "nation": "GER",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Alek Tankovic",
+     "nation": "BIH",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Oscar Oliver",
+     "nation": "POL",
+     "no": 15,
+     "warmup": 3
+    },
+    {
+     "name": "David Escribano Salvador",
+     "nation": "ESP",
+     "no": 16,
+     "warmup": 4
+    },
+    {
+     "name": "Anton Erkama",
+     "nation": "FIN",
+     "no": 17,
+     "warmup": 4
+    },
+    {
+     "name": "Louis Mallane",
+     "nation": "USA",
+     "no": 18,
+     "warmup": 4
+    },
+    {
+     "name": "Ильяс Халиуллин",
+     "nation": "RUS",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Venni Pitko",
+     "nation": "FIN",
+     "no": 20,
+     "warmup": 4
+    },
+    {
+     "name": "Mehmet Uraz Ertas",
+     "nation": "TUR",
+     "no": 21,
+     "warmup": 5
+    },
+    {
+     "name": "Matias Heinonen",
+     "nation": "FIN",
+     "no": 22,
+     "warmup": 5
+    },
+    {
+     "name": "Kaan Sanal",
+     "nation": "TUR",
+     "no": 23,
+     "warmup": 5
+    },
+    {
+     "name": "Василий Бараховский",
+     "nation": "BLR",
+     "no": 24,
+     "warmup": 5
+    },
+    {
+     "name": "Arturo Alonso Fernandez",
+     "nation": "ESP",
+     "no": 25,
+     "warmup": 5
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG007.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Leon LO": "Leon Lo",
+     "Marian KLUS": "Marian Klus",
+     "Nils Felix BRENNER": "Nils Felix Brenner",
+     "Konstantin SMIRNOV": "Konstantin Smirnov",
+     "Dominik DRNZIK": "Dominik Drnzik",
+     "Oleksii NAIDENKO": "Oleksii Naidenko",
+     "Pavel GAVDIS": "Павел Гавдис",
+     "Pablo BUENO GARCIA": "Pablo Bueno Garcia",
+     "Igor Gyula KIND": "Igor Gyula Kind",
+     "Robert WILDT": "Robert Wildt",
+     "Felix Haoyu ZENG": "Felix Haoyu Zeng",
+     "Michelangelo CAPRANO": "Michelangelo Caprano",
+     "Alek TANKOVIC": "Alek Tankovic",
+     "Oscar OLIVER": "Oscar Oliver",
+     "David ESCRIBANO SALVADOR": "David Escribano Salvador",
+     "Anton ERKAMA": "Anton Erkama",
+     "Louis MALLANE": "Louis Mallane",
+     "Ilias KHALIULLIN": "Ильяс Халиуллин",
+     "Venni PITKO": "Venni Pitko",
+     "Mehmet Uraz ERTAS": "Mehmet Uraz Ertas",
+     "Matias HEINONEN": "Matias Heinonen",
+     "Kaan SANAL": "Kaan Sanal",
+     "Vasil BARAKHOUSKI": "Василий Бараховский",
+     "Arturo ALONSO FERNANDEZ": "Arturo Alonso Fernandez"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
+  },
+  {
+   "id": "isu:isu-cs-golden-spin-of-zagreb:men-senior-kp",
+   "tid": "isu:isu-cs-golden-spin-of-zagreb",
+   "tournament": "CS Golden Spin of Zagreb",
+   "kind": "men",
+   "level": "senior",
+   "seg": "КП",
+   "title": "CS Golden Spin of Zagreb — мужчины КП",
+   "start": "2026-12-03T16:00:00+03:00",
+   "end": "2026-12-03T18:55:00+03:00",
+   "venue": "Zagreb, Croatia",
+   "intl": true,
+   "broadcast": [
+    "Ice-Stars.TV"
+   ],
+   "ours": [
+    {
+     "name": "Николай Угожаев",
+     "nation": "RUS",
+     "no": 5,
+     "warmup": 1
+    }
+   ],
+   "athletes": [
+    "Arlet Levandi",
+    "Corey Circelli",
+    "David Gouveia",
+    "Davide Lewton Brain",
+    "Guiu Oliver",
+    "Lev Vinokur",
+    "Lucas Broussard",
+    "Lukas Britschgi",
+    "Maksim Varakin",
+    "Mikayel Salazaryan",
+    "Nico Steffen",
+    "Noah Bodenstein",
+    "Oleg Melnikov",
+    "Oliver Praetorius",
+    "Pablo Garcia",
+    "Patrick Blackwell",
+    "Raffaele Francesco Zich",
+    "Xavier Vauclin",
+    "Макар Николаев",
+    "Николай Угожаев"
+   ],
+   "src": "https://www.croskate.hr/cscro2026/index.htm",
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "desc": "Россияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "David Gouveia",
+     "nation": "POR",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Raffaele Francesco Zich",
+     "nation": "ITA",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Макар Николаев",
+     "nation": "GEO",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Patrick Blackwell",
+     "nation": "USA",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Николай Угожаев",
+     "nation": "RUS",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Xavier Vauclin",
+     "nation": "FRA",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Oliver Praetorius",
+     "nation": "SWE",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Corey Circelli",
+     "nation": "ITA",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Arlet Levandi",
+     "nation": "EST",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Pablo Garcia",
+     "nation": "ESP",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "Davide Lewton Brain",
+     "nation": "MON",
+     "no": 11,
+     "warmup": 3
+    },
+    {
+     "name": "Maksim Varakin",
+     "nation": "CRO",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Lucas Broussard",
+     "nation": "USA",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Lev Vinokur",
+     "nation": "ISR",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Mikayel Salazaryan",
+     "nation": "ARM",
+     "no": 15,
+     "warmup": 3
+    },
+    {
+     "name": "Oleg Melnikov",
+     "nation": "KAZ",
+     "no": 16,
+     "warmup": 4
+    },
+    {
+     "name": "Noah Bodenstein",
+     "nation": "SUI",
+     "no": 17,
+     "warmup": 4
+    },
+    {
+     "name": "Guiu Oliver",
+     "nation": "ESP",
+     "no": 18,
+     "warmup": 4
+    },
+    {
+     "name": "Lukas Britschgi",
+     "nation": "SUI",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Nico Steffen",
+     "nation": "SUI",
+     "no": 20,
+     "warmup": 4
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG001.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "David GOUVEIA": "David Gouveia",
+     "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
+     "Makar NIKOLAEV": "Макар Николаев",
+     "Patrick BLACKWELL": "Patrick Blackwell",
+     "Nikolai UGOZHAEV": "Николай Угожаев",
+     "Xavier VAUCLIN": "Xavier Vauclin",
+     "Oliver PRAETORIUS": "Oliver Praetorius",
+     "Corey CIRCELLI": "Corey Circelli",
+     "Arlet LEVANDI": "Arlet Levandi",
+     "Pablo GARCIA": "Pablo Garcia",
+     "Davide LEWTON BRAIN": "Davide Lewton Brain",
+     "Maksim VARAKIN": "Maksim Varakin",
+     "Lucas BROUSSARD": "Lucas Broussard",
+     "Lev VINOKUR": "Lev Vinokur",
+     "Mikayel SALAZARYAN": "Mikayel Salazaryan",
+     "Oleg MELNIKOV": "Oleg Melnikov",
+     "Noah BODENSTEIN": "Noah Bodenstein",
+     "Guiu OLIVER": "Guiu Oliver",
+     "Lukas BRITSCHGI": "Lukas Britschgi",
+     "Nico STEFFEN": "Nico Steffen"
+    },
+    "basis": null
+   },
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:women-senior-kp",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "women",
+   "level": "senior",
+   "seg": "КП",
+   "title": "Ice Classic — женщины КП",
+   "start": "2026-12-03T18:15:00+03:00",
+   "end": "2026-12-03T19:40:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Алиса Двоеглазова",
+     "nation": "RUS",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Ксения Синицына",
+     "nation": "RUS",
+     "no": 3,
+     "warmup": 1
+    }
+   ],
+   "athletes": [
+    "Andrea Montesinos Cantu",
+    "Anna Elizabeth Grekul",
+    "Brooke Gewalt",
+    "Julija Lovrencic",
+    "Marketa Sukupova",
+    "Michaela Vrastakova",
+    "Sofiia Rymshyna",
+    "Terezia Pocsova",
+    "Valentina Andrianova",
+    "Алиса Двоеглазова",
+    "Ксения Синицына"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
+   "field": [
+    {
+     "name": "Marketa Sukupova",
+     "nation": "CZE",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Алиса Двоеглазова",
+     "nation": "RUS",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Ксения Синицына",
+     "nation": "RUS",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Michaela Vrastakova",
+     "nation": "CZE",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Andrea Montesinos Cantu",
+     "nation": "MEX",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Anna Elizabeth Grekul",
+     "nation": "GER",
+     "no": 6,
+     "warmup": 1
+    },
+    {
+     "name": "Valentina Andrianova",
+     "nation": "GER",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Brooke Gewalt",
+     "nation": "USA",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Julija Lovrencic",
+     "nation": "SLO",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "Terezia Pocsova",
+     "nation": "SVK",
+     "no": 11,
+     "warmup": 2
+    },
+    {
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "no": 12,
+     "warmup": 2
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG003.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Marketa SUKUPOVA": "Marketa Sukupova",
+     "Alisa DVOEGLAZOVA": "Алиса Двоеглазова",
+     "Kseniia SINITSYNA": "Ксения Синицына",
+     "Michaela VRASTAKOVA": "Michaela Vrastakova",
+     "Andrea MONTESINOS CANTU": "Andrea Montesinos Cantu",
+     "Anna Elizabeth GREKUL": "Anna Elizabeth Grekul",
+     "Valentina ANDRIANOVA": "Valentina Andrianova",
+     "Brooke GEWALT": "Brooke Gewalt",
+     "Julija LOVRENCIC": "Julija Lovrencic",
+     "Terezia POCSOVA": "Terezia Pocsova",
+     "Sofiia RYMSHYNA": "Sofiia Rymshyna"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-junior-kp",
@@ -77752,15 +79324,22 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — юниорские пары КП",
    "start": "2026-12-03T19:15:00+03:00",
-   "end": "2026-12-03T20:45:00+03:00",
+   "end": "2026-12-03T20:05:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
     "VK Видео"
    ],
    "ours": [],
-   "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "athletes": [
+    "Анастасия Иванкевич / Георгий Павловский",
+    "Ангелина Кулагина / Максим Ихсанов",
+    "Дарья Самохвалова / Роман Романычев",
+    "Дарья Третьякова / Александр Саморуков",
+    "Майя Бабиченко / Максим Савинский",
+    "Мария Карпанова / Артем Устинов"
+   ],
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77768,7 +79347,333 @@
     }
    ],
    "desc": "Начало: 19:15 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [
+    {
+     "name": "Ангелина Кулагина / Максим Ихсанов",
+     "nation": "МСК",
+     "no": 1,
+     "warmup": null
+    },
+    {
+     "name": "Анастасия Иванкевич / Георгий Павловский",
+     "nation": "СПБ",
+     "no": 2,
+     "warmup": null
+    },
+    {
+     "name": "Дарья Самохвалова / Роман Романычев",
+     "nation": "МСК",
+     "no": 3,
+     "warmup": null
+    },
+    {
+     "name": "Мария Карпанова / Артем Устинов",
+     "nation": "МОБ",
+     "no": 4,
+     "warmup": null
+    },
+    {
+     "name": "Дарья Третьякова / Александр Саморуков",
+     "nation": "СПБ",
+     "no": 5,
+     "warmup": null
+    },
+    {
+     "name": "Майя Бабиченко / Максим Савинский",
+     "nation": "СПБ",
+     "no": 6,
+     "warmup": null
+    }
+   ],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG003.HTM",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Ангелина Дмитриевна КУЛАГИНА / Максим Ринатович ИХСАНОВ": "Ангелина Кулагина / Максим Ихсанов",
+     "Анастасия Олеговна ИВАНКЕВИЧ / Георгий Павлович ПАВЛОВСКИЙ": "Анастасия Иванкевич / Георгий Павловский",
+     "Дарья Александровна САМОХВАЛОВА / Роман Сергеевич РОМАНЫЧЕВ": "Дарья Самохвалова / Роман Романычев",
+     "Мария Александровна КАРПАНОВА / Артем Андреевич УСТИНОВ": "Мария Карпанова / Артем Устинов",
+     "Дарья Андреевна ТРЕТЬЯКОВА / Александр Сергеевич САМОРУКОВ": "Дарья Третьякова / Александр Саморуков",
+     "Майя Игоревна БАБИЧЕНКО / Максим Артемович САВИНСКИЙ": "Майя Бабиченко / Максим Савинский"
+    },
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:isu-cs-golden-spin-of-zagreb:pairs-senior-kp",
+   "tid": "isu:isu-cs-golden-spin-of-zagreb",
+   "tournament": "CS Golden Spin of Zagreb",
+   "kind": "pairs",
+   "level": "senior",
+   "seg": "КП",
+   "title": "CS Golden Spin of Zagreb — пары КП",
+   "start": "2026-12-03T19:30:00+03:00",
+   "end": "2026-12-03T20:40:00+03:00",
+   "venue": "Zagreb, Croatia",
+   "intl": true,
+   "broadcast": [
+    "Ice-Stars.TV"
+   ],
+   "ours": [
+    {
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Таисия Щербинина / Артём Петров",
+     "nation": "RUS",
+     "no": 5,
+     "warmup": 2
+    }
+   ],
+   "athletes": [
+    "Debora Anna Cohen / Lukas Vochozka",
+    "Irina Napolitano / Edoardo Comi",
+    "Irma Caldara / Riccardo Maglio",
+    "Julia Lang / Filippo Clerici",
+    "Laura Gauch / Linus Mager",
+    "Vivienne Contarino / Maxim Knorr",
+    "Екатерина Чикмарёва / Матвей Янченков",
+    "Таисия Щербинина / Артём Петров"
+   ],
+   "src": "https://www.croskate.hr/cscro2026/index.htm",
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "desc": "Россияне:\n• Екатерина Чикмарёва / Матвей Янченков — 2-й (разминка 1)\n• Таисия Щербинина / Артём Петров — 5-й (разминка 2)\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "Debora Anna Cohen / Lukas Vochozka",
+     "nation": "CZE",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Irma Caldara / Riccardo Maglio",
+     "nation": "ITA",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Vivienne Contarino / Maxim Knorr",
+     "nation": "ITA",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Таисия Щербинина / Артём Петров",
+     "nation": "RUS",
+     "no": 5,
+     "warmup": 2
+    },
+    {
+     "name": "Laura Gauch / Linus Mager",
+     "nation": "SUI",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Irina Napolitano / Edoardo Comi",
+     "nation": "ITA",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Julia Lang / Filippo Clerici",
+     "nation": "HUN",
+     "no": 8,
+     "warmup": 2
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG005.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
+     "Ekaterina CHIKMAREVA / Matvei IANCHENKOV": "Екатерина Чикмарёва / Матвей Янченков",
+     "Irma CALDARA / Riccardo MAGLIO": "Irma Caldara / Riccardo Maglio",
+     "Vivienne CONTARINO / Maxim KNORR": "Vivienne Contarino / Maxim Knorr",
+     "Taisiia SHCHERBININA / Artem PETROV": "Таисия Щербинина / Артём Петров",
+     "Laura GAUCH / Linus MAGER": "Laura Gauch / Linus Mager",
+     "Irina NAPOLITANO / Edoardo COMI": "Irina Napolitano / Edoardo Comi",
+     "Julia LANG / Filippo CLERICI": "Julia Lang / Filippo Clerici"
+    },
+    "basis": null
+   },
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:men-senior-pp",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "men",
+   "level": "senior",
+   "seg": "ПП",
+   "title": "Ice Classic — мужчины ПП",
+   "start": "2026-12-03T19:48:00+03:00",
+   "end": "2026-12-03T22:08:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Георгий Козловский",
+     "nation": "BLR",
+     "no": 11,
+     "warmup": 3
+    },
+    {
+     "name": "Алекс Лабович",
+     "nation": "BLR",
+     "no": 12,
+     "warmup": 3
+    }
+   ],
+   "athletes": [
+    "Alessandro Liberatore",
+    "Daniel Rouco Morcillo",
+    "Dillon Judge",
+    "Donovan Carrillo",
+    "Gabriele Frangipani",
+    "Iker Oyarzabal Albas",
+    "Jan Valtera",
+    "Kai Kovar",
+    "Larry Loupolover",
+    "Mehmet Cenkay Karlikli",
+    "Nikita Starostin",
+    "Raul Garcia Shibinskiy",
+    "Алекс Лабович",
+    "Георгий Козловский"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
+   "field": [
+    {
+     "name": "Dillon Judge",
+     "nation": "IRL",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Kai Kovar",
+     "nation": "USA",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Raul Garcia Shibinskiy",
+     "nation": "AND",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Larry Loupolover",
+     "nation": "BUL",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Daniel Rouco Morcillo",
+     "nation": "ESP",
+     "no": 5,
+     "warmup": 2
+    },
+    {
+     "name": "Alessandro Liberatore",
+     "nation": "SLO",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Iker Oyarzabal Albas",
+     "nation": "ESP",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Jan Valtera",
+     "nation": "CZE",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Mehmet Cenkay Karlikli",
+     "nation": "TUR",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Donovan Carrillo",
+     "nation": "MEX",
+     "no": 10,
+     "warmup": 3
+    },
+    {
+     "name": "Георгий Козловский",
+     "nation": "BLR",
+     "no": 11,
+     "warmup": 3
+    },
+    {
+     "name": "Алекс Лабович",
+     "nation": "BLR",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Nikita Starostin",
+     "nation": "GER",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Gabriele Frangipani",
+     "nation": "ITA",
+     "no": 14,
+     "warmup": 3
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG002.htm",
+    "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT001RS.htm",
+    "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG001.htm",
+    "names": {
+     "Dillon JUDGE": "Dillon Judge",
+     "Kai KOVAR": "Kai Kovar",
+     "Raul GARCIA SHIBINSKIY": "Raul Garcia Shibinskiy",
+     "Larry LOUPOLOVER": "Larry Loupolover",
+     "Daniel ROUCO MORCILLO": "Daniel Rouco Morcillo",
+     "Alessandro LIBERATORE": "Alessandro Liberatore",
+     "Iker OYARZABAL ALBAS": "Iker Oyarzabal Albas",
+     "Jan VALTERA": "Jan Valtera",
+     "Mehmet Cenkay KARLIKLI": "Mehmet Cenkay Karlikli",
+     "Donovan CARRILLO": "Donovan Carrillo",
+     "Heorhi KAZLOUSKI": "Георгий Козловский",
+     "Alex LABOVICH": "Алекс Лабович",
+     "Nikita STAROSTIN": "Nikita Starostin",
+     "Gabriele FRANGIPANI": "Gabriele Frangipani"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-junior-rt",
@@ -77779,15 +79684,26 @@
    "seg": "РТ",
    "title": "Памяти Панина-Коломенкина — юниорские танцы РТ",
    "start": "2026-12-03T21:00:00+03:00",
-   "end": "2026-12-03T23:00:00+03:00",
+   "end": "2026-12-03T22:15:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
     "VK Видео"
    ],
    "ours": [],
-   "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "athletes": [
+    "Аксинья Панасенко / Максим Вахрамеев",
+    "Анна Билибина / Дмитрий Кашаев",
+    "Арина Новикова / Кирилл Лихачев",
+    "Диана Сарвартинова / Игорь Зубцов",
+    "Кристина Клабукова / Михаил Храбрых",
+    "Мария Семёнова / Илья Ивкин",
+    "Мария Чередниченко / Эмиль Хисамов",
+    "Милана Чегемова / Кирилл Евграфов",
+    "Полина Афанасьева / Максим Кузнецов",
+    "Ульяна Трушникова / Кирилл Ведерников"
+   ],
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77795,7 +79711,219 @@
     }
    ],
    "desc": "Начало: 21:00 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [
+    {
+     "name": "Арина Новикова / Кирилл Лихачев",
+     "nation": "МСК",
+     "no": 1,
+     "warmup": null
+    },
+    {
+     "name": "Мария Семёнова / Илья Ивкин",
+     "nation": "СПБ",
+     "no": 2,
+     "warmup": null
+    },
+    {
+     "name": "Милана Чегемова / Кирилл Евграфов",
+     "nation": "СПБ",
+     "no": 3,
+     "warmup": null
+    },
+    {
+     "name": "Полина Афанасьева / Максим Кузнецов",
+     "nation": "СПБ",
+     "no": 4,
+     "warmup": null
+    },
+    {
+     "name": "Ульяна Трушникова / Кирилл Ведерников",
+     "nation": "КИР",
+     "no": 5,
+     "warmup": null
+    },
+    {
+     "name": "Диана Сарвартинова / Игорь Зубцов",
+     "nation": "СПБ",
+     "no": 6,
+     "warmup": null
+    },
+    {
+     "name": "Анна Билибина / Дмитрий Кашаев",
+     "nation": "МСК",
+     "no": 7,
+     "warmup": null
+    },
+    {
+     "name": "Аксинья Панасенко / Максим Вахрамеев",
+     "nation": "КИР",
+     "no": 8,
+     "warmup": null
+    },
+    {
+     "name": "Кристина Клабукова / Михаил Храбрых",
+     "nation": "КИР",
+     "no": 9,
+     "warmup": null
+    },
+    {
+     "name": "Мария Чередниченко / Эмиль Хисамов",
+     "nation": "СПБ",
+     "no": 10,
+     "warmup": null
+    }
+   ],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG005.HTM",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Арина Сергеевна НОВИКОВА / Кирилл Вадимович ЛИХАЧЕВ": "Арина Новикова / Кирилл Лихачев",
+     "Мария Александровна СЕМЁНОВА / Илья Андреевич ИВКИН": "Мария Семёнова / Илья Ивкин",
+     "Милана Муратовна ЧЕГЕМОВА / Кирилл Сергеевич ЕВГРАФОВ": "Милана Чегемова / Кирилл Евграфов",
+     "Полина Дмитриевна АФАНАСЬЕВА / Максим Сергеевич КУЗНЕЦОВ": "Полина Афанасьева / Максим Кузнецов",
+     "Ульяна Николаевна ТРУШНИКОВА / Кирилл Андреевич ВЕДЕРНИКОВ": "Ульяна Трушникова / Кирилл Ведерников",
+     "Диана Артуровна САРВАРТИНОВА / Игорь Павлович ЗУБЦОВ": "Диана Сарвартинова / Игорь Зубцов",
+     "Анна Павловна БИЛИБИНА / Дмитрий Владимирович КАШАЕВ": "Анна Билибина / Дмитрий Кашаев",
+     "Аксинья Павловна ПАНАСЕНКО / Максим Владимирович ВАХРАМЕЕВ": "Аксинья Панасенко / Максим Вахрамеев",
+     "Кристина Вячеславовна КЛАБУКОВА / Михаил Дмитриевич ХРАБРЫХ": "Кристина Клабукова / Михаил Храбрых",
+     "Мария Денисовна ЧЕРЕДНИЧЕНКО / Эмиль Наилевич ХИСАМОВ": "Мария Чередниченко / Эмиль Хисамов"
+    },
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:isu-cs-golden-spin-of-zagreb:dance-senior-rt",
+   "tid": "isu:isu-cs-golden-spin-of-zagreb",
+   "tournament": "CS Golden Spin of Zagreb",
+   "kind": "dance",
+   "level": "senior",
+   "seg": "РТ",
+   "title": "CS Golden Spin of Zagreb — танцы РТ",
+   "start": "2026-12-03T22:30:00+03:00",
+   "end": "2026-12-03T23:40:00+03:00",
+   "venue": "Zagreb, Croatia",
+   "intl": true,
+   "broadcast": [
+    "Ice-Stars.TV"
+   ],
+   "ours": [
+    {
+     "name": "Анна Щербакова / Егор Гончаров",
+     "nation": "RUS",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Милана Кузьмина / Дмитрий Студеникин",
+     "nation": "RUS",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Елизавета Шичина / Павел Дрозд",
+     "nation": "RUS",
+     "no": 8,
+     "warmup": 2
+    }
+   ],
+   "athletes": [
+    "Gabriela Palomeque / Tanner White",
+    "Leah Neset / Artem Markelov",
+    "Marie-Jade Lauriault / Romain le Gac",
+    "Mariia Ignateva / Danijil Leonyidovics Szemko",
+    "Milla Ruud Reitan / Nikolaj Majorov",
+    "Oona Brown / Gage Brown",
+    "Анна Щербакова / Егор Гончаров",
+    "Елизавета Шичина / Павел Дрозд",
+    "Милана Кузьмина / Дмитрий Студеникин"
+   ],
+   "src": "https://www.croskate.hr/cscro2026/index.htm",
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "desc": "Россияне:\n• Анна Щербакова / Егор Гончаров — 6-й (разминка 2)\n• Милана Кузьмина / Дмитрий Студеникин — 7-й (разминка 2)\n• Елизавета Шичина / Павел Дрозд — 8-й (разминка 2)\n\nНачало: 22:30 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "Milla Ruud Reitan / Nikolaj Majorov",
+     "nation": "SWE",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Oona Brown / Gage Brown",
+     "nation": "USA",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Leah Neset / Artem Markelov",
+     "nation": "USA",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Mariia Ignateva / Danijil Leonyidovics Szemko",
+     "nation": "HUN",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Gabriela Palomeque / Tanner White",
+     "nation": "ECU",
+     "no": 5,
+     "warmup": 2
+    },
+    {
+     "name": "Анна Щербакова / Егор Гончаров",
+     "nation": "RUS",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Милана Кузьмина / Дмитрий Студеникин",
+     "nation": "RUS",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Елизавета Шичина / Павел Дрозд",
+     "nation": "RUS",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Marie-Jade Lauriault / Romain le Gac",
+     "nation": "CAN",
+     "no": 9,
+     "warmup": 2
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG007.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Milla Ruud REITAN / Nikolaj MAJOROV": "Milla Ruud Reitan / Nikolaj Majorov",
+     "Oona BROWN / Gage BROWN": "Oona Brown / Gage Brown",
+     "Leah NESET / Artem MARKELOV": "Leah Neset / Artem Markelov",
+     "Mariia IGNATEVA / Danijil Leonyidovics SZEMKO": "Mariia Ignateva / Danijil Leonyidovics Szemko",
+     "Gabriela PALOMEQUE / Tanner WHITE": "Gabriela Palomeque / Tanner White",
+     "Anna M. SHCHERBAKOVA / Egor GONCHAROV": "Анна Щербакова / Егор Гончаров",
+     "Milana KUZMINA / Dmitrii STUDENIKIN": "Милана Кузьмина / Дмитрий Студеникин",
+     "Elizaveta SHICHINA / Pavel DROZD": "Елизавета Шичина / Павел Дрозд",
+     "Marie-Jade LAURIAULT / Romain le GAC": "Marie-Jade Lauriault / Romain le Gac"
+    },
+    "basis": null
+   },
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-junior-kp",
@@ -77806,15 +79934,46 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — юноши КП",
    "start": "2026-12-04T10:00:00+03:00",
-   "end": "2026-12-04T14:15:00+03:00",
+   "end": "2026-12-04T14:20:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
     "VK Видео"
    ],
    "ours": [],
-   "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "athletes": [
+    "Александр Семков",
+    "Алексей Капранов",
+    "Алексей Пычин",
+    "Андрей Вересов",
+    "Арсений Артемьев",
+    "Артем Ермолаев",
+    "Артем Федотов",
+    "Артемий Бужор",
+    "Вадим Воронов",
+    "Вячеслав Касьяненко",
+    "Герман Ленков",
+    "Глеб Дудченко",
+    "Глеб Ковтун",
+    "Далер Мухторов",
+    "Дамир Бибиков",
+    "Даниил Жолобов",
+    "Добромир Воронов",
+    "Кирилл Визер",
+    "Леонид Новожилов",
+    "Макар Солодников",
+    "Михаил Алексахин",
+    "Михаил Клепацкий",
+    "Никита Малютин",
+    "Роман Хамзин",
+    "Роман Яковлев",
+    "Серафим Макеев",
+    "Сергей Фролов",
+    "Федор Байкашев",
+    "Эдуард Камоев",
+    "Эрик Андреев"
+   ],
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77822,7 +79981,228 @@
     }
    ],
    "desc": "Начало: 10:00 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [
+    {
+     "name": "Вячеслав Касьяненко",
+     "nation": "СПБ",
+     "no": 1,
+     "warmup": null
+    },
+    {
+     "name": "Алексей Пычин",
+     "nation": "СПБ",
+     "no": 2,
+     "warmup": null
+    },
+    {
+     "name": "Леонид Новожилов",
+     "nation": "ТУЛ",
+     "no": 3,
+     "warmup": null
+    },
+    {
+     "name": "Эдуард Камоев",
+     "nation": "СПБ",
+     "no": 4,
+     "warmup": null
+    },
+    {
+     "name": "Михаил Клепацкий",
+     "nation": "СПБ",
+     "no": 5,
+     "warmup": null
+    },
+    {
+     "name": "Андрей Вересов",
+     "nation": "КЛЖ",
+     "no": 6,
+     "warmup": null
+    },
+    {
+     "name": "Александр Семков",
+     "nation": "СПБ",
+     "no": 7,
+     "warmup": null
+    },
+    {
+     "name": "Эрик Андреев",
+     "nation": "СПБ",
+     "no": 8,
+     "warmup": null
+    },
+    {
+     "name": "Сергей Фролов",
+     "nation": "МОБ",
+     "no": 9,
+     "warmup": null
+    },
+    {
+     "name": "Серафим Макеев",
+     "nation": "СПБ",
+     "no": 10,
+     "warmup": null
+    },
+    {
+     "name": "Глеб Дудченко",
+     "nation": "МОБ",
+     "no": 11,
+     "warmup": null
+    },
+    {
+     "name": "Михаил Алексахин",
+     "nation": "МОБ",
+     "no": 12,
+     "warmup": null
+    },
+    {
+     "name": "Роман Хамзин",
+     "nation": "СПБ",
+     "no": 13,
+     "warmup": null
+    },
+    {
+     "name": "Глеб Ковтун",
+     "nation": "СПБ",
+     "no": 14,
+     "warmup": null
+    },
+    {
+     "name": "Роман Яковлев",
+     "nation": "СПБ",
+     "no": 15,
+     "warmup": null
+    },
+    {
+     "name": "Даниил Жолобов",
+     "nation": "МСК",
+     "no": 16,
+     "warmup": null
+    },
+    {
+     "name": "Никита Малютин",
+     "nation": "МСК",
+     "no": 17,
+     "warmup": null
+    },
+    {
+     "name": "Артем Ермолаев",
+     "nation": "ТВЕ",
+     "no": 18,
+     "warmup": null
+    },
+    {
+     "name": "Далер Мухторов",
+     "nation": "САХ",
+     "no": 19,
+     "warmup": null
+    },
+    {
+     "name": "Герман Ленков",
+     "nation": "СПБ",
+     "no": 20,
+     "warmup": null
+    },
+    {
+     "name": "Артемий Бужор",
+     "nation": "МОБ",
+     "no": 21,
+     "warmup": null
+    },
+    {
+     "name": "Добромир Воронов",
+     "nation": "СПБ",
+     "no": 22,
+     "warmup": null
+    },
+    {
+     "name": "Кирилл Визер",
+     "nation": "СПБ",
+     "no": 23,
+     "warmup": null
+    },
+    {
+     "name": "Дамир Бибиков",
+     "nation": "СПБ",
+     "no": 24,
+     "warmup": null
+    },
+    {
+     "name": "Федор Байкашев",
+     "nation": "СПБ",
+     "no": 25,
+     "warmup": null
+    },
+    {
+     "name": "Вадим Воронов",
+     "nation": "СПБ",
+     "no": 26,
+     "warmup": null
+    },
+    {
+     "name": "Макар Солодников",
+     "nation": "СПБ",
+     "no": 27,
+     "warmup": null
+    },
+    {
+     "name": "Алексей Капранов",
+     "nation": "СПБ",
+     "no": 28,
+     "warmup": null
+    },
+    {
+     "name": "Арсений Артемьев",
+     "nation": "НВГ",
+     "no": 29,
+     "warmup": null
+    },
+    {
+     "name": "Артем Федотов",
+     "nation": "МСК",
+     "no": 30,
+     "warmup": null
+    }
+   ],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG007.HTM",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Вячеслав Андреевич КАСЬЯНЕНКО": "Вячеслав Касьяненко",
+     "Алексей Сергеевич ПЫЧИН": "Алексей Пычин",
+     "Леонид Павлович НОВОЖИЛОВ": "Леонид Новожилов",
+     "Эдуард Артурович КАМОЕВ": "Эдуард Камоев",
+     "Михаил Юрьевич КЛЕПАЦКИЙ": "Михаил Клепацкий",
+     "Андрей Вадимович ВЕРЕСОВ": "Андрей Вересов",
+     "Александр Андреевич СЕМКОВ": "Александр Семков",
+     "Эрик Антонович АНДРЕЕВ": "Эрик Андреев",
+     "Сергей Сергеевич ФРОЛОВ": "Сергей Фролов",
+     "Серафим Романович МАКЕЕВ": "Серафим Макеев",
+     "Глеб Юрьевич ДУДЧЕНКО": "Глеб Дудченко",
+     "Михаил Владиславович АЛЕКСАХИН": "Михаил Алексахин",
+     "Роман Артурович ХАМЗИН": "Роман Хамзин",
+     "Глеб Витальевич КОВТУН": "Глеб Ковтун",
+     "Роман Леонидович ЯКОВЛЕВ": "Роман Яковлев",
+     "Даниил Андреевич ЖОЛОБОВ": "Даниил Жолобов",
+     "Никита Сергеевич МАЛЮТИН": "Никита Малютин",
+     "Артем Владимирович ЕРМОЛАЕВ": "Артем Ермолаев",
+     "Далер Музаффарович МУХТОРОВ": "Далер Мухторов",
+     "Герман Александрович ЛЕНКОВ": "Герман Ленков",
+     "Артемий Юрьевич БУЖОР": "Артемий Бужор",
+     "Добромир Дмитриевич ВОРОНОВ": "Добромир Воронов",
+     "Кирилл Сергеевич ВИЗЕР": "Кирилл Визер",
+     "Дамир Павлович БИБИКОВ": "Дамир Бибиков",
+     "Федор Алексеевич БАЙКАШЕВ": "Федор Байкашев",
+     "Вадим Дмитриевич ВОРОНОВ": "Вадим Воронов",
+     "Макар Дмитриевич СОЛОДНИКОВ": "Макар Солодников",
+     "Алексей Витальевич КАПРАНОВ": "Алексей Капранов",
+     "Арсений Андреевич АРТЕМЬЕВ": "Арсений Артемьев",
+     "Артем Витальевич ФЕДОТОВ": "Артем Федотов"
+    },
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-junior-pp",
@@ -77833,7 +80213,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — девушки ПП",
    "start": "2026-12-04T14:30:00+03:00",
-   "end": "2026-12-04T17:30:00+03:00",
+   "end": "2026-12-04T17:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -77841,7 +80221,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77849,7 +80229,495 @@
     }
    ],
    "desc": "Начало: 14:30 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG002.HTM",
+    "cat": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/CAT001RS.HTM",
+    "first": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG001.HTM",
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:men-junior-pp",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "men",
+   "level": "junior",
+   "seg": "ПП",
+   "title": "Ice Classic — юноши ПП",
+   "start": "2026-12-04T15:32:00+03:00",
+   "end": "2026-12-04T19:42:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Василий Бараховский",
+     "nation": "BLR"
+    },
+    {
+     "name": "Ильяс Халиуллин",
+     "nation": "RUS"
+    },
+    {
+     "name": "Павел Гавдис",
+     "nation": "BLR"
+    }
+   ],
+   "athletes": [
+    "Alek Tankovic",
+    "Anton Erkama",
+    "Arturo Alonso Fernandez",
+    "David Escribano Salvador",
+    "Denis Krouglov",
+    "Dominik Drnzik",
+    "Felix Haoyu Zeng",
+    "Igor Gyula Kind",
+    "Kaan Sanal",
+    "Konstantin Smirnov",
+    "Leon Lo",
+    "Louis Mallane",
+    "Marian Klus",
+    "Matias Heinonen",
+    "Mehmet Uraz Ertas",
+    "Michelangelo Caprano",
+    "Nils Felix Brenner",
+    "Oleksii Naidenko",
+    "Oscar Oliver",
+    "Pablo Bueno Garcia",
+    "Robert Wildt",
+    "Venni Pitko",
+    "Василий Бараховский",
+    "Ильяс Халиуллин",
+    "Павел Гавдис"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Василий Бараховский\n• Ильяс Халиуллин\n• Павел Гавдис\n\nНачало: 15:32 МСК",
+   "field": [
+    {
+     "name": "Alek Tankovic",
+     "nation": "BIH"
+    },
+    {
+     "name": "Anton Erkama",
+     "nation": "FIN"
+    },
+    {
+     "name": "Arturo Alonso Fernandez",
+     "nation": "ESP"
+    },
+    {
+     "name": "David Escribano Salvador",
+     "nation": "ESP"
+    },
+    {
+     "name": "Denis Krouglov",
+     "nation": "BEL"
+    },
+    {
+     "name": "Dominik Drnzik",
+     "nation": "SVK"
+    },
+    {
+     "name": "Felix Haoyu Zeng",
+     "nation": "GER"
+    },
+    {
+     "name": "Igor Gyula Kind",
+     "nation": "HUN"
+    },
+    {
+     "name": "Kaan Sanal",
+     "nation": "TUR"
+    },
+    {
+     "name": "Konstantin Smirnov",
+     "nation": "ARM"
+    },
+    {
+     "name": "Leon Lo",
+     "nation": "NED"
+    },
+    {
+     "name": "Louis Mallane",
+     "nation": "USA"
+    },
+    {
+     "name": "Marian Klus",
+     "nation": "CZE"
+    },
+    {
+     "name": "Matias Heinonen",
+     "nation": "FIN"
+    },
+    {
+     "name": "Mehmet Uraz Ertas",
+     "nation": "TUR"
+    },
+    {
+     "name": "Michelangelo Caprano",
+     "nation": "GER"
+    },
+    {
+     "name": "Nils Felix Brenner",
+     "nation": "SUI"
+    },
+    {
+     "name": "Oleksii Naidenko",
+     "nation": "UKR"
+    },
+    {
+     "name": "Oscar Oliver",
+     "nation": "POL"
+    },
+    {
+     "name": "Pablo Bueno Garcia",
+     "nation": "ESP"
+    },
+    {
+     "name": "Robert Wildt",
+     "nation": "GER"
+    },
+    {
+     "name": "Venni Pitko",
+     "nation": "FIN"
+    },
+    {
+     "name": "Василий Бараховский",
+     "nation": "BLR"
+    },
+    {
+     "name": "Ильяс Халиуллин",
+     "nation": "RUS"
+    },
+    {
+     "name": "Павел Гавдис",
+     "nation": "BLR"
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG008.htm",
+    "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT004RS.htm",
+    "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG007.htm",
+    "names": {
+     "Vasil BARAKHOUSKI": "Василий Бараховский",
+     "Pavel GAVDIS": "Павел Гавдис",
+     "Ilias KHALIULLIN": "Ильяс Халиуллин",
+     "Konstantin SMIRNOV": "Konstantin Smirnov",
+     "Denis KROUGLOV": "Denis Krouglov",
+     "Alek TANKOVIC": "Alek Tankovic",
+     "Marian KLUS": "Marian Klus",
+     "Arturo ALONSO FERNANDEZ": "Arturo Alonso Fernandez",
+     "Pablo BUENO GARCIA": "Pablo Bueno Garcia",
+     "David ESCRIBANO SALVADOR": "David Escribano Salvador",
+     "Anton ERKAMA": "Anton Erkama",
+     "Matias HEINONEN": "Matias Heinonen",
+     "Venni PITKO": "Venni Pitko",
+     "Michelangelo CAPRANO": "Michelangelo Caprano",
+     "Robert WILDT": "Robert Wildt",
+     "Felix Haoyu ZENG": "Felix Haoyu Zeng",
+     "Igor Gyula KIND": "Igor Gyula Kind",
+     "Leon LO": "Leon Lo",
+     "Oscar OLIVER": "Oscar Oliver",
+     "Nils Felix BRENNER": "Nils Felix Brenner",
+     "Dominik DRNZIK": "Dominik Drnzik",
+     "Mehmet Uraz ERTAS": "Mehmet Uraz Ertas",
+     "Kaan SANAL": "Kaan Sanal",
+     "Oleksii NAIDENKO": "Oleksii Naidenko",
+     "Louis MALLANE": "Louis Mallane"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
+  },
+  {
+   "id": "isu:isu-cs-golden-spin-of-zagreb:women-senior-kp",
+   "tid": "isu:isu-cs-golden-spin-of-zagreb",
+   "tournament": "CS Golden Spin of Zagreb",
+   "kind": "women",
+   "level": "senior",
+   "seg": "КП",
+   "title": "CS Golden Spin of Zagreb — женщины КП",
+   "start": "2026-12-04T15:45:00+03:00",
+   "end": "2026-12-04T20:00:00+03:00",
+   "venue": "Zagreb, Croatia",
+   "intl": true,
+   "broadcast": [
+    "Ice-Stars.TV"
+   ],
+   "ours": [
+    {
+     "name": "Анна Фролова",
+     "nation": "RUS",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Камилла Нелюбова",
+     "nation": "RUS",
+     "no": 21,
+     "warmup": 4
+    }
+   ],
+   "athletes": [
+    "Ana Scepanovic",
+    "Elena Agostinelli",
+    "Eugenia Sekulovski",
+    "Flora Marie Schaller",
+    "Gioia Fiori",
+    "Iida Karhunen",
+    "Jolanda Vos",
+    "Livia Kaiser",
+    "Lucia Jackova",
+    "Marietta Atkins",
+    "Mariia Arutiunian",
+    "Mariia Kryzhova",
+    "Maxine Bautista",
+    "Michelle Dicicco",
+    "Michelle Edgina Axille",
+    "Nataly Langerbaur",
+    "Olga Mikutina",
+    "Oliwia Strokosz",
+    "Oona Ounasvuori",
+    "Sara Franzi",
+    "Sarah Everhardt",
+    "Sarina Joos",
+    "Selma Valitalo",
+    "Sofiia Hryhorenko",
+    "Ula Zadnikar",
+    "Yelyzaveta Babenko",
+    "Zala Grum",
+    "Анна Фролова",
+    "Камилла Нелюбова"
+   ],
+   "src": "https://www.croskate.hr/cscro2026/index.htm",
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "desc": "Россияне:\n• Анна Фролова — 3-й (разминка 1)\n• Камилла Нелюбова — 21-й (разминка 4)\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "Yelyzaveta Babenko",
+     "nation": "UKR",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Maxine Bautista",
+     "nation": "PHI",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Анна Фролова",
+     "nation": "RUS",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Ana Scepanovic",
+     "nation": "SRB",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Selma Valitalo",
+     "nation": "FIN",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Lucia Jackova",
+     "nation": "SVK",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Iida Karhunen",
+     "nation": "FIN",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Livia Kaiser",
+     "nation": "SUI",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Sofiia Hryhorenko",
+     "nation": "UKR",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Ula Zadnikar",
+     "nation": "SLO",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "Sarina Joos",
+     "nation": "ITA",
+     "no": 11,
+     "warmup": 2
+    },
+    {
+     "name": "Nataly Langerbaur",
+     "nation": "EST",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Jolanda Vos",
+     "nation": "NED",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Sarah Everhardt",
+     "nation": "USA",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Mariia Arutiunian",
+     "nation": "ARM",
+     "no": 15,
+     "warmup": 3
+    },
+    {
+     "name": "Michelle Dicicco",
+     "nation": "ARG",
+     "no": 16,
+     "warmup": 3
+    },
+    {
+     "name": "Gioia Fiori",
+     "nation": "ITA",
+     "no": 17,
+     "warmup": 3
+    },
+    {
+     "name": "Olga Mikutina",
+     "nation": "AUT",
+     "no": 18,
+     "warmup": 4
+    },
+    {
+     "name": "Flora Marie Schaller",
+     "nation": "AUT",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Elena Agostinelli",
+     "nation": "ITA",
+     "no": 20,
+     "warmup": 4
+    },
+    {
+     "name": "Камилла Нелюбова",
+     "nation": "RUS",
+     "no": 21,
+     "warmup": 4
+    },
+    {
+     "name": "Michelle Edgina Axille",
+     "nation": "INA",
+     "no": 22,
+     "warmup": 4
+    },
+    {
+     "name": "Oliwia Strokosz",
+     "nation": "POL",
+     "no": 23,
+     "warmup": 4
+    },
+    {
+     "name": "Sara Franzi",
+     "nation": "SUI",
+     "no": 24,
+     "warmup": 5
+    },
+    {
+     "name": "Eugenia Sekulovski",
+     "nation": "SUI",
+     "no": 25,
+     "warmup": 5
+    },
+    {
+     "name": "Mariia Kryzhova",
+     "nation": "SRB",
+     "no": 26,
+     "warmup": 5
+    },
+    {
+     "name": "Marietta Atkins",
+     "nation": "POL",
+     "no": 27,
+     "warmup": 5
+    },
+    {
+     "name": "Oona Ounasvuori",
+     "nation": "FIN",
+     "no": 28,
+     "warmup": 5
+    },
+    {
+     "name": "Zala Grum",
+     "nation": "SLO",
+     "no": 29,
+     "warmup": 5
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG003.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Yelyzaveta BABENKO": "Yelyzaveta Babenko",
+     "Maxine BAUTISTA": "Maxine Bautista",
+     "Anna FROLOVA": "Анна Фролова",
+     "Ana SCEPANOVIC": "Ana Scepanovic",
+     "Selma VALITALO": "Selma Valitalo",
+     "Lucia JACKOVA": "Lucia Jackova",
+     "Iida KARHUNEN": "Iida Karhunen",
+     "Livia KAISER": "Livia Kaiser",
+     "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
+     "Ula ZADNIKAR": "Ula Zadnikar",
+     "Sarina JOOS": "Sarina Joos",
+     "Nataly LANGERBAUR": "Nataly Langerbaur",
+     "Jolanda VOS": "Jolanda Vos",
+     "Sarah EVERHARDT": "Sarah Everhardt",
+     "Mariia ARUTIUNIAN": "Mariia Arutiunian",
+     "Michelle DICICCO": "Michelle Dicicco",
+     "Gioia FIORI": "Gioia Fiori",
+     "Olga MIKUTINA": "Olga Mikutina",
+     "Flora Marie SCHALLER": "Flora Marie Schaller",
+     "Elena AGOSTINELLI": "Elena Agostinelli",
+     "Kamilla NELIUBOVA": "Камилла Нелюбова",
+     "Michelle Edgina AXILLE": "Michelle Edgina Axille",
+     "Oliwia STROKOSZ": "Oliwia Strokosz",
+     "Sara FRANZI": "Sara Franzi",
+     "Eugenia SEKULOVSKI": "Eugenia Sekulovski",
+     "Mariia KRYZHOVA": "Mariia Kryzhova",
+     "Marietta ATKINS": "Marietta Atkins",
+     "Oona OUNASVUORI": "Oona Ounasvuori",
+     "Zala GRUM": "Zala Grum"
+    },
+    "basis": null
+   },
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-junior-pp",
@@ -77860,7 +80728,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — юниорские пары ПП",
    "start": "2026-12-04T17:45:00+03:00",
-   "end": "2026-12-04T19:15:00+03:00",
+   "end": "2026-12-04T20:15:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -77868,7 +80736,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77876,7 +80744,282 @@
     }
    ],
    "desc": "Начало: 17:45 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG004.HTM",
+    "cat": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/CAT002RS.HTM",
+    "first": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG003.HTM",
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:women-junior-pp",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "women",
+   "level": "junior",
+   "seg": "ПП",
+   "title": "Ice Classic — девушки ПП",
+   "start": "2026-12-04T19:10:00+03:00",
+   "end": "2026-12-04T23:40:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Ярослава Князева",
+     "nation": "BLR",
+     "no": 25,
+     "warmup": 5
+    },
+    {
+     "name": "Варвара Стахович",
+     "nation": "BLR",
+     "no": 26,
+     "warmup": 5
+    },
+    {
+     "name": "Виктория Стрельцова",
+     "nation": "RUS",
+     "no": 27,
+     "warmup": 5
+    }
+   ],
+   "athletes": [
+    "Adelina Voroteliak",
+    "Agnessa Matisen",
+    "Angela Urvashi Norin",
+    "Annika Pellonmaa",
+    "Catherine Pinkerton",
+    "Dorina Szigeti",
+    "Dot Bervoets",
+    "Elen Krivankova",
+    "Elisabeth Dibbern",
+    "Eloisa Merino-sola",
+    "Emma Cerkalova",
+    "Hanna Elteto",
+    "Lajla Mucic",
+    "Lelle Agota Molnar",
+    "Leonora Victoria Krueger",
+    "Leyla Cetin",
+    "Lilou Remeysen",
+    "Marissa Schulz",
+    "Mariya Sosnovskaya",
+    "Rachel Samiri",
+    "Saoirse O'sullivan",
+    "Teresa Naia Eder",
+    "Zlata Saprina",
+    "Амалия Насыбуллина",
+    "Варвара Стахович",
+    "Виктория Стрельцова",
+    "Ярослава Князева"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
+   "field": [
+    {
+     "name": "Catherine Pinkerton",
+     "nation": "IRL",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Saoirse O'sullivan",
+     "nation": "IRL",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Dot Bervoets",
+     "nation": "BEL",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Marissa Schulz",
+     "nation": "GER",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Agnessa Matisen",
+     "nation": "EST",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Lajla Mucic",
+     "nation": "BIH",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Angela Urvashi Norin",
+     "nation": "THA",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Hanna Elteto",
+     "nation": "HUN",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Lelle Agota Molnar",
+     "nation": "ROU",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "Dorina Szigeti",
+     "nation": "HUN",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "Elen Krivankova",
+     "nation": "CZE",
+     "no": 11,
+     "warmup": 3
+    },
+    {
+     "name": "Mariya Sosnovskaya",
+     "nation": "KAZ",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Eloisa Merino-sola",
+     "nation": "ESP",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Leonora Victoria Krueger",
+     "nation": "SUI",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Teresa Naia Eder",
+     "nation": "AUT",
+     "no": 15,
+     "warmup": 3
+    },
+    {
+     "name": "Rachel Samiri",
+     "nation": "USA",
+     "no": 16,
+     "warmup": 4
+    },
+    {
+     "name": "Emma Cerkalova",
+     "nation": "SVK",
+     "no": 17,
+     "warmup": 4
+    },
+    {
+     "name": "Elisabeth Dibbern",
+     "nation": "SUI",
+     "no": 18,
+     "warmup": 4
+    },
+    {
+     "name": "Leyla Cetin",
+     "nation": "TUR",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Амалия Насыбуллина",
+     "nation": "GEO",
+     "no": 20,
+     "warmup": 4
+    },
+    {
+     "name": "Adelina Voroteliak",
+     "nation": "GER",
+     "no": 21,
+     "warmup": 4
+    },
+    {
+     "name": "Zlata Saprina",
+     "nation": "KGZ",
+     "no": 22,
+     "warmup": 5
+    },
+    {
+     "name": "Annika Pellonmaa",
+     "nation": "FIN",
+     "no": 23,
+     "warmup": 5
+    },
+    {
+     "name": "Lilou Remeysen",
+     "nation": "BEL",
+     "no": 24,
+     "warmup": 5
+    },
+    {
+     "name": "Ярослава Князева",
+     "nation": "BLR",
+     "no": 25,
+     "warmup": 5
+    },
+    {
+     "name": "Варвара Стахович",
+     "nation": "BLR",
+     "no": 26,
+     "warmup": 5
+    },
+    {
+     "name": "Виктория Стрельцова",
+     "nation": "RUS",
+     "no": 27,
+     "warmup": 5
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG010.htm",
+    "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT005RS.htm",
+    "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG009.htm",
+    "names": {
+     "Catherine PINKERTON": "Catherine Pinkerton",
+     "Saoirse O'SULLIVAN": "Saoirse O'sullivan",
+     "Dot BERVOETS": "Dot Bervoets",
+     "Marissa SCHULZ": "Marissa Schulz",
+     "Agnessa MATISEN": "Agnessa Matisen",
+     "Lajla MUCIC": "Lajla Mucic",
+     "Angela Urvashi NORIN": "Angela Urvashi Norin",
+     "Hanna ELTETO": "Hanna Elteto",
+     "Lelle Agota MOLNAR": "Lelle Agota Molnar",
+     "Dorina SZIGETI": "Dorina Szigeti",
+     "Elen KRIVANKOVA": "Elen Krivankova",
+     "Mariya SOSNOVSKAYA": "Mariya Sosnovskaya",
+     "Eloisa MERINO-SOLA": "Eloisa Merino-sola",
+     "Leonora Victoria KRUEGER": "Leonora Victoria Krueger",
+     "Teresa Naia EDER": "Teresa Naia Eder",
+     "Rachel SAMIRI": "Rachel Samiri",
+     "Emma CERKALOVA": "Emma Cerkalova",
+     "Elisabeth DIBBERN": "Elisabeth Dibbern",
+     "Leyla CETIN": "Leyla Cetin",
+     "Amaliia NASYBULLINA": "Амалия Насыбуллина",
+     "Adelina VOROTELIAK": "Adelina Voroteliak",
+     "Zlata SAPRINA": "Zlata Saprina",
+     "Annika PELLONMAA": "Annika Pellonmaa",
+     "Lilou REMEYSEN": "Lilou Remeysen",
+     "Yaraslava KNIAZEVA": "Ярослава Князева",
+     "Varvara STAHOVICH": "Варвара Стахович",
+     "Viktoriia STRELTSOVA": "Виктория Стрельцова"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-junior-pt",
@@ -77887,7 +81030,7 @@
    "seg": "ПТ",
    "title": "Памяти Панина-Коломенкина — юниорские танцы ПТ",
    "start": "2026-12-04T19:30:00+03:00",
-   "end": "2026-12-04T21:30:00+03:00",
+   "end": "2026-12-04T21:40:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -77895,7 +81038,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77903,7 +81046,220 @@
     }
    ],
    "desc": "Начало: 19:30 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG006.HTM",
+    "cat": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/CAT003RS.HTM",
+    "first": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG005.HTM",
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:isu-cs-golden-spin-of-zagreb:pairs-senior-pp",
+   "tid": "isu:isu-cs-golden-spin-of-zagreb",
+   "tournament": "CS Golden Spin of Zagreb",
+   "kind": "pairs",
+   "level": "senior",
+   "seg": "ПП",
+   "title": "CS Golden Spin of Zagreb — пары ПП",
+   "start": "2026-12-04T20:30:00+03:00",
+   "end": "2026-12-04T21:50:00+03:00",
+   "venue": "Zagreb, Croatia",
+   "intl": true,
+   "broadcast": [
+    "Ice-Stars.TV"
+   ],
+   "ours": [
+    {
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS"
+    },
+    {
+     "name": "Таисия Щербинина / Артём Петров",
+     "nation": "RUS"
+    }
+   ],
+   "athletes": [
+    "Debora Anna Cohen / Lukas Vochozka",
+    "Irina Napolitano / Edoardo Comi",
+    "Irma Caldara / Riccardo Maglio",
+    "Julia Lang / Filippo Clerici",
+    "Laura Gauch / Linus Mager",
+    "Vivienne Contarino / Maxim Knorr",
+    "Екатерина Чикмарёва / Матвей Янченков",
+    "Таисия Щербинина / Артём Петров"
+   ],
+   "src": "https://www.croskate.hr/cscro2026/index.htm",
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "desc": "Россияне:\n• Екатерина Чикмарёва / Матвей Янченков\n• Таисия Щербинина / Артём Петров\n\nНачало: 20:30 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "Debora Anna Cohen / Lukas Vochozka",
+     "nation": "CZE"
+    },
+    {
+     "name": "Irina Napolitano / Edoardo Comi",
+     "nation": "ITA"
+    },
+    {
+     "name": "Irma Caldara / Riccardo Maglio",
+     "nation": "ITA"
+    },
+    {
+     "name": "Julia Lang / Filippo Clerici",
+     "nation": "HUN"
+    },
+    {
+     "name": "Laura Gauch / Linus Mager",
+     "nation": "SUI"
+    },
+    {
+     "name": "Vivienne Contarino / Maxim Knorr",
+     "nation": "ITA"
+    },
+    {
+     "name": "Екатерина Чикмарёва / Матвей Янченков",
+     "nation": "RUS"
+    },
+    {
+     "name": "Таисия Щербинина / Артём Петров",
+     "nation": "RUS"
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG006.htm",
+    "cat": "https://www.croskate.hr/cscro2026/CAT003RS.htm",
+    "first": "https://www.croskate.hr/cscro2026/SEG005.htm",
+    "names": {
+     "Ekaterina CHIKMAREVA / Matvei IANCHENKOV": "Екатерина Чикмарёва / Матвей Янченков",
+     "Taisiia SHCHERBININA / Artem PETROV": "Таисия Щербинина / Артём Петров",
+     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
+     "Julia LANG / Filippo CLERICI": "Julia Lang / Filippo Clerici",
+     "Irma CALDARA / Riccardo MAGLIO": "Irma Caldara / Riccardo Maglio",
+     "Vivienne CONTARINO / Maxim KNORR": "Vivienne Contarino / Maxim Knorr",
+     "Irina NAPOLITANO / Edoardo COMI": "Irina Napolitano / Edoardo Comi",
+     "Laura GAUCH / Linus MAGER": "Laura Gauch / Linus Mager"
+    },
+    "basis": null
+   },
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+  },
+  {
+   "id": "isu:isu-cs-golden-spin-of-zagreb:dance-senior-pt",
+   "tid": "isu:isu-cs-golden-spin-of-zagreb",
+   "tournament": "CS Golden Spin of Zagreb",
+   "kind": "dance",
+   "level": "senior",
+   "seg": "ПТ",
+   "title": "CS Golden Spin of Zagreb — танцы ПТ",
+   "start": "2026-12-04T22:15:00+03:00",
+   "end": "2026-12-04T23:35:00+03:00",
+   "venue": "Zagreb, Croatia",
+   "intl": true,
+   "broadcast": [
+    "Ice-Stars.TV"
+   ],
+   "ours": [
+    {
+     "name": "Анна Щербакова / Егор Гончаров",
+     "nation": "RUS"
+    },
+    {
+     "name": "Елизавета Шичина / Павел Дрозд",
+     "nation": "RUS"
+    },
+    {
+     "name": "Милана Кузьмина / Дмитрий Студеникин",
+     "nation": "RUS"
+    }
+   ],
+   "athletes": [
+    "Gabriela Palomeque / Tanner White",
+    "Leah Neset / Artem Markelov",
+    "Marie-Jade Lauriault / Romain le Gac",
+    "Mariia Ignateva / Danijil Leonyidovics Szemko",
+    "Milla Ruud Reitan / Nikolaj Majorov",
+    "Oona Brown / Gage Brown",
+    "Анна Щербакова / Егор Гончаров",
+    "Елизавета Шичина / Павел Дрозд",
+    "Милана Кузьмина / Дмитрий Студеникин"
+   ],
+   "src": "https://www.croskate.hr/cscro2026/index.htm",
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "desc": "Россияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "Gabriela Palomeque / Tanner White",
+     "nation": "ECU"
+    },
+    {
+     "name": "Leah Neset / Artem Markelov",
+     "nation": "USA"
+    },
+    {
+     "name": "Marie-Jade Lauriault / Romain le Gac",
+     "nation": "CAN"
+    },
+    {
+     "name": "Mariia Ignateva / Danijil Leonyidovics Szemko",
+     "nation": "HUN"
+    },
+    {
+     "name": "Milla Ruud Reitan / Nikolaj Majorov",
+     "nation": "SWE"
+    },
+    {
+     "name": "Oona Brown / Gage Brown",
+     "nation": "USA"
+    },
+    {
+     "name": "Анна Щербакова / Егор Гончаров",
+     "nation": "RUS"
+    },
+    {
+     "name": "Елизавета Шичина / Павел Дрозд",
+     "nation": "RUS"
+    },
+    {
+     "name": "Милана Кузьмина / Дмитрий Студеникин",
+     "nation": "RUS"
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG008.htm",
+    "cat": "https://www.croskate.hr/cscro2026/CAT004RS.htm",
+    "first": "https://www.croskate.hr/cscro2026/SEG007.htm",
+    "names": {
+     "Milana KUZMINA / Dmitrii STUDENIKIN": "Милана Кузьмина / Дмитрий Студеникин",
+     "Anna M. SHCHERBAKOVA / Egor GONCHAROV": "Анна Щербакова / Егор Гончаров",
+     "Elizaveta SHICHINA / Pavel DROZD": "Елизавета Шичина / Павел Дрозд",
+     "Marie-Jade LAURIAULT / Romain le GAC": "Marie-Jade Lauriault / Romain le Gac",
+     "Gabriela PALOMEQUE / Tanner WHITE": "Gabriela Palomeque / Tanner White",
+     "Mariia IGNATEVA / Danijil Leonyidovics SZEMKO": "Mariia Ignateva / Danijil Leonyidovics Szemko",
+     "Milla Ruud REITAN / Nikolaj MAJOROV": "Milla Ruud Reitan / Nikolaj Majorov",
+     "Oona BROWN / Gage BROWN": "Oona Brown / Gage Brown",
+     "Leah NESET / Artem MARKELOV": "Leah Neset / Artem Markelov"
+    },
+    "basis": null
+   },
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-junior-pp",
@@ -77914,7 +81270,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — юноши ПП",
    "start": "2026-12-05T09:00:00+03:00",
-   "end": "2026-12-05T12:00:00+03:00",
+   "end": "2026-12-05T11:30:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -77922,7 +81278,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77930,7 +81286,128 @@
     }
    ],
    "desc": "Начало: 09:00 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG008.HTM",
+    "cat": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/CAT004RS.HTM",
+    "first": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG007.HTM",
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:women-senior-pp",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "women",
+   "level": "senior",
+   "seg": "ПП",
+   "title": "Ice Classic — женщины ПП",
+   "start": "2026-12-05T12:00:00+03:00",
+   "end": "2026-12-05T13:45:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Алиса Двоеглазова",
+     "nation": "RUS"
+    },
+    {
+     "name": "Ксения Синицына",
+     "nation": "RUS"
+    }
+   ],
+   "athletes": [
+    "Andrea Montesinos Cantu",
+    "Anna Elizabeth Grekul",
+    "Brooke Gewalt",
+    "Julija Lovrencic",
+    "Marketa Sukupova",
+    "Michaela Vrastakova",
+    "Oliwia Strokosz",
+    "Sofiia Rymshyna",
+    "Terezia Pocsova",
+    "Valentina Andrianova",
+    "Алиса Двоеглазова",
+    "Ксения Синицына"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Алиса Двоеглазова\n• Ксения Синицына\n\nНачало: 12:00 МСК",
+   "field": [
+    {
+     "name": "Andrea Montesinos Cantu",
+     "nation": "MEX"
+    },
+    {
+     "name": "Anna Elizabeth Grekul",
+     "nation": "GER"
+    },
+    {
+     "name": "Brooke Gewalt",
+     "nation": "USA"
+    },
+    {
+     "name": "Julija Lovrencic",
+     "nation": "SLO"
+    },
+    {
+     "name": "Marketa Sukupova",
+     "nation": "CZE"
+    },
+    {
+     "name": "Michaela Vrastakova",
+     "nation": "CZE"
+    },
+    {
+     "name": "Oliwia Strokosz",
+     "nation": "POL"
+    },
+    {
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR"
+    },
+    {
+     "name": "Terezia Pocsova",
+     "nation": "SVK"
+    },
+    {
+     "name": "Valentina Andrianova",
+     "nation": "GER"
+    },
+    {
+     "name": "Алиса Двоеглазова",
+     "nation": "RUS"
+    },
+    {
+     "name": "Ксения Синицына",
+     "nation": "RUS"
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG004.htm",
+    "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT002RS.htm",
+    "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG003.htm",
+    "names": {
+     "Alisa DVOEGLAZOVA": "Алиса Двоеглазова",
+     "Kseniia SINITSYNA": "Ксения Синицына",
+     "Marketa SUKUPOVA": "Marketa Sukupova",
+     "Michaela VRASTAKOVA": "Michaela Vrastakova",
+     "Valentina ANDRIANOVA": "Valentina Andrianova",
+     "Anna Elizabeth GREKUL": "Anna Elizabeth Grekul",
+     "Andrea MONTESINOS CANTU": "Andrea Montesinos Cantu",
+     "Oliwia STROKOSZ": "Oliwia Strokosz",
+     "Julija LOVRENCIC": "Julija Lovrencic",
+     "Terezia POCSOVA": "Terezia Pocsova",
+     "Sofiia RYMSHYNA": "Sofiia Rymshyna",
+     "Brooke GEWALT": "Brooke Gewalt"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-rt",
@@ -77941,7 +81418,7 @@
    "seg": "РТ",
    "title": "Памяти Панина-Коломенкина — танцы РТ",
    "start": "2026-12-05T12:30:00+03:00",
-   "end": "2026-12-05T13:30:00+03:00",
+   "end": "2026-12-05T14:20:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -77949,7 +81426,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77957,7 +81434,16 @@
     }
    ],
    "desc": "Начало: 12:30 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG009.HTM",
+    "cat": null,
+    "first": null,
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-senior-kp",
@@ -77968,7 +81454,7 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — женщины КП",
    "start": "2026-12-05T13:45:00+03:00",
-   "end": "2026-12-05T17:45:00+03:00",
+   "end": "2026-12-05T15:45:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -77976,7 +81462,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -77984,7 +81470,239 @@
     }
    ],
    "desc": "Начало: 13:45 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG011.HTM",
+    "cat": null,
+    "first": null,
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:isu-cs-golden-spin-of-zagreb:women-senior-pp",
+   "tid": "isu:isu-cs-golden-spin-of-zagreb",
+   "tournament": "CS Golden Spin of Zagreb",
+   "kind": "women",
+   "level": "senior",
+   "seg": "ПП",
+   "title": "CS Golden Spin of Zagreb — женщины ПП",
+   "start": "2026-12-05T15:40:00+03:00",
+   "end": "2026-12-05T20:25:00+03:00",
+   "venue": "Zagreb, Croatia",
+   "intl": true,
+   "broadcast": [
+    "Ice-Stars.TV"
+   ],
+   "ours": [
+    {
+     "name": "Анна Фролова",
+     "nation": "RUS"
+    },
+    {
+     "name": "Камилла Нелюбова",
+     "nation": "RUS"
+    }
+   ],
+   "athletes": [
+    "Ana Scepanovic",
+    "Elena Agostinelli",
+    "Eugenia Sekulovski",
+    "Flora Marie Schaller",
+    "Gioia Fiori",
+    "Iida Karhunen",
+    "Jolanda Vos",
+    "Livia Kaiser",
+    "Lucia Jackova",
+    "Marietta Atkins",
+    "Mariia Arutiunian",
+    "Mariia Kryzhova",
+    "Maxine Bautista",
+    "Michelle Dicicco",
+    "Michelle Edgina Axille",
+    "Nataly Langerbaur",
+    "Olga Mikutina",
+    "Oliwia Strokosz",
+    "Oona Ounasvuori",
+    "Sara Franzi",
+    "Sarah Everhardt",
+    "Sarina Joos",
+    "Selma Valitalo",
+    "Sofiia Hryhorenko",
+    "Ula Zadnikar",
+    "Yelyzaveta Babenko",
+    "Zala Grum",
+    "Анна Фролова",
+    "Камилла Нелюбова"
+   ],
+   "src": "https://www.croskate.hr/cscro2026/index.htm",
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "desc": "Россияне:\n• Анна Фролова\n• Камилла Нелюбова\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "Ana Scepanovic",
+     "nation": "SRB"
+    },
+    {
+     "name": "Elena Agostinelli",
+     "nation": "ITA"
+    },
+    {
+     "name": "Eugenia Sekulovski",
+     "nation": "SUI"
+    },
+    {
+     "name": "Flora Marie Schaller",
+     "nation": "AUT"
+    },
+    {
+     "name": "Gioia Fiori",
+     "nation": "ITA"
+    },
+    {
+     "name": "Iida Karhunen",
+     "nation": "FIN"
+    },
+    {
+     "name": "Jolanda Vos",
+     "nation": "NED"
+    },
+    {
+     "name": "Livia Kaiser",
+     "nation": "SUI"
+    },
+    {
+     "name": "Lucia Jackova",
+     "nation": "SVK"
+    },
+    {
+     "name": "Marietta Atkins",
+     "nation": "POL"
+    },
+    {
+     "name": "Mariia Arutiunian",
+     "nation": "ARM"
+    },
+    {
+     "name": "Mariia Kryzhova",
+     "nation": "SRB"
+    },
+    {
+     "name": "Maxine Bautista",
+     "nation": "PHI"
+    },
+    {
+     "name": "Michelle Dicicco",
+     "nation": "ARG"
+    },
+    {
+     "name": "Michelle Edgina Axille",
+     "nation": "INA"
+    },
+    {
+     "name": "Nataly Langerbaur",
+     "nation": "EST"
+    },
+    {
+     "name": "Olga Mikutina",
+     "nation": "AUT"
+    },
+    {
+     "name": "Oliwia Strokosz",
+     "nation": "POL"
+    },
+    {
+     "name": "Oona Ounasvuori",
+     "nation": "FIN"
+    },
+    {
+     "name": "Sara Franzi",
+     "nation": "SUI"
+    },
+    {
+     "name": "Sarah Everhardt",
+     "nation": "USA"
+    },
+    {
+     "name": "Sarina Joos",
+     "nation": "ITA"
+    },
+    {
+     "name": "Selma Valitalo",
+     "nation": "FIN"
+    },
+    {
+     "name": "Sofiia Hryhorenko",
+     "nation": "UKR"
+    },
+    {
+     "name": "Ula Zadnikar",
+     "nation": "SLO"
+    },
+    {
+     "name": "Yelyzaveta Babenko",
+     "nation": "UKR"
+    },
+    {
+     "name": "Zala Grum",
+     "nation": "SLO"
+    },
+    {
+     "name": "Анна Фролова",
+     "nation": "RUS"
+    },
+    {
+     "name": "Камилла Нелюбова",
+     "nation": "RUS"
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG004.htm",
+    "cat": "https://www.croskate.hr/cscro2026/CAT002RS.htm",
+    "first": "https://www.croskate.hr/cscro2026/SEG003.htm",
+    "names": {
+     "Anna FROLOVA": "Анна Фролова",
+     "Kamilla NELIUBOVA": "Камилла Нелюбова",
+     "Michelle DICICCO": "Michelle Dicicco",
+     "Mariia ARUTIUNIAN": "Mariia Arutiunian",
+     "Olga MIKUTINA": "Olga Mikutina",
+     "Flora Marie SCHALLER": "Flora Marie Schaller",
+     "Nataly LANGERBAUR": "Nataly Langerbaur",
+     "Iida KARHUNEN": "Iida Karhunen",
+     "Oona OUNASVUORI": "Oona Ounasvuori",
+     "Selma VALITALO": "Selma Valitalo",
+     "Michelle Edgina AXILLE": "Michelle Edgina Axille",
+     "Elena AGOSTINELLI": "Elena Agostinelli",
+     "Gioia FIORI": "Gioia Fiori",
+     "Sarina JOOS": "Sarina Joos",
+     "Jolanda VOS": "Jolanda Vos",
+     "Maxine BAUTISTA": "Maxine Bautista",
+     "Marietta ATKINS": "Marietta Atkins",
+     "Oliwia STROKOSZ": "Oliwia Strokosz",
+     "Zala GRUM": "Zala Grum",
+     "Ula ZADNIKAR": "Ula Zadnikar",
+     "Mariia KRYZHOVA": "Mariia Kryzhova",
+     "Ana SCEPANOVIC": "Ana Scepanovic",
+     "Sara FRANZI": "Sara Franzi",
+     "Livia KAISER": "Livia Kaiser",
+     "Eugenia SEKULOVSKI": "Eugenia Sekulovski",
+     "Lucia JACKOVA": "Lucia Jackova",
+     "Yelyzaveta BABENKO": "Yelyzaveta Babenko",
+     "Sofiia HRYHORENKO": "Sofiia Hryhorenko",
+     "Sarah EVERHARDT": "Sarah Everhardt"
+    },
+    "basis": null
+   },
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-senior-kp",
@@ -77995,7 +81713,7 @@
    "seg": "КП",
    "title": "Памяти Панина-Коломенкина — пары КП",
    "start": "2026-12-05T18:00:00+03:00",
-   "end": "2026-12-05T19:30:00+03:00",
+   "end": "2026-12-05T20:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -78003,7 +81721,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -78011,7 +81729,152 @@
     }
    ],
    "desc": "Начало: 18:00 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG013.HTM",
+    "cat": null,
+    "first": null,
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:dance-junior-rt",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "dance",
+   "level": "junior",
+   "seg": "РТ",
+   "title": "Ice Classic — юниорские танцы РТ",
+   "start": "2026-12-05T19:07:00+03:00",
+   "end": "2026-12-05T21:32:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Милана Жабина / Вениамин Башуров",
+     "nation": "RUS"
+    },
+    {
+     "name": "Полина Тихонова / Матвей Лысов",
+     "nation": "RUS"
+    }
+   ],
+   "athletes": [
+    "Aletta Lanyi / Ilya Laurenau",
+    "Anna Obrien / Drake Tong",
+    "Anna Ruis / Andrew Cayden Evert",
+    "Emi Dufour / Juan Carlos Maravilla",
+    "Iris Lahti / Oskari Liedenpohja",
+    "Kristina Dobroserdova / Ярослав Нечаев",
+    "Lara Sundberg / Hector Gonzalez Elvira",
+    "Laura Balcerska / David Diadchenko",
+    "Lena Zerinvary-simon / Huba Gallai",
+    "Leonie Woodtli / Timon David Suhner",
+    "Lou-Bella Lemaire / Mael Quinquis",
+    "Lumia Sassi / Aarne Savola",
+    "Villo Mira Szilagyi / Istvan Jaracs",
+    "Xinyu Chen / Gordei Chitipakhovian",
+    "Милана Жабина / Вениамин Башуров",
+    "Полина Тихонова / Матвей Лысов"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Милана Жабина / Вениамин Башуров\n• Полина Тихонова / Матвей Лысов\n\nНачало: 19:07 МСК",
+   "field": [
+    {
+     "name": "Aletta Lanyi / Ilya Laurenau",
+     "nation": "HUN"
+    },
+    {
+     "name": "Anna Obrien / Drake Tong",
+     "nation": "AZE"
+    },
+    {
+     "name": "Anna Ruis / Andrew Cayden Evert",
+     "nation": "AUT"
+    },
+    {
+     "name": "Emi Dufour / Juan Carlos Maravilla",
+     "nation": "FRA"
+    },
+    {
+     "name": "Iris Lahti / Oskari Liedenpohja",
+     "nation": "FIN"
+    },
+    {
+     "name": "Kristina Dobroserdova / Ярослав Нечаев",
+     "nation": "ARM"
+    },
+    {
+     "name": "Lara Sundberg / Hector Gonzalez Elvira",
+     "nation": "ESP"
+    },
+    {
+     "name": "Laura Balcerska / David Diadchenko",
+     "nation": "POL"
+    },
+    {
+     "name": "Lena Zerinvary-simon / Huba Gallai",
+     "nation": "HUN"
+    },
+    {
+     "name": "Leonie Woodtli / Timon David Suhner",
+     "nation": "SUI"
+    },
+    {
+     "name": "Lou-Bella Lemaire / Mael Quinquis",
+     "nation": "FRA"
+    },
+    {
+     "name": "Lumia Sassi / Aarne Savola",
+     "nation": "FIN"
+    },
+    {
+     "name": "Villo Mira Szilagyi / Istvan Jaracs",
+     "nation": "HUN"
+    },
+    {
+     "name": "Xinyu Chen / Gordei Chitipakhovian",
+     "nation": "USA"
+    },
+    {
+     "name": "Милана Жабина / Вениамин Башуров",
+     "nation": "RUS"
+    },
+    {
+     "name": "Полина Тихонова / Матвей Лысов",
+     "nation": "RUS"
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG011.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Polina TIKHONOVA / Matvei LYSOV": "Полина Тихонова / Матвей Лысов",
+     "Milana ZHABINA / Veniamin BASHUROV": "Милана Жабина / Вениамин Башуров",
+     "Kristina DOBROSERDOVA / Iaroslav NECHAEV": "Kristina Dobroserdova / Ярослав Нечаев",
+     "Anna RUIS / Andrew Cayden EVERT": "Anna Ruis / Andrew Cayden Evert",
+     "Anna OBRIEN / Drake TONG": "Anna Obrien / Drake Tong",
+     "Lara SUNDBERG / Hector GONZALEZ ELVIRA": "Lara Sundberg / Hector Gonzalez Elvira",
+     "Iris LAHTI / Oskari LIEDENPOHJA": "Iris Lahti / Oskari Liedenpohja",
+     "Lumia SASSI / Aarne SAVOLA": "Lumia Sassi / Aarne Savola",
+     "Emi DUFOUR / Juan Carlos MARAVILLA": "Emi Dufour / Juan Carlos Maravilla",
+     "Lou-Bella LEMAIRE / Mael QUINQUIS": "Lou-Bella Lemaire / Mael Quinquis",
+     "Aletta LANYI / Ilya LAURENAU": "Aletta Lanyi / Ilya Laurenau",
+     "Villo Mira SZILAGYI / Istvan JARACS": "Villo Mira Szilagyi / Istvan Jaracs",
+     "Lena ZERINVARY-SIMON / Huba GALLAI": "Lena Zerinvary-simon / Huba Gallai",
+     "Laura BALCERSKA / David DIADCHENKO": "Laura Balcerska / David Diadchenko",
+     "Leonie WOODTLI / Timon David SUHNER": "Leonie Woodtli / Timon David Suhner",
+     "Xinyu CHEN / Gordei CHITIPAKHOVIAN": "Xinyu Chen / Gordei Chitipakhovian"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-senior-kp",
@@ -78030,7 +81893,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -78038,7 +81901,323 @@
     }
    ],
    "desc": "Начало: 19:45 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG015.HTM",
+    "cat": null,
+    "first": null,
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:isu-cs-golden-spin-of-zagreb:men-senior-pp",
+   "tid": "isu:isu-cs-golden-spin-of-zagreb",
+   "tournament": "CS Golden Spin of Zagreb",
+   "kind": "men",
+   "level": "senior",
+   "seg": "ПП",
+   "title": "CS Golden Spin of Zagreb — мужчины ПП",
+   "start": "2026-12-05T21:00:00+03:00",
+   "end": "2026-12-06T00:15:00+03:00",
+   "venue": "Zagreb, Croatia",
+   "intl": true,
+   "broadcast": [
+    "Ice-Stars.TV"
+   ],
+   "ours": [
+    {
+     "name": "Николай Угожаев",
+     "nation": "RUS"
+    }
+   ],
+   "athletes": [
+    "Arlet Levandi",
+    "Corey Circelli",
+    "David Gouveia",
+    "Davide Lewton Brain",
+    "Guiu Oliver",
+    "Lev Vinokur",
+    "Lucas Broussard",
+    "Lukas Britschgi",
+    "Maksim Varakin",
+    "Mikayel Salazaryan",
+    "Nico Steffen",
+    "Noah Bodenstein",
+    "Oleg Melnikov",
+    "Oliver Praetorius",
+    "Pablo Garcia",
+    "Patrick Blackwell",
+    "Raffaele Francesco Zich",
+    "Xavier Vauclin",
+    "Макар Николаев",
+    "Николай Угожаев"
+   ],
+   "src": "https://www.croskate.hr/cscro2026/index.htm",
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "desc": "Россияне:\n• Николай Угожаев\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "Arlet Levandi",
+     "nation": "EST"
+    },
+    {
+     "name": "Corey Circelli",
+     "nation": "ITA"
+    },
+    {
+     "name": "David Gouveia",
+     "nation": "POR"
+    },
+    {
+     "name": "Davide Lewton Brain",
+     "nation": "MON"
+    },
+    {
+     "name": "Guiu Oliver",
+     "nation": "ESP"
+    },
+    {
+     "name": "Lev Vinokur",
+     "nation": "ISR"
+    },
+    {
+     "name": "Lucas Broussard",
+     "nation": "USA"
+    },
+    {
+     "name": "Lukas Britschgi",
+     "nation": "SUI"
+    },
+    {
+     "name": "Maksim Varakin",
+     "nation": "CRO"
+    },
+    {
+     "name": "Mikayel Salazaryan",
+     "nation": "ARM"
+    },
+    {
+     "name": "Nico Steffen",
+     "nation": "SUI"
+    },
+    {
+     "name": "Noah Bodenstein",
+     "nation": "SUI"
+    },
+    {
+     "name": "Oleg Melnikov",
+     "nation": "KAZ"
+    },
+    {
+     "name": "Oliver Praetorius",
+     "nation": "SWE"
+    },
+    {
+     "name": "Pablo Garcia",
+     "nation": "ESP"
+    },
+    {
+     "name": "Patrick Blackwell",
+     "nation": "USA"
+    },
+    {
+     "name": "Raffaele Francesco Zich",
+     "nation": "ITA"
+    },
+    {
+     "name": "Xavier Vauclin",
+     "nation": "FRA"
+    },
+    {
+     "name": "Макар Николаев",
+     "nation": "GEO"
+    },
+    {
+     "name": "Николай Угожаев",
+     "nation": "RUS"
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG002.htm",
+    "cat": "https://www.croskate.hr/cscro2026/CAT001RS.htm",
+    "first": "https://www.croskate.hr/cscro2026/SEG001.htm",
+    "names": {
+     "Nikolai UGOZHAEV": "Николай Угожаев",
+     "Mikayel SALAZARYAN": "Mikayel Salazaryan",
+     "Maksim VARAKIN": "Maksim Varakin",
+     "Pablo GARCIA": "Pablo Garcia",
+     "Guiu OLIVER": "Guiu Oliver",
+     "Arlet LEVANDI": "Arlet Levandi",
+     "Xavier VAUCLIN": "Xavier Vauclin",
+     "Makar NIKOLAEV": "Макар Николаев",
+     "Lev VINOKUR": "Lev Vinokur",
+     "Corey CIRCELLI": "Corey Circelli",
+     "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
+     "Oleg MELNIKOV": "Oleg Melnikov",
+     "Davide LEWTON BRAIN": "Davide Lewton Brain",
+     "David GOUVEIA": "David Gouveia",
+     "Noah BODENSTEIN": "Noah Bodenstein",
+     "Lukas BRITSCHGI": "Lukas Britschgi",
+     "Nico STEFFEN": "Nico Steffen",
+     "Oliver PRAETORIUS": "Oliver Praetorius",
+     "Patrick BLACKWELL": "Patrick Blackwell",
+     "Lucas BROUSSARD": "Lucas Broussard"
+    },
+    "basis": null
+   },
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:dance-senior-rt",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "dance",
+   "level": "senior",
+   "seg": "РТ",
+   "title": "Ice Classic — танцы РТ",
+   "start": "2026-12-05T21:27:00+03:00",
+   "end": "2026-12-05T23:57:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Анна Коломенская / Артём Фролов",
+     "nation": "RUS"
+    },
+    {
+     "name": "Екатерина Андреева / Дмитрий Блинов",
+     "nation": "BLR"
+    }
+   ],
+   "athletes": [
+    "Anita Straub / Andreas Straub",
+    "Corinna Huber / Patrik Huber",
+    "Hanna Jakucs / Ervin Biro",
+    "Irmak Yucel / Filip Mencl",
+    "Iryna Pidgaina / Artem Koval",
+    "Lara Luft / Ilias Fourati",
+    "Maxine Weatherby / Oleksandr Kolosovskyi",
+    "Olivia Josephine Shilling / Leo Baeten",
+    "Olympia Kalaganis / Emile Deveau",
+    "Rebecka Gamstedt / Filip Nilsson",
+    "Samantha Ritter / Daniel Brykalov",
+    "Yufei Lin / Zijian Gao",
+    "Zixi Xiao / Linghao He",
+    "Zofia Grzegorzewska / Oleg Muratov",
+    "Éliane Foroglou-gadoury / Eric Alis",
+    "Анна Коломенская / Артём Фролов",
+    "Екатерина Андреева / Дмитрий Блинов"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Анна Коломенская / Артём Фролов\n• Екатерина Андреева / Дмитрий Блинов\n\nНачало: 21:27 МСК",
+   "field": [
+    {
+     "name": "Anita Straub / Andreas Straub",
+     "nation": "AUT"
+    },
+    {
+     "name": "Corinna Huber / Patrik Huber",
+     "nation": "AUT"
+    },
+    {
+     "name": "Hanna Jakucs / Ervin Biro",
+     "nation": "HUN"
+    },
+    {
+     "name": "Irmak Yucel / Filip Mencl",
+     "nation": "TUR"
+    },
+    {
+     "name": "Iryna Pidgaina / Artem Koval",
+     "nation": "UKR"
+    },
+    {
+     "name": "Lara Luft / Ilias Fourati",
+     "nation": "HUN"
+    },
+    {
+     "name": "Maxine Weatherby / Oleksandr Kolosovskyi",
+     "nation": "AZE"
+    },
+    {
+     "name": "Olivia Josephine Shilling / Leo Baeten",
+     "nation": "BEL"
+    },
+    {
+     "name": "Olympia Kalaganis / Emile Deveau",
+     "nation": "GRE"
+    },
+    {
+     "name": "Rebecka Gamstedt / Filip Nilsson",
+     "nation": "SWE"
+    },
+    {
+     "name": "Samantha Ritter / Daniel Brykalov",
+     "nation": "AZE"
+    },
+    {
+     "name": "Yufei Lin / Zijian Gao",
+     "nation": "CHN"
+    },
+    {
+     "name": "Zixi Xiao / Linghao He",
+     "nation": "CHN"
+    },
+    {
+     "name": "Zofia Grzegorzewska / Oleg Muratov",
+     "nation": "POL"
+    },
+    {
+     "name": "Éliane Foroglou-gadoury / Eric Alis",
+     "nation": "ESP"
+    },
+    {
+     "name": "Анна Коломенская / Артём Фролов",
+     "nation": "RUS"
+    },
+    {
+     "name": "Екатерина Андреева / Дмитрий Блинов",
+     "nation": "BLR"
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG005.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Ekaterina ANDREEVA / Dzmitryi BLINOU": "Екатерина Андреева / Дмитрий Блинов",
+     "Anna KOLOMENSKAIA / Artem FROLOV": "Анна Коломенская / Артём Фролов",
+     "Corinna HUBER / Patrik HUBER": "Corinna Huber / Patrik Huber",
+     "Anita STRAUB / Andreas STRAUB": "Anita Straub / Andreas Straub",
+     "Samantha RITTER / Daniel BRYKALOV": "Samantha Ritter / Daniel Brykalov",
+     "Maxine WEATHERBY / Oleksandr KOLOSOVSKYI": "Maxine Weatherby / Oleksandr Kolosovskyi",
+     "Olivia Josephine SHILLING / Leo BAETEN": "Olivia Josephine Shilling / Leo Baeten",
+     "Yufei LIN / Zijian GAO": "Yufei Lin / Zijian Gao",
+     "Zixi XIAO / Linghao HE": "Zixi Xiao / Linghao He",
+     "Éliane FOROGLOU-GADOURY / Eric ALIS": "Éliane Foroglou-gadoury / Eric Alis",
+     "Olympia KALAGANIS / Emile DEVEAU": "Olympia Kalaganis / Emile Deveau",
+     "Hanna JAKUCS / Ervin BIRO": "Hanna Jakucs / Ervin Biro",
+     "Lara LUFT / Ilias FOURATI": "Lara Luft / Ilias Fourati",
+     "Zofia GRZEGORZEWSKA / Oleg MURATOV": "Zofia Grzegorzewska / Oleg Muratov",
+     "Rebecka GAMSTEDT / Filip NILSSON": "Rebecka Gamstedt / Filip Nilsson",
+     "Irmak YUCEL / Filip MENCL": "Irmak Yucel / Filip Mencl",
+     "Iryna PIDGAINA / Artem KOVAL": "Iryna Pidgaina / Artem Koval"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-pt",
@@ -78049,7 +82228,7 @@
    "seg": "ПТ",
    "title": "Памяти Панина-Коломенкина — танцы ПТ",
    "start": "2026-12-06T10:00:00+03:00",
-   "end": "2026-12-06T11:15:00+03:00",
+   "end": "2026-12-06T12:10:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -78057,7 +82236,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -78065,7 +82244,16 @@
     }
    ],
    "desc": "Начало: 10:00 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG010.HTM",
+    "cat": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/CAT005RS.HTM",
+    "first": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG009.HTM",
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-senior-pp",
@@ -78076,7 +82264,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — женщины ПП",
    "start": "2026-12-06T11:30:00+03:00",
-   "end": "2026-12-06T14:15:00+03:00",
+   "end": "2026-12-06T14:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -78084,7 +82272,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -78092,7 +82280,16 @@
     }
    ],
    "desc": "Начало: 11:30 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG012.HTM",
+    "cat": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/CAT006RS.HTM",
+    "first": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG011.HTM",
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-senior-pp",
@@ -78103,7 +82300,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — пары ПП",
    "start": "2026-12-06T14:30:00+03:00",
-   "end": "2026-12-06T16:00:00+03:00",
+   "end": "2026-12-06T17:00:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -78111,7 +82308,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -78119,7 +82316,16 @@
     }
    ],
    "desc": "Начало: 14:30 МСК\nТрансляция: VK Видео",
-   "proto": null
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG014.HTM",
+    "cat": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/CAT007RS.HTM",
+    "first": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG013.HTM",
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-senior-pp",
@@ -78130,7 +82336,7 @@
    "seg": "ПП",
    "title": "Памяти Панина-Коломенкина — мужчины ПП",
    "start": "2026-12-06T16:15:00+03:00",
-   "end": "2026-12-06T19:00:00+03:00",
+   "end": "2026-12-06T18:45:00+03:00",
    "venue": "СПб ГБУ ДО СШОР «Академия фигурного катания», Санкт-Петербург",
    "intl": false,
    "broadcast": [
@@ -78138,7 +82344,7 @@
    ],
    "ours": [],
    "athletes": [],
-   "src": "https://fsrussia.ru/files/docs/competitons/2627/panin_memorial_2026_competition_schedule.pdf",
+   "src": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
    "watch": [
     {
      "name": "VK Видео",
@@ -78146,6 +82352,345 @@
     }
    ],
    "desc": "Начало: 16:15 МСК\nТрансляция: VK Видео",
+   "field": [],
+   "live": {
+    "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
+    "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG016.HTM",
+    "cat": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/CAT008RS.HTM",
+    "first": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG015.HTM",
+    "names": {},
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:dance-junior-pt",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "dance",
+   "level": "junior",
+   "seg": "ПТ",
+   "title": "Ice Classic — юниорские танцы ПТ",
+   "start": "2026-12-06T18:20:00+03:00",
+   "end": "2026-12-06T21:00:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Милана Жабина / Вениамин Башуров",
+     "nation": "RUS"
+    },
+    {
+     "name": "Полина Тихонова / Матвей Лысов",
+     "nation": "RUS"
+    }
+   ],
+   "athletes": [
+    "Aletta Lanyi / Ilya Laurenau",
+    "Anna Obrien / Drake Tong",
+    "Anna Ruis / Andrew Cayden Evert",
+    "Emi Dufour / Juan Carlos Maravilla",
+    "Iris Lahti / Oskari Liedenpohja",
+    "Kristina Dobroserdova / Ярослав Нечаев",
+    "Lara Sundberg / Hector Gonzalez Elvira",
+    "Laura Balcerska / David Diadchenko",
+    "Lena Zerinvary-simon / Huba Gallai",
+    "Leonie Woodtli / Timon David Suhner",
+    "Lou-Bella Lemaire / Mael Quinquis",
+    "Lumia Sassi / Aarne Savola",
+    "Villo Mira Szilagyi / Istvan Jaracs",
+    "Xinyu Chen / Gordei Chitipakhovian",
+    "Милана Жабина / Вениамин Башуров",
+    "Полина Тихонова / Матвей Лысов"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Милана Жабина / Вениамин Башуров\n• Полина Тихонова / Матвей Лысов\n\nНачало: 18:20 МСК",
+   "field": [
+    {
+     "name": "Aletta Lanyi / Ilya Laurenau",
+     "nation": "HUN"
+    },
+    {
+     "name": "Anna Obrien / Drake Tong",
+     "nation": "AZE"
+    },
+    {
+     "name": "Anna Ruis / Andrew Cayden Evert",
+     "nation": "AUT"
+    },
+    {
+     "name": "Emi Dufour / Juan Carlos Maravilla",
+     "nation": "FRA"
+    },
+    {
+     "name": "Iris Lahti / Oskari Liedenpohja",
+     "nation": "FIN"
+    },
+    {
+     "name": "Kristina Dobroserdova / Ярослав Нечаев",
+     "nation": "ARM"
+    },
+    {
+     "name": "Lara Sundberg / Hector Gonzalez Elvira",
+     "nation": "ESP"
+    },
+    {
+     "name": "Laura Balcerska / David Diadchenko",
+     "nation": "POL"
+    },
+    {
+     "name": "Lena Zerinvary-simon / Huba Gallai",
+     "nation": "HUN"
+    },
+    {
+     "name": "Leonie Woodtli / Timon David Suhner",
+     "nation": "SUI"
+    },
+    {
+     "name": "Lou-Bella Lemaire / Mael Quinquis",
+     "nation": "FRA"
+    },
+    {
+     "name": "Lumia Sassi / Aarne Savola",
+     "nation": "FIN"
+    },
+    {
+     "name": "Villo Mira Szilagyi / Istvan Jaracs",
+     "nation": "HUN"
+    },
+    {
+     "name": "Xinyu Chen / Gordei Chitipakhovian",
+     "nation": "USA"
+    },
+    {
+     "name": "Милана Жабина / Вениамин Башуров",
+     "nation": "RUS"
+    },
+    {
+     "name": "Полина Тихонова / Матвей Лысов",
+     "nation": "RUS"
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG012.htm",
+    "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT006RS.htm",
+    "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG011.htm",
+    "names": {
+     "Polina TIKHONOVA / Matvei LYSOV": "Полина Тихонова / Матвей Лысов",
+     "Milana ZHABINA / Veniamin BASHUROV": "Милана Жабина / Вениамин Башуров",
+     "Kristina DOBROSERDOVA / Iaroslav NECHAEV": "Kristina Dobroserdova / Ярослав Нечаев",
+     "Anna RUIS / Andrew Cayden EVERT": "Anna Ruis / Andrew Cayden Evert",
+     "Anna OBRIEN / Drake TONG": "Anna Obrien / Drake Tong",
+     "Lara SUNDBERG / Hector GONZALEZ ELVIRA": "Lara Sundberg / Hector Gonzalez Elvira",
+     "Iris LAHTI / Oskari LIEDENPOHJA": "Iris Lahti / Oskari Liedenpohja",
+     "Lumia SASSI / Aarne SAVOLA": "Lumia Sassi / Aarne Savola",
+     "Emi DUFOUR / Juan Carlos MARAVILLA": "Emi Dufour / Juan Carlos Maravilla",
+     "Lou-Bella LEMAIRE / Mael QUINQUIS": "Lou-Bella Lemaire / Mael Quinquis",
+     "Aletta LANYI / Ilya LAURENAU": "Aletta Lanyi / Ilya Laurenau",
+     "Villo Mira SZILAGYI / Istvan JARACS": "Villo Mira Szilagyi / Istvan Jaracs",
+     "Lena ZERINVARY-SIMON / Huba GALLAI": "Lena Zerinvary-simon / Huba Gallai",
+     "Laura BALCERSKA / David DIADCHENKO": "Laura Balcerska / David Diadchenko",
+     "Leonie WOODTLI / Timon David SUHNER": "Leonie Woodtli / Timon David Suhner",
+     "Xinyu CHEN / Gordei CHITIPAKHOVIAN": "Xinyu Chen / Gordei Chitipakhovian"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
+  },
+  {
+   "id": "isu:santa-claus-cup-3:dance-senior-pt",
+   "tid": "isu:santa-claus-cup-3",
+   "tournament": "Ice Classic",
+   "kind": "dance",
+   "level": "senior",
+   "seg": "ПТ",
+   "title": "Ice Classic — танцы ПТ",
+   "start": "2026-12-06T20:54:00+03:00",
+   "end": "2026-12-06T23:39:00+03:00",
+   "venue": "Budapest, Hungary",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Анна Коломенская / Артём Фролов",
+     "nation": "RUS"
+    },
+    {
+     "name": "Екатерина Андреева / Дмитрий Блинов",
+     "nation": "BLR"
+    }
+   ],
+   "athletes": [
+    "Anita Straub / Andreas Straub",
+    "Corinna Huber / Patrik Huber",
+    "Hanna Jakucs / Ervin Biro",
+    "Irmak Yucel / Filip Mencl",
+    "Iryna Pidgaina / Artem Koval",
+    "Lara Luft / Ilias Fourati",
+    "Maxine Weatherby / Oleksandr Kolosovskyi",
+    "Olivia Josephine Shilling / Leo Baeten",
+    "Olympia Kalaganis / Emile Deveau",
+    "Rebecka Gamstedt / Filip Nilsson",
+    "Samantha Ritter / Daniel Brykalov",
+    "Yufei Lin / Zijian Gao",
+    "Zixi Xiao / Linghao He",
+    "Zofia Grzegorzewska / Oleg Muratov",
+    "Éliane Foroglou-gadoury / Eric Alis",
+    "Анна Коломенская / Артём Фролов",
+    "Екатерина Андреева / Дмитрий Блинов"
+   ],
+   "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+   "desc": "Россияне:\n• Анна Коломенская / Артём Фролов\n• Екатерина Андреева / Дмитрий Блинов\n\nНачало: 20:54 МСК",
+   "field": [
+    {
+     "name": "Anita Straub / Andreas Straub",
+     "nation": "AUT"
+    },
+    {
+     "name": "Corinna Huber / Patrik Huber",
+     "nation": "AUT"
+    },
+    {
+     "name": "Hanna Jakucs / Ervin Biro",
+     "nation": "HUN"
+    },
+    {
+     "name": "Irmak Yucel / Filip Mencl",
+     "nation": "TUR"
+    },
+    {
+     "name": "Iryna Pidgaina / Artem Koval",
+     "nation": "UKR"
+    },
+    {
+     "name": "Lara Luft / Ilias Fourati",
+     "nation": "HUN"
+    },
+    {
+     "name": "Maxine Weatherby / Oleksandr Kolosovskyi",
+     "nation": "AZE"
+    },
+    {
+     "name": "Olivia Josephine Shilling / Leo Baeten",
+     "nation": "BEL"
+    },
+    {
+     "name": "Olympia Kalaganis / Emile Deveau",
+     "nation": "GRE"
+    },
+    {
+     "name": "Rebecka Gamstedt / Filip Nilsson",
+     "nation": "SWE"
+    },
+    {
+     "name": "Samantha Ritter / Daniel Brykalov",
+     "nation": "AZE"
+    },
+    {
+     "name": "Yufei Lin / Zijian Gao",
+     "nation": "CHN"
+    },
+    {
+     "name": "Zixi Xiao / Linghao He",
+     "nation": "CHN"
+    },
+    {
+     "name": "Zofia Grzegorzewska / Oleg Muratov",
+     "nation": "POL"
+    },
+    {
+     "name": "Éliane Foroglou-gadoury / Eric Alis",
+     "nation": "ESP"
+    },
+    {
+     "name": "Анна Коломенская / Артём Фролов",
+     "nation": "RUS"
+    },
+    {
+     "name": "Екатерина Андреева / Дмитрий Блинов",
+     "nation": "BLR"
+    }
+   ],
+   "live": {
+    "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
+    "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG006.htm",
+    "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT003RS.htm",
+    "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG005.htm",
+    "names": {
+     "Ekaterina ANDREEVA / Dzmitryi BLINOU": "Екатерина Андреева / Дмитрий Блинов",
+     "Anna KOLOMENSKAIA / Artem FROLOV": "Анна Коломенская / Артём Фролов",
+     "Corinna HUBER / Patrik HUBER": "Corinna Huber / Patrik Huber",
+     "Anita STRAUB / Andreas STRAUB": "Anita Straub / Andreas Straub",
+     "Samantha RITTER / Daniel BRYKALOV": "Samantha Ritter / Daniel Brykalov",
+     "Maxine WEATHERBY / Oleksandr KOLOSOVSKYI": "Maxine Weatherby / Oleksandr Kolosovskyi",
+     "Olivia Josephine SHILLING / Leo BAETEN": "Olivia Josephine Shilling / Leo Baeten",
+     "Yufei LIN / Zijian GAO": "Yufei Lin / Zijian Gao",
+     "Zixi XIAO / Linghao HE": "Zixi Xiao / Linghao He",
+     "Éliane FOROGLOU-GADOURY / Eric ALIS": "Éliane Foroglou-gadoury / Eric Alis",
+     "Olympia KALAGANIS / Emile DEVEAU": "Olympia Kalaganis / Emile Deveau",
+     "Hanna JAKUCS / Ervin BIRO": "Hanna Jakucs / Ervin Biro",
+     "Lara LUFT / Ilias FOURATI": "Lara Luft / Ilias Fourati",
+     "Zofia GRZEGORZEWSKA / Oleg MURATOV": "Zofia Grzegorzewska / Oleg Muratov",
+     "Rebecka GAMSTEDT / Filip NILSSON": "Rebecka Gamstedt / Filip Nilsson",
+     "Irmak YUCEL / Filip MENCL": "Irmak Yucel / Filip Mencl",
+     "Iryna PIDGAINA / Artem KOVAL": "Iryna Pidgaina / Artem Koval"
+    },
+    "basis": null
+   },
+   "proto": "isu_santa-claus-cup-3.json"
+  },
+  {
+   "id": "isu:edusport-throphy-2026:dance-junior-rt",
+   "tid": "isu:edusport-throphy-2026",
+   "tournament": "EduSport Throphy",
+   "kind": "dance",
+   "level": "junior",
+   "seg": "РТ",
+   "title": "EduSport Throphy — юниорские танцы РТ",
+   "start": "2026-12-08T14:29:00+03:00",
+   "end": "2026-12-08T16:40:00+03:00",
+   "venue": "Bucharest, Romania",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Дарина Томашевич / Aliaksandr Bahdanovich",
+     "nation": "BLR"
+    }
+   ],
+   "athletes": [
+    "Дарина Томашевич / Aliaksandr Bahdanovich"
+   ],
+   "src": "https://app-cdn.sportity.com/2afc4369-211d-423d-8428-c898a229121d/92d0d3f4-54dc-4af1-b5ec-88b07c9159b8_EduSport%20Trophy%20schedule_v1_26.01.2026.pdf",
+   "desc": "Россияне:\n• Дарина Томашевич / Aliaksandr Bahdanovich\n\nНачало: 14:29 МСК",
+   "proto": null
+  },
+  {
+   "id": "isu:edusport-throphy-2026:dance-junior-pt",
+   "tid": "isu:edusport-throphy-2026",
+   "tournament": "EduSport Throphy",
+   "kind": "dance",
+   "level": "junior",
+   "seg": "ПТ",
+   "title": "EduSport Throphy — юниорские танцы ПТ",
+   "start": "2026-12-09T12:20:00+03:00",
+   "end": "2026-12-09T14:46:00+03:00",
+   "venue": "Bucharest, Romania",
+   "intl": true,
+   "broadcast": [],
+   "ours": [
+    {
+     "name": "Дарина Томашевич / Aliaksandr Bahdanovich",
+     "nation": "BLR"
+    }
+   ],
+   "athletes": [
+    "Дарина Томашевич / Aliaksandr Bahdanovich"
+   ],
+   "src": "https://app-cdn.sportity.com/2afc4369-211d-423d-8428-c898a229121d/92d0d3f4-54dc-4af1-b5ec-88b07c9159b8_EduSport%20Trophy%20schedule_v1_26.01.2026.pdf",
+   "desc": "Россияне:\n• Дарина Томашевич / Aliaksandr Bahdanovich\n\nНачало: 12:20 МСК",
    "proto": null
   },
   {
@@ -80841,6 +85386,19 @@
    ]
   },
   {
+   "tid": "isu:isu-cs-icechallenge",
+   "name": "CS Icechallenge",
+   "intl": true,
+   "venue": "Graz, Austria",
+   "start": "2027-02-10",
+   "end": "2027-02-13",
+   "ours": [],
+   "ours_nation": {},
+   "athletes": [],
+   "broadcast": [],
+   "watch": []
+  },
+  {
    "tid": "fsr:zimniaia-spartakiada-molodezhi-ii-etap-sfo-i-dfo-2027-02-11",
    "name": "Зимняя Спартакиада молодежи (II этап) – СФО и ДФО",
    "start": "2027-02-11",
@@ -81239,6 +85797,7 @@
   "Agata Starykava",
   "Agathe Tournadre",
   "Aglaia Kapinos",
+  "Agnessa Matisen",
   "Ahsun Yun",
   "Aida Aleskerova",
   "Aiden Yin Fan Loo",
@@ -81674,6 +86233,7 @@
   "Artur Gachinski",
   "Artur Minchuk",
   "Artur Smagulov",
+  "Arturo Alonso Fernandez",
   "Ashlie Slatter / Louis Gregory",
   "Audra Gans / Danil Pak",
   "Audrey Lee",
@@ -81763,6 +86323,7 @@
   "Colton Moness",
   "Corentin Spinar",
   "Corey Circelli",
+  "Corinna Huber / Patrik Huber",
   "Daiwei Dai",
   "Daiya Ebihara",
   "Dana-Syrine Crausaz",
@@ -81771,6 +86332,7 @@
   "Daniel Koppel",
   "Daniel Korabelnik",
   "Daniel Martynov",
+  "Daniel Rouco Morcillo",
   "Daniel Ruis",
   "Daniel Verbat",
   "Daniela Ivanitskiy / Matthew Sperry",
@@ -81927,6 +86489,7 @@
   "Donghan Yu",
   "Donovan Carrillo",
   "Dorina Szigeti",
+  "Dot Bervoets",
   "Douglas Gerber",
   "Dunja Tresnjic",
   "E. Proskurina",
@@ -82083,6 +86646,7 @@
   "Elyce Lin-gracey",
   "Ema Vukovic",
   "Emese Csiszer / Mark Shapiro",
+  "Emi Dufour / Juan Carlos Maravilla",
   "Emilea Zingas / Vadym Kolesnik",
   "Emilia Monika Ziobrowska / Shiloh Douglas Judd",
   "Emilia Nemirovsky",
@@ -82204,6 +86768,7 @@
   "Grigory Smirnov",
   "Grigory Yakushev",
   "Guan Ying Wang",
+  "Guiu Oliver",
   "Gyujin Hwang",
   "Habin Choi",
   "Haein Lee",
@@ -82214,6 +86779,7 @@
   "Hanna Asadchaya",
   "Hanna Elteto",
   "Hanna Hardzeichyk",
+  "Hanna Jakucs / Ervin Biro",
   "Hanna Kalinka",
   "Hanna Karastseleva",
   "Hanna Laura Viranyi",
@@ -82304,6 +86870,7 @@
   "Iris Victoria Ciurezu",
   "Irma Caldara / Riccardo Maglio",
   "Irmak Yucel / Danil Pak",
+  "Irmak Yucel / Filip Mencl",
   "Iryna Pidgaina / Artem Koval",
   "Isabeau Levito",
   "Isabella Flores / Linus Colmor Jepsen",
@@ -82404,6 +86971,7 @@
   "Julia Karbovskaya",
   "Julia Kasprzyk",
   "Julia Kozelkova",
+  "Julia Lang / Filippo Clerici",
   "Julia Larina",
   "Julia Lipnitskaia",
   "Julia Mauder / Johannes Wilkinson",
@@ -82606,6 +87174,7 @@
   "Leon Rojkov",
   "Leonid Okin",
   "Leonie Woodtli / Timon David Suhner",
+  "Leonora Victoria Krueger",
   "Leontina Horcickova / Jindrich Klement",
   "Lesia Volodenkova",
   "Letizia Roscher / Luis Schuster",
@@ -82667,6 +87236,7 @@
   "Lotta Artimo",
   "Lou Koch / Lucas Chataignoux",
   "Lou Terreaux",
+  "Lou-Bella Lemaire / Mael Quinquis",
   "Louane Wolff",
   "Louie Fukuda-wu",
   "Louis Mallane",
@@ -82682,6 +87252,7 @@
   "Lucas Fitterer",
   "Lucaz Filipe Trindade Candria",
   "Lucca Dijkhuizen",
+  "Lucia Jackova",
   "Lucia Stefanovova / Jacopo Boeris",
   "Lucius Kazanecki",
   "Lucrezia Beccari / Matteo Guarise",
@@ -82802,6 +87373,7 @@
   "Marina Piredda",
   "Marina Sekulovski",
   "Marina Sergeeva",
+  "Marissa Schulz",
   "Mariya Sosnovskaya",
   "Marjorie Lajoie / Jean-Luc Baker",
   "Marjorie Lajoie / Zachary Lagha",
@@ -83026,6 +87598,7 @@
   "Nikolai Morozov",
   "Nikolaj Memola",
   "Nikolajs Krivoseja",
+  "Nils Felix Brenner",
   "Nina Emelianova",
   "Nina Lazarevic",
   "Nina Neputina",
@@ -83062,6 +87635,7 @@
   "Oleg Popov",
   "Oleksandr Kukharevskyi",
   "Oleksandra Deliamure",
+  "Oleksii Naidenko",
   "Olesja Leonova",
   "Olesya Chumakova",
   "Olexandra Borysova / Aaron Freeman",
@@ -83098,6 +87672,7 @@
   "Ophelie Clerc",
   "Oscar Oliver",
   "Oxana Vouillamoz / Tom Bouvart",
+  "Pablo Bueno Garcia",
   "Pablo Garcia",
   "Palina Mishchanchuk",
   "Palina Mukhina",
@@ -83176,6 +87751,7 @@
   "Rebecca Grace Lichtman / Blake Gilman",
   "Rebecca Lo Cascio",
   "Rebecca Rusu",
+  "Rebecka Gamstedt / Filip Nilsson",
   "Reese Rose",
   "Regina Llado Fernandez Del Campo",
   "Rena Uezono",
@@ -83233,6 +87809,7 @@
   "Samy Hammi",
   "Sandrine Gauthier / Paul Ayer",
   "Sandro De Angelo",
+  "Saoirse O'sullivan",
   "Sara Bin Karam",
   "Sara Conti / Niccolo Macii",
   "Sara Franzi",
@@ -83553,6 +88130,7 @@
   "Vassilianna Shelestova / Abay Sadykov",
   "Vazgen AZROJAN",
   "Venla Sinisalo",
+  "Venni Pitko",
   "Vera Bazarova",
   "Veronika Bykonia",
   "Veronika Ilinskaya",
@@ -83617,6 +88195,7 @@
   "Vitali Vakunov",
   "Vitaliia Sokolova",
   "Vivienne Contarino",
+  "Vivienne Contarino / Maxim Knorr",
   "Viyaleta Paznukhova",
   "Vlada Mishina",
   "Vlada Pavlenina",
@@ -83753,6 +88332,8 @@
   "Zofia Kong",
   "Zoja Zupancic Prevolsek",
   "Zsofia Szeplaki",
+  "Éliane Foroglou-gadoury / Eric Alis",
+  "Августина Вадимовна Устинова",
   "Августина Устинова",
   "Авелина Бердоносова",
   "Аврора",
@@ -83772,6 +88353,7 @@
   "Айс Кристалл Джуниор",
   "Айс-денс клаб",
   "Аквамарин",
+  "Аксинья Павловна Панасенко",
   "Аксинья Панасенко",
   "Аксинья Панасенко / Максим Вахрамеев",
   "Аксинья Хомякова",
@@ -83780,6 +88362,7 @@
   "Алекс Лабович",
   "Александр Акимов",
   "Александр Алексеевич Болсуновский",
+  "Александр Андреевич Семков",
   "Александр Богданович",
   "Александр Болсуновский",
   "Александр Бородин",
@@ -83827,6 +88410,7 @@
   "Александра Игнатова",
   "Александра Игоревна Гончаровская",
   "Александра Клячина",
+  "Александра Константиновна Кузнецова",
   "Александра Кузнецова",
   "Александра Марьина",
   "Александра Матвеева",
@@ -83852,15 +88436,18 @@
   "Алексей Андреевич Белкин",
   "Алексей Белкин",
   "Алексей Брюханов",
+  "Алексей Витальевич Капранов",
   "Алексей Елисеев",
   "Алексей Еремин",
   "Алексей Ерохов",
   "Алексей Ефременко",
   "Алексей Заводских",
+  "Алексей Капранов",
   "Алексей Карпов",
   "Алексей Морозов",
   "Алексей Перфилов",
   "Алексей Пычин",
+  "Алексей Сергеевич Пычин",
   "Алексей Столяров",
   "Алексей Тамеев",
   "Алексей Тотмин",
@@ -83870,6 +88457,8 @@
   "Алена Канышева",
   "Алена Кривоносова",
   "Алена Кривоносова / Андрей Анисимов",
+  "Алена Максимовна Галкина",
+  "Алеся Андреевна Тиуртьева",
   "Алеся Тиуртьева",
   "Аливия Алиева",
   "Аливия Алиева / Владимир Вавилов",
@@ -83890,6 +88479,7 @@
   "Алиса Блинникова / Алексей Карпов",
   "Алиса Борисова / Дмитрий Гладнев",
   "Алиса Боровкова / Максим Евминов",
+  "Алиса Вадимовна Мильто",
   "Алиса Горбунова",
   "Алиса Горбунова / Георгий Павловский",
   "Алиса Гориславская",
@@ -83904,6 +88494,7 @@
   "Алиса Максимовна Кремер",
   "Алиса Мильто",
   "Алиса Семина",
+  "Алиса Степановна Заикина",
   "Алиса Цветкова",
   "Алиса Чистякова",
   "Алиса Шатохина",
@@ -83914,6 +88505,7 @@
   "Альбина Герасимова",
   "Альбина Камалдинова",
   "Альбина Камалдинова / Степан Маришин",
+  "Алёна Андреевна Клопова",
   "Алёна Болдырева",
   "Алёна Галкина",
   "Алёна Дронова",
@@ -83924,6 +88516,7 @@
   "Алёна Принёва",
   "Алёна Телятникова",
   "Алёна Фирсова",
+  "Амалия Дмитриевна Кустова",
   "Амалия Кустова",
   "Амалия Насыбуллина",
   "Амалия Ткалич",
@@ -83964,6 +88557,7 @@
   "Анастасия Мухортова / Дмитрий Евгеньев",
   "Анастасия Мячина",
   "Анастасия Мячина / Александр Щербинин",
+  "Анастасия Олеговна Иванкевич",
   "Анастасия Осипенко",
   "Анастасия Романова",
   "Анастасия Сабанцева",
@@ -83986,6 +88580,7 @@
   "Анастасия Юрьевна Гирбасова",
   "Анастасия Юрьевна Жуланова",
   "Ангелина Грачева",
+  "Ангелина Дмитриевна Кулагина",
   "Ангелина Дмитриевна Сенько",
   "Ангелина Кулагина",
   "Ангелина Кулагина / Максим Ихсанов",
@@ -84029,6 +88624,7 @@
   "Анна Александровна Соболева",
   "Анна Алексеевна Смирнова",
   "Анна Андреевна Видилина",
+  "Анна Андреевна Докукина",
   "Анна Андреевна Сажаева",
   "Анна Билибина",
   "Анна Билибина / Дмитрий Кашаев",
@@ -84063,6 +88659,7 @@
   "Анна Москалёва / Артём Родзянов",
   "Анна Мошкина",
   "Анна Новикова",
+  "Анна Павловна Билибина",
   "Анна Рябова",
   "Анна Сажаева",
   "Анна Светлакова",
@@ -84087,6 +88684,7 @@
   "Арина Андреевна Васильева",
   "Арина Бойцова",
   "Арина Васильева",
+  "Арина Владимировна Чернобавская",
   "Арина Власова",
   "Арина Власова / Денис Горбушин",
   "Арина Горшенина",
@@ -84119,10 +88717,12 @@
   "Арина Пузанкова",
   "Арина Романовна Комекова",
   "Арина Селивёрстова",
+  "Арина Сергеевна Новикова",
   "Арина Станиславовна Бойцова",
   "Арина Теслина",
   "Арина Трипутень",
   "Арина Чернобавская",
+  "Арсений Андреевич Артемьев",
   "Арсений Артемьев",
   "Арсений Димитриев",
   "Арсений Ивлев",
@@ -84132,6 +88732,7 @@
   "Арсений Шульц",
   "Артем Андреевич Устинов",
   "Артем Василенко",
+  "Артем Витальевич Федотов",
   "Артем Владимирович Ермолаев",
   "Артем Гаманов",
   "Артем Ермолаев",
@@ -84139,10 +88740,12 @@
   "Артем Устинов",
   "Артем Феодосьев",
   "Артем Шевнин",
+  "Артемий Бужор",
   "Артемий Денисов",
   "Артемий Дмитриевич Денисов",
   "Артемий Маринин",
   "Артемий Мохов",
+  "Артемий Юрьевич Бужор",
   "Артур Даниелян",
   "Артур Дмитриев",
   "Артём Бурнаев",
@@ -84164,12 +88767,15 @@
   "Богдан Шелапутин",
   "Бруклин",
   "Вадим Воронов",
+  "Вадим Дмитриевич Воронов",
   "Вадим Кайзер",
   "Вадим Павлович Кайзер",
   "Валентин Сидоренко",
   "Валентин Шаров",
   "Валентина Левитских",
   "Валерия Александровна Булдакова",
+  "Валерия Алексеевна Федотова",
+  "Валерия Артемовна Шарапова",
   "Валерия Бугаевская",
   "Валерия Бугаевская / Егор Козлов",
   "Валерия Булдакова",
@@ -84183,6 +88789,7 @@
   "Валерия Олеговна Бугаевская",
   "Валерия Павловна Мельникова",
   "Валерия Романовна Колтакова",
+  "Валерия Федотова",
   "Валерия Ходыкина",
   "Валерия Ходыкина / Даниил Бутенко",
   "Валерия Шарапова",
@@ -84192,10 +88799,14 @@
   "Варвара Александровна Алексеева",
   "Варвара Алексеева",
   "Варвара Алексеевна Кузьминых",
+  "Варвара Андреевна Кондратьева",
   "Варвара Антоновна Рачева",
   "Варвара Варенцова",
   "Варвара Владимировна Варенцова",
+  "Варвара Владимировна Гарибян",
+  "Варвара Водопьянова",
   "Варвара Воронина",
+  "Варвара Вячеславовна Водопьянова",
   "Варвара Гарибян",
   "Варвара Гордиенко",
   "Варвара Денисовна Воронина",
@@ -84233,6 +88844,7 @@
   "Вениамин Башуров",
   "Вера Козвонина",
   "Вероника Артемовна Хвесько",
+  "Вероника Владимировна Кровцова",
   "Вероника Владимировна Попова",
   "Вероника Гаспарян",
   "Вероника Георгиевна Кабалалиева",
@@ -84241,6 +88853,7 @@
   "Вероника Жилина",
   "Вероника Кабалалиева",
   "Вероника Кравченко",
+  "Вероника Кровцова",
   "Вероника Меренкова",
   "Вероника Меренкова / Даниль Галимов",
   "Вероника Митюк",
@@ -84319,6 +88932,7 @@
   "Владислав Сыцик",
   "Владислава Владиславовна Прокофьева",
   "Владислава Прокофьева",
+  "Вячеслав Андреевич Касьяненко",
   "Вячеслав Касьяненко",
   "Вячеслав Проценко",
   "Вячеслав Романович Безумов",
@@ -84327,13 +88941,16 @@
   "Георгий Абрамов",
   "Георгий Владимирович Шульц",
   "Георгий Козловский",
+  "Георгий Павлович Павловский",
   "Георгий Павловский",
   "Георгий Терехов",
   "Георгий Цымбалов",
   "Георгий Шульц",
+  "Герман Александрович Ленков",
   "Герман Ленков",
   "Глеб Бакшаев",
   "Глеб Большаков",
+  "Глеб Витальевич Ковтун",
   "Глеб Гончаров",
   "Глеб Дудченко",
   "Глеб Ковтун",
@@ -84346,10 +88963,14 @@
   "Григорий Мельников",
   "Григорий Фёдоров",
   "Григорий Хорохордин",
+  "Далер Музаффарович Мухторов",
+  "Далер Мухторов",
   "Дамир Бибиков",
+  "Дамир Павлович Бибиков",
   "Дамир Черипка",
   "Дана Викторовна Титова",
   "Дана Титова",
+  "Даниил Андреевич Жолобов",
   "Даниил Бутенко",
   "Даниил Горелкин",
   "Даниил Дмитриевич Овчинников",
@@ -84378,6 +88999,8 @@
   "Дарио Чиризано",
   "Дарья Автомонова",
   "Дарья Акифьева",
+  "Дарья Александровна Рубцова",
+  "Дарья Александровна Самохвалова",
   "Дарья Андреева",
   "Дарья Андреева / Александр Акимов",
   "Дарья Андреевна Третьякова",
@@ -84386,10 +89009,13 @@
   "Дарья Балясникова",
   "Дарья Блохина",
   "Дарья Васильевна Легкая",
+  "Дарья Вячеславовна Сергач",
   "Дарья Дель",
   "Дарья Денисовна Нестерова",
+  "Дарья Денисовна Царегородцева",
   "Дарья Дрожжина",
   "Дарья Дрожжина / Иван Тельнов",
+  "Дарья Евгеньевна Лебедева",
   "Дарья Загуменная",
   "Дарья Канева",
   "Дарья Кардаполова",
@@ -84401,6 +89027,7 @@
   "Дарья Легкая",
   "Дарья Максимовна Царькова",
   "Дарья Меленевская",
+  "Дарья Михайловна Загуменная",
   "Дарья Михайловна Курдина",
   "Дарья Нестерова",
   "Дарья Никейцева",
@@ -84409,11 +89036,13 @@
   "Дарья Полосминкина",
   "Дарья Пухова",
   "Дарья Романенко",
+  "Дарья Рубцова",
   "Дарья Рябухина",
   "Дарья Рябухина / Кирилл Крестников",
   "Дарья Садкова",
   "Дарья Самохвалова",
   "Дарья Самохвалова / Роман Романычев",
+  "Дарья Сергач",
   "Дарья Сергеевна Балясникова",
   "Дарья Сергеевна Шаронова",
   "Дарья Степанова",
@@ -84440,6 +89069,8 @@
   "Диана Арнет / Мирон Суслов",
   "Диана Арнет / Ярослав Черняев",
   "Диана Артуровна Арнет",
+  "Диана Артуровна Сарвартинова",
+  "Диана Вадимовна Мильто",
   "Диана Викторовна Евлахина",
   "Диана Евлахина",
   "Диана Мильто",
@@ -84452,6 +89083,7 @@
   "Дмитрий Алиев",
   "Дмитрий Антонович Родионов",
   "Дмитрий Блинов",
+  "Дмитрий Владимирович Кашаев",
   "Дмитрий Евгеньев",
   "Дмитрий Епифанов",
   "Дмитрий Железняк",
@@ -84471,15 +89103,18 @@
   "Дмитрий Шеремет",
   "Дмитрий Щербаков",
   "Добромир Воронов",
+  "Добромир Дмитриевич Воронов",
   "Ева Васюкевич",
   "Ева Васюкевич / Максим Афонин",
   "Ева Вачасова",
   "Ева Владимировна Вачасова",
   "Ева Гудэ",
   "Ева Гудэ / Андрей Рудь",
+  "Ева Евгеньевна Носкова",
   "Ева Жуковская",
   "Ева Зубкова",
   "Ева Кварацхелия",
+  "Ева Носкова",
   "Ева Романенкова",
   "Ева Тарасенко",
   "Ева Хмелькова",
@@ -84530,6 +89165,7 @@
   "Екатерина Александровна Милютина",
   "Екатерина Александровна Соболева",
   "Екатерина Алексеевна Богданова",
+  "Екатерина Алексеевна Чичилимова",
   "Екатерина Андреева",
   "Екатерина Андреева / Дмитрий Блинов",
   "Екатерина Анисимова",
@@ -84540,6 +89176,7 @@
   "Екатерина Гейниш / Андрей Рудь",
   "Екатерина Дмитриева",
   "Екатерина Евгеньевна Комарова",
+  "Екатерина Ивановна Щербина",
   "Екатерина Кольцова",
   "Екатерина Комарова",
   "Екатерина Корчажникова",
@@ -84573,6 +89210,7 @@
   "Екатерина Чекова",
   "Екатерина Чикмарёва",
   "Екатерина Чикмарёва / Матвей Янченков",
+  "Екатерина Чичилимова",
   "Екатерина Чувакина",
   "Екатерина Шиломагина",
   "Екатерина Щербина",
@@ -84586,22 +89224,28 @@
   "Елена Островская",
   "Елена Тихомирова",
   "Елена Черникова",
+  "Елизавета Александровна Крылова",
   "Елизавета Алексеевна Ширяева",
   "Елизавета Андреева",
+  "Елизавета Антоновна Белова",
   "Елизавета Банных",
+  "Елизавета Белова",
   "Елизавета Берестовская",
   "Елизавета Борисова",
   "Елизавета Бородихина",
+  "Елизавета Валерьевна Раздувалова",
   "Елизавета Вахитова",
   "Елизавета Витальевна Андреева",
   "Елизавета Владимировна Лабутина",
   "Елизавета Дмитриевна Поспелова",
+  "Елизавета Дмитриевна Смольянинова",
   "Елизавета Дубынина",
   "Елизавета Емельяненко",
   "Елизавета Игоревна Вахитова",
   "Елизавета Ильичева",
   "Елизавета Кириллова",
   "Елизавета Кириллова / Илья Карпов",
+  "Елизавета Константиновна Полякова",
   "Елизавета Королева",
   "Елизавета Королева / Глеб Бакшаев",
   "Елизавета Костюк",
@@ -84622,11 +89266,13 @@
   "Елизавета Осокина / Артём Грицаенко",
   "Елизавета Пасечник",
   "Елизавета Пасечник / Дарио Чиризано",
+  "Елизавета Полякова",
   "Елизавета Поспелова",
   "Елизавета Раздувалова",
   "Елизавета Ростилова",
   "Елизавета Ростилова / Денис Ауров",
   "Елизавета Самичева",
+  "Елизавета Смольянинова",
   "Елизавета Степанова",
   "Елизавета Туктамышева",
   "Елизавета Черникова",
@@ -84674,6 +89320,7 @@
   "Игнат Пахомов",
   "Игорь Ефимчук",
   "Игорь Зубцов",
+  "Игорь Павлович Зубцов",
   "Игорь Тихов",
   "Идель",
   "Илина Аскарова",
@@ -84705,6 +89352,7 @@
   "Илья Яблоков",
   "Ильяс Датаев",
   "Ильяс Халиуллин",
+  "Ирина Андреевна Щеглова",
   "Ирина Гаращук",
   "Ирина Игоревна Кузнецова",
   "Ирина Королева",
@@ -84714,6 +89362,7 @@
   "Ирина Мигаленя",
   "Ирина Моцарева",
   "Ирина Романова",
+  "Ирина Романовна Гаращук",
   "Ирина Скопина",
   "Ирина Скопина / Дмитрий Симонов",
   "Ирина Феодосьева",
@@ -84729,6 +89378,7 @@
   "Камилла Шарафутдинова / Родион Мурасалимов",
   "Капитолина Кряковцева",
   "Капитолина Кряковцева / Арсений Ивлев",
+  "Карина Игоревна Соболева",
   "Карина Соболева",
   "Карина Фазуллина",
   "Каролина Красовская",
@@ -84741,6 +89391,7 @@
   "Кира Булавкина",
   "Кира Васильева",
   "Кира Гудаева",
+  "Кира Дмитриевна Кузьмина",
   "Кира Доможирова",
   "Кира Доможирова / Илья Вегера",
   "Кира Кудрявцева",
@@ -84754,10 +89405,12 @@
   "Кира Савченко",
   "Кирилл Агарков",
   "Кирилл Алексеев",
+  "Кирилл Андреевич Ведерников",
   "Кирилл Андреевич Лутошкин",
   "Кирилл Андреянов",
   "Кирилл Арбузов",
   "Кирилл Былинин",
+  "Кирилл Вадимович Лихачев",
   "Кирилл Ведерников",
   "Кирилл Визер",
   "Кирилл Власов",
@@ -84772,6 +89425,7 @@
   "Кирилл Николаев",
   "Кирилл Ноздреватых",
   "Кирилл Сарновский",
+  "Кирилл Сергеевич Визер",
   "Кирилл Сергеевич Евграфов",
   "Кирилл Сергеевич Штурбабин",
   "Кирилл Штурбабин",
@@ -84782,8 +89436,10 @@
   "Константин Романов",
   "Константин Сафонов",
   "Конёк Горбунок",
+  "Кристина Алексеевна Двуреченская",
   "Кристина Барская",
   "Кристина Барская / Георгий Абрамов",
+  "Кристина Вячеславовна Клабукова",
   "Кристина Двуреченская",
   "Кристина Клабукова",
   "Кристина Клабукова / Михаил Храбрых",
@@ -84819,8 +89475,10 @@
   "Лев Лазарев",
   "Лев Сергеевич Бобык",
   "Леонид Новожилов",
+  "Леонид Павлович Новожилов",
   "Леонид Свириденко",
   "Леонтий Камзолов",
+  "Лидия Александровна Голубова",
   "Лидия Голубова",
   "Лидия Плескачёва",
   "Лидия Рябцева",
@@ -84852,6 +89510,7 @@
   "Майя Шегай",
   "Майя Шегай / Андрей Шадерков",
   "Макар Богословский",
+  "Макар Дмитриевич Солодников",
   "Макар Донцов",
   "Макар Игнатов",
   "Макар Николаев",
@@ -84868,6 +89527,7 @@
   "Максим Валерьевич Евминов",
   "Максим Варакин",
   "Максим Вахрамеев",
+  "Максим Владимирович Вахрамеев",
   "Максим Галкин",
   "Максим Денисович Тяпин",
   "Максим Дубинин",
@@ -84877,6 +89537,7 @@
   "Максим Некрасов",
   "Максим Осадчих",
   "Максим Полторак",
+  "Максим Ринатович Ихсанов",
   "Максим Савинский",
   "Максим Сергеевич Дубинин",
   "Максим Сергеевич Кузнецов",
@@ -84885,6 +89546,7 @@
   "Максим Стрелков",
   "Максим Тяпин",
   "Маргарита Алексеевна Дудкина",
+  "Маргарита Антоновна Котенёва",
   "Маргарита Базылюк",
   "Маргарита Гребенкина",
   "Маргарита Дудкина",
@@ -84893,7 +89555,9 @@
   "Маргарита Иннокентьева Сырова / Илья Павлинов",
   "Маргарита Иннокентьевна Сырова",
   "Маргарита Котенёва",
+  "Маргарита Максимовна Ручина",
   "Маргарита Передельская",
+  "Маргарита Ручина",
   "Маргарита Смирнова",
   "Маргарита Сырова",
   "Маргарита Сырова / Илья Павлинов",
@@ -84928,6 +89592,7 @@
   "Мария Ганина",
   "Мария Гоголева",
   "Мария Гришина",
+  "Мария Денисовна Чередниченко",
   "Мария Дмитриевна Драчёва",
   "Мария Драчёва",
   "Мария Евгеньевна Ганина",
@@ -84957,6 +89622,7 @@
   "Мария Мазур",
   "Мария Мачнева",
   "Мария Михайлова",
+  "Мария Михайловна Жукова",
   "Мария Муллахметова",
   "Мария Нардюжева",
   "Мария Олеговна Иванова",
@@ -84985,6 +89651,8 @@
   "Марк Титов",
   "Марк Щербахин",
   "Мартин Бреславский",
+  "Маруся Канаева",
+  "Маруся Романовна Канаева",
   "Марьям Зялалова",
   "Марьяна Смирнова",
   "Марьяна Смирнова / Иван Галаев",
@@ -85037,7 +89705,9 @@
   "Мистраль",
   "Михаил Алексахин",
   "Михаил Антонов",
+  "Михаил Владиславович Алексахин",
   "Михаил Голояд",
+  "Михаил Дмитриевич Храбрых",
   "Михаил Домнин",
   "Михаил Жуков",
   "Михаил Кветный",
@@ -85047,6 +89717,7 @@
   "Михаил Прусенков",
   "Михаил Терновский",
   "Михаил Храбрых",
+  "Михаил Юрьевич Клепацкий",
   "Мия Зимина",
   "Надежда Ничик",
   "Наиль Сагадулин",
@@ -85084,6 +89755,7 @@
   "Никита Пыльной",
   "Никита Сарновский",
   "Никита Сенцов",
+  "Никита Сергеевич Малютин",
   "Никита Широков",
   "Николай Колесников",
   "Николай Никитенко",
@@ -85131,6 +89803,8 @@
   "Платон Каблуков",
   "Платон Романов",
   "Полина Александровна Цурикова",
+  "Полина Алексеевна Бершадская",
+  "Полина Алексеевна Карпова",
   "Полина Алексеевна Малышева",
   "Полина Алексеевна Мозжакова",
   "Полина Афанасьева",
@@ -85141,6 +89815,7 @@
   "Полина Винкус",
   "Полина Владимировна Пунегова",
   "Полина Димитриевна Афанасьева",
+  "Полина Дмитриевна Афанасьева",
   "Полина Жарова",
   "Полина Жарова / Алексей Столяров",
   "Полина Значкова",
@@ -85150,6 +89825,7 @@
   "Полина Каныгина",
   "Полина Каныгина / Александр Лядов",
   "Полина Каныгина / Никита Максимов",
+  "Полина Карпова",
   "Полина Королькова",
   "Полина Косова",
   "Полина Куликова",
@@ -85192,10 +89868,12 @@
   "Риана Ганиева",
   "Риана Кадырова",
   "Родион Мурасалимов",
+  "Роман Артурович Хамзин",
   "Роман Витальевич Майер",
   "Роман Глазов",
   "Роман Евгеньевич Шереметьев",
   "Роман Железняк",
+  "Роман Леонидович Яковлев",
   "Роман Майер",
   "Роман Орлов",
   "Роман Попов",
@@ -85203,6 +89881,7 @@
   "Роман Савосин",
   "Роман Сергеевич Железняк",
   "Роман Сергеевич Попов",
+  "Роман Сергеевич Романычев",
   "Роман Федотов",
   "Роман Хамзин",
   "Роман Чирков",
@@ -85226,6 +89905,7 @@
   "Семён Нетсев",
   "Семён Соловьёв",
   "Серафим Макеев",
+  "Серафим Романович Макеев",
   "Серафима Голубева",
   "Серафима Саханович",
   "Сергей Воронов",
@@ -85242,6 +89922,8 @@
   "София Буза",
   "София Варенова",
   "София Варенова / Сергей Кузлякин",
+  "София Васильевна Самуйлик",
+  "София Владиславовна Пашко",
   "София Геннадьевна Буза",
   "София Гречихина",
   "София Дзепка",
@@ -85276,6 +89958,7 @@
   "Софья Гончарова / Александр Синцов",
   "Софья Грабчак",
   "Софья Грабчак / Максим Полторак",
+  "Софья Дмитриевна Федотова",
   "Софья Евгеньевна Карпова",
   "Софья Звездина",
   "Софья Звездина / Дмитрий Шеремет",
@@ -85356,15 +90039,20 @@
   "Тимофей Шелковников",
   "Тимофей Юрьевич Таловиков",
   "Тимур Бабаев-Смирнов",
+  "Ульяна Александровна Пономарева",
   "Ульяна Бессонова",
   "Ульяна Бобринева",
   "Ульяна Васильева",
   "Ульяна Голубева",
+  "Ульяна Денисовна Крылова",
   "Ульяна Ивановна Попова",
   "Ульяна Коренькова",
+  "Ульяна Крылова",
   "Ульяна Курявая",
   "Ульяна Лукьянова",
+  "Ульяна Николаевна Трушникова",
   "Ульяна Олеговна Третьякова",
+  "Ульяна Пономарева",
   "Ульяна Попова",
   "Ульяна Романовна Коренькова",
   "Ульяна Сафронова",
@@ -85380,6 +90068,7 @@
   "Устинья Смирнова",
   "Устинья Смирнова / Матвей Шипилов",
   "Факел Ямал",
+  "Федор Алексеевич Байкашев",
   "Федор Байкашев",
   "Фриволите",
   "Фёдор Зонов",
@@ -85388,6 +90077,7 @@
   "Эвелина Валиева / Даниил Лавриненко",
   "Эвелина Евгеньевна Шестакова",
   "Эвелина Шестакова",
+  "Эдуард Артурович Камоев",
   "Эдуард Камоев",
   "Эдуард Карартынян",
   "Элина Арсенова Ибраева",
@@ -85396,7 +90086,10 @@
   "Эльвина Тугузбаева",
   "Эльвира Елесина",
   "Эмилия Марданова",
+  "Эмиль Наилевич Хисамов",
   "Эмиль Хисамов",
+  "Эрик Андреев",
+  "Эрик Антонович Андреев",
   "Эсмира Терегулова",
   "Юлиана Валерьевна Новиченкова",
   "Юлиана Новиченкова",
@@ -85407,6 +90100,7 @@
   "Юлия Артемьева / Алексей Брюханов",
   "Юлия Бирюкова",
   "Юлия Валькова",
+  "Юлия Вячеславовна Кулешова",
   "Юлия Гринько",
   "Юлия Гринько / Александр Рыженков",
   "Юлия Клевакина",
@@ -86042,9 +90736,7 @@
   {
    "n": "Aliaksandr Bahdanovich",
    "c": "BLR",
-   "k": "",
-   "was": "M",
-   "y": "2021/22"
+   "k": "D"
   },
   {
    "n": "Aliaksandra Chepeleva",
@@ -86980,9 +91672,7 @@
   {
    "n": "Anna Elizabeth Grekul",
    "c": "GER",
-   "k": "",
-   "was": "w",
-   "y": "2025/26",
+   "k": "w",
    "p": "6d089f7e0ed2"
   },
   {
@@ -87669,9 +92359,7 @@
   {
    "n": "Brooke Gewalt",
    "c": "USA",
-   "k": "",
-   "was": "w",
-   "y": "2025/26",
+   "k": "w",
    "p": "09560c114262"
   },
   {
@@ -88021,9 +92709,7 @@
   {
    "n": "Corey Circelli",
    "c": "ITA",
-   "k": "",
-   "was": "m",
-   "y": "2025/26",
+   "k": "m",
    "p": "76c266de74e8"
   },
   {
@@ -90225,9 +94911,7 @@
   {
    "n": "Iker Oyarzabal Albas",
    "c": "ESP",
-   "k": "",
-   "was": "m",
-   "y": "2025/26",
+   "k": "m",
    "p": "3c6f11d9e8d2"
   },
   {
@@ -92102,9 +96786,7 @@
   {
    "n": "Lilou Remeysen",
    "c": "BEL",
-   "k": "",
-   "was": "W",
-   "y": "2025/26",
+   "k": "W",
    "p": "a52fa39fcb3c"
   },
   {
@@ -96803,9 +101485,7 @@
   {
    "n": "Vivienne Contarino",
    "c": "ITA",
-   "k": "",
-   "was": "w",
-   "y": "2025/26",
+   "k": "p",
    "p": "ec6a5a02b057"
   },
   {
@@ -97052,9 +101732,7 @@
   {
    "n": "Yelizaveta Babenko",
    "c": "UKR",
-   "k": "",
-   "was": "w",
-   "y": "2025/26",
+   "k": "w",
    "p": "0cbdb6681bcf"
   },
   {
@@ -97836,9 +102514,7 @@
   {
    "n": "Алеся Тиуртьева",
    "c": "RUS",
-   "k": "",
-   "was": "W",
-   "y": "2025/26",
+   "k": "W",
    "p": "76813f736bb3"
   },
   {
@@ -98698,9 +103374,7 @@
   {
    "n": "Арсений Артемьев",
    "c": "RUS",
-   "k": "",
-   "was": "M",
-   "y": "2025/26",
+   "k": "M",
    "p": "db79a9216147"
   },
   {
@@ -99371,9 +104045,7 @@
   {
    "n": "Дамир Бибиков",
    "c": "RUS",
-   "k": "",
-   "was": "M",
-   "y": "2025/26",
+   "k": "M",
    "p": "fac2e74cb860"
   },
   {
@@ -100046,9 +104718,7 @@
   {
    "n": "Екатерина Щербина",
    "c": "RUS",
-   "k": "",
-   "was": "W",
-   "y": "2025/26",
+   "k": "W",
    "p": "04b9a7c436d9"
   },
   {
@@ -100498,9 +105168,7 @@
   {
    "n": "Ирина Щеглова",
    "c": "RUS",
-   "k": "",
-   "was": "W",
-   "y": "2025/26",
+   "k": "W",
    "p": "cc5415adc75c"
   },
   {
@@ -100548,9 +105216,7 @@
   {
    "n": "Карина Соболева",
    "c": "RUS",
-   "k": "",
-   "was": "W",
-   "y": "2025/26",
+   "k": "W",
    "p": "78ef48faf175"
   },
   {
@@ -100652,9 +105318,7 @@
   {
    "n": "Кирилл Визер",
    "c": "RUS",
-   "k": "",
-   "was": "M",
-   "y": "2025/26",
+   "k": "M",
    "p": "d493b7b115be"
   },
   {
@@ -102509,9 +107173,7 @@
   {
    "n": "Федор Байкашев",
    "c": "RUS",
-   "k": "",
-   "was": "M",
-   "y": "2025/26",
+   "k": "M",
    "p": "ecdcd2de8d3a"
   },
   {
@@ -102633,9 +107295,7 @@
   {
    "n": "Юлия Кулешова",
    "c": "RUS",
-   "k": "",
-   "was": "W",
-   "y": "2025/26",
+   "k": "W",
    "p": "513f9f793487"
   },
   {
@@ -130811,5 +135471,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "b8918f10ad035ba2"
+ "rev": "d8641923448af74f"
 }

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:men-senior-kp@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261203T160000
+DTEND;TZID=Europe/Moscow:20261203T185500
+SUMMARY:CS Golden Spin of Zagreb — мужчины КП
+DESCRIPTION:Россияне:\n• Николай Угожаев — 5-й (
+ разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: I
+ ce-Stars.TV
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:men
+ -senior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — мужчины КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

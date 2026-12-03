@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:edusport-throphy-2026:dance-junior-pt@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261209T122000
+DTEND;TZID=Europe/Moscow:20261209T144600
+SUMMARY:EduSport Throphy — юниорские танцы ПТ
+DESCRIPTION:Россияне:\n• Дарина Томашевич / Aliaks
+ andr Bahdanovich\n\nНачало: 12:20 МСК
+LOCATION:Bucharest\, Romania
+URL:https://xfurya.github.io/Starty/#e=isu:edusport-throphy-2026:dance-juni
+ or-pt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EduSport Throphy — юниорские танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

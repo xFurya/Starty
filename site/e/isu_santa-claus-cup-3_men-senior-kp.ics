@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:men-senior-kp@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261202T213300
+DTEND;TZID=Europe/Moscow:20261202T233800
+SUMMARY:Ice Classic — мужчины КП
+DESCRIPTION:Итог:\n1. Gabriele Frangipani — 83.70\n2. Nikita Starosti
+ n — 75.03\n3. Алекс Лабович — 68.89\n\nПримечате
+ льное:\n• Алекс Лабович — Личный рекорд 
+ за КП: 68.89 (был 61.26)\n\nРоссияне:\n• Георгий 
+ Козловский — 8-й\n• Алекс Лабович — 13-й\n\n
+ Начало: 21:33 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:men-senior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — мужчины КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

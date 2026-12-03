@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:dance-senior-rt@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261203T223000
+DTEND;TZID=Europe/Moscow:20261203T234000
+SUMMARY:CS Golden Spin of Zagreb — танцы РТ
+DESCRIPTION:Россияне:\n• Анна Щербакова / Егор 
+ Гончаров — 6-й (разминка 2)\n• Милана Кузь
+ мина / Дмитрий Студеникин — 7-й (разминка 
+ 2)\n• Елизавета Шичина / Павел Дрозд — 8-й (
+ разминка 2)\n\nНачало: 22:30 МСК\nТрансляция: I
+ ce-Stars.TV
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:dan
+ ce-senior-rt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — танцы РТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:women-junior-pp@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261204T191000
+DTEND;TZID=Europe/Moscow:20261204T234000
+SUMMARY:Ice Classic — девушки ПП
+DESCRIPTION:Россияне:\n• Ярослава Князева — 25-
+ й (разминка 5)\n• Варвара Стахович — 26-й (р
+ азминка 5)\n• Виктория Стрельцова — 27-й (р
+ азминка 5)\n\nНачало: 19:10 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:women-junior-p
+ p
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — девушки ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

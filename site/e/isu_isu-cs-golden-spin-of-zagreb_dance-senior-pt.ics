@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:dance-senior-pt@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261204T221500
+DTEND;TZID=Europe/Moscow:20261204T233500
+SUMMARY:CS Golden Spin of Zagreb — танцы ПТ
+DESCRIPTION:Россияне:\n• Анна Щербакова / Егор 
+ Гончаров\n• Елизавета Шичина / Павел Дро
+ зд\n• Милана Кузьмина / Дмитрий Студеник
+ ин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:dan
+ ce-senior-pt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

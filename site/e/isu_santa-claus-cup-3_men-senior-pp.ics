@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:men-senior-pp@starty
+DTSTAMP:20261203T104541Z
+DTSTART;TZID=Europe/Moscow:20261203T194800
+DTEND;TZID=Europe/Moscow:20261203T220800
+SUMMARY:Ice Classic — мужчины ПП
+DESCRIPTION:Россияне:\n• Георгий Козловский — 
+ 11-й (разминка 3)\n• Алекс Лабович — 12-й (ра
+ зминка 3)\n\nНачало: 19:48 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:men-senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — мужчины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
