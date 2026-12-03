@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T18:30:31+03:00",
- "checked": "2026-12-03T16:13:20.893860+00:00",
+ "checked": "2026-12-03T16:17:20.034446+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78403,7 +78403,7 @@
      "points": "69.46"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Дарья Царегородцева — 72.32\n2. Софья Федотова — 69.81\n3. Полина Бершадская — 69.46\n\nНачало: 12:00 МСК\nТрансляция: VK Видео",
+   "desc": "Итог:\n1. Дарья Царегородцева — 72.32\n2. Софья Федотова — 69.81\n3. Полина Бершадская — 69.46\n\nНачало: 12:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Валерия Федотова",
@@ -78830,7 +78830,6 @@
      "points": "41.28"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG001.HTM",
@@ -78892,7 +78891,7 @@
      "Ульяна Александровна ПОНОМАРЕВА": "Ульяна Пономарева",
      "Алена Максимовна ГАЛКИНА": "Алена Галкина"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
@@ -79572,7 +79571,7 @@
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "36.63"
     },
     {
@@ -79604,7 +79603,7 @@
      "nation": "MEX",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "47.34"
     },
     {
@@ -79612,7 +79611,7 @@
      "nation": "GER",
      "no": 6,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "44.50"
     },
     {
@@ -79627,7 +79626,9 @@
      "name": "Julija Lovrencic",
      "nation": "SLO",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "50.26"
     },
     {
      "name": "Sofiia Rymshyna",
@@ -79646,7 +79647,7 @@
      "nation": "GER",
      "no": 8,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "47.38"
     }
    ],
@@ -135956,5 +135957,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "fea6199ba5bb3f32"
+ "rev": "9a5da2417146f94b"
 }
