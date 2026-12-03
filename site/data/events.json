@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T12:49:20.609248+00:00",
+ "checked": "2026-12-03T12:53:20.046200+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78782,7 +78782,9 @@
      "name": "Павел Гавдис",
      "nation": "BLR",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "49.27"
     },
     {
      "name": "Ильяс Халиуллин",
@@ -78839,7 +78841,7 @@
      "nation": "CZE",
      "no": 2,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "45.17"
     },
     {
@@ -78847,7 +78849,7 @@
      "nation": "SUI",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "45.94"
     },
     {
@@ -78871,14 +78873,16 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "40.18"
     },
     {
      "name": "Павел Гавдис",
      "nation": "BLR",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "49.27"
     },
     {
      "name": "Pablo Bueno Garcia",
@@ -135534,5 +135538,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "1e09fd04494e2128"
+ "rev": "5f73c4eb0052d0b5"
 }
