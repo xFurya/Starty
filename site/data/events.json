@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T16:49:33+03:00",
- "checked": "2026-12-03T15:21:20.691760+00:00",
+ "checked": "2026-12-03T15:29:23.473142+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79483,13 +79483,15 @@
     "Ксения Синицына"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Marketa Sukupova — 36.63\n\nРоссияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Marketa Sukupova",
      "nation": "CZE",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "36.63"
     },
     {
      "name": "Алиса Двоеглазова",
@@ -79572,7 +79574,16 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Marketa Sukupova",
+     "nation": "CZE",
+     "points": "36.63"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-junior-kp",
@@ -135808,5 +135819,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "9636b40301afc768"
+ "rev": "83ff9a6370708999"
 }
