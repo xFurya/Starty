@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T22:14:41+03:00",
- "checked": "2026-12-03T22:14:41+03:00",
+ "checked": "2026-12-03T21:33:56.100644+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80421,21 +80421,27 @@
      "nation": "RUS",
      "time": "23:14",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 8,
+     "points": "63.65"
     },
     {
      "name": "Милана Кузьмина / Дмитрий Студеникин",
      "nation": "RUS",
      "time": "23:21",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "70.79"
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
      "time": "23:27",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "65.47"
     }
    ],
    "athletes": [
@@ -80457,70 +80463,88 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Анна Щербакова / Егор Гончаров — 23:14\n• Милана Кузьмина / Дмитрий Студеникин — 23:21\n• Елизавета Шичина / Павел Дрозд — 23:27\n\nНачало: 22:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Итог:\n1. Oona Brown / Gage Brown — 75.43\n2. Marie-Jade Lauriault / Romain le Gac — 74.95\n3. Милана Кузьмина / Дмитрий Студеникин — 70.79\n\nПримечательное:\n• Милана Кузьмина / Дмитрий Студеникин — Личный рекорд за РТ: 70.79 (был 60.44)\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров — 23:14\n• Милана Кузьмина / Дмитрий Студеникин — 23:21\n• Елизавета Шичина / Павел Дрозд — 23:27\n\nНачало: 22:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Milla Ruud Reitan / Nikolaj Majorov",
      "nation": "SWE",
      "time": "22:35",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 7,
+     "points": "65.20"
     },
     {
      "name": "Oona Brown / Gage Brown",
      "nation": "USA",
      "time": "22:42",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "75.43"
     },
     {
      "name": "Leah Neset / Artem Markelov",
      "nation": "USA",
      "time": "22:48",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 4,
+     "points": "68.58"
     },
     {
      "name": "Mariia Ignateva / Danijil Leonyidovics Szemko",
      "nation": "HUN",
      "time": "22:55",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 5,
+     "points": "66.60"
     },
     {
      "name": "Gabriela Palomeque / Tanner White",
      "nation": "ECU",
      "time": "23:07",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 9,
+     "points": "41.41"
     },
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
      "time": "23:14",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 8,
+     "points": "63.65"
     },
     {
      "name": "Милана Кузьмина / Дмитрий Студеникин",
      "nation": "RUS",
      "time": "23:21",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "70.79"
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
      "time": "23:27",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "65.47"
     },
     {
      "name": "Marie-Jade Lauriault / Romain le Gac",
      "nation": "CAN",
      "time": "23:34",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "74.95"
     }
    ],
    "live": {
@@ -80539,9 +80563,36 @@
      "Elizaveta SHICHINA / Pavel DROZD": "Елизавета Шичина / Павел Дрозд",
      "Marie-Jade LAURIAULT / Romain le GAC": "Marie-Jade Lauriault / Romain le Gac"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Oona Brown / Gage Brown",
+     "nation": "USA",
+     "points": "75.43"
+    },
+    {
+     "place": 2,
+     "name": "Marie-Jade Lauriault / Romain le Gac",
+     "nation": "CAN",
+     "points": "74.95"
+    },
+    {
+     "place": 3,
+     "name": "Милана Кузьмина / Дмитрий Студеникин",
+     "nation": "RUS",
+     "points": "70.79"
+    }
+   ],
+   "facts": [
+    {
+     "who": "Милана Кузьмина / Дмитрий Студеникин",
+     "text": "Личный рекорд за РТ: 70.79 (был 60.44)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-junior-kp",
@@ -136704,5 +136755,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "51cf315da1468938"
+ "rev": "6b83658f060195ee"
 }
