@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T19:34:20+03:00",
- "checked": "2026-12-03T17:01:57.067013+00:00",
+ "checked": "2026-12-03T17:09:57.048437+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79976,14 +79976,14 @@
     "Георгий Козловский"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Dillon Judge — 86.94\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
+   "desc": "Промежуточные итоги:\n1. Raul Garcia Shibinskiy — 99.98\n2. Dillon Judge — 86.94\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
    "field": [
     {
      "name": "Dillon Judge",
      "nation": "IRL",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "86.94"
     },
     {
@@ -79996,7 +79996,9 @@
      "name": "Raul Garcia Shibinskiy",
      "nation": "AND",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "99.98"
     },
     {
      "name": "Larry Loupolover",
@@ -80092,6 +80094,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Raul Garcia Shibinskiy",
+     "nation": "AND",
+     "points": "99.98"
+    },
+    {
+     "place": 2,
      "name": "Dillon Judge",
      "nation": "IRL",
      "points": "86.94"
@@ -136122,5 +136130,5 @@
   "Nils Felix Brenner": "photos/f37999c4b1663acb.jpg",
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg"
  },
- "rev": "8e2dc250d4498132"
+ "rev": "82e16e11db0aa377"
 }
