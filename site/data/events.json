@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T11:09:20.845208+00:00",
+ "checked": "2026-12-03T11:13:20.505680+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78432,7 +78432,7 @@
      "nation": "СПБ",
      "no": 4,
      "warmup": null,
-     "place": 9,
+     "place": 10,
      "points": "54.30"
     },
     {
@@ -78440,7 +78440,7 @@
      "nation": "КЛЖ",
      "no": 5,
      "warmup": null,
-     "place": 11,
+     "place": 12,
      "points": "50.82"
     },
     {
@@ -78448,7 +78448,7 @@
      "nation": "КРЛ",
      "no": 6,
      "warmup": null,
-     "place": 14,
+     "place": 15,
      "points": "43.20"
     },
     {
@@ -78464,7 +78464,7 @@
      "nation": "СПБ",
      "no": 8,
      "warmup": null,
-     "place": 7,
+     "place": 8,
      "points": "54.82"
     },
     {
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 15,
+     "place": 16,
      "points": "38.42"
     },
     {
@@ -78488,7 +78488,7 @@
      "nation": "КРЛ",
      "no": 11,
      "warmup": null,
-     "place": 12,
+     "place": 13,
      "points": "45.52"
     },
     {
@@ -78496,7 +78496,7 @@
      "nation": "ТУЛ",
      "no": 12,
      "warmup": null,
-     "place": 10,
+     "place": 11,
      "points": "52.24"
     },
     {
@@ -78548,7 +78548,7 @@
     {
      "name": "Валерия Колтакова",
      "nation": "КЛЖ",
-     "place": 13,
+     "place": 14,
      "points": "44.30"
     },
     {
@@ -78557,12 +78557,14 @@
     },
     {
      "name": "Варвара Водопьянова",
-     "nation": "СПБ"
+     "nation": "СПБ",
+     "place": 7,
+     "points": "56.83"
     },
     {
      "name": "Варвара Гарибян",
      "nation": "НВГ",
-     "place": 8,
+     "place": 9,
      "points": "54.62"
     },
     {
@@ -135477,5 +135479,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "003fe97e387fc884"
+ "rev": "5b5d319f3d862293"
 }
