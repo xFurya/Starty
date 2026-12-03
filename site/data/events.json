@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T19:34:20+03:00",
- "checked": "2026-12-03T17:37:58.378516+00:00",
+ "checked": "2026-12-03T17:41:56.369387+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79847,7 +79847,7 @@
      "points": "58.10"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Екатерина Чикмарёва / Матвей Янченков — 74.24\n2. Таисия Щербинина / Артём Петров — 69.35\n3. Irma Caldara / Riccardo Maglio — 58.10\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Итог:\n1. Екатерина Чикмарёва / Матвей Янченков — 74.24\n2. Таисия Щербинина / Артём Петров — 69.35\n3. Irma Caldara / Riccardo Maglio — 58.10\n\nПримечательное:\n• Екатерина Чикмарёва / Матвей Янченков — Личный рекорд за КП: 74.24 (был 74.00)\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
@@ -79922,7 +79922,6 @@
      "points": "69.35"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://www.croskate.hr/cscro2026/index.htm",
     "seg": "https://www.croskate.hr/cscro2026/SEG005.htm",
@@ -79938,9 +79937,16 @@
      "Irina NAPOLITANO / Edoardo COMI": "Irina Napolitano / Edoardo Comi",
      "Julia LANG / Filippo CLERICI": "Julia Lang / Filippo Clerici"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "facts": [
+    {
+     "who": "Екатерина Чикмарёва / Матвей Янченков",
+     "text": "Личный рекорд за КП: 74.24 (был 74.00)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:santa-claus-cup-3:men-senior-pp",
@@ -136152,5 +136158,5 @@
   "Nils Felix Brenner": "photos/f37999c4b1663acb.jpg",
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg"
  },
- "rev": "8c2dda229aefe0ee"
+ "rev": "1da5e3377890211f"
 }
