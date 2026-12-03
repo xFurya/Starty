@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T16:49:33+03:00",
- "checked": "2026-12-03T14:57:20.045228+00:00",
+ "checked": "2026-12-03T15:01:20.343993+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78947,7 +78947,7 @@
      "nation": "CZE",
      "no": 2,
      "warmup": 1,
-     "place": 19,
+     "place": 20,
      "points": "45.17"
     },
     {
@@ -78955,7 +78955,7 @@
      "nation": "SUI",
      "no": 3,
      "warmup": 1,
-     "place": 18,
+     "place": 19,
      "points": "45.94"
     },
     {
@@ -78979,7 +78979,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 22,
+     "place": 23,
      "points": "40.18"
     },
     {
@@ -78995,7 +78995,7 @@
      "nation": "ESP",
      "no": 9,
      "warmup": 2,
-     "place": 21,
+     "place": 22,
      "points": "42.96"
     },
     {
@@ -79003,7 +79003,7 @@
      "nation": "HUN",
      "no": 10,
      "warmup": 2,
-     "place": 20,
+     "place": 21,
      "points": "44.10"
     },
     {
@@ -79058,7 +79058,9 @@
      "name": "Arturo Alonso Fernandez",
      "nation": "ESP",
      "no": 25,
-     "warmup": 5
+     "warmup": 5,
+     "place": 18,
+     "points": "46.26"
     },
     {
      "name": "David Escribano Salvador",
@@ -79097,7 +79099,7 @@
      "nation": "TUR",
      "no": 21,
      "warmup": 5,
-     "place": 23,
+     "place": 24,
      "points": "22.80"
     },
     {
@@ -79236,19 +79238,19 @@
     },
     {
      "place": 3,
-     "name": "Arlet Levandi",
-     "nation": "EST",
-     "points": "79.02"
+     "name": "Maksim Varakin",
+     "nation": "CRO",
+     "points": "80.14"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Patrick Blackwell — 81.14\n2. Николай Угожаев — 80.91\n3. Arlet Levandi — 79.02\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Patrick Blackwell — 81.14\n2. Николай Угожаев — 80.91\n3. Maksim Varakin — 80.14\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "David Gouveia",
      "nation": "POR",
      "no": 1,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "55.20"
     },
     {
@@ -79256,7 +79258,7 @@
      "nation": "ITA",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "63.14"
     },
     {
@@ -79264,7 +79266,7 @@
      "nation": "GEO",
      "no": 3,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "67.70"
     },
     {
@@ -79288,7 +79290,7 @@
      "nation": "FRA",
      "no": 6,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "57.88"
     },
     {
@@ -79296,7 +79298,7 @@
      "nation": "EST",
      "no": 9,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "79.02"
     },
     {
@@ -79304,7 +79306,7 @@
      "nation": "ITA",
      "no": 8,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "69.49"
     },
     {
@@ -79312,7 +79314,7 @@
      "nation": "MON",
      "no": 11,
      "warmup": 3,
-     "place": 6,
+     "place": 7,
      "points": "65.27"
     },
     {
@@ -79343,7 +79345,9 @@
      "name": "Maksim Varakin",
      "nation": "CRO",
      "no": 12,
-     "warmup": 3
+     "warmup": 3,
+     "place": 3,
+     "points": "80.14"
     },
     {
      "name": "Mikayel Salazaryan",
@@ -79374,7 +79378,7 @@
      "nation": "SWE",
      "no": 7,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "45.36"
     },
     {
@@ -79382,7 +79386,7 @@
      "nation": "ESP",
      "no": 10,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "52.75"
     }
    ],
@@ -135784,5 +135788,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "85f2260553934b64"
+ "rev": "8595497f456f54b1"
 }
