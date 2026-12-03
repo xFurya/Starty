@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T19:34:20+03:00",
- "checked": "2026-12-03T17:17:56.176672+00:00",
+ "checked": "2026-12-03T17:21:56.079025+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79886,7 +79886,9 @@
      "nation": "SUI",
      "time": "20:15",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "50.36"
     },
     {
      "name": "Vivienne Contarino / Maxim Knorr",
@@ -79894,7 +79896,7 @@
      "time": "19:56",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "42.90"
     },
     {
@@ -136142,5 +136144,5 @@
   "Nils Felix Brenner": "photos/f37999c4b1663acb.jpg",
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg"
  },
- "rev": "8f33c86fdd6985a4"
+ "rev": "14d3498a165192fc"
 }
