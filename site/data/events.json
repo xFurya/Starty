@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T18:30:31+03:00",
- "checked": "2026-12-03T16:21:20.576880+00:00",
+ "checked": "2026-12-03T16:29:19.878119+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79559,19 +79559,19 @@
     },
     {
      "place": 3,
-     "name": "Brooke Gewalt",
-     "nation": "USA",
-     "points": "56.74"
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "points": "58.08"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Ксения Синицына — 73.09\n2. Алиса Двоеглазова — 58.21\n3. Brooke Gewalt — 56.74\n\nРоссияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
+   "desc": "Итог:\n1. Ксения Синицына — 73.09\n2. Алиса Двоеглазова — 58.21\n3. Sofiia Rymshyna — 58.08\n\nПримечательное:\n• Sofiia Rymshyna — Личный рекорд за КП: 58.08 (был 53.08)\n\nРоссияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Marketa Sukupova",
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "36.63"
     },
     {
@@ -79595,7 +79595,7 @@
      "nation": "CZE",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "51.48"
     },
     {
@@ -79603,7 +79603,7 @@
      "nation": "MEX",
      "no": 5,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "47.34"
     },
     {
@@ -79611,7 +79611,7 @@
      "nation": "GER",
      "no": 6,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "44.50"
     },
     {
@@ -79619,7 +79619,7 @@
      "nation": "USA",
      "no": 9,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "56.74"
     },
     {
@@ -79627,21 +79627,23 @@
      "nation": "SLO",
      "no": 10,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "50.26"
     },
     {
      "name": "Sofiia Rymshyna",
      "nation": "UKR",
      "no": 12,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "58.08"
     },
     {
      "name": "Terezia Pocsova",
      "nation": "SVK",
      "no": 11,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "49.35"
     },
     {
@@ -79649,11 +79651,10 @@
      "nation": "GER",
      "no": 8,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "47.38"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
     "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG003.htm",
@@ -79672,9 +79673,16 @@
      "Terezia POCSOVA": "Terezia Pocsova",
      "Sofiia RYMSHYNA": "Sofiia Rymshyna"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "facts": [
+    {
+     "who": "Sofiia Rymshyna",
+     "text": "Личный рекорд за КП: 58.08 (был 53.08)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-junior-kp",
@@ -135959,5 +135967,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "2556e75d558b22fd"
+ "rev": "c16635dda3cfaa0f"
 }
