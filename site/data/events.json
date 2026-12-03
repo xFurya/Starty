@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T16:49:33+03:00",
- "checked": "2026-12-03T14:21:20.756358+00:00",
+ "checked": "2026-12-03T14:25:19.819268+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78448,7 +78448,7 @@
      "nation": "КРЛ",
      "no": 6,
      "warmup": null,
-     "place": 34,
+     "place": 35,
      "points": "43.20"
     },
     {
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 37,
+     "place": 38,
      "points": "38.42"
     },
     {
@@ -78488,7 +78488,7 @@
      "nation": "КРЛ",
      "no": 11,
      "warmup": null,
-     "place": 31,
+     "place": 32,
      "points": "45.52"
     },
     {
@@ -78520,7 +78520,7 @@
      "nation": "КЛЖ",
      "no": 15,
      "warmup": null,
-     "place": 32,
+     "place": 33,
      "points": "44.30"
     },
     {
@@ -78536,7 +78536,7 @@
      "nation": "КРЛ",
      "no": 17,
      "warmup": null,
-     "place": 30,
+     "place": 31,
      "points": "45.68"
     },
     {
@@ -78568,7 +78568,7 @@
      "nation": "МУР",
      "no": 21,
      "warmup": null,
-     "place": 36,
+     "place": 37,
      "points": "38.74"
     },
     {
@@ -78608,7 +78608,7 @@
      "nation": "МОБ",
      "no": 26,
      "warmup": null,
-     "place": 35,
+     "place": 36,
      "points": "41.04"
     },
     {
@@ -78648,7 +78648,7 @@
      "nation": "ЛОБ",
      "no": 31,
      "warmup": null,
-     "place": 33,
+     "place": 34,
      "points": "43.47"
     },
     {
@@ -78672,7 +78672,7 @@
      "nation": "ТВЕ",
      "no": 34,
      "warmup": null,
-     "place": 38,
+     "place": 39,
      "points": "36.91"
     },
     {
@@ -78723,7 +78723,9 @@
     },
     {
      "name": "Дарья Загуменная",
-     "nation": "ЛОБ"
+     "nation": "ЛОБ",
+     "place": 30,
+     "points": "46.23"
     },
     {
      "name": "Дарья Лебедева",
@@ -135758,5 +135760,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "39426aa335ef05a6"
+ "rev": "68d3cf3b4ed3fa13"
 }
