@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T16:49:33+03:00",
- "checked": "2026-12-03T14:37:20.048022+00:00",
+ "checked": "2026-12-03T14:41:20.841003+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 40,
+     "place": 41,
      "points": "38.42"
     },
     {
@@ -78568,7 +78568,7 @@
      "nation": "МУР",
      "no": 21,
      "warmup": null,
-     "place": 39,
+     "place": 40,
      "points": "38.74"
     },
     {
@@ -78608,7 +78608,7 @@
      "nation": "МОБ",
      "no": 26,
      "warmup": null,
-     "place": 38,
+     "place": 39,
      "points": "41.04"
     },
     {
@@ -78672,7 +78672,7 @@
      "nation": "ТВЕ",
      "no": 34,
      "warmup": null,
-     "place": 41,
+     "place": 42,
      "points": "36.91"
     },
     {
@@ -78771,7 +78771,9 @@
     },
     {
      "name": "Ульяна Попова",
-     "nation": "ЛИП"
+     "nation": "ЛИП",
+     "place": 38,
+     "points": "43.06"
     }
    ],
    "provisional": true,
@@ -79084,7 +79086,9 @@
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
      "no": 21,
-     "warmup": 5
+     "warmup": 5,
+     "place": 20,
+     "points": "22.80"
     },
     {
      "name": "Venni Pitko",
@@ -135766,5 +135770,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "299318b524640b8f"
+ "rev": "452d861ce73e9426"
 }
