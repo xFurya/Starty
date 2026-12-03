@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T12:17:20.055577+00:00",
+ "checked": "2026-12-03T12:25:20.326931+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78818,7 +78818,7 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Leon Lo — 56.39\n2. Marian Klus — 45.17\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
+   "desc": "Промежуточные итоги:\n1. Leon Lo — 56.39\n2. Nils Felix Brenner — 45.94\n3. Marian Klus — 45.17\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
    "field": [
     {
      "name": "Leon Lo",
@@ -78833,14 +78833,16 @@
      "nation": "CZE",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "45.17"
     },
     {
      "name": "Nils Felix Brenner",
      "nation": "SUI",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "45.94"
     },
     {
      "name": "Konstantin Smirnov",
@@ -79012,6 +79014,12 @@
     },
     {
      "place": 2,
+     "name": "Nils Felix Brenner",
+     "nation": "SUI",
+     "points": "45.94"
+    },
+    {
+     "place": 3,
      "name": "Marian Klus",
      "nation": "CZE",
      "points": "45.17"
@@ -135514,5 +135522,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "049ea06d9c4c6c73"
+ "rev": "e8c0b67b8ddeef52"
 }
