@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T13:25:20.551085+00:00",
+ "checked": "2026-12-03T13:29:20.000539+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78448,7 +78448,7 @@
      "nation": "КРЛ",
      "no": 6,
      "warmup": null,
-     "place": 29,
+     "place": 30,
      "points": "43.20"
     },
     {
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 32,
+     "place": 33,
      "points": "38.42"
     },
     {
@@ -78488,7 +78488,7 @@
      "nation": "КРЛ",
      "no": 11,
      "warmup": null,
-     "place": 26,
+     "place": 27,
      "points": "45.52"
     },
     {
@@ -78538,7 +78538,7 @@
     {
      "name": "Амалия Кустова",
      "nation": "КРЛ",
-     "place": 25,
+     "place": 26,
      "points": "45.68"
     },
     {
@@ -78552,7 +78552,7 @@
     {
      "name": "Валерия Колтакова",
      "nation": "КЛЖ",
-     "place": 27,
+     "place": 28,
      "points": "44.30"
     },
     {
@@ -78618,12 +78618,14 @@
     {
      "name": "Елизавета Белова",
      "nation": "МОБ",
-     "place": 30,
+     "place": 31,
      "points": "41.04"
     },
     {
      "name": "Елизавета Раздувалова",
-     "nation": "НВГ"
+     "nation": "НВГ",
+     "place": 25,
+     "points": "47.00"
     },
     {
      "name": "Елизавета Смольянинова",
@@ -78682,7 +78684,7 @@
     {
      "name": "Полина Карпова",
      "nation": "МУР",
-     "place": 31,
+     "place": 32,
      "points": "38.74"
     },
     {
@@ -78692,7 +78694,7 @@
     {
      "name": "Тамара Антонова",
      "nation": "ЛОБ",
-     "place": 28,
+     "place": 29,
      "points": "43.47"
     },
     {
@@ -79116,14 +79118,14 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Raffaele Francesco Zich — 63.14\n2. David Gouveia — 55.20\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Макар Николаев — 67.70\n2. Raffaele Francesco Zich — 63.14\n3. David Gouveia — 55.20\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "David Gouveia",
      "nation": "POR",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "55.20"
     },
     {
@@ -79131,14 +79133,16 @@
      "nation": "ITA",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "63.14"
     },
     {
      "name": "Макар Николаев",
      "nation": "GEO",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "67.70"
     },
     {
      "name": "Patrick Blackwell",
@@ -79276,12 +79280,18 @@
    "podium": [
     {
      "place": 1,
+     "name": "Макар Николаев",
+     "nation": "GEO",
+     "points": "67.70"
+    },
+    {
+     "place": 2,
      "name": "Raffaele Francesco Zich",
      "nation": "ITA",
      "points": "63.14"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "David Gouveia",
      "nation": "POR",
      "points": "55.20"
@@ -135577,5 +135587,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "7c6bd27f4980889c"
+ "rev": "3283040166e2861f"
 }
