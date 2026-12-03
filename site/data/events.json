@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T13:17:20.503566+00:00",
+ "checked": "2026-12-03T13:21:19.963509+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78448,7 +78448,7 @@
      "nation": "КРЛ",
      "no": 6,
      "warmup": null,
-     "place": 27,
+     "place": 28,
      "points": "43.20"
     },
     {
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 30,
+     "place": 31,
      "points": "38.42"
     },
     {
@@ -78618,7 +78618,7 @@
     {
      "name": "Елизавета Белова",
      "nation": "МОБ",
-     "place": 28,
+     "place": 29,
      "points": "41.04"
     },
     {
@@ -78680,7 +78680,7 @@
     {
      "name": "Полина Карпова",
      "nation": "МУР",
-     "place": 29,
+     "place": 30,
      "points": "38.74"
     },
     {
@@ -78689,7 +78689,9 @@
     },
     {
      "name": "Тамара Антонова",
-     "nation": "ЛОБ"
+     "nation": "ЛОБ",
+     "place": 27,
+     "points": "43.47"
     },
     {
      "name": "Ульяна Бессонова",
@@ -78789,7 +78791,7 @@
      "nation": "BLR",
      "no": 8,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "49.27"
     },
     {
@@ -78832,14 +78834,14 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Konstantin Smirnov — 60.35\n2. Leon Lo — 56.39\n3. Robert Wildt — 54.27\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
+   "desc": "Промежуточные итоги:\n1. Felix Haoyu Zeng — 60.68\n2. Konstantin Smirnov — 60.35\n3. Leon Lo — 56.39\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
    "field": [
     {
      "name": "Leon Lo",
      "nation": "NED",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "56.39"
     },
     {
@@ -78847,7 +78849,7 @@
      "nation": "CZE",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "45.17"
     },
     {
@@ -78855,7 +78857,7 @@
      "nation": "SUI",
      "no": 3,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "45.94"
     },
     {
@@ -78863,7 +78865,7 @@
      "nation": "ARM",
      "no": 4,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "60.35"
     },
     {
@@ -78871,7 +78873,7 @@
      "nation": "SVK",
      "no": 5,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "53.40"
     },
     {
@@ -78879,7 +78881,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "40.18"
     },
     {
@@ -78887,7 +78889,7 @@
      "nation": "BLR",
      "no": 8,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "49.27"
     },
     {
@@ -78895,7 +78897,7 @@
      "nation": "ESP",
      "no": 9,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "42.96"
     },
     {
@@ -78903,7 +78905,7 @@
      "nation": "HUN",
      "no": 10,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "44.10"
     },
     {
@@ -78911,14 +78913,16 @@
      "nation": "GER",
      "no": 11,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "54.27"
     },
     {
      "name": "Felix Haoyu Zeng",
      "nation": "GER",
      "no": 12,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "60.68"
     },
     {
      "name": "Michelangelo Caprano",
@@ -79036,21 +79040,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Felix Haoyu Zeng",
+     "nation": "GER",
+     "points": "60.68"
+    },
+    {
+     "place": 2,
      "name": "Konstantin Smirnov",
      "nation": "ARM",
      "points": "60.35"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Leon Lo",
      "nation": "NED",
      "points": "56.39"
-    },
-    {
-     "place": 3,
-     "name": "Robert Wildt",
-     "nation": "GER",
-     "points": "54.27"
     }
    ],
    "provisional": true
@@ -79108,21 +79112,23 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. David Gouveia — 55.20\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Raffaele Francesco Zich — 63.14\n2. David Gouveia — 55.20\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "David Gouveia",
      "nation": "POR",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "55.20"
     },
     {
      "name": "Raffaele Francesco Zich",
      "nation": "ITA",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "63.14"
     },
     {
      "name": "Макар Николаев",
@@ -79266,6 +79272,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Raffaele Francesco Zich",
+     "nation": "ITA",
+     "points": "63.14"
+    },
+    {
+     "place": 2,
      "name": "David Gouveia",
      "nation": "POR",
      "points": "55.20"
@@ -135561,5 +135573,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "d05bbb642d2efcf7"
+ "rev": "d6260a019ff8ef95"
 }
