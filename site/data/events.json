@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T18:30:31+03:00",
- "checked": "2026-12-03T16:29:19.878119+00:00",
+ "checked": "2026-12-03T16:45:57.727276+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79820,14 +79820,16 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Debora Anna Cohen / Lukas Vochozka — 55.03\n\nРоссияне:\n• Екатерина Чикмарёва / Матвей Янченков — 19:43\n• Таисия Щербинина / Артём Петров — 20:09\n\nНачало: 19:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
      "nation": "CZE",
      "time": "19:36",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "55.03"
     },
     {
      "name": "Екатерина Чикмарёва / Матвей Янченков",
@@ -79896,7 +79898,16 @@
     },
     "basis": null
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Debora Anna Cohen / Lukas Vochozka",
+     "nation": "CZE",
+     "points": "55.03"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:santa-claus-cup-3:men-senior-pp",
@@ -135967,5 +135978,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "c16635dda3cfaa0f"
+ "rev": "294e167601f86d9c"
 }
