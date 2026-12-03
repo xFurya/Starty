@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T12:25:20.326931+00:00",
+ "checked": "2026-12-03T12:29:20.566906+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78818,14 +78818,14 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Leon Lo — 56.39\n2. Nils Felix Brenner — 45.94\n3. Marian Klus — 45.17\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
+   "desc": "Промежуточные итоги:\n1. Konstantin Smirnov — 60.35\n2. Leon Lo — 56.39\n3. Nils Felix Brenner — 45.94\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Ильяс Халиуллин — 19-й (разминка 4)\n• Василий Бараховский — 24-й (разминка 5)\n\nНачало: 14:57 МСК",
    "field": [
     {
      "name": "Leon Lo",
      "nation": "NED",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "56.39"
     },
     {
@@ -78833,7 +78833,7 @@
      "nation": "CZE",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "45.17"
     },
     {
@@ -78841,14 +78841,16 @@
      "nation": "SUI",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "45.94"
     },
     {
      "name": "Konstantin Smirnov",
      "nation": "ARM",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "60.35"
     },
     {
      "name": "Dominik Drnzik",
@@ -79008,21 +79010,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Konstantin Smirnov",
+     "nation": "ARM",
+     "points": "60.35"
+    },
+    {
+     "place": 2,
      "name": "Leon Lo",
      "nation": "NED",
      "points": "56.39"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Nils Felix Brenner",
      "nation": "SUI",
      "points": "45.94"
-    },
-    {
-     "place": 3,
-     "name": "Marian Klus",
-     "nation": "CZE",
-     "points": "45.17"
     }
    ],
    "provisional": true
@@ -135522,5 +135524,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "e8c0b67b8ddeef52"
+ "rev": "cdaf9c60e369c6b1"
 }
