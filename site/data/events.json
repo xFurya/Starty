@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T18:30:31+03:00",
- "checked": "2026-12-03T16:05:20.606939+00:00",
+ "checked": "2026-12-03T16:13:20.893860+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79299,7 +79299,7 @@
      "points": "80.91"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Lukas Britschgi — 91.23\n2. Patrick Blackwell — 81.14\n3. Николай Угожаев — 80.91\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Итог:\n1. Lukas Britschgi — 91.23\n2. Patrick Blackwell — 81.14\n3. Николай Угожаев — 80.91\n\nПримечательное:\n• Patrick Blackwell — Личный рекорд за КП: 81.14 (был 78.44)\n\nРоссияне:\n• Николай Угожаев — 5-й (разминка 1)\n\nНачало: 16:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "David Gouveia",
@@ -79462,7 +79462,6 @@
      "points": "67.54"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://www.croskate.hr/cscro2026/index.htm",
     "seg": "https://www.croskate.hr/cscro2026/SEG001.htm",
@@ -79490,9 +79489,16 @@
      "Lukas BRITSCHGI": "Lukas Britschgi",
      "Nico STEFFEN": "Nico Steffen"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "facts": [
+    {
+     "who": "Patrick Blackwell",
+     "text": "Личный рекорд за КП: 81.14 (был 78.44)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:santa-claus-cup-3:women-senior-kp",
@@ -79554,19 +79560,19 @@
     },
     {
      "place": 3,
-     "name": "Michaela Vrastakova",
-     "nation": "CZE",
-     "points": "51.48"
+     "name": "Brooke Gewalt",
+     "nation": "USA",
+     "points": "56.74"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Ксения Синицына — 73.09\n2. Алиса Двоеглазова — 58.21\n3. Michaela Vrastakova — 51.48\n\nРоссияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Ксения Синицына — 73.09\n2. Алиса Двоеглазова — 58.21\n3. Brooke Gewalt — 56.74\n\nРоссияне:\n• Алиса Двоеглазова — 2-й (разминка 1)\n• Ксения Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Marketa Sukupova",
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "36.63"
     },
     {
@@ -79590,7 +79596,7 @@
      "nation": "CZE",
      "no": 4,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "51.48"
     },
     {
@@ -79598,7 +79604,7 @@
      "nation": "MEX",
      "no": 5,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "47.34"
     },
     {
@@ -79606,14 +79612,16 @@
      "nation": "GER",
      "no": 6,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "44.50"
     },
     {
      "name": "Brooke Gewalt",
      "nation": "USA",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "56.74"
     },
     {
      "name": "Julija Lovrencic",
@@ -79638,7 +79646,7 @@
      "nation": "GER",
      "no": 8,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "47.38"
     }
    ],
@@ -135948,5 +135956,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "3d7f92ded6820846"
+ "rev": "fea6199ba5bb3f32"
 }
