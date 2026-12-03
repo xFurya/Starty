@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T13:45:41+03:00",
- "checked": "2026-12-03T11:45:19.925586+00:00",
+ "checked": "2026-12-03T11:49:20.337171+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -78472,7 +78472,7 @@
      "nation": "СТВ",
      "no": 9,
      "warmup": null,
-     "place": 20,
+     "place": 21,
      "points": "38.42"
     },
     {
@@ -78661,7 +78661,9 @@
     },
     {
      "name": "Полина Карпова",
-     "nation": "МУР"
+     "nation": "МУР",
+     "place": 20,
+     "points": "38.74"
     },
     {
      "name": "София Пашко",
@@ -135487,5 +135489,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "1850ff3fb2cd0cf1"
+ "rev": "6faefb4c615e9f16"
 }
