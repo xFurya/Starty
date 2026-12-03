@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T18:30:31+03:00",
- "checked": "2026-12-03T16:17:20.034446+00:00",
+ "checked": "2026-12-03T16:21:20.576880+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79571,7 +79571,7 @@
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "36.63"
     },
     {
@@ -79603,7 +79603,7 @@
      "nation": "MEX",
      "no": 5,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "47.34"
     },
     {
@@ -79611,7 +79611,7 @@
      "nation": "GER",
      "no": 6,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "44.50"
     },
     {
@@ -79640,14 +79640,16 @@
      "name": "Terezia Pocsova",
      "nation": "SVK",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "49.35"
     },
     {
      "name": "Valentina Andrianova",
      "nation": "GER",
      "no": 8,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "47.38"
     }
    ],
@@ -135957,5 +135959,5 @@
   "Ясмина Кадырова": "",
   "Julia van Dijk": "photos/337303eecffca969.jpg"
  },
- "rev": "9a5da2417146f94b"
+ "rev": "2556e75d558b22fd"
 }
