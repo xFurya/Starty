@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03T20:50:07+03:00",
- "checked": "2026-12-03T18:25:56.613659+00:00",
+ "checked": "2026-12-03T18:29:56.355485+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -79966,7 +79966,9 @@
      "name": "Георгий Козловский",
      "nation": "BLR",
      "no": 11,
-     "warmup": 3
+     "warmup": 3,
+     "place": 3,
+     "points": "110.88"
     },
     {
      "name": "Алекс Лабович",
@@ -80006,17 +80008,17 @@
     },
     {
      "place": 3,
-     "name": "Jan Valtera",
-     "nation": "CZE",
-     "points": "106.70"
+     "name": "Георгий Козловский",
+     "nation": "BLR",
+     "points": "110.88"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Donovan Carrillo — 160.00\n2. Mehmet Cenkay Karlikli — 121.45\n3. Jan Valtera — 106.70\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
+   "desc": "Промежуточные итоги:\n1. Donovan Carrillo — 160.00\n2. Mehmet Cenkay Karlikli — 121.45\n3. Георгий Козловский — 110.88\n\nРоссияне:\n• Георгий Козловский — 11-й (разминка 3)\n• Алекс Лабович — 12-й (разминка 3)\n\nНачало: 19:48 МСК",
    "field": [
     {
      "name": "Alessandro Liberatore",
      "nation": "SLO",
-     "place": 7,
+     "place": 8,
      "points": "97.48",
      "no": 6,
      "warmup": 2
@@ -80024,7 +80026,7 @@
     {
      "name": "Daniel Rouco Morcillo",
      "nation": "ESP",
-     "place": 5,
+     "place": 6,
      "points": "101.48",
      "no": 5,
      "warmup": 2
@@ -80032,7 +80034,7 @@
     {
      "name": "Dillon Judge",
      "nation": "IRL",
-     "place": 9,
+     "place": 10,
      "points": "86.94",
      "no": 1,
      "warmup": 1
@@ -80054,7 +80056,7 @@
     {
      "name": "Iker Oyarzabal Albas",
      "nation": "ESP",
-     "place": 4,
+     "place": 5,
      "points": "106.52",
      "no": 7,
      "warmup": 2
@@ -80062,7 +80064,7 @@
     {
      "name": "Jan Valtera",
      "nation": "CZE",
-     "place": 3,
+     "place": 4,
      "points": "106.70",
      "no": 8,
      "warmup": 2
@@ -80070,7 +80072,7 @@
     {
      "name": "Larry Loupolover",
      "nation": "BUL",
-     "place": 8,
+     "place": 9,
      "points": "94.92",
      "no": 4,
      "warmup": 1
@@ -80092,7 +80094,7 @@
     {
      "name": "Raul Garcia Shibinskiy",
      "nation": "AND",
-     "place": 6,
+     "place": 7,
      "points": "99.98",
      "no": 3,
      "warmup": 1
@@ -80107,7 +80109,9 @@
      "name": "Георгий Козловский",
      "nation": "BLR",
      "no": 11,
-     "warmup": 3
+     "warmup": 3,
+     "place": 3,
+     "points": "110.88"
     }
    ],
    "absences": {
@@ -136249,5 +136253,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "15f5ccc8c3343bb5"
+ "rev": "feae850c5fe07bfd"
 }
