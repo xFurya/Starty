@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T18:31:46+03:00",
- "checked": "2026-12-04T18:31:46+03:00",
+ "checked": "2026-12-04T15:59:03.329358+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81307,12 +81307,10 @@
     {
      "name": "Василий Бараховский",
      "nation": "BLR",
-     "place": 5,
+     "place": 6,
      "points": "115.11",
      "no": 23,
      "warmup": 4,
-     "place": 6,
-     "points": "115.11",
      "final": 4
     },
     {
@@ -81443,12 +81441,10 @@
     {
      "name": "Kaan Sanal",
      "nation": "TUR",
-     "place": 2,
+     "place": 3,
      "points": "123.69",
      "no": 22,
      "warmup": 4,
-     "place": 3,
-     "points": "123.69",
      "final": 2
     },
     {
@@ -81557,12 +81553,10 @@
     {
      "name": "Василий Бараховский",
      "nation": "BLR",
-     "place": 5,
+     "place": 6,
      "points": "115.11",
      "no": 23,
      "warmup": 4,
-     "place": 6,
-     "points": "115.11",
      "final": 4
     },
     {
@@ -81803,7 +81797,7 @@
      "nation": "SRB",
      "no": 4,
      "warmup": 1,
-     "place": 19,
+     "place": 20,
      "points": "34.90",
      "time": "16:11"
     },
@@ -81821,7 +81815,7 @@
      "nation": "SVK",
      "no": 6,
      "warmup": 2,
-     "place": 16,
+     "place": 17,
      "points": "45.64",
      "time": "16:30"
     },
@@ -81848,7 +81842,7 @@
      "nation": "UKR",
      "no": 9,
      "warmup": 2,
-     "place": 20,
+     "place": 21,
      "points": "31.65",
      "time": "16:50"
     },
@@ -81857,7 +81851,7 @@
      "nation": "SLO",
      "no": 10,
      "warmup": 2,
-     "place": 17,
+     "place": 18,
      "points": "42.00",
      "time": "16:56"
     },
@@ -81902,7 +81896,7 @@
      "nation": "ARM",
      "no": 15,
      "warmup": 30,
-     "place": 18,
+     "place": 19,
      "points": "39.15",
      "time": "17:50"
     },
@@ -81911,7 +81905,7 @@
      "nation": "ARG",
      "no": 16,
      "warmup": 30,
-     "place": 21,
+     "place": 23,
      "points": "16.39",
      "time": "17:57"
     },
@@ -82093,19 +82087,25 @@
      "url": "https://vkvideo.ru/video-78970490_456241337"
     }
    ],
-   "desc": "Итог:\n1. Дарья Третьякова / Александр Саморуков — 77.89\n2. Ангелина Кулагина / Максим Ихсанов — 75.08\n\nНачало: 17:45 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Мария Карпанова / Артем Устинов — 101.32\n2. Анастасия Иванкевич / Георгий Павловский — 96.60\n3. Майя Бабиченко / Максим Савинский — 91.72\n\nНачало: 17:45 МСК\nТрансляция: VK Видео",
    "podium": [
     {
      "place": 1,
-     "name": "Дарья Третьякова / Александр Саморуков",
-     "nation": "СПБ",
-     "points": "77.89"
+     "name": "Мария Карпанова / Артем Устинов",
+     "nation": "МОБ",
+     "points": "101.32"
     },
     {
      "place": 2,
-     "name": "Ангелина Кулагина / Максим Ихсанов",
-     "nation": "МСК",
-     "points": "75.08"
+     "name": "Анастасия Иванкевич / Георгий Павловский",
+     "nation": "СПБ",
+     "points": "96.60"
+    },
+    {
+     "place": 3,
+     "name": "Майя Бабиченко / Максим Савинский",
+     "nation": "СПБ",
+     "points": "91.72"
     }
    ],
    "field": [
@@ -82171,7 +82171,8 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
+   "provisional": true
   },
   {
    "id": "isu:santa-claus-cup-3:women-junior-pp",
@@ -137409,5 +137410,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "facdc332d05a3cfb"
+ "rev": "0f7b0c561bb0a35c"
 }
