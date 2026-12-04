@@ -125,7 +125,9 @@
 ["https://www.croskate.hr/cscro2026/FSKXICEDANCE----------QUAL000100--_JudgesDetailsperSkater.pdf", "CS Golden Spin of Zagreb", "2026-12-03", "dance", "senior", "РТ", "CS Golden Spin of Zagreb"],
 ["https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/FSKMSINGLES-JUNIOR----FNL-000100--_JudgesDetailsperSkater.pdf", "Ice Classic", "2026-12-04", "men", "junior", "ПП", "Ice Classic"],
 ["https://www.croskate.hr/cscro2026/FSKWSINGLES-----------QUAL000100--_JudgesDetailsperSkater.pdf", "CS Golden Spin of Zagreb", "2026-12-04", "women", "senior", "КП", "CS Golden Spin of Zagreb"],
-["https://www.croskate.hr/cscro2026/FSKXPAIRS-------------FNL-000100--_JudgesDetailsperSkater.pdf", "CS Golden Spin of Zagreb", "2026-12-04", "pairs", "senior", "ПП", "CS Golden Spin of Zagreb"]
+["https://www.croskate.hr/cscro2026/FSKXPAIRS-------------FNL-000100--_JudgesDetailsperSkater.pdf", "CS Golden Spin of Zagreb", "2026-12-04", "pairs", "senior", "ПП", "CS Golden Spin of Zagreb"],
+["https://www.croskate.hr/cscro2026/FSKXICEDANCE----------FNL-000100--_JudgesDetailsperSkater.pdf", "CS Golden Spin of Zagreb", "2026-12-04", "dance", "senior", "ПТ", "CS Golden Spin of Zagreb"],
+["https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/FSKWSINGLES-JUNIOR----FNL-000100--_JudgesDetailsperSkater.pdf", "Ice Classic", "2026-12-04", "women", "junior", "ПП", "Ice Classic"]
 ],
 "ath": {
 "aboian hana maria / danil veseluhin": {"c": ["USA"], "el": {"Kp4": [1, 10, null, null]}, "k": "dance", "n": "Hana Maria ABOIAN / Daniil VESELUKHIN"},
@@ -278,7 +280,7 @@
 "shinohara taira": {"c": ["USA"], "el": {"3A": [2, 0, 8.0, 0], "3A+2T": [1, 1, 9.3, 1], "4T": [2, 0, 9.5, 0]}, "k": "men", "n": "Taira SHINOHARA"},
 "sluckaia varvara / gleb goncharov": {"c": ["МОС"], "el": {"Kp4": [1, 28, null, null]}, "k": "dance", "n": "Варвара СЛУЦКАЯ / Глеб ГОНЧАРОВ"},
 "smagina sofia": {"c": ["МОС"], "el": {"4S": [1, 96, 9.7, 96], "4T": [1, 71, 9.5, 71]}, "k": "women", "n": "Софья СМАГИНА"},
-"strelcova viktoria": {"c": ["МОС", "AIN2"], "el": {"3A": [4, 62, 8.0, 71], "3A+2T": [1, 62, 9.3, 62], "3A+3T": [2, 71, 12.2, 71], "4S": [1, 71, null, null], "4S+2A+1Eu+3S+SEQ": [1, 71, 17.3, 71], "4T": [1, 71, 9.5, 71]}, "k": "women", "n": "Виктория СТРЕЛЬЦОВА", "q": [2, 71, "4T 4S"]},
+"strelcova viktoria": {"c": ["МОС", "AIN2"], "el": {"3A": [6, 62, 8.0, 71], "3A+2T": [1, 62, 9.3, 62], "3A+3T": [3, 71, 12.2, 71], "4S": [3, 71, 9.7, 127], "4S+2A+1Eu+3S+SEQ": [2, 71, 17.3, 71], "4T": [2, 71, 9.5, 71]}, "k": "women", "n": "Виктория СТРЕЛЬЦОВА", "q": [3, 127, "4T 4S 4S"]},
 "tadeas vaclavik": {"c": ["CZE"], "el": {"3A": [1, 98, 8.0, 98]}, "k": "men", "n": "Tadeas VACLAVIK"},
 "vadim voronov": {"c": ["СПБ"], "el": {"3A": [3, 30, 8.0, 30], "3A+1Eu+3F+2A+SEQ": [1, 35, 16.6, 35], "4Lz": [1, 35, 11.5, 35]}, "k": "men", "n": "Вадим ВОРОНОВ"}
 },
