@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T09:49:02.557414+00:00",
+ "checked": "2026-12-04T09:53:02.656099+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80658,7 +80658,7 @@
      "nation": "СПБ",
      "no": 1,
      "warmup": null,
-     "place": 15,
+     "place": 16,
      "points": "67.18"
     },
     {
@@ -80674,7 +80674,7 @@
      "nation": "ТУЛ",
      "no": 3,
      "warmup": null,
-     "place": 17,
+     "place": 18,
      "points": "65.35"
     },
     {
@@ -80698,7 +80698,7 @@
      "nation": "КЛЖ",
      "no": 6,
      "warmup": null,
-     "place": 18,
+     "place": 19,
      "points": "53.86"
     },
     {
@@ -80714,7 +80714,7 @@
      "nation": "СПБ",
      "no": 8,
      "warmup": null,
-     "place": 13,
+     "place": 14,
      "points": "69.23"
     },
     {
@@ -80722,7 +80722,7 @@
      "nation": "МОБ",
      "no": 9,
      "warmup": null,
-     "place": 16,
+     "place": 17,
      "points": "66.24"
     },
     {
@@ -80730,7 +80730,7 @@
      "nation": "СПБ",
      "no": 10,
      "warmup": null,
-     "place": 12,
+     "place": 13,
      "points": "70.32"
     },
     {
@@ -80738,7 +80738,7 @@
      "nation": "МОБ",
      "no": 11,
      "warmup": null,
-     "place": 14,
+     "place": 15,
      "points": "67.49"
     },
     {
@@ -80794,7 +80794,7 @@
      "nation": "ТВЕ",
      "no": 18,
      "warmup": null,
-     "place": 19,
+     "place": 20,
      "points": "50.97"
     },
     {
@@ -80802,7 +80802,7 @@
      "nation": "САХ",
      "no": 19,
      "warmup": null,
-     "place": 20,
+     "place": 21,
      "points": "47.14"
     },
     {
@@ -80818,14 +80818,16 @@
      "nation": "МОБ",
      "no": 21,
      "warmup": null,
-     "place": 21,
+     "place": 22,
      "points": "45.59"
     },
     {
      "name": "Добромир Воронов",
      "nation": "СПБ",
      "no": 22,
-     "warmup": null
+     "warmup": null,
+     "place": 12,
+     "points": "72.45"
     },
     {
      "name": "Кирилл Визер",
@@ -136953,5 +136955,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "eae08d39f60d226c"
+ "rev": "12c0655c72546f55"
 }
