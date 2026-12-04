@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T10:46:09.985174+00:00",
+ "checked": "2026-12-04T10:54:09.807521+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80818,7 +80818,7 @@
      "nation": "МОБ",
      "no": 21,
      "warmup": null,
-     "place": 28,
+     "place": 29,
      "points": "45.59"
     },
     {
@@ -80881,7 +80881,9 @@
      "name": "Арсений Артемьев",
      "nation": "НВГ",
      "no": 29,
-     "warmup": null
+     "warmup": null,
+     "place": 28,
+     "points": "45.89"
     },
     {
      "name": "Артем Федотов",
@@ -136967,5 +136969,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "f50358bdfdeb5d2b"
+ "rev": "64c640f17cc07e91"
 }
