@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T16:24:23+03:00",
- "checked": "2026-12-04T14:35:03.195555+00:00",
+ "checked": "2026-12-04T14:39:03.694488+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81715,7 +81715,7 @@
      "nation": "PHI",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "48.46",
      "time": "15:58"
     },
@@ -81733,7 +81733,7 @@
      "nation": "SRB",
      "no": 4,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "34.90",
      "time": "16:11"
     },
@@ -81742,7 +81742,7 @@
      "nation": "FIN",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "49.12",
      "time": "16:17"
     },
@@ -81780,7 +81780,7 @@
      "time": "16:37",
      "no": 7,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "49.69"
     },
     {
@@ -81796,7 +81796,7 @@
      "time": "16:43",
      "no": 8,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "50.35"
     },
     {
@@ -81805,7 +81805,7 @@
      "time": "16:30",
      "no": 6,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "45.64"
     },
     {
@@ -81848,7 +81848,9 @@
      "nation": "EST",
      "time": "17:31",
      "no": 12,
-     "warmup": 3
+     "warmup": 3,
+     "place": 4,
+     "points": "55.96"
     },
     {
      "name": "Olga Mikutina",
@@ -81900,7 +81902,7 @@
      "time": "16:50",
      "no": 9,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "31.65"
     },
     {
@@ -81909,7 +81911,7 @@
      "time": "16:56",
      "no": 10,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "42.00"
     },
     {
@@ -137318,5 +137320,5 @@
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg",
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg"
  },
- "rev": "c86368ed2e162e30"
+ "rev": "51ac13a5df56e1b9"
 }
