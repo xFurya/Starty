@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T16:24:23+03:00",
- "checked": "2026-12-04T13:51:03.600578+00:00",
+ "checked": "2026-12-04T13:55:03.648132+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81383,12 +81383,12 @@
     },
     {
      "place": 3,
-     "name": "Marian Klus",
-     "nation": "CZE",
-     "points": "98.45"
+     "name": "David Escribano Salvador",
+     "nation": "ESP",
+     "points": "104.29"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Павел Гавдис — 121.05\n2. Anton Erkama — 110.68\n3. Marian Klus — 98.45\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
+   "desc": "Промежуточные итоги:\n1. Павел Гавдис — 121.05\n2. Anton Erkama — 110.68\n3. David Escribano Salvador — 104.29\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
    "field": [
     {
      "name": "Alek Tankovic",
@@ -81407,7 +81407,7 @@
     {
      "name": "Arturo Alonso Fernandez",
      "nation": "ESP",
-     "place": 7,
+     "place": 8,
      "points": "78.20",
      "no": 7,
      "warmup": 2
@@ -81416,7 +81416,9 @@
      "name": "David Escribano Salvador",
      "nation": "ESP",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "104.29"
     },
     {
      "name": "Dominik Drnzik",
@@ -81433,7 +81435,7 @@
     {
      "name": "Igor Gyula Kind",
      "nation": "HUN",
-     "place": 6,
+     "place": 7,
      "points": "81.20",
      "no": 4,
      "warmup": 1
@@ -81465,7 +81467,7 @@
     {
      "name": "Marian Klus",
      "nation": "CZE",
-     "place": 3,
+     "place": 4,
      "points": "98.45",
      "no": 5,
      "warmup": 1
@@ -81479,7 +81481,7 @@
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
-     "place": 9,
+     "place": 10,
      "points": "50.31",
      "no": 1,
      "warmup": 1
@@ -81493,7 +81495,7 @@
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 8,
+     "place": 9,
      "points": "69.20",
      "no": 2,
      "warmup": 1
@@ -81507,7 +81509,7 @@
     {
      "name": "Pablo Bueno Garcia",
      "nation": "ESP",
-     "place": 5,
+     "place": 6,
      "points": "86.70",
      "no": 3,
      "warmup": 1
@@ -81523,7 +81525,7 @@
      "nation": "FIN",
      "no": 10,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "88.90"
     },
     {
@@ -81877,7 +81879,9 @@
      "nation": "UKR",
      "time": "16:50",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "place": 9,
+     "points": "31.65"
     },
     {
      "name": "Ula Zadnikar",
@@ -137292,5 +137296,5 @@
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg",
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg"
  },
- "rev": "487c555ffd18cade"
+ "rev": "96fc44e056549670"
 }
