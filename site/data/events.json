@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T22:53:11+03:00",
- "checked": "2026-12-04T22:53:11+03:00",
+ "checked": "2026-12-04T20:19:37.851646+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82353,23 +82353,19 @@
     {
      "name": "Ярослава Князева",
      "nation": "BLR",
-     "place": 3,
+     "place": 4,
      "points": "117.77",
      "no": 25,
      "warmup": 5,
-     "place": 4,
-     "points": "117.77",
      "final": 3
     },
     {
      "name": "Варвара Стахович",
      "nation": "BLR",
-     "place": 4,
+     "place": 5,
      "points": "117.46",
      "no": 26,
      "warmup": 5,
-     "place": 5,
-     "points": "117.46",
      "final": 2
     },
     {
@@ -82655,12 +82651,10 @@
     {
      "name": "Варвара Стахович",
      "nation": "BLR",
-     "place": 4,
+     "place": 5,
      "points": "117.46",
      "no": 26,
      "warmup": 5,
-     "place": 5,
-     "points": "117.46",
      "final": 2
     },
     {
@@ -82675,12 +82669,10 @@
     {
      "name": "Ярослава Князева",
      "nation": "BLR",
-     "place": 3,
+     "place": 4,
      "points": "117.77",
      "no": 25,
      "warmup": 5,
-     "place": 4,
-     "points": "117.77",
      "final": 3
     }
    ],
@@ -83203,13 +83195,13 @@
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
-     "place": 3,
+     "place": 5,
      "points": "94.30"
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
-     "place": 2,
+     "place": 3,
      "points": "98.83"
     },
     {
@@ -83239,34 +83231,36 @@
    "podium": [
     {
      "place": 1,
+     "name": "Leah Neset / Artem Markelov",
+     "nation": "USA",
+     "points": "103.60"
+    },
+    {
+     "place": 2,
      "name": "Milla Ruud Reitan / Nikolaj Majorov",
      "nation": "SWE",
      "points": "100.59"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
      "points": "98.83"
-    },
-    {
-     "place": 3,
-     "name": "Анна Щербакова / Егор Гончаров",
-     "nation": "RUS",
-     "points": "94.30"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Milla Ruud Reitan / Nikolaj Majorov — 100.59\n2. Елизавета Шичина / Павел Дрозд — 98.83\n3. Анна Щербакова / Егор Гончаров — 94.30\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Leah Neset / Artem Markelov — 103.60\n2. Milla Ruud Reitan / Nikolaj Majorov — 100.59\n3. Елизавета Шичина / Павел Дрозд — 98.83\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Gabriela Palomeque / Tanner White",
      "nation": "ECU",
-     "place": 4,
+     "place": 6,
      "points": "63.69"
     },
     {
      "name": "Leah Neset / Artem Markelov",
-     "nation": "USA"
+     "nation": "USA",
+     "place": 1,
+     "points": "103.60"
     },
     {
      "name": "Marie-Jade Lauriault / Romain le Gac",
@@ -83275,13 +83269,13 @@
     {
      "name": "Mariia Ignateva / Danijil Leonyidovics Szemko",
      "nation": "HUN",
-     "place": 3,
+     "place": 4,
      "points": "98.52"
     },
     {
      "name": "Milla Ruud Reitan / Nikolaj Majorov",
      "nation": "SWE",
-     "place": 1,
+     "place": 2,
      "points": "100.59"
     },
     {
@@ -83291,13 +83285,13 @@
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
-     "place": 3,
+     "place": 5,
      "points": "94.30"
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
-     "place": 2,
+     "place": 3,
      "points": "98.83"
     },
     {
@@ -138145,5 +138139,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "58903724348dcada"
+ "rev": "9bfd7a8fff94d85c"
 }
