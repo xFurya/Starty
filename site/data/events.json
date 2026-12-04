@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T13:19:03.436789+00:00",
+ "checked": "2026-12-04T13:23:06.263900+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81576,7 +81576,7 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Анна Фролова — 67.31\n2. Yelyzaveta Babenko — 57.29\n3. Maxine Bautista — 48.46\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Анна Фролова — 67.31\n2. Yelyzaveta Babenko — 57.29\n3. Selma Valitalo — 49.12\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Yelyzaveta Babenko",
@@ -81593,7 +81593,7 @@
      "time": "15:58",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "48.46"
     },
     {
@@ -81611,7 +81611,7 @@
      "time": "16:11",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "34.90"
     },
     {
@@ -81619,7 +81619,9 @@
      "nation": "FIN",
      "time": "16:17",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "49.12"
     },
     {
      "name": "Lucia Jackova",
@@ -81844,9 +81846,9 @@
     },
     {
      "place": 3,
-     "name": "Maxine Bautista",
-     "nation": "PHI",
-     "points": "48.46"
+     "name": "Selma Valitalo",
+     "nation": "FIN",
+     "points": "49.12"
     }
    ],
    "provisional": true
@@ -137172,5 +137174,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "1b09c0d7b3a27477"
+ "rev": "72a92ecd62c254b7"
 }
