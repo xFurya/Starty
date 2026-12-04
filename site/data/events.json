@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T16:24:23+03:00",
- "checked": "2026-12-04T14:03:03.868100+00:00",
+ "checked": "2026-12-04T14:07:03.511211+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81676,25 +81676,25 @@
     },
     {
      "place": 2,
-     "name": "Yelyzaveta Babenko",
-     "nation": "UKR",
-     "points": "57.29"
+     "name": "Sarina Joos",
+     "nation": "ITA",
+     "points": "61.28"
     },
     {
      "place": 3,
-     "name": "Livia Kaiser",
-     "nation": "SUI",
-     "points": "50.35"
+     "name": "Yelyzaveta Babenko",
+     "nation": "UKR",
+     "points": "57.29"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Анна Фролова — 67.31\n2. Yelyzaveta Babenko — 57.29\n3. Livia Kaiser — 50.35\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Анна Фролова — 67.31\n2. Sarina Joos — 61.28\n3. Yelyzaveta Babenko — 57.29\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Yelyzaveta Babenko",
      "nation": "UKR",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "57.29",
      "time": "15:51"
     },
@@ -81703,7 +81703,7 @@
      "nation": "PHI",
      "no": 2,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "48.46",
      "time": "15:58"
     },
@@ -81721,7 +81721,7 @@
      "nation": "SRB",
      "no": 4,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "34.90",
      "time": "16:11"
     },
@@ -81730,7 +81730,7 @@
      "nation": "FIN",
      "no": 5,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "49.12",
      "time": "16:17"
     },
@@ -81768,7 +81768,7 @@
      "time": "16:37",
      "no": 7,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "49.69"
     },
     {
@@ -81784,7 +81784,7 @@
      "time": "16:43",
      "no": 8,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "50.35"
     },
     {
@@ -81793,7 +81793,7 @@
      "time": "16:30",
      "no": 6,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "45.64"
     },
     {
@@ -81878,7 +81878,9 @@
      "nation": "ITA",
      "time": "17:03",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "61.28"
     },
     {
      "name": "Sofiia Hryhorenko",
@@ -81886,7 +81888,7 @@
      "time": "16:50",
      "no": 9,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "31.65"
     },
     {
@@ -81895,7 +81897,7 @@
      "time": "16:56",
      "no": 10,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "42.00"
     },
     {
@@ -137304,5 +137306,5 @@
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg",
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg"
  },
- "rev": "b28a6f570670dbc9"
+ "rev": "153ae8d6e607427a"
 }
