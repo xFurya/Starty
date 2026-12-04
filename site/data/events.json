@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T19:36:15+03:00",
- "checked": "2026-12-04T17:07:37.060379+00:00",
+ "checked": "2026-12-04T17:11:37.333639+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82292,18 +82292,18 @@
     },
     {
      "place": 2,
-     "name": "Marissa Schulz",
-     "nation": "GER",
-     "points": "65.33"
+     "name": "Angela Urvashi Norin",
+     "nation": "THA",
+     "points": "69.29"
     },
     {
      "place": 3,
-     "name": "Lajla Mucic",
-     "nation": "BIH",
-     "points": "61.26"
+     "name": "Marissa Schulz",
+     "nation": "GER",
+     "points": "65.33"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Dot Bervoets — 71.20\n2. Marissa Schulz — 65.33\n3. Lajla Mucic — 61.26\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Dot Bervoets — 71.20\n2. Angela Urvashi Norin — 69.29\n3. Marissa Schulz — 65.33\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
    "field": [
     {
      "name": "Adelina Voroteliak",
@@ -82316,14 +82316,16 @@
      "nation": "EST",
      "no": 5,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "58.79"
     },
     {
      "name": "Angela Urvashi Norin",
      "nation": "THA",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "69.29"
     },
     {
      "name": "Annika Pellonmaa",
@@ -82334,7 +82336,7 @@
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
-     "place": 6,
+     "place": 7,
      "points": "54.67",
      "no": 1,
      "warmup": 1
@@ -82388,7 +82390,7 @@
      "nation": "BIH",
      "no": 6,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "61.26"
     },
     {
@@ -82418,7 +82420,7 @@
     {
      "name": "Marissa Schulz",
      "nation": "GER",
-     "place": 2,
+     "place": 3,
      "points": "65.33",
      "no": 4,
      "warmup": 1
@@ -82438,7 +82440,7 @@
     {
      "name": "Saoirse O'sullivan",
      "nation": "IRL",
-     "place": 5,
+     "place": 6,
      "points": "58.71",
      "no": 2,
      "warmup": 1
@@ -137518,5 +137520,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "d7c70b2370f6c2e3"
+ "rev": "f6eb3d6fb1f78dc1"
 }
