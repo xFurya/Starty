@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T13:07:03.817941+00:00",
+ "checked": "2026-12-04T13:11:03.134390+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81523,7 +81523,9 @@
      "nation": "RUS",
      "time": "16:04",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "67.31"
     },
     {
      "name": "Камилла Нелюбова",
@@ -81572,7 +81574,7 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Yelyzaveta Babenko — 57.29\n2. Maxine Bautista — 48.46\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Анна Фролова — 67.31\n2. Yelyzaveta Babenko — 57.29\n3. Maxine Bautista — 48.46\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Yelyzaveta Babenko",
@@ -81580,7 +81582,7 @@
      "time": "15:51",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "57.29"
     },
     {
@@ -81589,7 +81591,7 @@
      "time": "15:58",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "48.46"
     },
     {
@@ -81597,7 +81599,9 @@
      "nation": "RUS",
      "time": "16:04",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "67.31"
     },
     {
      "name": "Ana Scepanovic",
@@ -81824,12 +81828,18 @@
    "podium": [
     {
      "place": 1,
+     "name": "Анна Фролова",
+     "nation": "RUS",
+     "points": "67.31"
+    },
+    {
+     "place": 2,
      "name": "Yelyzaveta Babenko",
      "nation": "UKR",
      "points": "57.29"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Maxine Bautista",
      "nation": "PHI",
      "points": "48.46"
@@ -137158,5 +137168,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "d31e0f4f9e1adf60"
+ "rev": "7e6254628f45e703"
 }
