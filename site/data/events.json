@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T21:54:39+03:00",
- "checked": "2026-12-04T19:43:36.594714+00:00",
+ "checked": "2026-12-04T19:47:36.786925+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82991,7 +82991,7 @@
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
-     "place": 1,
+     "place": 2,
      "points": "94.30"
     },
     {
@@ -83022,12 +83022,12 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Анна Щербакова / Егор Гончаров — 94.30\n2. Gabriela Palomeque / Tanner White — 63.69\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Milla Ruud Reitan / Nikolaj Majorov — 100.59\n2. Анна Щербакова / Егор Гончаров — 94.30\n3. Gabriela Palomeque / Tanner White — 63.69\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Gabriela Palomeque / Tanner White",
      "nation": "ECU",
-     "place": 2,
+     "place": 3,
      "points": "63.69"
     },
     {
@@ -83044,7 +83044,9 @@
     },
     {
      "name": "Milla Ruud Reitan / Nikolaj Majorov",
-     "nation": "SWE"
+     "nation": "SWE",
+     "place": 1,
+     "points": "100.59"
     },
     {
      "name": "Oona Brown / Gage Brown",
@@ -83053,7 +83055,7 @@
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
-     "place": 1,
+     "place": 2,
      "points": "94.30"
     },
     {
@@ -83087,12 +83089,18 @@
    "podium": [
     {
      "place": 1,
+     "name": "Milla Ruud Reitan / Nikolaj Majorov",
+     "nation": "SWE",
+     "points": "100.59"
+    },
+    {
+     "place": 2,
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
      "points": "94.30"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Gabriela Palomeque / Tanner White",
      "nation": "ECU",
      "points": "63.69"
@@ -137891,5 +137899,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "3037fc75cf6ceed4"
+ "rev": "04f2739c8e0fe80e"
 }
