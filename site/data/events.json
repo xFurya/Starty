@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T19:36:15+03:00",
- "checked": "2026-12-04T17:43:37.028897+00:00",
+ "checked": "2026-12-04T17:47:36.786780+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82732,14 +82732,16 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Таисия Щербинина / Артём Петров — 21:30\n• Екатерина Чикмарёва / Матвей Янченков — 21:37\n\nНачало: 20:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Julia Lang / Filippo Clerici — 74.24\n\nРоссияне:\n• Таисия Щербинина / Артём Петров — 21:30\n• Екатерина Чикмарёва / Матвей Янченков — 21:37\n\nНачало: 20:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Julia Lang / Filippo Clerici",
      "nation": "HUN",
      "time": "20:36",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "74.24"
     },
     {
      "name": "Vivienne Contarino / Maxim Knorr",
@@ -82808,7 +82810,16 @@
     },
     "basis": null
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Julia Lang / Filippo Clerici",
+     "nation": "HUN",
+     "points": "74.24"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-cs-golden-spin-of-zagreb:dance-senior-pt",
@@ -137534,5 +137545,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "c638339fb61d4094"
+ "rev": "debf68081bd8adc1"
 }
