@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T07:57:02.497082+00:00",
+ "checked": "2026-12-04T08:05:02.127463+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80658,7 +80658,7 @@
      "nation": "СПБ",
      "no": 1,
      "warmup": null,
-     "place": 5,
+     "place": 6,
      "points": "67.18"
     },
     {
@@ -80674,7 +80674,7 @@
      "nation": "ТУЛ",
      "no": 3,
      "warmup": null,
-     "place": 6,
+     "place": 7,
      "points": "65.35"
     },
     {
@@ -80698,7 +80698,7 @@
      "nation": "КЛЖ",
      "no": 6,
      "warmup": null,
-     "place": 7,
+     "place": 8,
      "points": "53.86"
     },
     {
@@ -80713,7 +80713,9 @@
      "name": "Эрик Андреев",
      "nation": "СПБ",
      "no": 8,
-     "warmup": null
+     "warmup": null,
+     "place": 5,
+     "points": "69.23"
     },
     {
      "name": "Сергей Фролов",
@@ -136925,5 +136927,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "fbec41bbee57acda"
+ "rev": "5b27af20879881da"
 }
