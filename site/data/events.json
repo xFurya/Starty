@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T18:31:46+03:00",
- "checked": "2026-12-04T16:39:36.927165+00:00",
+ "checked": "2026-12-04T16:43:37.270885+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81797,7 +81797,7 @@
      "nation": "SRB",
      "no": 4,
      "warmup": 1,
-     "place": 22,
+     "place": 23,
      "points": "34.90",
      "time": "16:11"
     },
@@ -81842,7 +81842,7 @@
      "nation": "UKR",
      "no": 9,
      "warmup": 2,
-     "place": 23,
+     "place": 24,
      "points": "31.65",
      "time": "16:50"
     },
@@ -81851,7 +81851,7 @@
      "nation": "SLO",
      "no": 10,
      "warmup": 2,
-     "place": 20,
+     "place": 21,
      "points": "42.00",
      "time": "16:56"
     },
@@ -81896,7 +81896,7 @@
      "nation": "ARM",
      "no": 15,
      "warmup": 30,
-     "place": 21,
+     "place": 22,
      "points": "39.15",
      "time": "17:50"
     },
@@ -81905,7 +81905,7 @@
      "nation": "ARG",
      "no": 16,
      "warmup": 30,
-     "place": 26,
+     "place": 27,
      "points": "16.39",
      "time": "17:57"
     },
@@ -81968,7 +81968,9 @@
      "nation": "POL",
      "time": "19:36",
      "no": 27,
-     "warmup": 5
+     "warmup": 5,
+     "place": 20,
+     "points": "44.23"
     },
     {
      "name": "Mariia Kryzhova",
@@ -81976,7 +81978,7 @@
      "time": "19:30",
      "no": 26,
      "warmup": 5,
-     "place": 25,
+     "place": 26,
      "points": "28.43"
     },
     {
@@ -81985,7 +81987,7 @@
      "time": "18:42",
      "no": 22,
      "warmup": 4,
-     "place": 24,
+     "place": 25,
      "points": "31.05"
     },
     {
@@ -82270,14 +82272,14 @@
     "Ярослава Князева"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Dot Bervoets — 71.20\n2. Saoirse O'sullivan — 58.71\n3. Catherine Pinkerton — 54.67\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Dot Bervoets — 71.20\n2. Marissa Schulz — 65.33\n3. Saoirse O'sullivan — 58.71\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
    "field": [
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "54.67"
     },
     {
@@ -82285,7 +82287,7 @@
      "nation": "IRL",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "58.71"
     },
     {
@@ -82300,7 +82302,9 @@
      "name": "Marissa Schulz",
      "nation": "GER",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "65.33"
     },
     {
      "name": "Agnessa Matisen",
@@ -82487,15 +82491,15 @@
     },
     {
      "place": 2,
-     "name": "Saoirse O'sullivan",
-     "nation": "IRL",
-     "points": "58.71"
+     "name": "Marissa Schulz",
+     "nation": "GER",
+     "points": "65.33"
     },
     {
      "place": 3,
-     "name": "Catherine Pinkerton",
+     "name": "Saoirse O'sullivan",
      "nation": "IRL",
-     "points": "54.67"
+     "points": "58.71"
     }
    ],
    "provisional": true
@@ -137470,5 +137474,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "0f99043f3f31dee4"
+ "rev": "ce980bfff0d63419"
 }
