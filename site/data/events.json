@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T17:28:43+03:00",
- "checked": "2026-12-04T15:43:03.169282+00:00",
+ "checked": "2026-12-04T15:47:04.698538+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81390,24 +81390,29 @@
     {
      "name": "Павел Гавдис",
      "nation": "BLR",
-     "place": 3,
+     "place": 4,
      "points": "121.05",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "final": 8
     },
     {
      "name": "Василий Бараховский",
      "nation": "BLR",
      "no": 23,
      "warmup": 4,
-     "place": 5,
-     "points": "115.11"
+     "place": 6,
+     "points": "115.11",
+     "final": 4
     },
     {
      "name": "Ильяс Халиуллин",
      "nation": "RUS",
      "no": 24,
-     "warmup": 4
+     "warmup": 4,
+     "place": 1,
+     "points": "151.71",
+     "final": 1
     }
    ],
    "athletes": [
@@ -81439,206 +81444,231 @@
    "podium": [
     {
      "place": 1,
+     "name": "Ильяс Халиуллин",
+     "nation": "RUS",
+     "points": "151.71"
+    },
+    {
+     "place": 2,
      "name": "Louis Mallane",
      "nation": "USA",
      "points": "130.00"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Kaan Sanal",
      "nation": "TUR",
      "points": "123.69"
-    },
-    {
-     "place": 3,
-     "name": "Павел Гавдис",
-     "nation": "BLR",
-     "points": "121.05"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Louis Mallane — 130.00\n2. Kaan Sanal — 123.69\n3. Павел Гавдис — 121.05\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
+   "desc": "Итог:\n1. Ильяс Халиуллин — 151.71\n2. Louis Mallane — 130.00\n3. Kaan Sanal — 123.69\n\nИтог турнира:\n1. Ильяс Халиуллин — 234.61\n2. Kaan Sanal — 188.85\n3. Louis Mallane — 184.88\n\nПримечательное:\n• Ильяс Халиуллин — 4 четверных в программе: 4Lz, 4T, 4T, 4S\n• Louis Mallane — Личный рекорд за ПП: 130.00 (был 126.20)\n• Kaan Sanal — Личный рекорд за ПП: 123.69 (был 114.05)\n• Kaan Sanal — Личный рекорд по сумме: 188.85 (был 176.18)\n• Louis Mallane — После короткой программы — 11-е место, в итоге — 3-е место\n• Ильяс Халиуллин — Отрыв от второго места — 45.76 балла\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
    "field": [
     {
      "name": "Alek Tankovic",
      "nation": "BIH",
      "no": 17,
      "warmup": 3,
-     "place": 4,
-     "points": "117.35"
+     "place": 5,
+     "points": "117.35",
+     "final": 5
     },
     {
      "name": "Anton Erkama",
      "nation": "FIN",
-     "place": 9,
+     "place": 10,
      "points": "110.68",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "final": 10
     },
     {
      "name": "Arturo Alonso Fernandez",
      "nation": "ESP",
-     "place": 20,
+     "place": 21,
      "points": "78.20",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "final": 21
     },
     {
      "name": "David Escribano Salvador",
      "nation": "ESP",
-     "place": 12,
+     "place": 13,
      "points": "104.29",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "final": 15
     },
     {
      "name": "Dominik Drnzik",
      "nation": "SVK",
-     "place": 15,
+     "place": 16,
      "points": "96.97",
      "no": 12,
-     "warmup": 2
+     "warmup": 2,
+     "final": 16
     },
     {
      "name": "Felix Haoyu Zeng",
      "nation": "GER",
      "no": 20,
      "warmup": 4,
-     "place": 8,
-     "points": "111.69"
+     "place": 9,
+     "points": "111.69",
+     "final": 7
     },
     {
      "name": "Igor Gyula Kind",
      "nation": "HUN",
-     "place": 19,
+     "place": 20,
      "points": "81.20",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "final": 20
     },
     {
      "name": "Kaan Sanal",
      "nation": "TUR",
      "no": 22,
      "warmup": 4,
-     "place": 2,
-     "points": "123.69"
+     "place": 3,
+     "points": "123.69",
+     "final": 2
     },
     {
      "name": "Konstantin Smirnov",
      "nation": "ARM",
      "no": 19,
      "warmup": 4,
-     "place": 7,
-     "points": "113.03"
+     "place": 8,
+     "points": "113.03",
+     "final": 6
     },
     {
      "name": "Leon Lo",
      "nation": "NED",
      "no": 16,
      "warmup": 3,
-     "place": 6,
-     "points": "113.28"
+     "place": 7,
+     "points": "113.28",
+     "final": 9
     },
     {
      "name": "Louis Mallane",
      "nation": "USA",
-     "place": 1,
+     "place": 2,
      "points": "130.00",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "final": 3
     },
     {
      "name": "Marian Klus",
      "nation": "CZE",
-     "place": 14,
+     "place": 15,
      "points": "98.45",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "final": 17
     },
     {
      "name": "Matias Heinonen",
      "nation": "FIN",
      "no": 21,
      "warmup": 4,
-     "place": 16,
-     "points": "96.36"
+     "place": 17,
+     "points": "96.36",
+     "final": 13
     },
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
-     "place": 22,
+     "place": 23,
      "points": "50.31",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "final": 23
     },
     {
      "name": "Michelangelo Caprano",
      "nation": "GER",
      "no": 18,
      "warmup": 3,
-     "place": 13,
-     "points": "98.60"
+     "place": 14,
+     "points": "98.60",
+     "final": 14
     },
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 21,
+     "place": 22,
      "points": "69.20",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "final": 22
     },
     {
      "name": "Oscar Oliver",
      "nation": "POL",
      "no": 15,
      "warmup": 3,
-     "place": 11,
-     "points": "104.78"
+     "place": 12,
+     "points": "104.78",
+     "final": 11
     },
     {
      "name": "Pablo Bueno Garcia",
      "nation": "ESP",
-     "place": 18,
+     "place": 19,
      "points": "86.70",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "final": 19
     },
     {
      "name": "Robert Wildt",
      "nation": "GER",
-     "place": 10,
+     "place": 11,
      "points": "105.15",
      "no": 13,
-     "warmup": 3
+     "warmup": 3,
+     "final": 12
     },
     {
      "name": "Venni Pitko",
      "nation": "FIN",
-     "place": 17,
+     "place": 18,
      "points": "88.90",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "final": 18
     },
     {
      "name": "Василий Бараховский",
      "nation": "BLR",
      "no": 23,
      "warmup": 4,
-     "place": 5,
-     "points": "115.11"
+     "place": 6,
+     "points": "115.11",
+     "final": 4
     },
     {
      "name": "Ильяс Халиуллин",
      "nation": "RUS",
      "no": 24,
-     "warmup": 4
+     "warmup": 4,
+     "place": 1,
+     "points": "151.71",
+     "final": 1
     },
     {
      "name": "Павел Гавдис",
      "nation": "BLR",
-     "place": 3,
+     "place": 4,
      "points": "121.05",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "final": 8
     }
    ],
    "absences": {
@@ -81646,7 +81676,6 @@
      "status": "WD"
     }
    },
-   "provisional": true,
    "live": {
     "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
     "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG008.htm",
@@ -81677,9 +81706,61 @@
      "Vasil BARAKHOUSKI": "Василий Бараховский",
      "Ilias KHALIULLIN": "Ильяс Халиуллин"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "facts": [
+    {
+     "who": "Ильяс Халиуллин",
+     "text": "4 четверных в программе: 4Lz, 4T, 4T, 4S",
+     "kind": "element"
+    },
+    {
+     "who": "Louis Mallane",
+     "text": "Личный рекорд за ПП: 130.00 (был 126.20)",
+     "kind": "score"
+    },
+    {
+     "who": "Kaan Sanal",
+     "text": "Личный рекорд за ПП: 123.69 (был 114.05)",
+     "kind": "score"
+    },
+    {
+     "who": "Kaan Sanal",
+     "text": "Личный рекорд по сумме: 188.85 (был 176.18)",
+     "kind": "score"
+    },
+    {
+     "who": "Louis Mallane",
+     "text": "После короткой программы — 11-е место, в итоге — 3-е место",
+     "kind": "place"
+    },
+    {
+     "who": "Ильяс Халиуллин",
+     "text": "Отрыв от второго места — 45.76 балла",
+     "kind": "place"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Ильяс Халиуллин",
+     "nation": "RUS",
+     "points": "234.61"
+    },
+    {
+     "place": 2,
+     "name": "Kaan Sanal",
+     "nation": "TUR",
+     "points": "188.85"
+    },
+    {
+     "place": 3,
+     "name": "Louis Mallane",
+     "nation": "USA",
+     "points": "184.88"
+    }
+   ]
   },
   {
    "id": "isu:isu-cs-golden-spin-of-zagreb:women-senior-kp",
@@ -81948,7 +82029,7 @@
      "time": "17:57",
      "no": 16,
      "warmup": 3,
-     "place": 21,
+     "place": 22,
      "points": "16.39"
     },
     {
@@ -81956,7 +82037,9 @@
      "nation": "INA",
      "time": "18:42",
      "no": 22,
-     "warmup": 4
+     "warmup": 4,
+     "place": 21,
+     "points": "31.05"
     },
     {
      "name": "Nataly Langerbaur",
@@ -82095,14 +82178,14 @@
      "url": "https://vkvideo.ru/video-78970490_456241337"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Майя Бабиченко / Максим Савинский — 91.72\n2. Дарья Третьякова / Александр Саморуков — 77.89\n3. Ангелина Кулагина / Максим Ихсанов — 75.08\n\nНачало: 17:45 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Мария Карпанова / Артем Устинов — 101.32\n2. Майя Бабиченко / Максим Савинский — 91.72\n3. Дарья Третьякова / Александр Саморуков — 77.89\n\nНачало: 17:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Ангелина Кулагина / Максим Ихсанов",
      "nation": "МСК",
      "no": 1,
      "warmup": null,
-     "place": 3,
+     "place": 4,
      "points": "75.08"
     },
     {
@@ -82110,7 +82193,7 @@
      "nation": "СПБ",
      "no": 2,
      "warmup": null,
-     "place": 2,
+     "place": 3,
      "points": "77.89"
     },
     {
@@ -82118,14 +82201,16 @@
      "nation": "СПБ",
      "no": 3,
      "warmup": null,
-     "place": 1,
+     "place": 2,
      "points": "91.72"
     },
     {
      "name": "Мария Карпанова / Артем Устинов",
      "nation": "МОБ",
      "no": 4,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "101.32"
     },
     {
      "name": "Анастасия Иванкевич / Георгий Павловский",
@@ -82159,21 +82244,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Мария Карпанова / Артем Устинов",
+     "nation": "МОБ",
+     "points": "101.32"
+    },
+    {
+     "place": 2,
      "name": "Майя Бабиченко / Максим Савинский",
      "nation": "СПБ",
      "points": "91.72"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Дарья Третьякова / Александр Саморуков",
      "nation": "СПБ",
      "points": "77.89"
-    },
-    {
-     "place": 3,
-     "name": "Ангелина Кулагина / Максим Ихсанов",
-     "nation": "МСК",
-     "points": "75.08"
     }
    ],
    "provisional": true
@@ -137441,5 +137526,5 @@
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg",
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg"
  },
- "rev": "f9ff7685db4d05b7"
+ "rev": "d4e87d1e97b97b18"
 }
