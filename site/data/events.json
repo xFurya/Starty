@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T16:24:23+03:00",
- "checked": "2026-12-04T14:31:04.165549+00:00",
+ "checked": "2026-12-04T14:35:03.195555+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81029,7 +81029,7 @@
     {
      "name": "Августина Устинова",
      "nation": "ТУЛ",
-     "place": 21,
+     "place": 22,
      "points": "86.41",
      "no": 1
     },
@@ -81043,7 +81043,7 @@
     {
      "name": "Алеся Тиуртьева",
      "nation": "ЯРС",
-     "place": 16,
+     "place": 17,
      "points": "109.39",
      "no": 2
     },
@@ -81057,14 +81057,14 @@
     {
      "name": "Алиса Мильто",
      "nation": "МСК",
-     "place": 12,
+     "place": 13,
      "points": "113.35",
      "no": 7
     },
     {
      "name": "Алёна Клопова",
      "nation": "СПБ",
-     "place": 10,
+     "place": 11,
      "points": "115.53",
      "no": 5
     },
@@ -81078,7 +81078,7 @@
     {
      "name": "Валерия Федотова",
      "nation": "СПБ",
-     "place": 14,
+     "place": 15,
      "points": "112.26",
      "no": 10
     },
@@ -81086,14 +81086,14 @@
      "name": "Валерия Шарапова",
      "nation": "СПБ",
      "no": 17,
-     "place": 11,
+     "place": 12,
      "points": "115.48"
     },
     {
      "name": "Варвара Кондратьева",
      "nation": "СПБ",
      "no": 21,
-     "place": 5,
+     "place": 6,
      "points": "121.93"
     },
     {
@@ -81111,14 +81111,14 @@
     {
      "name": "Диана Мильто",
      "nation": "МСК",
-     "place": 19,
+     "place": 20,
      "points": "104.78",
      "no": 11
     },
     {
      "name": "Екатерина Щербина",
      "nation": "РСТ",
-     "place": 18,
+     "place": 19,
      "points": "105.90",
      "no": 9
     },
@@ -81126,27 +81126,27 @@
      "name": "Елизавета Крылова",
      "nation": "СПБ",
      "no": 13,
-     "place": 6,
+     "place": 7,
      "points": "120.76"
     },
     {
      "name": "Ирина Гаращук",
      "nation": "МОР",
-     "place": 17,
+     "place": 18,
      "points": "107.09",
      "no": 12
     },
     {
      "name": "Кира Кузьмина",
      "nation": "СПБ",
-     "place": 9,
+     "place": 10,
      "points": "116.18",
      "no": 6
     },
     {
      "name": "Кристина Двуреченская",
      "nation": "ОРЕ",
-     "place": 13,
+     "place": 14,
      "points": "112.37",
      "no": 8
     },
@@ -81154,20 +81154,20 @@
      "name": "Лидия Голубова",
      "nation": "СПБ",
      "no": 16,
-     "place": 7,
+     "place": 8,
      "points": "120.60"
     },
     {
      "name": "Маргарита Ручина",
      "nation": "СПБ",
-     "place": 20,
+     "place": 21,
      "points": "103.83",
      "no": 3
     },
     {
      "name": "Мария Жукова",
      "nation": "НЖГ",
-     "place": 15,
+     "place": 16,
      "points": "112.12",
      "no": 4
     },
@@ -81175,13 +81175,15 @@
      "name": "Мирослава Лезина",
      "nation": "МОБ",
      "no": 19,
-     "place": 8,
+     "place": 9,
      "points": "119.14"
     },
     {
      "name": "Полина Бершадская",
      "nation": "СПБ",
-     "no": 22
+     "no": 22,
+     "place": 5,
+     "points": "123.49"
     },
     {
      "name": "Софья Федотова",
@@ -81334,7 +81336,7 @@
     {
      "name": "Павел Гавдис",
      "nation": "BLR",
-     "place": 1,
+     "place": 2,
      "points": "121.05",
      "no": 8,
      "warmup": 2
@@ -81381,24 +81383,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Louis Mallane",
+     "nation": "USA",
+     "points": "130.00"
+    },
+    {
+     "place": 2,
      "name": "Павел Гавдис",
      "nation": "BLR",
      "points": "121.05"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Anton Erkama",
      "nation": "FIN",
      "points": "110.68"
-    },
-    {
-     "place": 3,
-     "name": "Robert Wildt",
-     "nation": "GER",
-     "points": "105.15"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Павел Гавдис — 121.05\n2. Anton Erkama — 110.68\n3. Robert Wildt — 105.15\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
+   "desc": "Промежуточные итоги:\n1. Louis Mallane — 130.00\n2. Павел Гавдис — 121.05\n3. Anton Erkama — 110.68\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
    "field": [
     {
      "name": "Alek Tankovic",
@@ -81411,13 +81413,13 @@
      "nation": "FIN",
      "no": 9,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "110.68"
     },
     {
      "name": "Arturo Alonso Fernandez",
      "nation": "ESP",
-     "place": 10,
+     "place": 11,
      "points": "78.20",
      "no": 7,
      "warmup": 2
@@ -81427,7 +81429,7 @@
      "nation": "ESP",
      "no": 11,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "104.29"
     },
     {
@@ -81435,7 +81437,7 @@
      "nation": "SVK",
      "no": 12,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "96.97"
     },
     {
@@ -81447,7 +81449,7 @@
     {
      "name": "Igor Gyula Kind",
      "nation": "HUN",
-     "place": 9,
+     "place": 10,
      "points": "81.20",
      "no": 4,
      "warmup": 1
@@ -81474,12 +81476,14 @@
      "name": "Louis Mallane",
      "nation": "USA",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "130.00"
     },
     {
      "name": "Marian Klus",
      "nation": "CZE",
-     "place": 5,
+     "place": 6,
      "points": "98.45",
      "no": 5,
      "warmup": 1
@@ -81493,7 +81497,7 @@
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
-     "place": 12,
+     "place": 13,
      "points": "50.31",
      "no": 1,
      "warmup": 1
@@ -81507,7 +81511,7 @@
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 11,
+     "place": 12,
      "points": "69.20",
      "no": 2,
      "warmup": 1
@@ -81521,7 +81525,7 @@
     {
      "name": "Pablo Bueno Garcia",
      "nation": "ESP",
-     "place": 8,
+     "place": 9,
      "points": "86.70",
      "no": 3,
      "warmup": 1
@@ -81531,7 +81535,7 @@
      "nation": "GER",
      "no": 13,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "105.15"
     },
     {
@@ -81539,7 +81543,7 @@
      "nation": "FIN",
      "no": 10,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "88.90"
     },
     {
@@ -81557,7 +81561,7 @@
     {
      "name": "Павел Гавдис",
      "nation": "BLR",
-     "place": 1,
+     "place": 2,
      "points": "121.05",
      "no": 8,
      "warmup": 2
@@ -137314,5 +137318,5 @@
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg",
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg"
  },
- "rev": "a61b76841bf7bc72"
+ "rev": "c86368ed2e162e30"
 }
