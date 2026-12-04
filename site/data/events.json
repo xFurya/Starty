@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T12:59:03.077790+00:00",
+ "checked": "2026-12-04T13:07:03.817941+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81031,7 +81031,7 @@
      "nation": "ТУЛ",
      "no": 1,
      "warmup": null,
-     "place": 11,
+     "place": 12,
      "points": "86.41"
     },
     {
@@ -81047,7 +81047,7 @@
      "nation": "СПБ",
      "no": 3,
      "warmup": null,
-     "place": 10,
+     "place": 11,
      "points": "103.83"
     },
     {
@@ -81095,7 +81095,7 @@
      "nation": "РСТ",
      "no": 9,
      "warmup": null,
-     "place": 8,
+     "place": 9,
      "points": "105.90"
     },
     {
@@ -81111,14 +81111,16 @@
      "nation": "МСК",
      "no": 11,
      "warmup": null,
-     "place": 9,
+     "place": 10,
      "points": "104.78"
     },
     {
      "name": "Ирина Гаращук",
      "nation": "МОР",
      "no": 12,
-     "warmup": null
+     "warmup": null,
+     "place": 8,
+     "points": "107.09"
     },
     {
      "name": "Елизавета Крылова",
@@ -81289,14 +81291,14 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Pablo Bueno Garcia — 86.70\n2. Oleksii Naidenko — 69.20\n3. Mehmet Uraz Ertas — 50.31\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
+   "desc": "Промежуточные итоги:\n1. Pablo Bueno Garcia — 86.70\n2. Igor Gyula Kind — 81.20\n3. Oleksii Naidenko — 69.20\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
    "field": [
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "50.31"
     },
     {
@@ -81304,7 +81306,7 @@
      "nation": "UKR",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "69.20"
     },
     {
@@ -81319,7 +81321,9 @@
      "name": "Igor Gyula Kind",
      "nation": "HUN",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "81.20"
     },
     {
      "name": "Marian Klus",
@@ -81485,15 +81489,15 @@
     },
     {
      "place": 2,
-     "name": "Oleksii Naidenko",
-     "nation": "UKR",
-     "points": "69.20"
+     "name": "Igor Gyula Kind",
+     "nation": "HUN",
+     "points": "81.20"
     },
     {
      "place": 3,
-     "name": "Mehmet Uraz Ertas",
-     "nation": "TUR",
-     "points": "50.31"
+     "name": "Oleksii Naidenko",
+     "nation": "UKR",
+     "points": "69.20"
     }
    ],
    "provisional": true
@@ -81568,7 +81572,7 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Yelyzaveta Babenko — 57.29\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Yelyzaveta Babenko — 57.29\n2. Maxine Bautista — 48.46\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Yelyzaveta Babenko",
@@ -81584,7 +81588,9 @@
      "nation": "PHI",
      "time": "15:58",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "48.46"
     },
     {
      "name": "Анна Фролова",
@@ -81821,6 +81827,12 @@
      "name": "Yelyzaveta Babenko",
      "nation": "UKR",
      "points": "57.29"
+    },
+    {
+     "place": 2,
+     "name": "Maxine Bautista",
+     "nation": "PHI",
+     "points": "48.46"
     }
    ],
    "provisional": true
@@ -137146,5 +137158,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "49173e73cfc2ab0f"
+ "rev": "d31e0f4f9e1adf60"
 }
