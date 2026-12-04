@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T17:28:43+03:00",
- "checked": "2026-12-04T14:55:03.036238+00:00",
+ "checked": "2026-12-04T14:59:04.249319+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81793,7 +81793,7 @@
      "nation": "SRB",
      "no": 4,
      "warmup": 1,
-     "place": 13,
+     "place": 14,
      "points": "34.90",
      "time": "16:11"
     },
@@ -81838,7 +81838,7 @@
      "nation": "UKR",
      "no": 9,
      "warmup": 2,
-     "place": 14,
+     "place": 15,
      "points": "31.65",
      "time": "16:50"
     },
@@ -81909,7 +81909,9 @@
      "nation": "ARM",
      "time": "17:50",
      "no": 15,
-     "warmup": 3
+     "warmup": 3,
+     "place": 13,
+     "points": "39.15"
     },
     {
      "name": "Mariia Kryzhova",
@@ -137384,5 +137386,5 @@
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg",
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg"
  },
- "rev": "85abd2b3a962b2ca"
+ "rev": "41f768ba7976545d"
 }
