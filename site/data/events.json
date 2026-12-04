@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T22:53:11+03:00",
- "checked": "2026-12-04T20:19:37.851646+00:00",
+ "checked": "2026-12-04T20:27:37.241155+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83195,18 +83195,20 @@
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
-     "place": 5,
+     "place": 6,
      "points": "94.30"
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
-     "place": 3,
+     "place": 4,
      "points": "98.83"
     },
     {
      "name": "Милана Кузьмина / Дмитрий Студеникин",
-     "nation": "RUS"
+     "nation": "RUS",
+     "place": 1,
+     "points": "104.59"
     }
    ],
    "athletes": [
@@ -83231,35 +83233,35 @@
    "podium": [
     {
      "place": 1,
+     "name": "Милана Кузьмина / Дмитрий Студеникин",
+     "nation": "RUS",
+     "points": "104.59"
+    },
+    {
+     "place": 2,
      "name": "Leah Neset / Artem Markelov",
      "nation": "USA",
      "points": "103.60"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Milla Ruud Reitan / Nikolaj Majorov",
      "nation": "SWE",
      "points": "100.59"
-    },
-    {
-     "place": 3,
-     "name": "Елизавета Шичина / Павел Дрозд",
-     "nation": "RUS",
-     "points": "98.83"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Leah Neset / Artem Markelov — 103.60\n2. Milla Ruud Reitan / Nikolaj Majorov — 100.59\n3. Елизавета Шичина / Павел Дрозд — 98.83\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Милана Кузьмина / Дмитрий Студеникин — 104.59\n2. Leah Neset / Artem Markelov — 103.60\n3. Milla Ruud Reitan / Nikolaj Majorov — 100.59\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Gabriela Palomeque / Tanner White",
      "nation": "ECU",
-     "place": 6,
+     "place": 7,
      "points": "63.69"
     },
     {
      "name": "Leah Neset / Artem Markelov",
      "nation": "USA",
-     "place": 1,
+     "place": 2,
      "points": "103.60"
     },
     {
@@ -83269,13 +83271,13 @@
     {
      "name": "Mariia Ignateva / Danijil Leonyidovics Szemko",
      "nation": "HUN",
-     "place": 4,
+     "place": 5,
      "points": "98.52"
     },
     {
      "name": "Milla Ruud Reitan / Nikolaj Majorov",
      "nation": "SWE",
-     "place": 2,
+     "place": 3,
      "points": "100.59"
     },
     {
@@ -83285,18 +83287,20 @@
     {
      "name": "Анна Щербакова / Егор Гончаров",
      "nation": "RUS",
-     "place": 5,
+     "place": 6,
      "points": "94.30"
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
      "nation": "RUS",
-     "place": 3,
+     "place": 4,
      "points": "98.83"
     },
     {
      "name": "Милана Кузьмина / Дмитрий Студеникин",
-     "nation": "RUS"
+     "nation": "RUS",
+     "place": 1,
+     "points": "104.59"
     }
    ],
    "provisional": true,
@@ -138139,5 +138143,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "9bfd7a8fff94d85c"
+ "rev": "a63e345baaaa2210"
 }
