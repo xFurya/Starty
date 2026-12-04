@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T19:36:15+03:00",
- "checked": "2026-12-04T17:15:36.879762+00:00",
+ "checked": "2026-12-04T17:23:36.915025+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82286,24 +82286,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Lelle Agota Molnar",
+     "nation": "ROU",
+     "points": "84.13"
+    },
+    {
+     "place": 2,
      "name": "Dot Bervoets",
      "nation": "BEL",
      "points": "71.20"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Angela Urvashi Norin",
      "nation": "THA",
      "points": "69.29"
-    },
-    {
-     "place": 3,
-     "name": "Hanna Elteto",
-     "nation": "HUN",
-     "points": "67.02"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Dot Bervoets — 71.20\n2. Angela Urvashi Norin — 69.29\n3. Hanna Elteto — 67.02\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Lelle Agota Molnar — 84.13\n2. Dot Bervoets — 71.20\n3. Angela Urvashi Norin — 69.29\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
    "field": [
     {
      "name": "Adelina Voroteliak",
@@ -82316,7 +82316,7 @@
      "nation": "EST",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "58.79"
     },
     {
@@ -82324,7 +82324,7 @@
      "nation": "THA",
      "no": 7,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "69.29"
     },
     {
@@ -82336,7 +82336,7 @@
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
-     "place": 8,
+     "place": 9,
      "points": "54.67",
      "no": 1,
      "warmup": 1
@@ -82350,7 +82350,7 @@
     {
      "name": "Dot Bervoets",
      "nation": "BEL",
-     "place": 1,
+     "place": 2,
      "points": "71.20",
      "no": 3,
      "warmup": 1
@@ -82384,7 +82384,7 @@
      "nation": "HUN",
      "no": 8,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "67.02"
     },
     {
@@ -82392,14 +82392,16 @@
      "nation": "BIH",
      "no": 6,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "61.26"
     },
     {
      "name": "Lelle Agota Molnar",
      "nation": "ROU",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "84.13"
     },
     {
      "name": "Leonora Victoria Krueger",
@@ -82422,7 +82424,7 @@
     {
      "name": "Marissa Schulz",
      "nation": "GER",
-     "place": 4,
+     "place": 5,
      "points": "65.33",
      "no": 4,
      "warmup": 1
@@ -82442,7 +82444,7 @@
     {
      "name": "Saoirse O'sullivan",
      "nation": "IRL",
-     "place": 7,
+     "place": 8,
      "points": "58.71",
      "no": 2,
      "warmup": 1
@@ -137524,5 +137526,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "622983e665c988bf"
+ "rev": "91d8324ad16c45e3"
 }
