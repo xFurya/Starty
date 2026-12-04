@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T07:45:02.543711+00:00",
+ "checked": "2026-12-04T07:57:02.497082+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80658,7 +80658,7 @@
      "nation": "СПБ",
      "no": 1,
      "warmup": null,
-     "place": 4,
+     "place": 5,
      "points": "67.18"
     },
     {
@@ -80674,7 +80674,7 @@
      "nation": "ТУЛ",
      "no": 3,
      "warmup": null,
-     "place": 5,
+     "place": 6,
      "points": "65.35"
     },
     {
@@ -80698,14 +80698,16 @@
      "nation": "КЛЖ",
      "no": 6,
      "warmup": null,
-     "place": 6,
+     "place": 7,
      "points": "53.86"
     },
     {
      "name": "Александр Семков",
      "nation": "СПБ",
      "no": 7,
-     "warmup": null
+     "warmup": null,
+     "place": 4,
+     "points": "76.18"
     },
     {
      "name": "Эрик Андреев",
@@ -136923,5 +136925,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "255ece94001e00cb"
+ "rev": "fbec41bbee57acda"
 }
