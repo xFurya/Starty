@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T18:31:46+03:00",
- "checked": "2026-12-04T16:51:36.828690+00:00",
+ "checked": "2026-12-04T16:59:37.331357+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81797,7 +81797,7 @@
      "nation": "SRB",
      "no": 4,
      "warmup": 1,
-     "place": 24,
+     "place": 25,
      "points": "34.90",
      "time": "16:11"
     },
@@ -81815,7 +81815,7 @@
      "nation": "SVK",
      "no": 6,
      "warmup": 2,
-     "place": 20,
+     "place": 21,
      "points": "45.64",
      "time": "16:30"
     },
@@ -81842,7 +81842,7 @@
      "nation": "UKR",
      "no": 9,
      "warmup": 2,
-     "place": 25,
+     "place": 26,
      "points": "31.65",
      "time": "16:50"
     },
@@ -81851,7 +81851,7 @@
      "nation": "SLO",
      "no": 10,
      "warmup": 2,
-     "place": 22,
+     "place": 23,
      "points": "42.00",
      "time": "16:56"
     },
@@ -81896,7 +81896,7 @@
      "nation": "ARM",
      "no": 15,
      "warmup": 30,
-     "place": 23,
+     "place": 24,
      "points": "39.15",
      "time": "17:50"
     },
@@ -81905,7 +81905,7 @@
      "nation": "ARG",
      "no": 16,
      "warmup": 30,
-     "place": 28,
+     "place": 29,
      "points": "16.39",
      "time": "17:57"
     },
@@ -81969,7 +81969,7 @@
      "time": "19:36",
      "no": 27,
      "warmup": 5,
-     "place": 21,
+     "place": 22,
      "points": "44.23"
     },
     {
@@ -81978,7 +81978,7 @@
      "time": "19:30",
      "no": 26,
      "warmup": 5,
-     "place": 27,
+     "place": 28,
      "points": "28.43"
     },
     {
@@ -81987,7 +81987,7 @@
      "time": "18:42",
      "no": 22,
      "warmup": 4,
-     "place": 26,
+     "place": 27,
      "points": "31.05"
     },
     {
@@ -81996,7 +81996,7 @@
      "time": "18:49",
      "no": 23,
      "warmup": 4,
-     "place": 19,
+     "place": 20,
      "points": "47.64"
     },
     {
@@ -82022,7 +82022,9 @@
      "nation": "SLO",
      "time": "19:49",
      "no": 29,
-     "warmup": 5
+     "warmup": 5,
+     "place": 19,
+     "points": "47.75"
     }
    ],
    "provisional": true,
@@ -137497,5 +137499,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "3eba83c69d9ae3e0"
+ "rev": "6f2e3ed77a77f91f"
 }
