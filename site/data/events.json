@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T09:41:02.434553+00:00",
+ "checked": "2026-12-04T09:49:02.557414+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80817,7 +80817,9 @@
      "name": "Артемий Бужор",
      "nation": "МОБ",
      "no": 21,
-     "warmup": null
+     "warmup": null,
+     "place": 21,
+     "points": "45.59"
     },
     {
      "name": "Добромир Воронов",
@@ -136951,5 +136953,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "5513064009b8f0d5"
+ "rev": "eae08d39f60d226c"
 }
