@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T17:28:43+03:00",
- "checked": "2026-12-04T15:23:03.337502+00:00",
+ "checked": "2026-12-04T15:27:03.942603+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81475,7 +81475,7 @@
     {
      "name": "Arturo Alonso Fernandez",
      "nation": "ESP",
-     "place": 17,
+     "place": 18,
      "points": "78.20",
      "no": 7,
      "warmup": 2
@@ -81507,7 +81507,7 @@
     {
      "name": "Igor Gyula Kind",
      "nation": "HUN",
-     "place": 16,
+     "place": 17,
      "points": "81.20",
      "no": 4,
      "warmup": 1
@@ -81554,12 +81554,14 @@
      "name": "Matias Heinonen",
      "nation": "FIN",
      "no": 21,
-     "warmup": 4
+     "warmup": 4,
+     "place": 14,
+     "points": "96.36"
     },
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
-     "place": 19,
+     "place": 20,
      "points": "50.31",
      "no": 1,
      "warmup": 1
@@ -81575,7 +81577,7 @@
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 18,
+     "place": 19,
      "points": "69.20",
      "no": 2,
      "warmup": 1
@@ -81591,7 +81593,7 @@
     {
      "name": "Pablo Bueno Garcia",
      "nation": "ESP",
-     "place": 15,
+     "place": 16,
      "points": "86.70",
      "no": 3,
      "warmup": 1
@@ -81607,7 +81609,7 @@
     {
      "name": "Venni Pitko",
      "nation": "FIN",
-     "place": 14,
+     "place": 15,
      "points": "88.90",
      "no": 10,
      "warmup": 2
@@ -82079,21 +82081,23 @@
      "url": "https://vkvideo.ru/video-78970490_456241337"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Ангелина Кулагина / Максим Ихсанов — 75.08\n\nНачало: 17:45 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Дарья Третьякова / Александр Саморуков — 77.89\n2. Ангелина Кулагина / Максим Ихсанов — 75.08\n\nНачало: 17:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Ангелина Кулагина / Максим Ихсанов",
      "nation": "МСК",
      "no": 1,
      "warmup": null,
-     "place": 1,
+     "place": 2,
      "points": "75.08"
     },
     {
      "name": "Дарья Третьякова / Александр Саморуков",
      "nation": "СПБ",
      "no": 2,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "77.89"
     },
     {
      "name": "Майя Бабиченко / Максим Савинский",
@@ -82139,6 +82143,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Дарья Третьякова / Александр Саморуков",
+     "nation": "СПБ",
+     "points": "77.89"
+    },
+    {
+     "place": 2,
      "name": "Ангелина Кулагина / Максим Ихсанов",
      "nation": "МСК",
      "points": "75.08"
@@ -137409,5 +137419,5 @@
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg",
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg"
  },
- "rev": "f8f365d5fa74c519"
+ "rev": "18d069933b133498"
 }
