@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T18:31:46+03:00",
- "checked": "2026-12-04T16:31:36.904840+00:00",
+ "checked": "2026-12-04T16:39:36.927165+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81905,7 +81905,7 @@
      "nation": "ARG",
      "no": 16,
      "warmup": 30,
-     "place": 25,
+     "place": 26,
      "points": "16.39",
      "time": "17:57"
     },
@@ -81975,7 +81975,9 @@
      "nation": "SRB",
      "time": "19:30",
      "no": 26,
-     "warmup": 5
+     "warmup": 5,
+     "place": 25,
+     "points": "28.43"
     },
     {
      "name": "Michelle Edgina Axille",
@@ -82268,14 +82270,14 @@
     "Ярослава Князева"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Saoirse O'sullivan — 58.71\n2. Catherine Pinkerton — 54.67\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Dot Bervoets — 71.20\n2. Saoirse O'sullivan — 58.71\n3. Catherine Pinkerton — 54.67\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
    "field": [
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "54.67"
     },
     {
@@ -82283,14 +82285,16 @@
      "nation": "IRL",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "58.71"
     },
     {
      "name": "Dot Bervoets",
      "nation": "BEL",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "71.20"
     },
     {
      "name": "Marissa Schulz",
@@ -82477,12 +82481,18 @@
    "podium": [
     {
      "place": 1,
+     "name": "Dot Bervoets",
+     "nation": "BEL",
+     "points": "71.20"
+    },
+    {
+     "place": 2,
      "name": "Saoirse O'sullivan",
      "nation": "IRL",
      "points": "58.71"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Catherine Pinkerton",
      "nation": "IRL",
      "points": "54.67"
@@ -137460,5 +137470,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "4f984ed137b90d51"
+ "rev": "0f99043f3f31dee4"
 }
