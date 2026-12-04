@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T13:11:03.134390+00:00",
+ "checked": "2026-12-04T13:15:03.896090+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81291,14 +81291,14 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Pablo Bueno Garcia — 86.70\n2. Igor Gyula Kind — 81.20\n3. Oleksii Naidenko — 69.20\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
+   "desc": "Промежуточные итоги:\n1. Marian Klus — 98.45\n2. Pablo Bueno Garcia — 86.70\n3. Igor Gyula Kind — 81.20\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
    "field": [
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "50.31"
     },
     {
@@ -81306,7 +81306,7 @@
      "nation": "UKR",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "69.20"
     },
     {
@@ -81314,7 +81314,7 @@
      "nation": "ESP",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "86.70"
     },
     {
@@ -81322,14 +81322,16 @@
      "nation": "HUN",
      "no": 4,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "81.20"
     },
     {
      "name": "Marian Klus",
      "nation": "CZE",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "98.45"
     },
     {
      "name": "Nils Felix Brenner",
@@ -81483,21 +81485,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Marian Klus",
+     "nation": "CZE",
+     "points": "98.45"
+    },
+    {
+     "place": 2,
      "name": "Pablo Bueno Garcia",
      "nation": "ESP",
      "points": "86.70"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Igor Gyula Kind",
      "nation": "HUN",
      "points": "81.20"
-    },
-    {
-     "place": 3,
-     "name": "Oleksii Naidenko",
-     "nation": "UKR",
-     "points": "69.20"
     }
    ],
    "provisional": true
@@ -137168,5 +137170,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "7e6254628f45e703"
+ "rev": "e90359485ea1e3da"
 }
