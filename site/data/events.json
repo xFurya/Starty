@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T12:47:03.177821+00:00",
+ "checked": "2026-12-04T12:51:03.725536+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81031,7 +81031,7 @@
      "nation": "ТУЛ",
      "no": 1,
      "warmup": null,
-     "place": 9,
+     "place": 10,
      "points": "86.41"
     },
     {
@@ -81039,7 +81039,7 @@
      "nation": "ЯРС",
      "no": 2,
      "warmup": null,
-     "place": 6,
+     "place": 7,
      "points": "109.39"
     },
     {
@@ -81047,7 +81047,7 @@
      "nation": "СПБ",
      "no": 3,
      "warmup": null,
-     "place": 8,
+     "place": 9,
      "points": "103.83"
     },
     {
@@ -81055,7 +81055,7 @@
      "nation": "НЖГ",
      "no": 4,
      "warmup": null,
-     "place": 5,
+     "place": 6,
      "points": "112.12"
     },
     {
@@ -81095,14 +81095,16 @@
      "nation": "РСТ",
      "no": 9,
      "warmup": null,
-     "place": 7,
+     "place": 8,
      "points": "105.90"
     },
     {
      "name": "Валерия Федотова",
      "nation": "СПБ",
      "no": 10,
-     "warmup": null
+     "warmup": null,
+     "place": 5,
+     "points": "112.26"
     },
     {
      "name": "Диана Мильто",
@@ -137115,5 +137117,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "0170b29f3c43fd16"
+ "rev": "c5bf2ac91b802b86"
 }
