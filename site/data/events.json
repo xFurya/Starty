@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T12:43:24.505840+00:00",
+ "checked": "2026-12-04T12:47:03.177821+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81285,13 +81285,15 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
+   "desc": "Промежуточные итоги:\n1. Mehmet Uraz Ertas — 50.31\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
    "field": [
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "50.31"
     },
     {
      "name": "Oleksii Naidenko",
@@ -81465,7 +81467,16 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Mehmet Uraz Ertas",
+     "nation": "TUR",
+     "points": "50.31"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-cs-golden-spin-of-zagreb:women-senior-kp",
@@ -137104,5 +137115,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "0c8c3577eb79ea11"
+ "rev": "0170b29f3c43fd16"
 }
