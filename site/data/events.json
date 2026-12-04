@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T07:41:02.876211+00:00",
+ "checked": "2026-12-04T07:45:02.543711+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80697,7 +80697,9 @@
      "name": "Андрей Вересов",
      "nation": "КЛЖ",
      "no": 6,
-     "warmup": null
+     "warmup": null,
+     "place": 6,
+     "points": "53.86"
     },
     {
      "name": "Александр Семков",
@@ -136921,5 +136923,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "8faa468946a67205"
+ "rev": "255ece94001e00cb"
 }
