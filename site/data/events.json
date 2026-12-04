@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T21:54:39+03:00",
- "checked": "2026-12-04T19:19:37.382021+00:00",
+ "checked": "2026-12-04T19:31:36.566214+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83016,11 +83016,13 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Gabriela Palomeque / Tanner White — 63.69\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Gabriela Palomeque / Tanner White",
-     "nation": "ECU"
+     "nation": "ECU",
+     "place": 1,
+     "points": "63.69"
     },
     {
      "name": "Leah Neset / Artem Markelov",
@@ -83073,7 +83075,16 @@
     },
     "basis": null
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Gabriela Palomeque / Tanner White",
+     "nation": "ECU",
+     "points": "63.69"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-junior-pp",
@@ -137866,5 +137877,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "dd2abec6e4fa23a1"
+ "rev": "0956d04915b8452c"
 }
