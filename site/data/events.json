@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T20:40:45+03:00",
- "checked": "2026-12-04T18:31:36.654140+00:00",
+ "checked": "2026-12-04T18:35:36.593467+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82402,24 +82402,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Rachel Samiri",
+     "nation": "USA",
+     "points": "124.27"
+    },
+    {
+     "place": 2,
      "name": "Leonora Victoria Krueger",
      "nation": "SUI",
      "points": "87.56"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Teresa Naia Eder",
      "nation": "AUT",
      "points": "85.98"
-    },
-    {
-     "place": 3,
-     "name": "Lelle Agota Molnar",
-     "nation": "ROU",
-     "points": "84.13"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Leonora Victoria Krueger — 87.56\n2. Teresa Naia Eder — 85.98\n3. Lelle Agota Molnar — 84.13\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Rachel Samiri — 124.27\n2. Leonora Victoria Krueger — 87.56\n3. Teresa Naia Eder — 85.98\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
    "field": [
     {
      "name": "Adelina Voroteliak",
@@ -82430,7 +82430,7 @@
     {
      "name": "Agnessa Matisen",
      "nation": "EST",
-     "place": 13,
+     "place": 14,
      "points": "58.79",
      "no": 5,
      "warmup": 1
@@ -82438,7 +82438,7 @@
     {
      "name": "Angela Urvashi Norin",
      "nation": "THA",
-     "place": 8,
+     "place": 9,
      "points": "69.29",
      "no": 7,
      "warmup": 2
@@ -82452,7 +82452,7 @@
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
-     "place": 15,
+     "place": 16,
      "points": "54.67",
      "no": 1,
      "warmup": 1
@@ -82460,7 +82460,7 @@
     {
      "name": "Dorina Szigeti",
      "nation": "HUN",
-     "place": 11,
+     "place": 12,
      "points": "65.13",
      "no": 10,
      "warmup": 2
@@ -82468,7 +82468,7 @@
     {
      "name": "Dot Bervoets",
      "nation": "BEL",
-     "place": 7,
+     "place": 8,
      "points": "71.20",
      "no": 3,
      "warmup": 1
@@ -82476,7 +82476,7 @@
     {
      "name": "Elen Krivankova",
      "nation": "CZE",
-     "place": 4,
+     "place": 5,
      "points": "80.22",
      "no": 11,
      "warmup": 3
@@ -82492,7 +82492,7 @@
      "nation": "ESP",
      "no": 13,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "75.13"
     },
     {
@@ -82504,7 +82504,7 @@
     {
      "name": "Hanna Elteto",
      "nation": "HUN",
-     "place": 9,
+     "place": 10,
      "points": "67.02",
      "no": 8,
      "warmup": 2
@@ -82512,7 +82512,7 @@
     {
      "name": "Lajla Mucic",
      "nation": "BIH",
-     "place": 12,
+     "place": 13,
      "points": "61.26",
      "no": 6,
      "warmup": 2
@@ -82520,7 +82520,7 @@
     {
      "name": "Lelle Agota Molnar",
      "nation": "ROU",
-     "place": 3,
+     "place": 4,
      "points": "84.13",
      "no": 9,
      "warmup": 2
@@ -82530,7 +82530,7 @@
      "nation": "SUI",
      "no": 14,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "87.56"
     },
     {
@@ -82548,7 +82548,7 @@
     {
      "name": "Marissa Schulz",
      "nation": "GER",
-     "place": 10,
+     "place": 11,
      "points": "65.33",
      "no": 4,
      "warmup": 1
@@ -82558,19 +82558,21 @@
      "nation": "KAZ",
      "no": 12,
      "warmup": 3,
-     "place": 6,
+     "place": 7,
      "points": "71.76"
     },
     {
      "name": "Rachel Samiri",
      "nation": "USA",
      "no": 16,
-     "warmup": 4
+     "warmup": 4,
+     "place": 1,
+     "points": "124.27"
     },
     {
      "name": "Saoirse O'sullivan",
      "nation": "IRL",
-     "place": 14,
+     "place": 15,
      "points": "58.71",
      "no": 2,
      "warmup": 1
@@ -82580,7 +82582,7 @@
      "nation": "AUT",
      "no": 15,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "85.98"
     },
     {
@@ -137918,5 +137920,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "026af9d4e9716218"
+ "rev": "e85dfe7e6ee0fb1c"
 }
