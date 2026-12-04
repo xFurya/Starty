@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T08:05:02.127463+00:00",
+ "checked": "2026-12-04T08:09:02.537406+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80674,7 +80674,7 @@
      "nation": "ТУЛ",
      "no": 3,
      "warmup": null,
-     "place": 7,
+     "place": 8,
      "points": "65.35"
     },
     {
@@ -80698,7 +80698,7 @@
      "nation": "КЛЖ",
      "no": 6,
      "warmup": null,
-     "place": 8,
+     "place": 9,
      "points": "53.86"
     },
     {
@@ -80721,7 +80721,9 @@
      "name": "Сергей Фролов",
      "nation": "МОБ",
      "no": 9,
-     "warmup": null
+     "warmup": null,
+     "place": 7,
+     "points": "66.24"
     },
     {
      "name": "Серафим Макеев",
@@ -136927,5 +136929,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "5b27af20879881da"
+ "rev": "a538fa9cf690b1f7"
 }
