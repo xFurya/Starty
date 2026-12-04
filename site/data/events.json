@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T21:54:39+03:00",
- "checked": "2026-12-04T19:31:36.566214+00:00",
+ "checked": "2026-12-04T19:39:37.072022+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82340,7 +82340,7 @@
     {
      "name": "Agnessa Matisen",
      "nation": "EST",
-     "place": 19,
+     "place": 20,
      "points": "58.79",
      "no": 5,
      "warmup": 1
@@ -82348,7 +82348,7 @@
     {
      "name": "Angela Urvashi Norin",
      "nation": "THA",
-     "place": 14,
+     "place": 15,
      "points": "69.29",
      "no": 7,
      "warmup": 2
@@ -82362,7 +82362,7 @@
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
-     "place": 21,
+     "place": 22,
      "points": "54.67",
      "no": 1,
      "warmup": 1
@@ -82370,7 +82370,7 @@
     {
      "name": "Dorina Szigeti",
      "nation": "HUN",
-     "place": 17,
+     "place": 18,
      "points": "65.13",
      "no": 10,
      "warmup": 2
@@ -82378,7 +82378,7 @@
     {
      "name": "Dot Bervoets",
      "nation": "BEL",
-     "place": 13,
+     "place": 14,
      "points": "71.20",
      "no": 3,
      "warmup": 1
@@ -82386,7 +82386,7 @@
     {
      "name": "Elen Krivankova",
      "nation": "CZE",
-     "place": 10,
+     "place": 11,
      "points": "80.22",
      "no": 11,
      "warmup": 3
@@ -82402,7 +82402,7 @@
     {
      "name": "Eloisa Merino-sola",
      "nation": "ESP",
-     "place": 11,
+     "place": 12,
      "points": "75.13",
      "no": 13,
      "warmup": 3
@@ -82410,7 +82410,7 @@
     {
      "name": "Emma Cerkalova",
      "nation": "SVK",
-     "place": 9,
+     "place": 10,
      "points": "81.16",
      "no": 17,
      "warmup": 4
@@ -82418,7 +82418,7 @@
     {
      "name": "Hanna Elteto",
      "nation": "HUN",
-     "place": 15,
+     "place": 16,
      "points": "67.02",
      "no": 8,
      "warmup": 2
@@ -82426,7 +82426,7 @@
     {
      "name": "Lajla Mucic",
      "nation": "BIH",
-     "place": 18,
+     "place": 19,
      "points": "61.26",
      "no": 6,
      "warmup": 2
@@ -82464,7 +82464,7 @@
     {
      "name": "Marissa Schulz",
      "nation": "GER",
-     "place": 16,
+     "place": 17,
      "points": "65.33",
      "no": 4,
      "warmup": 1
@@ -82472,7 +82472,7 @@
     {
      "name": "Mariya Sosnovskaya",
      "nation": "KAZ",
-     "place": 12,
+     "place": 13,
      "points": "71.76",
      "no": 12,
      "warmup": 3
@@ -82488,7 +82488,7 @@
     {
      "name": "Saoirse O'sullivan",
      "nation": "IRL",
-     "place": 20,
+     "place": 21,
      "points": "58.71",
      "no": 2,
      "warmup": 1
@@ -82505,7 +82505,9 @@
      "name": "Zlata Saprina",
      "nation": "KGZ",
      "no": 22,
-     "warmup": 5
+     "warmup": 5,
+     "place": 9,
+     "points": "83.51"
     },
     {
      "name": "Амалия Насыбуллина",
@@ -82986,7 +82988,9 @@
    "ours": [
     {
      "name": "Анна Щербакова / Егор Гончаров",
-     "nation": "RUS"
+     "nation": "RUS",
+     "place": 1,
+     "points": "94.30"
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
@@ -83016,12 +83020,12 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Gabriela Palomeque / Tanner White — 63.69\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Анна Щербакова / Егор Гончаров — 94.30\n2. Gabriela Palomeque / Tanner White — 63.69\n\nРоссияне:\n• Анна Щербакова / Егор Гончаров\n• Елизавета Шичина / Павел Дрозд\n• Милана Кузьмина / Дмитрий Студеникин\n\nНачало: 22:15 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Gabriela Palomeque / Tanner White",
      "nation": "ECU",
-     "place": 1,
+     "place": 2,
      "points": "63.69"
     },
     {
@@ -83046,7 +83050,9 @@
     },
     {
      "name": "Анна Щербакова / Егор Гончаров",
-     "nation": "RUS"
+     "nation": "RUS",
+     "place": 1,
+     "points": "94.30"
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
@@ -83079,6 +83085,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Анна Щербакова / Егор Гончаров",
+     "nation": "RUS",
+     "points": "94.30"
+    },
+    {
+     "place": 2,
      "name": "Gabriela Palomeque / Tanner White",
      "nation": "ECU",
      "points": "63.69"
@@ -137877,5 +137889,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "0956d04915b8452c"
+ "rev": "ba03ec70314ac293"
 }
