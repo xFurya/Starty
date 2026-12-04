@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T20:40:45+03:00",
- "checked": "2026-12-04T18:35:36.593467+00:00",
+ "checked": "2026-12-04T18:39:36.454840+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82862,7 +82862,9 @@
      "nation": "RUS",
      "time": "21:30",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "114.59"
     },
     {
      "name": "Екатерина Чикмарёва / Матвей Янченков",
@@ -82893,24 +82895,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Таисия Щербинина / Артём Петров",
+     "nation": "RUS",
+     "points": "114.59"
+    },
+    {
+     "place": 2,
      "name": "Debora Anna Cohen / Lukas Vochozka",
      "nation": "CZE",
      "points": "101.90"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Irma Caldara / Riccardo Maglio",
      "nation": "ITA",
      "points": "97.74"
-    },
-    {
-     "place": 3,
-     "name": "Irina Napolitano / Edoardo Comi",
-     "nation": "ITA",
-     "points": "90.15"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Debora Anna Cohen / Lukas Vochozka — 101.90\n2. Irma Caldara / Riccardo Maglio — 97.74\n3. Irina Napolitano / Edoardo Comi — 90.15\n\nРоссияне:\n• Таисия Щербинина / Артём Петров — 21:30\n• Екатерина Чикмарёва / Матвей Янченков — 21:37\n\nНачало: 20:30 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Таисия Щербинина / Артём Петров — 114.59\n2. Debora Anna Cohen / Lukas Vochozka — 101.90\n3. Irma Caldara / Riccardo Maglio — 97.74\n\nРоссияне:\n• Таисия Щербинина / Артём Петров — 21:30\n• Екатерина Чикмарёва / Матвей Янченков — 21:37\n\nНачало: 20:30 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
@@ -82918,7 +82920,7 @@
      "time": "21:14",
      "no": 5,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "101.90"
     },
     {
@@ -82927,7 +82929,7 @@
      "time": "21:00",
      "no": 4,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "90.15"
     },
     {
@@ -82936,13 +82938,13 @@
      "time": "21:22",
      "no": 6,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "97.74"
     },
     {
      "name": "Julia Lang / Filippo Clerici",
      "nation": "HUN",
-     "place": 5,
+     "place": 6,
      "points": "74.24",
      "time": "20:36",
      "no": 1,
@@ -82954,7 +82956,7 @@
      "time": "20:52",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "87.00"
     },
     {
@@ -82963,7 +82965,7 @@
      "time": "20:44",
      "no": 2,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "63.89"
     },
     {
@@ -82978,7 +82980,9 @@
      "nation": "RUS",
      "time": "21:30",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "114.59"
     }
    ],
    "provisional": true,
@@ -137920,5 +137924,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "e85dfe7e6ee0fb1c"
+ "rev": "cea6964997f97605"
 }
