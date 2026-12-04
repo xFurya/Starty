@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T19:36:15+03:00",
- "checked": "2026-12-04T19:36:15+03:00",
+ "checked": "2026-12-04T17:03:37.587613+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81764,7 +81764,7 @@
      "points": "62.53"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Анна Фролова — 67.31\n2. Камилла Нелюбова — 63.73\n3. Olga Mikutina — 62.53\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Итог:\n1. Анна Фролова — 67.31\n2. Камилла Нелюбова — 63.73\n3. Olga Mikutina — 62.53\n\nПримечательное:\n• Камилла Нелюбова — Тройной аксель\n\nРоссияне:\n• Анна Фролова — 16:04\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Yelyzaveta Babenko",
@@ -81798,7 +81798,7 @@
      "nation": "SRB",
      "no": 4,
      "warmup": 1,
-     "place": 23,
+     "place": 25,
      "points": "34.90",
      "time": "16:11"
     },
@@ -81843,7 +81843,7 @@
      "nation": "UKR",
      "no": 9,
      "warmup": 2,
-     "place": 24,
+     "place": 26,
      "points": "31.65",
      "time": "16:50"
     },
@@ -81852,7 +81852,7 @@
      "nation": "SLO",
      "no": 10,
      "warmup": 2,
-     "place": 21,
+     "place": 23,
      "points": "42.00",
      "time": "16:56"
     },
@@ -81897,7 +81897,7 @@
      "nation": "ARM",
      "no": 15,
      "warmup": 30,
-     "place": 22,
+     "place": 24,
      "points": "39.15",
      "time": "17:50"
     },
@@ -81906,7 +81906,7 @@
      "nation": "ARG",
      "no": 16,
      "warmup": 30,
-     "place": 27,
+     "place": 29,
      "points": "16.39",
      "time": "17:57"
     },
@@ -81960,7 +81960,7 @@
      "nation": "INA",
      "no": 22,
      "warmup": 4,
-     "place": 25,
+     "place": 27,
      "points": "31.05",
      "time": "18:42"
     },
@@ -81969,7 +81969,7 @@
      "nation": "POL",
      "no": 23,
      "warmup": 4,
-     "place": 18,
+     "place": 20,
      "points": "47.64",
      "time": "18:49"
     },
@@ -81996,7 +81996,7 @@
      "nation": "SRB",
      "no": 26,
      "warmup": 30,
-     "place": 26,
+     "place": 28,
      "points": "28.43",
      "time": "19:30"
     },
@@ -82005,7 +82005,7 @@
      "nation": "POL",
      "no": 27,
      "warmup": 30,
-     "place": 20,
+     "place": 22,
      "points": "44.23",
      "time": "19:36"
     },
@@ -82028,7 +82028,6 @@
      "points": "47.75"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://www.croskate.hr/cscro2026/index.htm",
     "seg": "https://www.croskate.hr/cscro2026/SEG003.htm",
@@ -82065,9 +82064,16 @@
      "Oona OUNASVUORI": "Oona Ounasvuori",
      "Zala GRUM": "Zala Grum"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "facts": [
+    {
+     "who": "Камилла Нелюбова",
+     "text": "Тройной аксель",
+     "kind": "element"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-junior-pp",
@@ -82292,12 +82298,12 @@
     },
     {
      "place": 3,
-     "name": "Saoirse O'sullivan",
-     "nation": "IRL",
-     "points": "58.71"
+     "name": "Lajla Mucic",
+     "nation": "BIH",
+     "points": "61.26"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Dot Bervoets — 71.20\n2. Marissa Schulz — 65.33\n3. Saoirse O'sullivan — 58.71\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Dot Bervoets — 71.20\n2. Marissa Schulz — 65.33\n3. Lajla Mucic — 61.26\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
    "field": [
     {
      "name": "Adelina Voroteliak",
@@ -82310,7 +82316,7 @@
      "nation": "EST",
      "no": 5,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "58.79"
     },
     {
@@ -82328,7 +82334,7 @@
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
-     "place": 4,
+     "place": 6,
      "points": "54.67",
      "no": 1,
      "warmup": 1
@@ -82381,7 +82387,9 @@
      "name": "Lajla Mucic",
      "nation": "BIH",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "61.26"
     },
     {
      "name": "Lelle Agota Molnar",
@@ -82430,7 +82438,7 @@
     {
      "name": "Saoirse O'sullivan",
      "nation": "IRL",
-     "place": 3,
+     "place": 5,
      "points": "58.71",
      "no": 2,
      "warmup": 1
@@ -82546,14 +82554,14 @@
      "url": "https://vkvideo.ru/video-78970490_456241337"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Полина Афанасьева / Максим Кузнецов — 77.72\n2. Кристина Клабукова / Михаил Храбрых — 71.88\n\nНачало: 19:30 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Диана Сарвартинова / Игорь Зубцов — 83.03\n2. Полина Афанасьева / Максим Кузнецов — 77.72\n3. Кристина Клабукова / Михаил Храбрых — 71.88\n\nНачало: 19:30 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Кристина Клабукова / Михаил Храбрых",
      "nation": "КИР",
      "no": 1,
      "warmup": null,
-     "place": 2,
+     "place": 3,
      "points": "71.88"
     },
     {
@@ -82561,14 +82569,16 @@
      "nation": "СПБ",
      "no": 2,
      "warmup": null,
-     "place": 1,
+     "place": 2,
      "points": "77.72"
     },
     {
      "name": "Диана Сарвартинова / Игорь Зубцов",
      "nation": "СПБ",
      "no": 3,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "83.03"
     },
     {
      "name": "Ульяна Трушникова / Кирилл Ведерников",
@@ -82636,12 +82646,18 @@
    "podium": [
     {
      "place": 1,
+     "name": "Диана Сарвартинова / Игорь Зубцов",
+     "nation": "СПБ",
+     "points": "83.03"
+    },
+    {
+     "place": 2,
      "name": "Полина Афанасьева / Максим Кузнецов",
      "nation": "СПБ",
      "points": "77.72"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Кристина Клабукова / Михаил Храбрых",
      "nation": "КИР",
      "points": "71.88"
@@ -137500,5 +137516,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "a9cfca367f321e05"
+ "rev": "1aa992d0f5b59773"
 }
