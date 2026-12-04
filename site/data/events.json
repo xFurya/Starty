@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T08:13:02.567306+00:00",
+ "checked": "2026-12-04T08:21:02.324522+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80658,7 +80658,7 @@
      "nation": "СПБ",
      "no": 1,
      "warmup": null,
-     "place": 7,
+     "place": 8,
      "points": "67.18"
     },
     {
@@ -80674,7 +80674,7 @@
      "nation": "ТУЛ",
      "no": 3,
      "warmup": null,
-     "place": 9,
+     "place": 10,
      "points": "65.35"
     },
     {
@@ -80698,7 +80698,7 @@
      "nation": "КЛЖ",
      "no": 6,
      "warmup": null,
-     "place": 10,
+     "place": 11,
      "points": "53.86"
     },
     {
@@ -80722,7 +80722,7 @@
      "nation": "МОБ",
      "no": 9,
      "warmup": null,
-     "place": 8,
+     "place": 9,
      "points": "66.24"
     },
     {
@@ -80737,7 +80737,9 @@
      "name": "Глеб Дудченко",
      "nation": "МОБ",
      "no": 11,
-     "warmup": null
+     "warmup": null,
+     "place": 7,
+     "points": "67.49"
     },
     {
      "name": "Михаил Алексахин",
@@ -136931,5 +136933,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "7bdad13a7be03e43"
+ "rev": "5b225e7aa4e1e03d"
 }
