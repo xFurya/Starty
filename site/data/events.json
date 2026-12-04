@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T21:54:39+03:00",
- "checked": "2026-12-04T19:39:37.072022+00:00",
+ "checked": "2026-12-04T19:43:36.594714+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82334,13 +82334,13 @@
      "nation": "GER",
      "no": 21,
      "warmup": 4,
-     "place": 5,
+     "place": 6,
      "points": "106.64"
     },
     {
      "name": "Agnessa Matisen",
      "nation": "EST",
-     "place": 20,
+     "place": 21,
      "points": "58.79",
      "no": 5,
      "warmup": 1
@@ -82348,7 +82348,7 @@
     {
      "name": "Angela Urvashi Norin",
      "nation": "THA",
-     "place": 15,
+     "place": 16,
      "points": "69.29",
      "no": 7,
      "warmup": 2
@@ -82357,12 +82357,14 @@
      "name": "Annika Pellonmaa",
      "nation": "FIN",
      "no": 23,
-     "warmup": 5
+     "warmup": 5,
+     "place": 5,
+     "points": "108.21"
     },
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
-     "place": 22,
+     "place": 23,
      "points": "54.67",
      "no": 1,
      "warmup": 1
@@ -82370,7 +82372,7 @@
     {
      "name": "Dorina Szigeti",
      "nation": "HUN",
-     "place": 18,
+     "place": 19,
      "points": "65.13",
      "no": 10,
      "warmup": 2
@@ -82378,7 +82380,7 @@
     {
      "name": "Dot Bervoets",
      "nation": "BEL",
-     "place": 14,
+     "place": 15,
      "points": "71.20",
      "no": 3,
      "warmup": 1
@@ -82386,7 +82388,7 @@
     {
      "name": "Elen Krivankova",
      "nation": "CZE",
-     "place": 11,
+     "place": 12,
      "points": "80.22",
      "no": 11,
      "warmup": 3
@@ -82402,7 +82404,7 @@
     {
      "name": "Eloisa Merino-sola",
      "nation": "ESP",
-     "place": 12,
+     "place": 13,
      "points": "75.13",
      "no": 13,
      "warmup": 3
@@ -82410,7 +82412,7 @@
     {
      "name": "Emma Cerkalova",
      "nation": "SVK",
-     "place": 10,
+     "place": 11,
      "points": "81.16",
      "no": 17,
      "warmup": 4
@@ -82418,7 +82420,7 @@
     {
      "name": "Hanna Elteto",
      "nation": "HUN",
-     "place": 16,
+     "place": 17,
      "points": "67.02",
      "no": 8,
      "warmup": 2
@@ -82426,7 +82428,7 @@
     {
      "name": "Lajla Mucic",
      "nation": "BIH",
-     "place": 19,
+     "place": 20,
      "points": "61.26",
      "no": 6,
      "warmup": 2
@@ -82434,7 +82436,7 @@
     {
      "name": "Lelle Agota Molnar",
      "nation": "ROU",
-     "place": 8,
+     "place": 9,
      "points": "84.13",
      "no": 9,
      "warmup": 2
@@ -82442,7 +82444,7 @@
     {
      "name": "Leonora Victoria Krueger",
      "nation": "SUI",
-     "place": 6,
+     "place": 7,
      "points": "87.56",
      "no": 14,
      "warmup": 3
@@ -82464,7 +82466,7 @@
     {
      "name": "Marissa Schulz",
      "nation": "GER",
-     "place": 17,
+     "place": 18,
      "points": "65.33",
      "no": 4,
      "warmup": 1
@@ -82472,7 +82474,7 @@
     {
      "name": "Mariya Sosnovskaya",
      "nation": "KAZ",
-     "place": 13,
+     "place": 14,
      "points": "71.76",
      "no": 12,
      "warmup": 3
@@ -82488,7 +82490,7 @@
     {
      "name": "Saoirse O'sullivan",
      "nation": "IRL",
-     "place": 21,
+     "place": 22,
      "points": "58.71",
      "no": 2,
      "warmup": 1
@@ -82496,7 +82498,7 @@
     {
      "name": "Teresa Naia Eder",
      "nation": "AUT",
-     "place": 7,
+     "place": 8,
      "points": "85.98",
      "no": 15,
      "warmup": 3
@@ -82506,7 +82508,7 @@
      "nation": "KGZ",
      "no": 22,
      "warmup": 5,
-     "place": 9,
+     "place": 10,
      "points": "83.51"
     },
     {
@@ -137889,5 +137891,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "ba03ec70314ac293"
+ "rev": "3037fc75cf6ceed4"
 }
