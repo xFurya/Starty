@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T09:21:02.192805+00:00",
+ "checked": "2026-12-04T09:37:02.240848+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80801,7 +80801,9 @@
      "name": "Далер Мухторов",
      "nation": "САХ",
      "no": 19,
-     "warmup": null
+     "warmup": null,
+     "place": 19,
+     "points": "47.14"
     },
     {
      "name": "Герман Ленков",
@@ -136947,5 +136949,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "9600cba0d3266311"
+ "rev": "bc487635851ec32e"
 }
