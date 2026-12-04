@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:20:34+03:00",
- "checked": "2026-12-04T09:20:34+03:00",
+ "checked": "2026-12-04T07:17:01.900202+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -80651,13 +80651,15 @@
      "url": "https://vkvideo.ru/video-78970490_456241337"
     }
    ],
-   "desc": "Начало: 10:00 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Вячеслав Касьяненко — 67.18\n\nНачало: 10:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Вячеслав Касьяненко",
      "nation": "СПБ",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "67.18"
     },
     {
      "name": "Алексей Пычин",
@@ -80873,7 +80875,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Вячеслав Касьяненко",
+     "nation": "СПБ",
+     "points": "67.18"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-junior-pp",
@@ -136890,5 +136901,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "d4ddf548a1cf14b6"
+ "rev": "5810005783e985a5"
 }
