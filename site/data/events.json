@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T15:19:42+03:00",
+ "checked": "2026-12-04T12:43:24.505840+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81004,7 +81004,7 @@
      "url": "https://vkvideo.ru/video-78970490_456241337"
     }
    ],
-   "desc": "Итог:\n1. Кира Кузьмина — 116.18\n2. Алёна Клопова — 115.53\n3. Мария Жукова — 112.12\n\nНачало: 14:30 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Кира Кузьмина — 116.18\n2. Алёна Клопова — 115.53\n3. Алиса Мильто — 113.35\n\nНачало: 14:30 МСК\nТрансляция: VK Видео",
    "podium": [
     {
      "place": 1,
@@ -81020,9 +81020,9 @@
     },
     {
      "place": 3,
-     "name": "Мария Жукова",
-     "nation": "НЖГ",
-     "points": "112.12"
+     "name": "Алиса Мильто",
+     "nation": "МСК",
+     "points": "113.35"
     }
    ],
    "field": [
@@ -81031,7 +81031,7 @@
      "nation": "ТУЛ",
      "no": 1,
      "warmup": null,
-     "place": 8,
+     "place": 9,
      "points": "86.41"
     },
     {
@@ -81047,7 +81047,7 @@
      "nation": "СПБ",
      "no": 3,
      "warmup": null,
-     "place": 7,
+     "place": 8,
      "points": "103.83"
     },
     {
@@ -81094,7 +81094,9 @@
      "name": "Екатерина Щербина",
      "nation": "РСТ",
      "no": 9,
-     "warmup": null
+     "warmup": null,
+     "place": 7,
+     "points": "105.90"
     },
     {
      "name": "Валерия Федотова",
@@ -81220,7 +81222,8 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
+   "provisional": true
   },
   {
    "id": "isu:santa-claus-cup-3:men-junior-pp",
@@ -137101,5 +137104,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "268e5b58e3ee1631"
+ "rev": "0c8c3577eb79ea11"
 }
