@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T18:31:46+03:00",
- "checked": "2026-12-04T16:07:37.533557+00:00",
+ "checked": "2026-12-04T16:23:37.572333+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82264,13 +82264,15 @@
     "Ярослава Князева"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Catherine Pinkerton — 54.67\n\nРоссияне:\n• Ярослава Князева — 25-й (разминка 5)\n• Варвара Стахович — 26-й (разминка 5)\n• Виктория Стрельцова — 27-й (разминка 5)\n\nНачало: 19:10 МСК",
    "field": [
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "54.67"
     },
     {
      "name": "Saoirse O'sullivan",
@@ -82465,7 +82467,16 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Catherine Pinkerton",
+     "nation": "IRL",
+     "points": "54.67"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-junior-pt",
@@ -137437,5 +137448,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "0c377b0ad8599576"
+ "rev": "d7462512e8579935"
 }
