@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T13:23:06.263900+00:00",
+ "checked": "2026-12-04T13:31:03.483154+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81298,7 +81298,7 @@
      "nation": "TUR",
      "no": 1,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "50.31"
     },
     {
@@ -81306,7 +81306,7 @@
      "nation": "UKR",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "69.20"
     },
     {
@@ -81343,7 +81343,9 @@
      "name": "Arturo Alonso Fernandez",
      "nation": "ESP",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "78.20"
     },
     {
      "name": "Павел Гавдис",
@@ -137174,5 +137176,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "72a92ecd62c254b7"
+ "rev": "99d216738ad48e35"
 }
