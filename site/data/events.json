@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T19:36:15+03:00",
- "checked": "2026-12-04T17:27:36.799979+00:00",
+ "checked": "2026-12-04T17:31:37.313476+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82316,7 +82316,7 @@
      "nation": "EST",
      "no": 5,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "58.79"
     },
     {
@@ -82336,7 +82336,7 @@
     {
      "name": "Catherine Pinkerton",
      "nation": "IRL",
-     "place": 9,
+     "place": 10,
      "points": "54.67",
      "no": 1,
      "warmup": 1
@@ -82345,7 +82345,9 @@
      "name": "Dorina Szigeti",
      "nation": "HUN",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "65.13"
     },
     {
      "name": "Dot Bervoets",
@@ -82392,7 +82394,7 @@
      "nation": "BIH",
      "no": 6,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "61.26"
     },
     {
@@ -82444,7 +82446,7 @@
     {
      "name": "Saoirse O'sullivan",
      "nation": "IRL",
-     "place": 8,
+     "place": 9,
      "points": "58.71",
      "no": 2,
      "warmup": 1
@@ -137528,5 +137530,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "03ded46873d700fa"
+ "rev": "03e496f235d4f858"
 }
