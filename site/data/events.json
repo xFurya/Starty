@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T15:19:42+03:00",
- "checked": "2026-12-04T12:51:03.725536+00:00",
+ "checked": "2026-12-04T12:55:03.740427+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81287,21 +81287,23 @@
     "Павел Гавдис"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Mehmet Uraz Ertas — 50.31\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
+   "desc": "Промежуточные итоги:\n1. Oleksii Naidenko — 69.20\n2. Mehmet Uraz Ertas — 50.31\n\nРоссияне:\n• Павел Гавдис — 8-й (разминка 2)\n• Василий Бараховский — 23-й (разминка 4)\n• Ильяс Халиуллин — 24-й (разминка 4)\n\nНачало: 15:32 МСК",
    "field": [
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "50.31"
     },
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "69.20"
     },
     {
      "name": "Pablo Bueno Garcia",
@@ -81473,6 +81475,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Oleksii Naidenko",
+     "nation": "UKR",
+     "points": "69.20"
+    },
+    {
+     "place": 2,
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
      "points": "50.31"
@@ -137117,5 +137125,5 @@
   "Venni Pitko": "photos/bc50e35ca35e63d0.jpg",
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg"
  },
- "rev": "c5bf2ac91b802b86"
+ "rev": "2a12e6ca027273dd"
 }
