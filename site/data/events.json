@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T18:31:46+03:00",
- "checked": "2026-12-04T16:43:37.270885+00:00",
+ "checked": "2026-12-04T16:47:36.680598+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -82539,13 +82539,15 @@
      "url": "https://vkvideo.ru/video-78970490_456241337"
     }
    ],
-   "desc": "Начало: 19:30 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Кристина Клабукова / Михаил Храбрых — 71.88\n\nНачало: 19:30 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Кристина Клабукова / Михаил Храбрых",
      "nation": "КИР",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "71.88"
     },
     {
      "name": "Полина Афанасьева / Максим Кузнецов",
@@ -82621,7 +82623,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Кристина Клабукова / Михаил Храбрых",
+     "nation": "КИР",
+     "points": "71.88"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-cs-golden-spin-of-zagreb:pairs-senior-pp",
@@ -137474,5 +137485,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "ce980bfff0d63419"
+ "rev": "33bcdf534f2f7583"
 }
