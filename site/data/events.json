@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T17:28:43+03:00",
- "checked": "2026-12-04T15:35:03.426901+00:00",
+ "checked": "2026-12-04T15:39:04.012024+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81399,7 +81399,9 @@
      "name": "Василий Бараховский",
      "nation": "BLR",
      "no": 23,
-     "warmup": 4
+     "warmup": 4,
+     "place": 5,
+     "points": "115.11"
     },
     {
      "name": "Ильяс Халиуллин",
@@ -81467,7 +81469,7 @@
     {
      "name": "Anton Erkama",
      "nation": "FIN",
-     "place": 8,
+     "place": 9,
      "points": "110.68",
      "no": 9,
      "warmup": 2
@@ -81475,7 +81477,7 @@
     {
      "name": "Arturo Alonso Fernandez",
      "nation": "ESP",
-     "place": 19,
+     "place": 20,
      "points": "78.20",
      "no": 7,
      "warmup": 2
@@ -81483,7 +81485,7 @@
     {
      "name": "David Escribano Salvador",
      "nation": "ESP",
-     "place": 11,
+     "place": 12,
      "points": "104.29",
      "no": 11,
      "warmup": 2
@@ -81491,7 +81493,7 @@
     {
      "name": "Dominik Drnzik",
      "nation": "SVK",
-     "place": 14,
+     "place": 15,
      "points": "96.97",
      "no": 12,
      "warmup": 2
@@ -81501,13 +81503,13 @@
      "nation": "GER",
      "no": 20,
      "warmup": 4,
-     "place": 7,
+     "place": 8,
      "points": "111.69"
     },
     {
      "name": "Igor Gyula Kind",
      "nation": "HUN",
-     "place": 18,
+     "place": 19,
      "points": "81.20",
      "no": 4,
      "warmup": 1
@@ -81525,7 +81527,7 @@
      "nation": "ARM",
      "no": 19,
      "warmup": 4,
-     "place": 6,
+     "place": 7,
      "points": "113.03"
     },
     {
@@ -81533,7 +81535,7 @@
      "nation": "NED",
      "no": 16,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "113.28"
     },
     {
@@ -81547,7 +81549,7 @@
     {
      "name": "Marian Klus",
      "nation": "CZE",
-     "place": 13,
+     "place": 14,
      "points": "98.45",
      "no": 5,
      "warmup": 1
@@ -81557,13 +81559,13 @@
      "nation": "FIN",
      "no": 21,
      "warmup": 4,
-     "place": 15,
+     "place": 16,
      "points": "96.36"
     },
     {
      "name": "Mehmet Uraz Ertas",
      "nation": "TUR",
-     "place": 21,
+     "place": 22,
      "points": "50.31",
      "no": 1,
      "warmup": 1
@@ -81573,13 +81575,13 @@
      "nation": "GER",
      "no": 18,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "98.60"
     },
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 20,
+     "place": 21,
      "points": "69.20",
      "no": 2,
      "warmup": 1
@@ -81589,13 +81591,13 @@
      "nation": "POL",
      "no": 15,
      "warmup": 3,
-     "place": 10,
+     "place": 11,
      "points": "104.78"
     },
     {
      "name": "Pablo Bueno Garcia",
      "nation": "ESP",
-     "place": 17,
+     "place": 18,
      "points": "86.70",
      "no": 3,
      "warmup": 1
@@ -81603,7 +81605,7 @@
     {
      "name": "Robert Wildt",
      "nation": "GER",
-     "place": 9,
+     "place": 10,
      "points": "105.15",
      "no": 13,
      "warmup": 3
@@ -81611,7 +81613,7 @@
     {
      "name": "Venni Pitko",
      "nation": "FIN",
-     "place": 16,
+     "place": 17,
      "points": "88.90",
      "no": 10,
      "warmup": 2
@@ -81620,7 +81622,9 @@
      "name": "Василий Бараховский",
      "nation": "BLR",
      "no": 23,
-     "warmup": 4
+     "warmup": 4,
+     "place": 5,
+     "points": "115.11"
     },
     {
      "name": "Ильяс Халиуллин",
@@ -137433,5 +137437,5 @@
   "Guiu Oliver": "photos/2aed5b30db132f5a.jpg",
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg"
  },
- "rev": "d459532e54377113"
+ "rev": "35b0ef78641d49b4"
 }
