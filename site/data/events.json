@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T21:14:05.638005+00:00",
+ "checked": "2026-12-05T21:22:55.647518+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85352,8 +85352,9 @@
      "time": "23:54",
      "no": 18,
      "warmup": 4,
-     "place": 3,
-     "points": "149.59"
+     "place": 4,
+     "points": "149.59",
+     "final": 4
     }
    ],
    "athletes": [
@@ -85395,18 +85396,18 @@
     },
     {
      "place": 2,
-     "name": "Maksim Varakin",
-     "nation": "CRO",
-     "points": "152.10"
+     "name": "Lukas Britschgi",
+     "nation": "SUI",
+     "points": "153.42"
     },
     {
      "place": 3,
-     "name": "Николай Угожаев",
-     "nation": "RUS",
-     "points": "149.59"
+     "name": "Maksim Varakin",
+     "nation": "CRO",
+     "points": "152.10"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Arlet Levandi — 156.63\n2. Maksim Varakin — 152.10\n3. Николай Угожаев — 149.59\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Итог:\n1. Arlet Levandi — 156.63\n2. Lukas Britschgi — 153.42\n3. Maksim Varakin — 152.10\n\nИтог турнира:\n1. Lukas Britschgi — 244.65\n2. Arlet Levandi — 235.65\n3. Maksim Varakin — 232.24\n\nПримечательное:\n• Arlet Levandi — Личный рекорд за ПП: 156.63 (был 152.47)\n• Maksim Varakin — Личный рекорд за ПП: 152.10 (был 134.23)\n• Arlet Levandi — Личный рекорд по сумме: 235.65 (был 228.52)\n• Maksim Varakin — Личный рекорд по сумме: 232.24 (был 202.89)\n• Arlet Levandi — После короткой программы — 5-е место, в итоге — 2-е место\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Arlet Levandi",
@@ -85415,7 +85416,8 @@
      "no": 16,
      "warmup": 4,
      "place": 1,
-     "points": "156.63"
+     "points": "156.63",
+     "final": 2
     },
     {
      "name": "Corey Circelli",
@@ -85423,35 +85425,39 @@
      "time": "23:16",
      "no": 14,
      "warmup": 3,
-     "place": 8,
-     "points": "123.99"
+     "place": 9,
+     "points": "123.99",
+     "final": 9
     },
     {
      "name": "David Gouveia",
      "nation": "POR",
-     "place": 19,
+     "place": 20,
      "points": "78.70",
      "time": "21:37",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "final": 19
     },
     {
      "name": "Davide Lewton Brain",
      "nation": "MON",
-     "place": 10,
+     "place": 11,
      "points": "118.47",
      "time": "22:23",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "final": 10
     },
     {
      "name": "Guiu Oliver",
      "nation": "ESP",
-     "place": 14,
+     "place": 15,
      "points": "101.22",
      "time": "21:14",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "final": 17
     },
     {
      "name": "Lev Vinokur",
@@ -85459,8 +85465,9 @@
      "time": "23:08",
      "no": 13,
      "warmup": 3,
-     "place": 7,
-     "points": "127.49"
+     "place": 8,
+     "points": "127.49",
+     "final": 8
     },
     {
      "name": "Lucas Broussard",
@@ -85468,15 +85475,19 @@
      "time": "23:24",
      "no": 15,
      "warmup": 3,
-     "place": 5,
-     "points": "138.03"
+     "place": 6,
+     "points": "138.03",
+     "final": 6
     },
     {
      "name": "Lukas Britschgi",
      "nation": "SUI",
      "time": "00:09",
      "no": 20,
-     "warmup": 4
+     "warmup": 4,
+     "place": 2,
+     "points": "153.42",
+     "final": 1
     },
     {
      "name": "Maksim Varakin",
@@ -85484,17 +85495,19 @@
      "time": "23:46",
      "no": 17,
      "warmup": 4,
-     "place": 2,
-     "points": "152.10"
+     "place": 3,
+     "points": "152.10",
+     "final": 3
     },
     {
      "name": "Mikayel Salazaryan",
      "nation": "ARM",
-     "place": 16,
+     "place": 17,
      "points": "95.20",
      "time": "21:52",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "final": 15
     },
     {
      "name": "Nico Steffen",
@@ -85502,44 +85515,49 @@
      "time": "22:52",
      "no": 11,
      "warmup": 3,
-     "place": 13,
-     "points": "103.81"
+     "place": 14,
+     "points": "103.81",
+     "final": 13
     },
     {
      "name": "Noah Bodenstein",
      "nation": "SUI",
-     "place": 17,
+     "place": 18,
      "points": "87.37",
      "time": "21:06",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "final": 20
     },
     {
      "name": "Oleg Melnikov",
      "nation": "KAZ",
-     "place": 18,
+     "place": 19,
      "points": "80.34",
      "time": "22:07",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "final": 18
     },
     {
      "name": "Oliver Praetorius",
      "nation": "SWE",
-     "place": 15,
+     "place": 16,
      "points": "99.10",
      "time": "21:22",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "final": 16
     },
     {
      "name": "Pablo Garcia",
      "nation": "ESP",
-     "place": 12,
+     "place": 13,
      "points": "108.82",
      "time": "21:30",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "final": 14
     },
     {
      "name": "Patrick Blackwell",
@@ -85547,26 +85565,29 @@
      "time": "00:02",
      "no": 19,
      "warmup": 4,
-     "place": 4,
-     "points": "146.72"
+     "place": 5,
+     "points": "146.72",
+     "final": 5
     },
     {
      "name": "Raffaele Francesco Zich",
      "nation": "ITA",
-     "place": 11,
+     "place": 12,
      "points": "114.96",
      "time": "22:15",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "final": 12
     },
     {
      "name": "Xavier Vauclin",
      "nation": "FRA",
-     "place": 9,
+     "place": 10,
      "points": "120.90",
      "time": "22:00",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "final": 11
     },
     {
      "name": "Макар Николаев",
@@ -85574,8 +85595,9 @@
      "time": "23:00",
      "no": 12,
      "warmup": 3,
-     "place": 6,
-     "points": "132.92"
+     "place": 7,
+     "points": "132.92",
+     "final": 7
     },
     {
      "name": "Николай Угожаев",
@@ -85583,11 +85605,11 @@
      "time": "23:54",
      "no": 18,
      "warmup": 4,
-     "place": 3,
-     "points": "149.59"
+     "place": 4,
+     "points": "149.59",
+     "final": 4
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://www.croskate.hr/cscro2026/index.htm",
     "seg": "https://www.croskate.hr/cscro2026/SEG002.htm",
@@ -85615,9 +85637,56 @@
      "Patrick BLACKWELL": "Patrick Blackwell",
      "Lukas BRITSCHGI": "Lukas Britschgi"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "facts": [
+    {
+     "who": "Arlet Levandi",
+     "text": "Личный рекорд за ПП: 156.63 (был 152.47)",
+     "kind": "score"
+    },
+    {
+     "who": "Maksim Varakin",
+     "text": "Личный рекорд за ПП: 152.10 (был 134.23)",
+     "kind": "score"
+    },
+    {
+     "who": "Arlet Levandi",
+     "text": "Личный рекорд по сумме: 235.65 (был 228.52)",
+     "kind": "score"
+    },
+    {
+     "who": "Maksim Varakin",
+     "text": "Личный рекорд по сумме: 232.24 (был 202.89)",
+     "kind": "score"
+    },
+    {
+     "who": "Arlet Levandi",
+     "text": "После короткой программы — 5-е место, в итоге — 2-е место",
+     "kind": "place"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Lukas Britschgi",
+     "nation": "SUI",
+     "points": "244.65"
+    },
+    {
+     "place": 2,
+     "name": "Arlet Levandi",
+     "nation": "EST",
+     "points": "235.65"
+    },
+    {
+     "place": 3,
+     "name": "Maksim Varakin",
+     "nation": "CRO",
+     "points": "232.24"
+    }
+   ]
   },
   {
    "id": "isu:santa-claus-cup-3:dance-senior-rt",
@@ -139667,5 +139736,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "8671a3125d50e4ea"
+ "rev": "42df632b2a7fc38c"
 }
