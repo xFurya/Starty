@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T22:29:23+03:00",
+ "checked": "2026-12-05T20:02:05.729569+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85436,9 +85436,7 @@
      "points": "118.47",
      "time": "22:23",
      "no": 10,
-     "warmup": 2,
-     "place": 2,
-     "points": "118.47"
+     "warmup": 2
     },
     {
      "name": "Guiu Oliver",
@@ -85620,14 +85618,16 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "63.42"
     },
     {
      "name": "Екатерина Андреева / Дмитрий Блинов",
      "nation": "BLR",
      "no": 9,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "69.45"
     }
    ],
    "athletes": [
@@ -85653,31 +85653,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Екатерина Андреева / Дмитрий Блинов",
+     "nation": "BLR",
+     "points": "69.45"
+    },
+    {
+     "place": 2,
      "name": "Zofia Grzegorzewska / Oleg Muratov",
      "nation": "POL",
      "points": "63.83"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Olivia Josephine Shilling / Leo Baeten",
      "nation": "BEL",
      "points": "63.79"
-    },
-    {
-     "place": 3,
-     "name": "Анна Коломенская / Артём Фролов",
-     "nation": "RUS",
-     "points": "63.42"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Zofia Grzegorzewska / Oleg Muratov — 63.83\n2. Olivia Josephine Shilling / Leo Baeten — 63.79\n3. Анна Коломенская / Артём Фролов — 63.42\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
+   "desc": "Промежуточные итоги:\n1. Екатерина Андреева / Дмитрий Блинов — 69.45\n2. Zofia Grzegorzewska / Oleg Muratov — 63.83\n3. Olivia Josephine Shilling / Leo Baeten — 63.79\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
    "field": [
     {
      "name": "Zofia Grzegorzewska / Oleg Muratov",
      "nation": "POL",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "63.83"
     },
     {
@@ -85685,7 +85685,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "42.57"
     },
     {
@@ -85693,7 +85693,7 @@
      "nation": "BEL",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.79"
     },
     {
@@ -85701,7 +85701,7 @@
      "nation": "GRE",
      "no": 4,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "46.91"
     },
     {
@@ -85709,7 +85709,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "63.42"
     },
     {
@@ -85717,7 +85717,7 @@
      "nation": "AZE",
      "no": 6,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "54.31"
     },
     {
@@ -85725,7 +85725,7 @@
      "nation": "CHN",
      "no": 7,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "63.17"
     },
     {
@@ -85763,7 +85763,7 @@
      "nation": "SWE",
      "no": 8,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "35.56"
     },
     {
@@ -85788,7 +85788,9 @@
      "name": "Екатерина Андреева / Дмитрий Блинов",
      "nation": "BLR",
      "no": 9,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "69.45"
     }
    ],
    "provisional": true,
@@ -139618,5 +139620,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "cd9c4150fcda2351"
+ "rev": "92ade68426cf50d4"
 }
