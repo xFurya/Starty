@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T18:43:06+03:00",
- "checked": "2026-12-05T17:18:05.212777+00:00",
+ "checked": "2026-12-05T17:30:04.963274+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84467,14 +84467,18 @@
      "no": 28,
      "warmup": 5,
      "place": 1,
-     "points": "143.87"
+     "points": "143.87",
+     "final": 1
     },
     {
      "name": "Анна Фролова",
      "nation": "RUS",
      "time": "20:21",
      "no": 29,
-     "warmup": 5
+     "warmup": 5,
+     "place": 2,
+     "points": "137.21",
+     "final": 2
     }
    ],
    "athletes": [
@@ -84523,36 +84527,38 @@
     },
     {
      "place": 2,
-     "name": "Sarah Everhardt",
-     "nation": "USA",
-     "points": "127.80"
+     "name": "Анна Фролова",
+     "nation": "RUS",
+     "points": "137.21"
     },
     {
      "place": 3,
-     "name": "Olga Mikutina",
-     "nation": "AUT",
-     "points": "119.67"
+     "name": "Sarah Everhardt",
+     "nation": "USA",
+     "points": "127.80"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Камилла Нелюбова — 143.87\n2. Sarah Everhardt — 127.80\n3. Olga Mikutina — 119.67\n\nРоссияне:\n• Камилла Нелюбова — 20:14\n• Анна Фролова — 20:21\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Итог:\n1. Камилла Нелюбова — 143.87\n2. Анна Фролова — 137.21\n3. Sarah Everhardt — 127.80\n\nИтог турнира:\n1. Камилла Нелюбова — 207.60\n2. Анна Фролова — 204.52\n3. Sarah Everhardt — 189.09\n\nПримечательное:\n• Камилла Нелюбова — Личный рекорд за ПП: 143.87 (был 125.26)\n• Анна Фролова — Личный рекорд за ПП: 137.21 (был 134.20)\n• Камилла Нелюбова — Личный рекорд по сумме: 207.60 (был 201.34)\n\nРоссияне:\n• Камилла Нелюбова — 20:14\n• Анна Фролова — 20:21\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Ana Scepanovic",
      "nation": "SRB",
-     "place": 23,
+     "place": 24,
      "points": "68.90",
      "time": "16:17",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "final": 24
     },
     {
      "name": "Elena Agostinelli",
      "nation": "ITA",
-     "place": 16,
+     "place": 17,
      "points": "92.77",
      "time": "18:12",
      "no": 16,
-     "warmup": 3
+     "warmup": 3,
+     "final": 16
     },
     {
      "name": "Eugenia Sekulovski",
@@ -84560,107 +84566,119 @@
      "time": "19:42",
      "no": 24,
      "warmup": 5,
-     "place": 6,
-     "points": "110.39"
+     "place": 7,
+     "points": "110.39",
+     "final": 7
     },
     {
      "name": "Flora Marie Schaller",
      "nation": "AUT",
-     "place": 9,
+     "place": 10,
      "points": "101.75",
      "time": "18:49",
      "no": 20,
-     "warmup": 4
+     "warmup": 4,
+     "final": 10
     },
     {
      "name": "Gioia Fiori",
      "nation": "ITA",
-     "place": 10,
+     "place": 11,
      "points": "100.24",
      "time": "18:42",
      "no": 19,
-     "warmup": 4
+     "warmup": 4,
+     "final": 11
     },
     {
      "name": "Iida Karhunen",
      "nation": "FIN",
-     "place": 7,
+     "place": 8,
      "points": "107.46",
      "time": "18:04",
      "no": 15,
-     "warmup": 3
+     "warmup": 3,
+     "final": 9
     },
     {
      "name": "Jolanda Vos",
      "nation": "NED",
-     "place": 11,
+     "place": 12,
      "points": "99.46",
      "time": "17:56",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "final": 14
     },
     {
      "name": "Livia Kaiser",
      "nation": "SUI",
-     "place": 12,
+     "place": 13,
      "points": "98.67",
      "time": "18:19",
      "no": 17,
-     "warmup": 3
+     "warmup": 3,
+     "final": 13
     },
     {
      "name": "Lucia Jackova",
      "nation": "SVK",
-     "place": 15,
+     "place": 16,
      "points": "93.40",
      "time": "16:55",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "final": 17
     },
     {
      "name": "Marietta Atkins",
      "nation": "POL",
-     "place": 18,
+     "place": 19,
      "points": "78.36",
      "time": "16:47",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "final": 20
     },
     {
      "name": "Mariia Arutiunian",
      "nation": "ARM",
-     "place": 19,
+     "place": 20,
      "points": "77.72",
      "time": "16:32",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "final": 23
     },
     {
      "name": "Maxine Bautista",
      "nation": "PHI",
-     "place": 17,
+     "place": 18,
      "points": "88.20",
      "time": "17:40",
      "no": 12,
-     "warmup": 3
+     "warmup": 3,
+     "final": 18
     },
     {
      "name": "Michelle Dicicco",
      "nation": "ARG",
-     "place": 26,
+     "place": 27,
      "points": "49.29",
      "time": "15:46",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "final": 27
     },
     {
      "name": "Michelle Edgina Axille",
      "nation": "INA",
-     "place": 25,
+     "place": 26,
      "points": "63.44",
      "time": "16:02",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "final": 26
     },
     {
      "name": "Nataly Langerbaur",
@@ -84668,8 +84686,9 @@
      "time": "18:57",
      "no": 21,
      "warmup": 4,
-     "place": 13,
-     "points": "96.54"
+     "place": 14,
+     "points": "96.54",
+     "final": 12
     },
     {
      "name": "Olga Mikutina",
@@ -84677,26 +84696,29 @@
      "time": "20:06",
      "no": 27,
      "warmup": 5,
-     "place": 3,
-     "points": "119.67"
+     "place": 4,
+     "points": "119.67",
+     "final": 4
     },
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
-     "place": 22,
+     "place": 23,
      "points": "72.17",
      "time": "17:03",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "final": 22
     },
     {
      "name": "Oona Ounasvuori",
      "nation": "FIN",
-     "place": 14,
+     "place": 15,
      "points": "94.57",
      "time": "18:34",
      "no": 18,
-     "warmup": 4
+     "warmup": 4,
+     "final": 15
     },
     {
      "name": "Sara Franzi",
@@ -84704,8 +84726,9 @@
      "time": "19:13",
      "no": 23,
      "warmup": 4,
-     "place": 5,
-     "points": "114.26"
+     "place": 6,
+     "points": "114.26",
+     "final": 6
     },
     {
      "name": "Sarah Everhardt",
@@ -84713,8 +84736,9 @@
      "time": "19:58",
      "no": 26,
      "warmup": 5,
-     "place": 2,
-     "points": "127.80"
+     "place": 3,
+     "points": "127.80",
+     "final": 3
     },
     {
      "name": "Sarina Joos",
@@ -84722,26 +84746,29 @@
      "time": "19:50",
      "no": 25,
      "warmup": 5,
-     "place": 4,
-     "points": "119.47"
+     "place": 5,
+     "points": "119.47",
+     "final": 5
     },
     {
      "name": "Selma Valitalo",
      "nation": "FIN",
-     "place": 20,
+     "place": 21,
      "points": "73.88",
      "time": "17:48",
      "no": 13,
-     "warmup": 3
+     "warmup": 3,
+     "final": 19
     },
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 24,
+     "place": 25,
      "points": "64.73",
      "time": "16:10",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "final": 25
     },
     {
      "name": "Yelyzaveta Babenko",
@@ -84749,24 +84776,29 @@
      "time": "19:05",
      "no": 22,
      "warmup": 4,
-     "place": 8,
-     "points": "103.52"
+     "place": 9,
+     "points": "103.52",
+     "final": 8
     },
     {
      "name": "Zala Grum",
      "nation": "SLO",
-     "place": 21,
+     "place": 22,
      "points": "73.75",
      "time": "17:11",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "final": 21
     },
     {
      "name": "Анна Фролова",
      "nation": "RUS",
      "time": "20:21",
      "no": 29,
-     "warmup": 5
+     "warmup": 5,
+     "place": 2,
+     "points": "137.21",
+     "final": 2
     },
     {
      "name": "Камилла Нелюбова",
@@ -84775,7 +84807,8 @@
      "no": 28,
      "warmup": 5,
      "place": 1,
-     "points": "143.87"
+     "points": "143.87",
+     "final": 1
     }
    ],
    "absences": {
@@ -84786,7 +84819,6 @@
      "status": "WD"
     }
    },
-   "provisional": true,
    "live": {
     "idx": "https://www.croskate.hr/cscro2026/index.htm",
     "seg": "https://www.croskate.hr/cscro2026/SEG004.htm",
@@ -84821,9 +84853,46 @@
      "Kamilla NELIUBOVA": "Камилла Нелюбова",
      "Anna FROLOVA": "Анна Фролова"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "facts": [
+    {
+     "who": "Камилла Нелюбова",
+     "text": "Личный рекорд за ПП: 143.87 (был 125.26)",
+     "kind": "score"
+    },
+    {
+     "who": "Анна Фролова",
+     "text": "Личный рекорд за ПП: 137.21 (был 134.20)",
+     "kind": "score"
+    },
+    {
+     "who": "Камилла Нелюбова",
+     "text": "Личный рекорд по сумме: 207.60 (был 201.34)",
+     "kind": "score"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Камилла Нелюбова",
+     "nation": "RUS",
+     "points": "207.60"
+    },
+    {
+     "place": 2,
+     "name": "Анна Фролова",
+     "nation": "RUS",
+     "points": "204.52"
+    },
+    {
+     "place": 3,
+     "name": "Sarah Everhardt",
+     "nation": "USA",
+     "points": "189.09"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-senior-kp",
@@ -139173,5 +139242,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "bd9d8d44f5b23da0"
+ "rev": "5ed3dc80ffe12ce9"
 }
