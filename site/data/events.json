@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T21:46:48+03:00",
- "checked": "2026-12-05T21:46:48+03:00",
+ "checked": "2026-12-05T19:10:06.030178+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85500,24 +85500,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Xavier Vauclin",
+     "nation": "FRA",
+     "points": "120.90"
+    },
+    {
+     "place": 2,
      "name": "Pablo Garcia",
      "nation": "ESP",
      "points": "108.82"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Guiu Oliver",
      "nation": "ESP",
      "points": "101.22"
-    },
-    {
-     "place": 3,
-     "name": "Oliver Praetorius",
-     "nation": "SWE",
-     "points": "99.10"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Pablo Garcia — 108.82\n2. Guiu Oliver — 101.22\n3. Oliver Praetorius — 99.10\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Xavier Vauclin — 120.90\n2. Pablo Garcia — 108.82\n3. Guiu Oliver — 101.22\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Arlet Levandi",
@@ -85536,7 +85536,7 @@
     {
      "name": "David Gouveia",
      "nation": "POR",
-     "place": 5,
+     "place": 7,
      "points": "78.70",
      "time": "21:37",
      "no": 5,
@@ -85552,7 +85552,7 @@
     {
      "name": "Guiu Oliver",
      "nation": "ESP",
-     "place": 2,
+     "place": 3,
      "points": "101.22",
      "time": "21:14",
      "no": 2,
@@ -85591,7 +85591,9 @@
      "nation": "ARM",
      "time": "21:52",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "95.20"
     },
     {
      "name": "Nico Steffen",
@@ -85603,7 +85605,7 @@
     {
      "name": "Noah Bodenstein",
      "nation": "SUI",
-     "place": 4,
+     "place": 6,
      "points": "87.37",
      "time": "21:06",
      "no": 1,
@@ -85619,7 +85621,7 @@
     {
      "name": "Oliver Praetorius",
      "nation": "SWE",
-     "place": 3,
+     "place": 4,
      "points": "99.10",
      "time": "21:22",
      "no": 3,
@@ -85628,7 +85630,7 @@
     {
      "name": "Pablo Garcia",
      "nation": "ESP",
-     "place": 1,
+     "place": 2,
      "points": "108.82",
      "time": "21:30",
      "no": 4,
@@ -85653,7 +85655,9 @@
      "nation": "FRA",
      "time": "22:00",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "120.90"
     },
     {
      "name": "Макар Николаев",
@@ -85758,12 +85762,18 @@
     },
     {
      "place": 2,
-     "name": "Corinna Huber / Patrik Huber",
-     "nation": "AUT",
-     "points": "42.57"
+     "name": "Olivia Josephine Shilling / Leo Baeten",
+     "nation": "BEL",
+     "points": "63.79"
+    },
+    {
+     "place": 3,
+     "name": "Olympia Kalaganis / Emile Deveau",
+     "nation": "GRE",
+     "points": "46.91"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Zofia Grzegorzewska / Oleg Muratov — 63.83\n2. Corinna Huber / Patrik Huber — 42.57\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
+   "desc": "Промежуточные итоги:\n1. Zofia Grzegorzewska / Oleg Muratov — 63.83\n2. Olivia Josephine Shilling / Leo Baeten — 63.79\n3. Olympia Kalaganis / Emile Deveau — 46.91\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
    "field": [
     {
      "name": "Zofia Grzegorzewska / Oleg Muratov",
@@ -85778,7 +85788,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 4,
      "points": "42.57"
     },
     {
@@ -85821,13 +85831,17 @@
      "name": "Olivia Josephine Shilling / Leo Baeten",
      "nation": "BEL",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "63.79"
     },
     {
      "name": "Olympia Kalaganis / Emile Deveau",
      "nation": "GRE",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "46.91"
     },
     {
      "name": "Rebecka Gamstedt / Filip Nilsson",
@@ -85899,28 +85913,7 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Zofia Grzegorzewska / Oleg Muratov",
-     "nation": "POL",
-     "points": "63.83"
-    },
-    {
-     "place": 2,
-     "name": "Olivia Josephine Shilling / Leo Baeten",
-     "nation": "BEL",
-     "points": "63.79"
-    },
-    {
-     "place": 3,
-     "name": "Corinna Huber / Patrik Huber",
-     "nation": "AUT",
-     "points": "42.57"
-    }
-   ],
-   "provisional": true
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-pt",
@@ -139736,5 +139729,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "c6d93b63d5728c84"
+ "rev": "00b0ee7c4708fe2d"
 }
