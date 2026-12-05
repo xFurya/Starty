@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T18:43:06+03:00",
- "checked": "2026-12-05T16:42:05.299083+00:00",
+ "checked": "2026-12-05T16:46:05.048180+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84521,23 +84521,23 @@
     },
     {
      "place": 2,
-     "name": "Iida Karhunen",
-     "nation": "FIN",
-     "points": "107.46"
+     "name": "Eugenia Sekulovski",
+     "nation": "SUI",
+     "points": "110.39"
     },
     {
      "place": 3,
-     "name": "Yelyzaveta Babenko",
-     "nation": "UKR",
-     "points": "103.52"
+     "name": "Iida Karhunen",
+     "nation": "FIN",
+     "points": "107.46"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Sara Franzi — 114.26\n2. Iida Karhunen — 107.46\n3. Yelyzaveta Babenko — 103.52\n\nРоссияне:\n• Камилла Нелюбова — 20:14\n• Анна Фролова — 20:21\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Sara Franzi — 114.26\n2. Eugenia Sekulovski — 110.39\n3. Iida Karhunen — 107.46\n\nРоссияне:\n• Камилла Нелюбова — 20:14\n• Анна Фролова — 20:21\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Ana Scepanovic",
      "nation": "SRB",
-     "place": 18,
+     "place": 19,
      "points": "68.90",
      "time": "16:17",
      "no": 5,
@@ -84546,7 +84546,7 @@
     {
      "name": "Elena Agostinelli",
      "nation": "ITA",
-     "place": 11,
+     "place": 12,
      "points": "92.77",
      "time": "18:12",
      "no": 16,
@@ -84557,12 +84557,14 @@
      "nation": "SUI",
      "time": "19:42",
      "no": 24,
-     "warmup": 5
+     "warmup": 5,
+     "place": 2,
+     "points": "110.39"
     },
     {
      "name": "Flora Marie Schaller",
      "nation": "AUT",
-     "place": 4,
+     "place": 5,
      "points": "101.75",
      "time": "18:49",
      "no": 20,
@@ -84571,7 +84573,7 @@
     {
      "name": "Gioia Fiori",
      "nation": "ITA",
-     "place": 5,
+     "place": 6,
      "points": "100.24",
      "time": "18:42",
      "no": 19,
@@ -84580,7 +84582,7 @@
     {
      "name": "Iida Karhunen",
      "nation": "FIN",
-     "place": 2,
+     "place": 3,
      "points": "107.46",
      "time": "18:04",
      "no": 15,
@@ -84589,7 +84591,7 @@
     {
      "name": "Jolanda Vos",
      "nation": "NED",
-     "place": 6,
+     "place": 7,
      "points": "99.46",
      "time": "17:56",
      "no": 14,
@@ -84598,7 +84600,7 @@
     {
      "name": "Livia Kaiser",
      "nation": "SUI",
-     "place": 7,
+     "place": 8,
      "points": "98.67",
      "time": "18:19",
      "no": 17,
@@ -84607,7 +84609,7 @@
     {
      "name": "Lucia Jackova",
      "nation": "SVK",
-     "place": 10,
+     "place": 11,
      "points": "93.40",
      "time": "16:55",
      "no": 9,
@@ -84616,7 +84618,7 @@
     {
      "name": "Marietta Atkins",
      "nation": "POL",
-     "place": 13,
+     "place": 14,
      "points": "78.36",
      "time": "16:47",
      "no": 8,
@@ -84625,7 +84627,7 @@
     {
      "name": "Mariia Arutiunian",
      "nation": "ARM",
-     "place": 14,
+     "place": 15,
      "points": "77.72",
      "time": "16:32",
      "no": 6,
@@ -84634,7 +84636,7 @@
     {
      "name": "Maxine Bautista",
      "nation": "PHI",
-     "place": 12,
+     "place": 13,
      "points": "88.20",
      "time": "17:40",
      "no": 12,
@@ -84643,7 +84645,7 @@
     {
      "name": "Michelle Dicicco",
      "nation": "ARG",
-     "place": 21,
+     "place": 22,
      "points": "49.29",
      "time": "15:46",
      "no": 1,
@@ -84652,7 +84654,7 @@
     {
      "name": "Michelle Edgina Axille",
      "nation": "INA",
-     "place": 20,
+     "place": 21,
      "points": "63.44",
      "time": "16:02",
      "no": 3,
@@ -84664,7 +84666,7 @@
      "time": "18:57",
      "no": 21,
      "warmup": 4,
-     "place": 8,
+     "place": 9,
      "points": "96.54"
     },
     {
@@ -84677,7 +84679,7 @@
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
-     "place": 17,
+     "place": 18,
      "points": "72.17",
      "time": "17:03",
      "no": 10,
@@ -84686,7 +84688,7 @@
     {
      "name": "Oona Ounasvuori",
      "nation": "FIN",
-     "place": 9,
+     "place": 10,
      "points": "94.57",
      "time": "18:34",
      "no": 18,
@@ -84718,7 +84720,7 @@
     {
      "name": "Selma Valitalo",
      "nation": "FIN",
-     "place": 15,
+     "place": 16,
      "points": "73.88",
      "time": "17:48",
      "no": 13,
@@ -84727,7 +84729,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 19,
+     "place": 20,
      "points": "64.73",
      "time": "16:10",
      "no": 4,
@@ -84739,13 +84741,13 @@
      "time": "19:05",
      "no": 22,
      "warmup": 4,
-     "place": 3,
+     "place": 4,
      "points": "103.52"
     },
     {
      "name": "Zala Grum",
      "nation": "SLO",
-     "place": 16,
+     "place": 17,
      "points": "73.75",
      "time": "17:11",
      "no": 11,
@@ -139151,5 +139153,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "a43d492977d4b989"
+ "rev": "bb7e1cc2f722c4b3"
 }
