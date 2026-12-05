@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T20:06:05.007444+00:00",
+ "checked": "2026-12-05T20:10:04.936214+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85387,24 +85387,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Макар Николаев",
+     "nation": "GEO",
+     "points": "132.92"
+    },
+    {
+     "place": 2,
      "name": "Xavier Vauclin",
      "nation": "FRA",
      "points": "120.90"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Davide Lewton Brain",
      "nation": "MON",
      "points": "118.47"
-    },
-    {
-     "place": 3,
-     "name": "Raffaele Francesco Zich",
-     "nation": "ITA",
-     "points": "114.96"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Xavier Vauclin — 120.90\n2. Davide Lewton Brain — 118.47\n3. Raffaele Francesco Zich — 114.96\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Макар Николаев — 132.92\n2. Xavier Vauclin — 120.90\n3. Davide Lewton Brain — 118.47\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Arlet Levandi",
@@ -85423,7 +85423,7 @@
     {
      "name": "David Gouveia",
      "nation": "POR",
-     "place": 11,
+     "place": 12,
      "points": "78.70",
      "time": "21:37",
      "no": 5,
@@ -85432,7 +85432,7 @@
     {
      "name": "Davide Lewton Brain",
      "nation": "MON",
-     "place": 2,
+     "place": 3,
      "points": "118.47",
      "time": "22:23",
      "no": 10,
@@ -85441,7 +85441,7 @@
     {
      "name": "Guiu Oliver",
      "nation": "ESP",
-     "place": 6,
+     "place": 7,
      "points": "101.22",
      "time": "21:14",
      "no": 2,
@@ -85478,7 +85478,7 @@
     {
      "name": "Mikayel Salazaryan",
      "nation": "ARM",
-     "place": 8,
+     "place": 9,
      "points": "95.20",
      "time": "21:52",
      "no": 6,
@@ -85490,13 +85490,13 @@
      "time": "22:52",
      "no": 11,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "103.81"
     },
     {
      "name": "Noah Bodenstein",
      "nation": "SUI",
-     "place": 9,
+     "place": 10,
      "points": "87.37",
      "time": "21:06",
      "no": 1,
@@ -85505,7 +85505,7 @@
     {
      "name": "Oleg Melnikov",
      "nation": "KAZ",
-     "place": 10,
+     "place": 11,
      "points": "80.34",
      "time": "22:07",
      "no": 8,
@@ -85514,7 +85514,7 @@
     {
      "name": "Oliver Praetorius",
      "nation": "SWE",
-     "place": 7,
+     "place": 8,
      "points": "99.10",
      "time": "21:22",
      "no": 3,
@@ -85523,7 +85523,7 @@
     {
      "name": "Pablo Garcia",
      "nation": "ESP",
-     "place": 4,
+     "place": 5,
      "points": "108.82",
      "time": "21:30",
      "no": 4,
@@ -85539,7 +85539,7 @@
     {
      "name": "Raffaele Francesco Zich",
      "nation": "ITA",
-     "place": 3,
+     "place": 4,
      "points": "114.96",
      "time": "22:15",
      "no": 9,
@@ -85548,7 +85548,7 @@
     {
      "name": "Xavier Vauclin",
      "nation": "FRA",
-     "place": 1,
+     "place": 2,
      "points": "120.90",
      "time": "22:00",
      "no": 7,
@@ -85559,7 +85559,9 @@
      "nation": "GEO",
      "time": "23:00",
      "no": 12,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "132.92"
     },
     {
      "name": "Николай Угожаев",
@@ -85620,7 +85622,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "63.42"
     },
     {
@@ -85661,25 +85663,25 @@
     },
     {
      "place": 2,
-     "name": "Zofia Grzegorzewska / Oleg Muratov",
-     "nation": "POL",
-     "points": "63.83"
+     "name": "Lara Luft / Ilias Fourati",
+     "nation": "HUN",
+     "points": "64.14"
     },
     {
      "place": 3,
-     "name": "Olivia Josephine Shilling / Leo Baeten",
-     "nation": "BEL",
-     "points": "63.79"
+     "name": "Zofia Grzegorzewska / Oleg Muratov",
+     "nation": "POL",
+     "points": "63.83"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Екатерина Андреева / Дмитрий Блинов — 69.45\n2. Zofia Grzegorzewska / Oleg Muratov — 63.83\n3. Olivia Josephine Shilling / Leo Baeten — 63.79\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
+   "desc": "Промежуточные итоги:\n1. Екатерина Андреева / Дмитрий Блинов — 69.45\n2. Lara Luft / Ilias Fourati — 64.14\n3. Zofia Grzegorzewska / Oleg Muratov — 63.83\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
    "field": [
     {
      "name": "Zofia Grzegorzewska / Oleg Muratov",
      "nation": "POL",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.83"
     },
     {
@@ -85687,7 +85689,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "42.57"
     },
     {
@@ -85695,7 +85697,7 @@
      "nation": "BEL",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "63.79"
     },
     {
@@ -85703,7 +85705,7 @@
      "nation": "GRE",
      "no": 4,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "46.91"
     },
     {
@@ -85711,7 +85713,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "63.42"
     },
     {
@@ -85719,7 +85721,7 @@
      "nation": "AZE",
      "no": 6,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "54.31"
     },
     {
@@ -85727,7 +85729,7 @@
      "nation": "CHN",
      "no": 7,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "63.17"
     },
     {
@@ -85758,14 +85760,16 @@
      "name": "Lara Luft / Ilias Fourati",
      "nation": "HUN",
      "no": 10,
-     "warmup": 3
+     "warmup": 3,
+     "place": 2,
+     "points": "64.14"
     },
     {
      "name": "Rebecka Gamstedt / Filip Nilsson",
      "nation": "SWE",
      "no": 8,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "35.56"
     },
     {
@@ -139622,5 +139626,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "2aba30b510a88e07"
+ "rev": "46c188e9b7d78d7f"
 }
