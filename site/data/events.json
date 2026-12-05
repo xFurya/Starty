@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T21:06:05.447896+00:00",
+ "checked": "2026-12-05T21:14:05.638005+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85423,13 +85423,13 @@
      "time": "23:16",
      "no": 14,
      "warmup": 3,
-     "place": 7,
+     "place": 8,
      "points": "123.99"
     },
     {
      "name": "David Gouveia",
      "nation": "POR",
-     "place": 18,
+     "place": 19,
      "points": "78.70",
      "time": "21:37",
      "no": 5,
@@ -85438,7 +85438,7 @@
     {
      "name": "Davide Lewton Brain",
      "nation": "MON",
-     "place": 9,
+     "place": 10,
      "points": "118.47",
      "time": "22:23",
      "no": 10,
@@ -85447,7 +85447,7 @@
     {
      "name": "Guiu Oliver",
      "nation": "ESP",
-     "place": 13,
+     "place": 14,
      "points": "101.22",
      "time": "21:14",
      "no": 2,
@@ -85459,7 +85459,7 @@
      "time": "23:08",
      "no": 13,
      "warmup": 3,
-     "place": 6,
+     "place": 7,
      "points": "127.49"
     },
     {
@@ -85468,7 +85468,7 @@
      "time": "23:24",
      "no": 15,
      "warmup": 3,
-     "place": 4,
+     "place": 5,
      "points": "138.03"
     },
     {
@@ -85490,7 +85490,7 @@
     {
      "name": "Mikayel Salazaryan",
      "nation": "ARM",
-     "place": 15,
+     "place": 16,
      "points": "95.20",
      "time": "21:52",
      "no": 6,
@@ -85502,13 +85502,13 @@
      "time": "22:52",
      "no": 11,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "103.81"
     },
     {
      "name": "Noah Bodenstein",
      "nation": "SUI",
-     "place": 16,
+     "place": 17,
      "points": "87.37",
      "time": "21:06",
      "no": 1,
@@ -85517,7 +85517,7 @@
     {
      "name": "Oleg Melnikov",
      "nation": "KAZ",
-     "place": 17,
+     "place": 18,
      "points": "80.34",
      "time": "22:07",
      "no": 8,
@@ -85526,7 +85526,7 @@
     {
      "name": "Oliver Praetorius",
      "nation": "SWE",
-     "place": 14,
+     "place": 15,
      "points": "99.10",
      "time": "21:22",
      "no": 3,
@@ -85535,7 +85535,7 @@
     {
      "name": "Pablo Garcia",
      "nation": "ESP",
-     "place": 11,
+     "place": 12,
      "points": "108.82",
      "time": "21:30",
      "no": 4,
@@ -85546,12 +85546,14 @@
      "nation": "USA",
      "time": "00:02",
      "no": 19,
-     "warmup": 4
+     "warmup": 4,
+     "place": 4,
+     "points": "146.72"
     },
     {
      "name": "Raffaele Francesco Zich",
      "nation": "ITA",
-     "place": 10,
+     "place": 11,
      "points": "114.96",
      "time": "22:15",
      "no": 9,
@@ -85560,7 +85562,7 @@
     {
      "name": "Xavier Vauclin",
      "nation": "FRA",
-     "place": 8,
+     "place": 9,
      "points": "120.90",
      "time": "22:00",
      "no": 7,
@@ -85572,7 +85574,7 @@
      "time": "23:00",
      "no": 12,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "132.92"
     },
     {
@@ -139665,5 +139667,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "c1b8ebc335019330"
+ "rev": "8671a3125d50e4ea"
 }
