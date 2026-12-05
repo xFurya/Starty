@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T20:42:46+03:00",
- "checked": "2026-12-05T18:14:06.352012+00:00",
+ "checked": "2026-12-05T18:18:05.119348+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84997,7 +84997,7 @@
      "nation": "HUN",
      "no": 3,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "48.79"
     },
     {
@@ -85045,21 +85045,23 @@
      "nation": "AUT",
      "no": 11,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "38.66"
     },
     {
      "name": "Emi Dufour / Juan Carlos Maravilla",
      "nation": "FRA",
      "no": 14,
-     "warmup": 4
+     "warmup": 4,
+     "place": 9,
+     "points": "49.38"
     },
     {
      "name": "Lena Zerinvary-simon / Huba Gallai",
      "nation": "HUN",
      "no": 13,
      "warmup": 4,
-     "place": 12,
+     "place": 13,
      "points": "45.87"
     },
     {
@@ -85067,7 +85069,7 @@
      "nation": "FRA",
      "no": 12,
      "warmup": 3,
-     "place": 10,
+     "place": 11,
      "points": "47.82"
     },
     {
@@ -85081,7 +85083,7 @@
      "nation": "HUN",
      "no": 10,
      "warmup": 3,
-     "place": 11,
+     "place": 12,
      "points": "47.29"
     },
     {
@@ -85309,7 +85311,7 @@
      "note": "Платно"
     }
    ],
-   "desc": "Россияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Noah Bodenstein — 87.37\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Patrick Blackwell",
@@ -85330,7 +85332,9 @@
      "nation": "SUI",
      "time": "21:06",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "87.37"
     },
     {
      "name": "Guiu Oliver",
@@ -85481,7 +85485,16 @@
     },
     "basis": null
    },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Noah Bodenstein",
+     "nation": "SUI",
+     "points": "87.37"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:santa-claus-cup-3:dance-senior-rt",
@@ -139136,5 +139149,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "bb30e426747735b7"
+ "rev": "73645a08209c173a"
 }
