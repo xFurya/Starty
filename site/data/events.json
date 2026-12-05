@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T20:34:04.876261+00:00",
+ "checked": "2026-12-05T20:38:06.160665+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85695,7 +85695,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 12,
+     "place": 13,
      "points": "42.57"
     },
     {
@@ -85748,7 +85748,9 @@
      "name": "Hanna Jakucs / Ervin Biro",
      "nation": "HUN",
      "no": 14,
-     "warmup": 4
+     "warmup": 4,
+     "place": 12,
+     "points": "42.92"
     },
     {
      "name": "Irmak Yucel / Filip Mencl",
@@ -85777,7 +85779,7 @@
      "nation": "SWE",
      "no": 8,
      "warmup": 2,
-     "place": 13,
+     "place": 14,
      "points": "35.56"
     },
     {
@@ -139638,5 +139640,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "f39ba16369319d05"
+ "rev": "3be7f9ce0777dcf3"
 }
