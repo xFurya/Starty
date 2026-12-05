@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T13:10:13+03:00",
- "checked": "2026-12-05T10:37:33.239433+00:00",
+ "checked": "2026-12-05T10:41:32.795900+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83807,14 +83807,18 @@
      "nation": "RUS",
      "no": 10,
      "warmup": 2,
-     "place": 1,
-     "points": "132.92"
+     "place": 2,
+     "points": "134.11",
+     "final": 2
     },
     {
      "name": "Ксения Синицына",
      "nation": "RUS",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "140.89",
+     "final": 1
     }
    ],
    "athletes": [
@@ -83834,113 +83838,125 @@
    "podium": [
     {
      "place": 1,
-     "name": "Алиса Двоеглазова",
+     "name": "Ксения Синицына",
      "nation": "RUS",
-     "points": "132.92"
+     "points": "140.89"
     },
     {
      "place": 2,
-     "name": "Sofiia Rymshyna",
-     "nation": "UKR",
-     "points": "109.87"
+     "name": "Алиса Двоеглазова",
+     "nation": "RUS",
+     "points": "134.11"
     },
     {
      "place": 3,
-     "name": "Andrea Montesinos Cantu",
-     "nation": "MEX",
-     "points": "102.34"
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "points": "109.87"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Алиса Двоеглазова — 132.92\n2. Sofiia Rymshyna — 109.87\n3. Andrea Montesinos Cantu — 102.34\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
+   "desc": "Итог:\n1. Ксения Синицына — 140.89\n2. Алиса Двоеглазова — 134.11\n3. Sofiia Rymshyna — 109.87\n\nИтог турнира:\n1. Ксения Синицына — 213.98\n2. Алиса Двоеглазова — 192.32\n3. Sofiia Rymshyna — 167.95\n\nПримечательное:\n• Sofiia Rymshyna — Личный рекорд за ПП: 109.87 (был 93.11)\n• Sofiia Rymshyna — Личный рекорд по сумме: 167.95 (был 146.19)\n• Ксения Синицына — Отрыв от второго места — 21.66 балла\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
    "field": [
     {
      "name": "Andrea Montesinos Cantu",
      "nation": "MEX",
-     "place": 3,
-     "points": "102.34",
+     "place": 4,
+     "points": "103.42",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "final": 5
     },
     {
      "name": "Anna Elizabeth Grekul",
      "nation": "GER",
-     "place": 9,
-     "points": "83.63",
+     "place": 10,
+     "points": "83.97",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "final": 10
     },
     {
      "name": "Brooke Gewalt",
      "nation": "USA",
-     "place": 6,
+     "place": 7,
      "points": "92.07",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "final": 6
     },
     {
      "name": "Julija Lovrencic",
      "nation": "SLO",
-     "place": 5,
-     "points": "95.33",
+     "place": 6,
+     "points": "95.88",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "final": 7
     },
     {
      "name": "Marketa Sukupova",
      "nation": "CZE",
-     "place": 10,
+     "place": 11,
      "points": "61.72",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "final": 11
     },
     {
      "name": "Michaela Vrastakova",
      "nation": "CZE",
-     "place": 4,
-     "points": "101.03",
+     "place": 5,
+     "points": "102.22",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "final": 4
     },
     {
      "name": "Sofiia Rymshyna",
      "nation": "UKR",
      "no": 9,
      "warmup": 2,
-     "place": 2,
-     "points": "109.87"
+     "place": 3,
+     "points": "109.87",
+     "final": 3
     },
     {
      "name": "Terezia Pocsova",
      "nation": "SVK",
-     "place": 8,
+     "place": 9,
      "points": "87.62",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "final": 9
     },
     {
      "name": "Valentina Andrianova",
      "nation": "GER",
-     "place": 7,
-     "points": "90.70",
+     "place": 8,
+     "points": "91.27",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "final": 8
     },
     {
      "name": "Алиса Двоеглазова",
      "nation": "RUS",
      "no": 10,
      "warmup": 2,
-     "place": 1,
-     "points": "132.92"
+     "place": 2,
+     "points": "134.11",
+     "final": 2
     },
     {
      "name": "Ксения Синицына",
      "nation": "RUS",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "140.89",
+     "final": 1
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
     "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG004.htm",
@@ -83959,9 +83975,46 @@
      "Alisa DVOEGLAZOVA": "Алиса Двоеглазова",
      "Kseniia SINITSYNA": "Ксения Синицына"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "facts": [
+    {
+     "who": "Sofiia Rymshyna",
+     "text": "Личный рекорд за ПП: 109.87 (был 93.11)",
+     "kind": "score"
+    },
+    {
+     "who": "Sofiia Rymshyna",
+     "text": "Личный рекорд по сумме: 167.95 (был 146.19)",
+     "kind": "score"
+    },
+    {
+     "who": "Ксения Синицына",
+     "text": "Отрыв от второго места — 21.66 балла",
+     "kind": "place"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Ксения Синицына",
+     "nation": "RUS",
+     "points": "213.98"
+    },
+    {
+     "place": 2,
+     "name": "Алиса Двоеглазова",
+     "nation": "RUS",
+     "points": "192.32"
+    },
+    {
+     "place": 3,
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "points": "167.95"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-rt",
@@ -138900,5 +138953,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "2a18c57f86137edb"
+ "rev": "7822628121244666"
 }
