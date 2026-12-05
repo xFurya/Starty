@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T20:18:05.884615+00:00",
+ "checked": "2026-12-05T20:26:05.364064+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85399,12 +85399,12 @@
     },
     {
      "place": 3,
-     "name": "Xavier Vauclin",
-     "nation": "FRA",
-     "points": "120.90"
+     "name": "Corey Circelli",
+     "nation": "ITA",
+     "points": "123.99"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Макар Николаев — 132.92\n2. Lev Vinokur — 127.49\n3. Xavier Vauclin — 120.90\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Макар Николаев — 132.92\n2. Lev Vinokur — 127.49\n3. Corey Circelli — 123.99\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Arlet Levandi",
@@ -85418,12 +85418,14 @@
      "nation": "ITA",
      "time": "23:16",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 3,
+     "points": "123.99"
     },
     {
      "name": "David Gouveia",
      "nation": "POR",
-     "place": 13,
+     "place": 14,
      "points": "78.70",
      "time": "21:37",
      "no": 5,
@@ -85432,7 +85434,7 @@
     {
      "name": "Davide Lewton Brain",
      "nation": "MON",
-     "place": 4,
+     "place": 5,
      "points": "118.47",
      "time": "22:23",
      "no": 10,
@@ -85441,7 +85443,7 @@
     {
      "name": "Guiu Oliver",
      "nation": "ESP",
-     "place": 8,
+     "place": 9,
      "points": "101.22",
      "time": "21:14",
      "no": 2,
@@ -85480,7 +85482,7 @@
     {
      "name": "Mikayel Salazaryan",
      "nation": "ARM",
-     "place": 10,
+     "place": 11,
      "points": "95.20",
      "time": "21:52",
      "no": 6,
@@ -85492,13 +85494,13 @@
      "time": "22:52",
      "no": 11,
      "warmup": 3,
-     "place": 7,
+     "place": 8,
      "points": "103.81"
     },
     {
      "name": "Noah Bodenstein",
      "nation": "SUI",
-     "place": 11,
+     "place": 12,
      "points": "87.37",
      "time": "21:06",
      "no": 1,
@@ -85507,7 +85509,7 @@
     {
      "name": "Oleg Melnikov",
      "nation": "KAZ",
-     "place": 12,
+     "place": 13,
      "points": "80.34",
      "time": "22:07",
      "no": 8,
@@ -85516,7 +85518,7 @@
     {
      "name": "Oliver Praetorius",
      "nation": "SWE",
-     "place": 9,
+     "place": 10,
      "points": "99.10",
      "time": "21:22",
      "no": 3,
@@ -85525,7 +85527,7 @@
     {
      "name": "Pablo Garcia",
      "nation": "ESP",
-     "place": 6,
+     "place": 7,
      "points": "108.82",
      "time": "21:30",
      "no": 4,
@@ -85541,7 +85543,7 @@
     {
      "name": "Raffaele Francesco Zich",
      "nation": "ITA",
-     "place": 5,
+     "place": 6,
      "points": "114.96",
      "time": "22:15",
      "no": 9,
@@ -85550,7 +85552,7 @@
     {
      "name": "Xavier Vauclin",
      "nation": "FRA",
-     "place": 3,
+     "place": 4,
      "points": "120.90",
      "time": "22:00",
      "no": 7,
@@ -139632,5 +139634,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "7d3cf7610f311f09"
+ "rev": "1948bb77f1d2ea55"
 }
