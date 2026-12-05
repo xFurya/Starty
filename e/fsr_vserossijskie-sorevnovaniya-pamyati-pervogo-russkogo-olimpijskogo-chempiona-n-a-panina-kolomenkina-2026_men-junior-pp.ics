@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-c
+ hempiona-n-a-panina-kolomenkina-2026:men-junior-pp@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261205T090000
+DTEND;TZID=Europe/Moscow:20261205T124500
+SUMMARY:Памяти Панина-Коломенкина — юноши П
+ П
+DESCRIPTION:Итог:\n1. Герман Ленков — 167.00\n2. Ники
+ та Малютин — 157.99\n3. Глеб Ковтун — 148.68\n\nИ
+ тог турнира:\n1. Герман Ленков — 253.47\n2. Ник
+ ита Малютин — 236.84\n3. Вадим Воронов — 231.73\
+ n\nПримечательное:\n• Никита Малютин — По
+ сле короткой программы — 7-е место\, в ито
+ ге — 2-е место\n• Герман Ленков — Отрыв о
+ т второго места — 16.63 балла\n\nНачало: 09:00 
+ МСК\nТрансляция: VK Видео
+LOCATION:СПб ГБУ ДО СШОР «Академия фигурного 
+ катания»\, Санкт-Петербург
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-pamy
+ ati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:me
+ n-junior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Памяти Панина-Коломенкина — юноши
+  ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

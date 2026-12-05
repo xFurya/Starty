@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-pge-warsaw-cup-2026:women-senior-pp@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261129T131000
+DTEND;TZID=Europe/Moscow:20261129T185500
+SUMMARY:CS PGE Warsaw Cup — женщины ПП
+DESCRIPTION:Итог:\n1. Olivia Lengyelova — 109.99\n2. Ekaterina Kurako
+ va — 106.76\n3. Julia van Dijk — 102.95\n\nИтог турнира:\n1
+ . Olivia Lengyelova — 173.16\n2. Ekaterina Kurakova — 171.16\n3. Julia
+  van Dijk — 155.20\n\nПримечательное:\n• Julia van Dijk 
+ — Личный рекорд за ПП: 102.95 (был 89.35)\n• Julia 
+ van Dijk — Личный рекорд по сумме: 155.20 (был 140
+ .49)\n• Julia van Dijk — После короткой программ
+ ы — 11-е место\, в итоге — 3-е место\n\nНачал
+ о: 13:10 МСК
+LOCATION:Warsaw\, Poland
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-pge-warsaw-cup-2026:women
+ -senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS PGE Warsaw Cup — женщины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

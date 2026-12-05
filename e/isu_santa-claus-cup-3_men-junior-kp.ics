@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:men-junior-kp@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261203T145700
+DTEND;TZID=Europe/Moscow:20261203T181700
+SUMMARY:Ice Classic — юноши КП
+DESCRIPTION:Итог:\n1. Ильяс Халиуллин — 82.90\n2. Ва
+ силий Бараховский — 69.68\n3. Kaan Sanal — 65.16\n\nП
+ римечательное:\n• Kaan Sanal — Личный рекорд 
+ за КП: 65.16 (был 62.13)\n\nРоссияне:\n• Павел Га
+ вдис — 8-й (разминка 2)\n• Ильяс Халиуллин 
+ — 19-й (разминка 4)\n• Василий Бараховский 
+ — 24-й (разминка 5)\n\nНачало: 14:57 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:men-junior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — юноши КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

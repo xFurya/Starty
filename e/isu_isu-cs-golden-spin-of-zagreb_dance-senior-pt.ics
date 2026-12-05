@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:dance-senior-pt@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261204T221500
+DTEND;TZID=Europe/Moscow:20261204T233500
+SUMMARY:CS Golden Spin of Zagreb — танцы ПТ
+DESCRIPTION:Итог:\n1. Oona Brown / Gage Brown — 112.00\n2. Marie-Jade
+  Lauriault / Romain le Gac — 110.63\n3. Милана Кузьмина / 
+ Дмитрий Студеникин — 104.59\n\nИтог турнира:
+ \n1. Oona Brown / Gage Brown — 187.43\n2. Marie-Jade Lauriault / Romain 
+ le Gac — 185.58\n3. Милана Кузьмина / Дмитрий Ст
+ уденикин — 175.38\n\nПримечательное:\n• Мила
+ на Кузьмина / Дмитрий Студеникин — Личны
+ й рекорд за ПТ: 104.59 (был 96.85)\n• Елизавета 
+ Шичина / Павел Дрозд — Личный рекорд за П
+ Т: 98.83 (был 95.79)\n• Милана Кузьмина / Дмитри
+ й Студеникин — Личный рекорд по сумме: 175
+ .38 (был 157.29)\n• Елизавета Шичина / Павел Др
+ озд — Личный рекорд по сумме: 164.30 (был 162.6
+ 9)\n\nРоссияне:\n• Анна Щербакова / Егор Гон
+ чаров — 2-й\n• Елизавета Шичина / Павел Др
+ озд — 4-й\n• Милана Кузьмина / Дмитрий Сту
+ деникин — 7-й\n\nНачало: 22:15 МСК\nТрансляци
+ я: Ice-Stars.TV
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:dan
+ ce-senior-pt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

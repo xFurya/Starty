@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:women-senior-kp@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261204T154500
+DTEND;TZID=Europe/Moscow:20261204T200000
+SUMMARY:CS Golden Spin of Zagreb — женщины КП
+DESCRIPTION:Итог:\n1. Анна Фролова — 67.31\n2. Камил
+ ла Нелюбова — 63.73\n3. Olga Mikutina — 62.53\n\nПриме
+ чательное:\n• Камилла Нелюбова — Тройно
+ й аксель\n\nРоссияне:\n• Анна Фролова — 16:0
+ 4\n• Камилла Нелюбова — 18:36\n\nНачало: 15:45 М
+ СК\nТрансляция: Ice-Stars.TV
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:wom
+ en-senior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — женщины КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

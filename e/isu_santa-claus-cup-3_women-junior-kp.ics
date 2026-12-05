@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:women-junior-kp@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261202T173800
+DTEND;TZID=Europe/Moscow:20261202T213800
+SUMMARY:Ice Classic — девушки КП
+DESCRIPTION:Итог:\n1. Виктория Стрельцова — 73.83\n
+ 2. Варвара Стахович — 71.27\n3. Ярослава Княз
+ ева — 65.85\n\nПримечательное:\n• Виктория С
+ трельцова — Тройной аксель\n• Варвара С
+ тахович — Личный рекорд за КП: 71.27 (был 61.0
+ 1)\n• Весь пьедестал — россияне и белорус
+ ы\n\nРоссияне:\n• Виктория Стрельцова — 12-
+ й\n• Ярослава Князева — 20-й\n• Варвара Ст
+ ахович — 24-й\n\nНачало: 17:38 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:women-junior-k
+ p
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — девушки КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

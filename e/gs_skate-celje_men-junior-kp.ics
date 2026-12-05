@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gs:skate-celje:men-junior-kp@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261128T165800
+DTEND;TZID=Europe/Moscow:20261128T172800
+SUMMARY:Skate Celje — юноши КП
+DESCRIPTION:Итог:\n1. Jakub Tykal — 72.06\n2. Jan Vrsek — 53.80\n3.
+  Marian Klus — 52.86\n\nПримечательное:\n• Jakub Tykal 
+ — Личный рекорд за КП: 72.06 (был 58.95)\n\nНача
+ ло: 16:58 МСК
+LOCATION:Celje\, Slovenia
+URL:https://xfurya.github.io/Starty/#e=gs:skate-celje:men-junior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Skate Celje — юноши КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

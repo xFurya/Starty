@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:women-senior-kp@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261203T181500
+DTEND;TZID=Europe/Moscow:20261203T194000
+SUMMARY:Ice Classic — женщины КП
+DESCRIPTION:Итог:\n1. Ксения Синицына — 73.09\n2. Ал
+ иса Двоеглазова — 58.21\n3. Sofiia Rymshyna — 58.08\n\n
+ Примечательное:\n• Sofiia Rymshyna — Личный рек
+ орд за КП: 58.08 (был 53.08)\n\nРоссияне:\n• Алис
+ а Двоеглазова — 2-й (разминка 1)\n• Ксения 
+ Синицына — 3-й (разминка 1)\n\nНачало: 18:15 МС
+ К
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:women-senior-k
+ p
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — женщины КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

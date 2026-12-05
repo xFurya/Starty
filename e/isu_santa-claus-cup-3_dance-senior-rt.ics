@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:dance-senior-rt@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261205T212700
+DTEND;TZID=Europe/Moscow:20261205T235700
+SUMMARY:Ice Classic — танцы РТ
+DESCRIPTION:Итог:\n1. Iryna Pidgaina / Artem Koval — 74.46\n2. Ека
+ терина Андреева / Дмитрий Блинов — 69.45\n3. 
+ Zixi Xiao / Linghao He — 64.98\n\nПримечательное:\n• Iry
+ na Pidgaina / Artem Koval — Личный рекорд за РТ: 74.46 (
+ был 69.38)\n• Zixi Xiao / Linghao He — Личный рекорд з
+ а РТ: 64.98 (был 62.48)\n\nРоссияне:\n• Анна Коло
+ менская / Артём Фролов — 5-й (разминка 2)\n
+ • Екатерина Андреева / Дмитрий Блинов — 
+ 9-й (разминка 3)\n\nНачало: 21:27 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:dance-senior-r
+ t
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — танцы РТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

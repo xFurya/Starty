@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-c
+ hempiona-n-a-panina-kolomenkina-2026:pairs-junior-pp@starty
+DTSTAMP:20261205T221241Z
+DTSTART;TZID=Europe/Moscow:20261204T174500
+DTEND;TZID=Europe/Moscow:20261204T184000
+SUMMARY:Памяти Панина-Коломенкина — юниорск
+ ие пары ПП
+DESCRIPTION:Итог:\n1. Дарья Самохвалова / Роман Р
+ оманычев — 105.15\n2. Мария Карпанова / Артем
+  Устинов — 101.32\n3. Анастасия Иванкевич / Г
+ еоргий Павловский — 96.60\n\nИтог турнира:\n1
+ . Дарья Самохвалова / Роман Романычев — 16
+ 5.70\n2. Мария Карпанова / Артем Устинов — 158
+ .04\n3. Анастасия Иванкевич / Георгий Павло
+ вский — 154.46\n\nНачало: 17:45 МСК\nТрансляция:
+  VK Видео
+LOCATION:СПб ГБУ ДО СШОР «Академия фигурного 
+ катания»\, Санкт-Петербург
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-pamy
+ ati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pa
+ irs-junior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Памяти Панина-Коломенкина — юниор
+ ские пары ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
