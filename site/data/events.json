@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T21:46:48+03:00",
- "checked": "2026-12-05T19:10:06.030178+00:00",
+ "checked": "2026-12-05T19:18:04.803000+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85536,7 +85536,7 @@
     {
      "name": "David Gouveia",
      "nation": "POR",
-     "place": 7,
+     "place": 8,
      "points": "78.70",
      "time": "21:37",
      "no": 5,
@@ -85616,7 +85616,9 @@
      "nation": "KAZ",
      "time": "22:07",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 7,
+     "points": "80.34"
     },
     {
      "name": "Oliver Praetorius",
@@ -139729,5 +139731,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "00b0ee7c4708fe2d"
+ "rev": "c73ac05c823efbc0"
 }
