@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T20:10:04.936214+00:00",
+ "checked": "2026-12-05T20:14:05.200997+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85622,7 +85622,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "63.42"
     },
     {
@@ -85630,7 +85630,7 @@
      "nation": "BLR",
      "no": 9,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "69.45"
     }
    ],
@@ -85657,31 +85657,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Iryna Pidgaina / Artem Koval",
+     "nation": "UKR",
+     "points": "74.46"
+    },
+    {
+     "place": 2,
      "name": "Екатерина Андреева / Дмитрий Блинов",
      "nation": "BLR",
      "points": "69.45"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Lara Luft / Ilias Fourati",
      "nation": "HUN",
      "points": "64.14"
-    },
-    {
-     "place": 3,
-     "name": "Zofia Grzegorzewska / Oleg Muratov",
-     "nation": "POL",
-     "points": "63.83"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Екатерина Андреева / Дмитрий Блинов — 69.45\n2. Lara Luft / Ilias Fourati — 64.14\n3. Zofia Grzegorzewska / Oleg Muratov — 63.83\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
+   "desc": "Промежуточные итоги:\n1. Iryna Pidgaina / Artem Koval — 74.46\n2. Екатерина Андреева / Дмитрий Блинов — 69.45\n3. Lara Luft / Ilias Fourati — 64.14\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
    "field": [
     {
      "name": "Zofia Grzegorzewska / Oleg Muratov",
      "nation": "POL",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "63.83"
     },
     {
@@ -85689,7 +85689,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "42.57"
     },
     {
@@ -85697,7 +85697,7 @@
      "nation": "BEL",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "63.79"
     },
     {
@@ -85705,7 +85705,7 @@
      "nation": "GRE",
      "no": 4,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "46.91"
     },
     {
@@ -85713,7 +85713,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "63.42"
     },
     {
@@ -85721,7 +85721,7 @@
      "nation": "AZE",
      "no": 6,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "54.31"
     },
     {
@@ -85729,7 +85729,7 @@
      "nation": "CHN",
      "no": 7,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "63.17"
     },
     {
@@ -85754,14 +85754,16 @@
      "name": "Iryna Pidgaina / Artem Koval",
      "nation": "UKR",
      "no": 11,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "74.46"
     },
     {
      "name": "Lara Luft / Ilias Fourati",
      "nation": "HUN",
      "no": 10,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "64.14"
     },
     {
@@ -85769,7 +85771,7 @@
      "nation": "SWE",
      "no": 8,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "35.56"
     },
     {
@@ -85795,7 +85797,7 @@
      "nation": "BLR",
      "no": 9,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "69.45"
     }
    ],
@@ -139626,5 +139628,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "46c188e9b7d78d7f"
+ "rev": "1522f307cb7fc891"
 }
