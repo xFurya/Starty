@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T12:05:41+03:00",
- "checked": "2026-12-05T09:45:32.957269+00:00",
+ "checked": "2026-12-05T09:49:33.451995+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83717,7 +83717,7 @@
     "Ксения Синицына"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Andrea Montesinos Cantu — 103.42\n2. Valentina Andrianova — 91.27\n3. Anna Elizabeth Grekul — 83.97\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Andrea Montesinos Cantu — 103.42\n2. Valentina Andrianova — 91.27\n3. Terezia Pocsova — 87.62\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
    "field": [
     {
      "name": "Andrea Montesinos Cantu",
@@ -83732,7 +83732,7 @@
      "nation": "GER",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "83.97"
     },
     {
@@ -83752,7 +83752,7 @@
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "61.72"
     },
     {
@@ -83771,7 +83771,9 @@
      "name": "Terezia Pocsova",
      "nation": "SVK",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "87.62"
     },
     {
      "name": "Valentina Andrianova",
@@ -83830,9 +83832,9 @@
     },
     {
      "place": 3,
-     "name": "Anna Elizabeth Grekul",
-     "nation": "GER",
-     "points": "83.97"
+     "name": "Terezia Pocsova",
+     "nation": "SVK",
+     "points": "87.62"
     }
    ],
    "provisional": true
@@ -83861,7 +83863,7 @@
      "url": "https://vkvideo.ru/video-78970490_456241338"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Елизавета Пасечник / Дарио Чиризано — 78.38\n\nНачало: 12:30 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Елизавета Пасечник / Дарио Чиризано — 78.38\n2. Диана Арнет / Мирон Суслов — 57.42\n\nНачало: 12:30 МСК\nТрансляция: VK Видео",
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG009.HTM",
@@ -83877,6 +83879,12 @@
      "name": "Елизавета Пасечник / Дарио Чиризано",
      "nation": "МСК",
      "points": "78.38"
+    },
+    {
+     "place": 2,
+     "name": "Диана Арнет / Мирон Суслов",
+     "nation": "СПБ",
+     "points": "57.42"
     }
    ],
    "provisional": true
@@ -138274,5 +138282,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "5e45ab1ca76ded9e"
+ "rev": "1c64df8c8cc7de8c"
 }
