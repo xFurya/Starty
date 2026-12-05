@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T12:05:41+03:00",
- "checked": "2026-12-05T09:41:33.553442+00:00",
+ "checked": "2026-12-05T09:45:32.957269+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83861,7 +83861,7 @@
      "url": "https://vkvideo.ru/video-78970490_456241338"
     }
    ],
-   "desc": "Начало: 12:30 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Елизавета Пасечник / Дарио Чиризано — 78.38\n\nНачало: 12:30 МСК\nТрансляция: VK Видео",
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG009.HTM",
@@ -83870,7 +83870,16 @@
     "names": {},
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Елизавета Пасечник / Дарио Чиризано",
+     "nation": "МСК",
+     "points": "78.38"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-senior-kp",
@@ -138265,5 +138274,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "22f24c69b0f361dc"
+ "rev": "5e45ab1ca76ded9e"
 }
