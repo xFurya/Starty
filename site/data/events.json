@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T20:46:05.257961+00:00",
+ "checked": "2026-12-05T20:50:05.306096+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85387,31 +85387,33 @@
    "podium": [
     {
      "place": 1,
+     "name": "Arlet Levandi",
+     "nation": "EST",
+     "points": "156.63"
+    },
+    {
+     "place": 2,
      "name": "Lucas Broussard",
      "nation": "USA",
      "points": "138.03"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Макар Николаев",
      "nation": "GEO",
      "points": "132.92"
-    },
-    {
-     "place": 3,
-     "name": "Lev Vinokur",
-     "nation": "ISR",
-     "points": "127.49"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Lucas Broussard — 138.03\n2. Макар Николаев — 132.92\n3. Lev Vinokur — 127.49\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Arlet Levandi — 156.63\n2. Lucas Broussard — 138.03\n3. Макар Николаев — 132.92\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Arlet Levandi",
      "nation": "EST",
      "time": "23:38",
      "no": 16,
-     "warmup": 4
+     "warmup": 4,
+     "place": 1,
+     "points": "156.63"
     },
     {
      "name": "Corey Circelli",
@@ -85419,13 +85421,13 @@
      "time": "23:16",
      "no": 14,
      "warmup": 3,
-     "place": 4,
+     "place": 5,
      "points": "123.99"
     },
     {
      "name": "David Gouveia",
      "nation": "POR",
-     "place": 15,
+     "place": 16,
      "points": "78.70",
      "time": "21:37",
      "no": 5,
@@ -85434,7 +85436,7 @@
     {
      "name": "Davide Lewton Brain",
      "nation": "MON",
-     "place": 6,
+     "place": 7,
      "points": "118.47",
      "time": "22:23",
      "no": 10,
@@ -85443,7 +85445,7 @@
     {
      "name": "Guiu Oliver",
      "nation": "ESP",
-     "place": 10,
+     "place": 11,
      "points": "101.22",
      "time": "21:14",
      "no": 2,
@@ -85455,7 +85457,7 @@
      "time": "23:08",
      "no": 13,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "127.49"
     },
     {
@@ -85464,7 +85466,7 @@
      "time": "23:24",
      "no": 15,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "138.03"
     },
     {
@@ -85484,7 +85486,7 @@
     {
      "name": "Mikayel Salazaryan",
      "nation": "ARM",
-     "place": 12,
+     "place": 13,
      "points": "95.20",
      "time": "21:52",
      "no": 6,
@@ -85496,13 +85498,13 @@
      "time": "22:52",
      "no": 11,
      "warmup": 3,
-     "place": 9,
+     "place": 10,
      "points": "103.81"
     },
     {
      "name": "Noah Bodenstein",
      "nation": "SUI",
-     "place": 13,
+     "place": 14,
      "points": "87.37",
      "time": "21:06",
      "no": 1,
@@ -85511,7 +85513,7 @@
     {
      "name": "Oleg Melnikov",
      "nation": "KAZ",
-     "place": 14,
+     "place": 15,
      "points": "80.34",
      "time": "22:07",
      "no": 8,
@@ -85520,7 +85522,7 @@
     {
      "name": "Oliver Praetorius",
      "nation": "SWE",
-     "place": 11,
+     "place": 12,
      "points": "99.10",
      "time": "21:22",
      "no": 3,
@@ -85529,7 +85531,7 @@
     {
      "name": "Pablo Garcia",
      "nation": "ESP",
-     "place": 8,
+     "place": 9,
      "points": "108.82",
      "time": "21:30",
      "no": 4,
@@ -85545,7 +85547,7 @@
     {
      "name": "Raffaele Francesco Zich",
      "nation": "ITA",
-     "place": 7,
+     "place": 8,
      "points": "114.96",
      "time": "22:15",
      "no": 9,
@@ -85554,7 +85556,7 @@
     {
      "name": "Xavier Vauclin",
      "nation": "FRA",
-     "place": 5,
+     "place": 6,
      "points": "120.90",
      "time": "22:00",
      "no": 7,
@@ -85566,7 +85568,7 @@
      "time": "23:00",
      "no": 12,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "132.92"
     },
     {
@@ -139642,5 +139644,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "f7e970ff479c4cf9"
+ "rev": "7adb9d04824f2718"
 }
