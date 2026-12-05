@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T14:14:12+03:00",
- "checked": "2026-12-05T14:05:33.413883+00:00",
+ "checked": "2026-12-05T14:13:32.690730+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84273,13 +84273,15 @@
     {
      "name": "Диана Евлахина",
      "nation": "ИВН",
-     "no": 24
+     "no": 24,
+     "place": 23,
+     "points": "51.43"
     },
     {
      "name": "Екатерина Гайдукова",
      "nation": "КРС",
      "no": 9,
-     "place": 23,
+     "place": 24,
      "points": "36.17"
     },
     {
@@ -138995,5 +138997,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "b9612e4bc60f061d"
+ "rev": "ed5b0b65eba27d8a"
 }
