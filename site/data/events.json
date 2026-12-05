@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T00:10:43+03:00",
- "checked": "2026-12-06T00:10:43+03:00",
+ "generated": "2026-12-06T01:12:41+03:00",
+ "checked": "2026-12-06T01:12:41+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -81853,13 +81853,6 @@
     "Камилла Нелюбова"
    ],
    "src": "https://www.croskate.hr/cscro2026/index.htm",
-   "watch": [
-    {
-     "name": "Ice-Stars.TV",
-     "url": "https://ice-stars.tv/golden-spin",
-     "note": "Платно"
-    }
-   ],
    "podium": [
     {
      "place": 1,
@@ -82187,6 +82180,13 @@
      "kind": "element",
      "text": "Тройной аксель",
      "who": "Камилла Нелюбова"
+    }
+   ],
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
     }
    ],
    "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
@@ -83023,13 +83023,6 @@
     "Таисия Щербинина / Артём Петров"
    ],
    "src": "https://www.croskate.hr/cscro2026/index.htm",
-   "watch": [
-    {
-     "name": "Ice-Stars.TV",
-     "url": "https://ice-stars.tv/golden-spin",
-     "note": "Платно"
-    }
-   ],
    "podium": [
     {
      "place": 1,
@@ -83182,6 +83175,13 @@
      "who": "Debora Anna Cohen / Lukas Vochozka"
     }
    ],
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
    "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
@@ -83240,13 +83240,6 @@
     "Милана Кузьмина / Дмитрий Студеникин"
    ],
    "src": "https://www.croskate.hr/cscro2026/index.htm",
-   "watch": [
-    {
-     "name": "Ice-Stars.TV",
-     "url": "https://ice-stars.tv/golden-spin",
-     "note": "Платно"
-    }
-   ],
    "podium": [
     {
      "place": 1,
@@ -83409,6 +83402,13 @@
      "kind": "score",
      "text": "Личный рекорд по сумме: 164.30 (был 162.69)",
      "who": "Елизавета Шичина / Павел Дрозд"
+    }
+   ],
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
     }
    ],
    "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
@@ -84511,13 +84511,6 @@
     "Камилла Нелюбова"
    ],
    "src": "https://www.croskate.hr/cscro2026/index.htm",
-   "watch": [
-    {
-     "name": "Ice-Stars.TV",
-     "url": "https://ice-stars.tv/golden-spin",
-     "note": "Платно"
-    }
-   ],
    "podium": [
     {
      "place": 1,
@@ -84900,6 +84893,13 @@
      "kind": "score",
      "text": "Личный рекорд по сумме: 207.60 (был 201.34)",
      "who": "Камилла Нелюбова"
+    }
+   ],
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
     }
    ],
    "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
@@ -85451,7 +85451,7 @@
    "seg": "ПП",
    "title": "CS Golden Spin of Zagreb — мужчины ПП",
    "start": "2026-12-05T21:00:00+03:00",
-   "end": "2026-12-06T00:17:00+03:00",
+   "end": "2026-12-06T00:15:00+03:00",
    "venue": "Zagreb, Croatia",
    "intl": true,
    "broadcast": [
@@ -85461,11 +85461,12 @@
     {
      "name": "Николай Угожаев",
      "nation": "RUS",
+     "no": 18,
+     "warmup": 4,
      "place": 4,
      "points": "149.59",
-     "time": "23:54",
-     "no": 18,
-     "warmup": 4
+     "final": 4,
+     "time": "23:54"
     }
    ],
    "athletes": [
@@ -85491,13 +85492,6 @@
     "Николай Угожаев"
    ],
    "src": "https://www.croskate.hr/cscro2026/index.htm",
-   "watch": [
-    {
-     "name": "Ice-Stars.TV",
-     "url": "https://ice-stars.tv/golden-spin",
-     "note": "Платно"
-    }
-   ],
    "podium": [
     {
      "place": 1,
@@ -85516,262 +85510,6 @@
      "name": "Maksim Varakin",
      "nation": "CRO",
      "points": "152.10"
-    }
-   ],
-   "desc": "Промежуточные итоги:\n1. Arlet Levandi — 156.63\n2. Lukas Britschgi — 153.42\n3. Maksim Varakin — 152.10\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
-   "field": [
-    {
-     "name": "Arlet Levandi",
-     "nation": "EST",
-     "place": 1,
-     "points": "156.63",
-     "time": "23:38",
-     "no": 16,
-     "warmup": 4
-    },
-    {
-     "name": "Corey Circelli",
-     "nation": "ITA",
-     "place": 9,
-     "points": "123.99",
-     "time": "23:16",
-     "no": 14,
-     "warmup": 3
-    },
-    {
-     "name": "David Gouveia",
-     "nation": "POR",
-     "place": 20,
-     "points": "78.70",
-     "time": "21:37",
-     "no": 5,
-     "warmup": 1,
-     "final": 19
-    },
-    {
-     "name": "Davide Lewton Brain",
-     "nation": "MON",
-     "place": 11,
-     "points": "118.47",
-     "time": "22:23",
-     "no": 10,
-     "warmup": 2,
-     "final": 10
-    },
-    {
-     "name": "Guiu Oliver",
-     "nation": "ESP",
-     "place": 15,
-     "points": "101.22",
-     "time": "21:14",
-     "no": 2,
-     "warmup": 1,
-     "final": 17
-    },
-    {
-     "name": "Lev Vinokur",
-     "nation": "ISR",
-     "place": 8,
-     "points": "127.49",
-     "time": "23:08",
-     "no": 13,
-     "warmup": 3
-    },
-    {
-     "name": "Lucas Broussard",
-     "nation": "USA",
-     "place": 6,
-     "points": "138.03",
-     "time": "23:24",
-     "no": 15,
-     "warmup": 3
-    },
-    {
-     "name": "Lukas Britschgi",
-     "nation": "SUI",
-     "place": 2,
-     "points": "153.42",
-     "time": "00:09",
-     "no": 20,
-     "warmup": 4,
-     "place": 2,
-     "points": "153.42",
-     "final": 1
-    },
-    {
-     "name": "Maksim Varakin",
-     "nation": "CRO",
-     "place": 3,
-     "points": "152.10",
-     "time": "23:46",
-     "no": 17,
-     "warmup": 4
-    },
-    {
-     "name": "Mikayel Salazaryan",
-     "nation": "ARM",
-     "place": 17,
-     "points": "95.20",
-     "time": "21:52",
-     "no": 6,
-     "warmup": 2,
-     "final": 15
-    },
-    {
-     "name": "Nico Steffen",
-     "nation": "SUI",
-     "place": 14,
-     "points": "103.81",
-     "time": "22:52",
-     "no": 11,
-     "warmup": 3
-    },
-    {
-     "name": "Noah Bodenstein",
-     "nation": "SUI",
-     "place": 18,
-     "points": "87.37",
-     "time": "21:06",
-     "no": 1,
-     "warmup": 1,
-     "final": 20
-    },
-    {
-     "name": "Oleg Melnikov",
-     "nation": "KAZ",
-     "place": 19,
-     "points": "80.34",
-     "time": "22:07",
-     "no": 8,
-     "warmup": 2,
-     "final": 18
-    },
-    {
-     "name": "Oliver Praetorius",
-     "nation": "SWE",
-     "place": 16,
-     "points": "99.10",
-     "time": "21:22",
-     "no": 3,
-     "warmup": 1,
-     "final": 16
-    },
-    {
-     "name": "Pablo Garcia",
-     "nation": "ESP",
-     "place": 13,
-     "points": "108.82",
-     "time": "21:30",
-     "no": 4,
-     "warmup": 1,
-     "final": 14
-    },
-    {
-     "name": "Patrick Blackwell",
-     "nation": "USA",
-     "place": 5,
-     "points": "146.72",
-     "time": "00:02",
-     "no": 19,
-     "warmup": 4,
-     "place": 5,
-     "points": "146.72",
-     "final": 5
-    },
-    {
-     "name": "Raffaele Francesco Zich",
-     "nation": "ITA",
-     "place": 12,
-     "points": "114.96",
-     "time": "22:15",
-     "no": 9,
-     "warmup": 2,
-     "final": 12
-    },
-    {
-     "name": "Xavier Vauclin",
-     "nation": "FRA",
-     "place": 10,
-     "points": "120.90",
-     "time": "22:00",
-     "no": 7,
-     "warmup": 2,
-     "final": 11
-    },
-    {
-     "name": "Макар Николаев",
-     "nation": "GEO",
-     "place": 7,
-     "points": "132.92",
-     "time": "23:00",
-     "no": 12,
-     "warmup": 3
-    },
-    {
-     "name": "Николай Угожаев",
-     "nation": "RUS",
-     "place": 4,
-     "points": "149.59",
-     "time": "23:54",
-     "no": 18,
-     "warmup": 4
-    }
-   ],
-   "live": {
-    "idx": "https://www.croskate.hr/cscro2026/index.htm",
-    "seg": "https://www.croskate.hr/cscro2026/SEG002.htm",
-    "cat": "https://www.croskate.hr/cscro2026/CAT001RS.htm",
-    "first": "https://www.croskate.hr/cscro2026/SEG001.htm",
-    "names": {
-     "Lukas BRITSCHGI": "Lukas Britschgi",
-     "Arlet LEVANDI": "Arlet Levandi",
-     "Maksim VARAKIN": "Maksim Varakin",
-     "Nikolai UGOZHAEV": "Николай Угожаев",
-     "Patrick BLACKWELL": "Patrick Blackwell",
-     "Lucas BROUSSARD": "Lucas Broussard",
-     "Makar NIKOLAEV": "Макар Николаев",
-     "Lev VINOKUR": "Lev Vinokur",
-     "Corey CIRCELLI": "Corey Circelli",
-     "Davide LEWTON BRAIN": "Davide Lewton Brain",
-     "Xavier VAUCLIN": "Xavier Vauclin",
-     "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
-     "Nico STEFFEN": "Nico Steffen",
-     "Pablo GARCIA": "Pablo Garcia",
-     "Mikayel SALAZARYAN": "Mikayel Salazaryan",
-     "Oliver PRAETORIUS": "Oliver Praetorius",
-     "Guiu OLIVER": "Guiu Oliver",
-     "Oleg MELNIKOV": "Oleg Melnikov",
-     "David GOUVEIA": "David Gouveia",
-     "Noah BODENSTEIN": "Noah Bodenstein"
-    },
-    "basis": "judges"
-   },
-   "proto": "isu_isu-cs-golden-spin-of-zagreb.json",
-   "facts": [
-    {
-     "who": "Arlet Levandi",
-     "text": "Личный рекорд за ПП: 156.63 (был 152.47)",
-     "kind": "score"
-    },
-    {
-     "who": "Maksim Varakin",
-     "text": "Личный рекорд за ПП: 152.10 (был 134.23)",
-     "kind": "score"
-    },
-    {
-     "who": "Arlet Levandi",
-     "text": "Личный рекорд по сумме: 235.65 (был 228.52)",
-     "kind": "score"
-    },
-    {
-     "who": "Maksim Varakin",
-     "text": "Личный рекорд по сумме: 232.24 (был 202.89)",
-     "kind": "score"
-    },
-    {
-     "who": "Arlet Levandi",
-     "text": "После короткой программы — 5-е место, в итоге — 2-е место",
-     "kind": "place"
     }
    ],
    "total": [
@@ -85793,7 +85531,274 @@
      "nation": "CRO",
      "points": "232.24"
     }
-   ]
+   ],
+   "desc": "Итог:\n1. Arlet Levandi — 156.63\n2. Lukas Britschgi — 153.42\n3. Maksim Varakin — 152.10\n\nИтог турнира:\n1. Lukas Britschgi — 244.65\n2. Arlet Levandi — 235.65\n3. Maksim Varakin — 232.24\n\nПримечательное:\n• Arlet Levandi — Личный рекорд за ПП: 156.63 (был 152.47)\n• Maksim Varakin — Личный рекорд за ПП: 152.10 (был 134.23)\n• Arlet Levandi — Личный рекорд по сумме: 235.65 (был 228.52)\n• Maksim Varakin — Личный рекорд по сумме: 232.24 (был 202.89)\n• Arlet Levandi — После короткой программы — 5-е место, в итоге — 2-е место\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "field": [
+    {
+     "name": "Noah Bodenstein",
+     "nation": "SUI",
+     "no": 1,
+     "warmup": 1,
+     "place": 18,
+     "points": "87.37",
+     "final": 20,
+     "time": "21:06"
+    },
+    {
+     "name": "Guiu Oliver",
+     "nation": "ESP",
+     "no": 2,
+     "warmup": 1,
+     "place": 15,
+     "points": "101.22",
+     "final": 17,
+     "time": "21:14"
+    },
+    {
+     "name": "Oliver Praetorius",
+     "nation": "SWE",
+     "no": 3,
+     "warmup": 1,
+     "place": 16,
+     "points": "99.10",
+     "final": 16,
+     "time": "21:22"
+    },
+    {
+     "name": "Pablo Garcia",
+     "nation": "ESP",
+     "no": 4,
+     "warmup": 1,
+     "place": 13,
+     "points": "108.82",
+     "final": 14,
+     "time": "21:30"
+    },
+    {
+     "name": "David Gouveia",
+     "nation": "POR",
+     "no": 5,
+     "warmup": 1,
+     "place": 20,
+     "points": "78.70",
+     "final": 19,
+     "time": "21:37"
+    },
+    {
+     "name": "Mikayel Salazaryan",
+     "nation": "ARM",
+     "no": 6,
+     "warmup": 2,
+     "place": 17,
+     "points": "95.20",
+     "final": 15,
+     "time": "21:52"
+    },
+    {
+     "name": "Xavier Vauclin",
+     "nation": "FRA",
+     "no": 7,
+     "warmup": 2,
+     "place": 10,
+     "points": "120.90",
+     "final": 11,
+     "time": "22:00"
+    },
+    {
+     "name": "Oleg Melnikov",
+     "nation": "KAZ",
+     "no": 8,
+     "warmup": 2,
+     "place": 19,
+     "points": "80.34",
+     "final": 18,
+     "time": "22:07"
+    },
+    {
+     "name": "Raffaele Francesco Zich",
+     "nation": "ITA",
+     "no": 9,
+     "warmup": 2,
+     "place": 12,
+     "points": "114.96",
+     "final": 12,
+     "time": "22:15"
+    },
+    {
+     "name": "Davide Lewton Brain",
+     "nation": "MON",
+     "no": 10,
+     "warmup": 2,
+     "place": 11,
+     "points": "118.47",
+     "final": 10,
+     "time": "22:23"
+    },
+    {
+     "name": "Nico Steffen",
+     "nation": "SUI",
+     "no": 11,
+     "warmup": 3,
+     "place": 14,
+     "points": "103.81",
+     "final": 13,
+     "time": "22:52"
+    },
+    {
+     "name": "Макар Николаев",
+     "nation": "GEO",
+     "no": 12,
+     "warmup": 3,
+     "place": 7,
+     "points": "132.92",
+     "final": 7,
+     "time": "23:00"
+    },
+    {
+     "name": "Lev Vinokur",
+     "nation": "ISR",
+     "no": 13,
+     "warmup": 3,
+     "place": 8,
+     "points": "127.49",
+     "final": 8,
+     "time": "23:08"
+    },
+    {
+     "name": "Corey Circelli",
+     "nation": "ITA",
+     "no": 14,
+     "warmup": 3,
+     "place": 9,
+     "points": "123.99",
+     "final": 9,
+     "time": "23:16"
+    },
+    {
+     "name": "Lucas Broussard",
+     "nation": "USA",
+     "no": 15,
+     "warmup": 3,
+     "place": 6,
+     "points": "138.03",
+     "final": 6,
+     "time": "23:24"
+    },
+    {
+     "name": "Arlet Levandi",
+     "nation": "EST",
+     "no": 16,
+     "warmup": 4,
+     "place": 1,
+     "points": "156.63",
+     "final": 2,
+     "time": "23:38"
+    },
+    {
+     "name": "Maksim Varakin",
+     "nation": "CRO",
+     "no": 17,
+     "warmup": 4,
+     "place": 3,
+     "points": "152.10",
+     "final": 3,
+     "time": "23:46"
+    },
+    {
+     "name": "Николай Угожаев",
+     "nation": "RUS",
+     "no": 18,
+     "warmup": 4,
+     "place": 4,
+     "points": "149.59",
+     "final": 4,
+     "time": "23:54"
+    },
+    {
+     "name": "Patrick Blackwell",
+     "nation": "USA",
+     "no": 19,
+     "warmup": 4,
+     "place": 5,
+     "points": "146.72",
+     "final": 5,
+     "time": "00:02"
+    },
+    {
+     "name": "Lukas Britschgi",
+     "nation": "SUI",
+     "no": 20,
+     "warmup": 4,
+     "place": 2,
+     "points": "153.42",
+     "final": 1,
+     "time": "00:09"
+    }
+   ],
+   "live": {
+    "idx": "https://www.croskate.hr/cscro2026/index.htm",
+    "seg": "https://www.croskate.hr/cscro2026/SEG002.htm",
+    "cat": "https://www.croskate.hr/cscro2026/CAT001RS.htm",
+    "first": "https://www.croskate.hr/cscro2026/SEG001.htm",
+    "names": {
+     "Arlet LEVANDI": "Arlet Levandi",
+     "Lukas BRITSCHGI": "Lukas Britschgi",
+     "Maksim VARAKIN": "Maksim Varakin",
+     "Nikolai UGOZHAEV": "Николай Угожаев",
+     "Patrick BLACKWELL": "Patrick Blackwell",
+     "Lucas BROUSSARD": "Lucas Broussard",
+     "Makar NIKOLAEV": "Макар Николаев",
+     "Lev VINOKUR": "Lev Vinokur",
+     "Corey CIRCELLI": "Corey Circelli",
+     "Xavier VAUCLIN": "Xavier Vauclin",
+     "Davide LEWTON BRAIN": "Davide Lewton Brain",
+     "Raffaele Francesco ZICH": "Raffaele Francesco Zich",
+     "Pablo GARCIA": "Pablo Garcia",
+     "Nico STEFFEN": "Nico Steffen",
+     "Guiu OLIVER": "Guiu Oliver",
+     "Oliver PRAETORIUS": "Oliver Praetorius",
+     "Mikayel SALAZARYAN": "Mikayel Salazaryan",
+     "Noah BODENSTEIN": "Noah Bodenstein",
+     "Oleg MELNIKOV": "Oleg Melnikov",
+     "David GOUVEIA": "David Gouveia"
+    },
+    "basis": "judges"
+   },
+   "facts": [
+    {
+     "kind": "place",
+     "text": "После короткой программы — 5-е место, в итоге — 2-е место",
+     "who": "Arlet Levandi"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд за ПП: 156.63 (был 152.47)",
+     "who": "Arlet Levandi"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд за ПП: 152.10 (был 134.23)",
+     "who": "Maksim Varakin"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд по сумме: 235.65 (был 228.52)",
+     "who": "Arlet Levandi"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд по сумме: 232.24 (был 202.89)",
+     "who": "Maksim Varakin"
+    }
+   ],
+   "watch": [
+    {
+     "name": "Ice-Stars.TV",
+     "url": "https://ice-stars.tv/golden-spin",
+     "note": "Платно"
+    }
+   ],
+   "proto": "isu_isu-cs-golden-spin-of-zagreb.json"
   },
   {
    "id": "isu:santa-claus-cup-3:dance-senior-rt",
@@ -87732,7 +87737,7 @@
    "seg": "КП",
    "title": "Мордовские узоры — девушки КП",
    "start": "2026-12-11T14:30:00+03:00",
-   "end": "2026-12-11T20:05:00+03:00",
+   "end": "2026-12-11T18:45:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -88125,7 +88130,7 @@
    "seg": "КП",
    "title": "Мордовские узоры — женщины КП",
    "start": "2026-12-11T19:00:00+03:00",
-   "end": "2026-12-11T22:50:00+03:00",
+   "end": "2026-12-11T21:55:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -88314,7 +88319,7 @@
    "seg": "КП",
    "title": "Мордовские узоры — мужчины КП",
    "start": "2026-12-11T22:10:00+03:00",
-   "end": "2026-12-11T23:10:00+03:00",
+   "end": "2026-12-11T23:00:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -88603,7 +88608,7 @@
    "seg": "ПП",
    "title": "Мордовские узоры — женщины ПП",
    "start": "2026-12-12T15:05:00+03:00",
-   "end": "2026-12-12T19:15:00+03:00",
+   "end": "2026-12-12T18:30:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -88792,7 +88797,7 @@
    "seg": "ПП",
    "title": "Мордовские узоры — мужчины ПП",
    "start": "2026-12-12T18:45:00+03:00",
-   "end": "2026-12-12T19:50:00+03:00",
+   "end": "2026-12-12T19:45:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -88873,7 +88878,7 @@
    "seg": "КП",
    "title": "Мордовские узоры — юноши КП",
    "start": "2026-12-12T20:00:00+03:00",
-   "end": "2026-12-12T22:15:00+03:00",
+   "end": "2026-12-12T21:35:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -89002,7 +89007,7 @@
    "seg": "ПП",
    "title": "Мордовские узоры — девушки ПП",
    "start": "2026-12-13T10:00:00+03:00",
-   "end": "2026-12-13T16:10:00+03:00",
+   "end": "2026-12-13T14:55:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -89263,7 +89268,7 @@
    "seg": "ПП",
    "title": "Мордовские узоры — юноши ПП",
    "start": "2026-12-13T15:10:00+03:00",
-   "end": "2026-12-13T17:40:00+03:00",
+   "end": "2026-12-13T17:00:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -136858,6 +136863,13 @@
    "y": "2026/27"
   },
   {
+   "n": "Hanna Jakucs / Ervin Biro",
+   "c": "HUN",
+   "k": "",
+   "was": "d",
+   "y": "2026/27"
+  },
+  {
    "n": "Genrikh Gartung",
    "c": "GER",
    "k": "",
@@ -136876,6 +136888,20 @@
    "c": "CAN",
    "k": "",
    "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Éliane Foroglou-gadoury / Eric Alis",
+   "c": "ESP",
+   "k": "",
+   "was": "d",
+   "y": "2026/27"
+  },
+  {
+   "n": "Irmak Yucel / Filip Mencl",
+   "c": "TUR",
+   "k": "",
+   "was": "d",
    "y": "2026/27"
   }
  ],
@@ -139941,5 +139967,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "d71dd0ca427dac92"
+ "rev": "7d3b8cd6dedf23f9"
 }
