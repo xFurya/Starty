@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T14:14:12+03:00",
- "checked": "2026-12-05T14:33:33.730629+00:00",
+ "checked": "2026-12-05T14:45:33.233696+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84178,7 +84178,7 @@
      "points": "71.42"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Софья Муравьева — 75.71\n2. Любовь Рубцова — 73.08\n3. Арина Кудлай — 71.42\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
+   "desc": "Итог:\n1. Софья Муравьева — 75.71\n2. Любовь Рубцова — 73.08\n3. Арина Кудлай — 71.42\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Мария Мазур",
@@ -84380,7 +84380,6 @@
      "points": "64.57"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG011.HTM",
@@ -84416,7 +84415,7 @@
      "Арина Александровна КШЕЦКАЯ": "Арина Кшецкая",
      "Дарья Андреевна САДКОВА": "Дарья Садкова"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
@@ -139005,5 +139004,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "c4f16e55775894d9"
+ "rev": "f15d39a443ffe1f0"
 }
