@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T11:01:49+03:00",
- "checked": "2026-12-05T11:01:49+03:00",
+ "checked": "2026-12-05T09:21:01.649823+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83593,13 +83593,15 @@
     "Ксения Синицына"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Marketa Sukupova — 61.72\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
    "field": [
     {
      "name": "Marketa Sukupova",
      "nation": "CZE",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "61.72"
     },
     {
      "name": "Anna Elizabeth Grekul",
@@ -83682,7 +83684,16 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Marketa Sukupova",
+     "nation": "CZE",
+     "points": "61.72"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-rt",
@@ -138112,5 +138123,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "a410589c9f07ab04"
+ "rev": "5282c36ae8c339cc"
 }
