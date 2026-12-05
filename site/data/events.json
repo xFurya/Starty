@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T20:42:46+03:00",
- "checked": "2026-12-05T18:38:05.306848+00:00",
+ "checked": "2026-12-05T18:50:04.880645+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85376,7 +85376,9 @@
      "nation": "POR",
      "time": "21:37",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 5,
+     "points": "78.70"
     },
     {
      "name": "Mikayel Salazaryan",
@@ -85569,13 +85571,15 @@
     "Екатерина Андреева / Дмитрий Блинов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
+   "desc": "Промежуточные итоги:\n1. Zofia Grzegorzewska / Oleg Muratov — 63.83\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
    "field": [
     {
      "name": "Zofia Grzegorzewska / Oleg Muratov",
      "nation": "POL",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "63.83"
     },
     {
      "name": "Corinna Huber / Patrik Huber",
@@ -85700,7 +85704,16 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Zofia Grzegorzewska / Oleg Muratov",
+     "nation": "POL",
+     "points": "63.83"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-pt",
@@ -139175,5 +139188,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "5411c032b909fbb9"
+ "rev": "77cb813fb6efc76f"
 }
