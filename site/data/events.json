@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T12:05:41+03:00",
- "checked": "2026-12-05T10:17:33.231685+00:00",
+ "checked": "2026-12-05T10:25:33.621609+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83717,14 +83717,14 @@
     "Ксения Синицына"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Andrea Montesinos Cantu — 103.42\n2. Michaela Vrastakova — 102.22\n3. Julija Lovrencic — 95.88\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Sofiia Rymshyna — 109.87\n2. Andrea Montesinos Cantu — 103.42\n3. Michaela Vrastakova — 102.22\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
    "field": [
     {
      "name": "Andrea Montesinos Cantu",
      "nation": "MEX",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "103.42"
     },
     {
@@ -83732,7 +83732,7 @@
      "nation": "GER",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "83.97"
     },
     {
@@ -83740,7 +83740,7 @@
      "nation": "USA",
      "no": 8,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "92.07"
     },
     {
@@ -83748,7 +83748,7 @@
      "nation": "SLO",
      "no": 6,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "95.88"
     },
     {
@@ -83756,7 +83756,7 @@
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "61.72"
     },
     {
@@ -83764,21 +83764,23 @@
      "nation": "CZE",
      "no": 7,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "102.22"
     },
     {
      "name": "Sofiia Rymshyna",
      "nation": "UKR",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "109.87"
     },
     {
      "name": "Terezia Pocsova",
      "nation": "SVK",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "87.62"
     },
     {
@@ -83786,7 +83788,7 @@
      "nation": "GER",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "91.27"
     },
     {
@@ -83826,21 +83828,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "points": "109.87"
+    },
+    {
+     "place": 2,
      "name": "Andrea Montesinos Cantu",
      "nation": "MEX",
      "points": "103.42"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Michaela Vrastakova",
      "nation": "CZE",
      "points": "102.22"
-    },
-    {
-     "place": 3,
-     "name": "Julija Lovrencic",
-     "nation": "SLO",
-     "points": "95.88"
     }
    ],
    "provisional": true
@@ -138293,5 +138295,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "557069a4c88f7e04"
+ "rev": "3f6b17a030b28549"
 }
