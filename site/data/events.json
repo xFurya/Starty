@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T20:42:46+03:00",
- "checked": "2026-12-05T18:18:05.119348+00:00",
+ "checked": "2026-12-05T18:26:05.259198+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84974,7 +84974,7 @@
      "points": "63.09"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Xinyu Chen / Gordei Chitipakhovian — 64.36\n2. Милана Жабина / Вениамин Башуров — 63.40\n3. Полина Тихонова / Матвей Лысов — 63.09\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
+   "desc": "Итог:\n1. Xinyu Chen / Gordei Chitipakhovian — 64.36\n2. Милана Жабина / Вениамин Башуров — 63.40\n3. Полина Тихонова / Матвей Лысов — 63.09\n\nПримечательное:\n• Xinyu Chen / Gordei Chitipakhovian — Личный рекорд за РТ: 64.36 (был 61.70)\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
    "field": [
     {
      "name": "Laura Balcerska / David Diadchenko",
@@ -85045,7 +85045,7 @@
      "nation": "AUT",
      "no": 11,
      "warmup": 3,
-     "place": 14,
+     "place": 15,
      "points": "38.66"
     },
     {
@@ -85076,7 +85076,9 @@
      "name": "Lumia Sassi / Aarne Savola",
      "nation": "FIN",
      "no": 15,
-     "warmup": 4
+     "warmup": 4,
+     "place": 14,
+     "points": "39.61"
     },
     {
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
@@ -85095,7 +85097,6 @@
      "points": "64.36"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
     "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG011.htm",
@@ -85118,9 +85119,16 @@
      "Emi DUFOUR / Juan Carlos MARAVILLA": "Emi Dufour / Juan Carlos Maravilla",
      "Lumia SASSI / Aarne SAVOLA": "Lumia Sassi / Aarne Savola"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "facts": [
+    {
+     "who": "Xinyu Chen / Gordei Chitipakhovian",
+     "text": "Личный рекорд за РТ: 64.36 (был 61.70)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-senior-kp",
@@ -85311,7 +85319,7 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Noah Bodenstein — 87.37\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Guiu Oliver — 101.22\n2. Noah Bodenstein — 87.37\n\nРоссияне:\n• Николай Угожаев — 23:54\n\nНачало: 21:00 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Patrick Blackwell",
@@ -85333,7 +85341,7 @@
      "time": "21:06",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "87.37"
     },
     {
@@ -85341,7 +85349,9 @@
      "nation": "ESP",
      "time": "21:14",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "101.22"
     },
     {
      "name": "Oliver Praetorius",
@@ -85489,6 +85499,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Guiu Oliver",
+     "nation": "ESP",
+     "points": "101.22"
+    },
+    {
+     "place": 2,
      "name": "Noah Bodenstein",
      "nation": "SUI",
      "points": "87.37"
@@ -139149,5 +139165,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "73645a08209c173a"
+ "rev": "add10b9e95532f08"
 }
