@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T18:43:06+03:00",
- "checked": "2026-12-05T17:14:04.664638+00:00",
+ "checked": "2026-12-05T17:18:05.212777+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84465,7 +84465,9 @@
      "nation": "RUS",
      "time": "20:14",
      "no": 28,
-     "warmup": 5
+     "warmup": 5,
+     "place": 1,
+     "points": "143.87"
     },
     {
      "name": "Анна Фролова",
@@ -84515,29 +84517,29 @@
    "podium": [
     {
      "place": 1,
+     "name": "Камилла Нелюбова",
+     "nation": "RUS",
+     "points": "143.87"
+    },
+    {
+     "place": 2,
      "name": "Sarah Everhardt",
      "nation": "USA",
      "points": "127.80"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Olga Mikutina",
      "nation": "AUT",
      "points": "119.67"
-    },
-    {
-     "place": 3,
-     "name": "Sarina Joos",
-     "nation": "ITA",
-     "points": "119.47"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Sarah Everhardt — 127.80\n2. Olga Mikutina — 119.67\n3. Sarina Joos — 119.47\n\nРоссияне:\n• Камилла Нелюбова — 20:14\n• Анна Фролова — 20:21\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Камилла Нелюбова — 143.87\n2. Sarah Everhardt — 127.80\n3. Olga Mikutina — 119.67\n\nРоссияне:\n• Камилла Нелюбова — 20:14\n• Анна Фролова — 20:21\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Ana Scepanovic",
      "nation": "SRB",
-     "place": 22,
+     "place": 23,
      "points": "68.90",
      "time": "16:17",
      "no": 5,
@@ -84546,7 +84548,7 @@
     {
      "name": "Elena Agostinelli",
      "nation": "ITA",
-     "place": 15,
+     "place": 16,
      "points": "92.77",
      "time": "18:12",
      "no": 16,
@@ -84558,13 +84560,13 @@
      "time": "19:42",
      "no": 24,
      "warmup": 5,
-     "place": 5,
+     "place": 6,
      "points": "110.39"
     },
     {
      "name": "Flora Marie Schaller",
      "nation": "AUT",
-     "place": 8,
+     "place": 9,
      "points": "101.75",
      "time": "18:49",
      "no": 20,
@@ -84573,7 +84575,7 @@
     {
      "name": "Gioia Fiori",
      "nation": "ITA",
-     "place": 9,
+     "place": 10,
      "points": "100.24",
      "time": "18:42",
      "no": 19,
@@ -84582,7 +84584,7 @@
     {
      "name": "Iida Karhunen",
      "nation": "FIN",
-     "place": 6,
+     "place": 7,
      "points": "107.46",
      "time": "18:04",
      "no": 15,
@@ -84591,7 +84593,7 @@
     {
      "name": "Jolanda Vos",
      "nation": "NED",
-     "place": 10,
+     "place": 11,
      "points": "99.46",
      "time": "17:56",
      "no": 14,
@@ -84600,7 +84602,7 @@
     {
      "name": "Livia Kaiser",
      "nation": "SUI",
-     "place": 11,
+     "place": 12,
      "points": "98.67",
      "time": "18:19",
      "no": 17,
@@ -84609,7 +84611,7 @@
     {
      "name": "Lucia Jackova",
      "nation": "SVK",
-     "place": 14,
+     "place": 15,
      "points": "93.40",
      "time": "16:55",
      "no": 9,
@@ -84618,7 +84620,7 @@
     {
      "name": "Marietta Atkins",
      "nation": "POL",
-     "place": 17,
+     "place": 18,
      "points": "78.36",
      "time": "16:47",
      "no": 8,
@@ -84627,7 +84629,7 @@
     {
      "name": "Mariia Arutiunian",
      "nation": "ARM",
-     "place": 18,
+     "place": 19,
      "points": "77.72",
      "time": "16:32",
      "no": 6,
@@ -84636,7 +84638,7 @@
     {
      "name": "Maxine Bautista",
      "nation": "PHI",
-     "place": 16,
+     "place": 17,
      "points": "88.20",
      "time": "17:40",
      "no": 12,
@@ -84645,7 +84647,7 @@
     {
      "name": "Michelle Dicicco",
      "nation": "ARG",
-     "place": 25,
+     "place": 26,
      "points": "49.29",
      "time": "15:46",
      "no": 1,
@@ -84654,7 +84656,7 @@
     {
      "name": "Michelle Edgina Axille",
      "nation": "INA",
-     "place": 24,
+     "place": 25,
      "points": "63.44",
      "time": "16:02",
      "no": 3,
@@ -84666,7 +84668,7 @@
      "time": "18:57",
      "no": 21,
      "warmup": 4,
-     "place": 12,
+     "place": 13,
      "points": "96.54"
     },
     {
@@ -84675,13 +84677,13 @@
      "time": "20:06",
      "no": 27,
      "warmup": 5,
-     "place": 2,
+     "place": 3,
      "points": "119.67"
     },
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
-     "place": 21,
+     "place": 22,
      "points": "72.17",
      "time": "17:03",
      "no": 10,
@@ -84690,7 +84692,7 @@
     {
      "name": "Oona Ounasvuori",
      "nation": "FIN",
-     "place": 13,
+     "place": 14,
      "points": "94.57",
      "time": "18:34",
      "no": 18,
@@ -84702,7 +84704,7 @@
      "time": "19:13",
      "no": 23,
      "warmup": 4,
-     "place": 4,
+     "place": 5,
      "points": "114.26"
     },
     {
@@ -84711,7 +84713,7 @@
      "time": "19:58",
      "no": 26,
      "warmup": 5,
-     "place": 1,
+     "place": 2,
      "points": "127.80"
     },
     {
@@ -84720,13 +84722,13 @@
      "time": "19:50",
      "no": 25,
      "warmup": 5,
-     "place": 3,
+     "place": 4,
      "points": "119.47"
     },
     {
      "name": "Selma Valitalo",
      "nation": "FIN",
-     "place": 19,
+     "place": 20,
      "points": "73.88",
      "time": "17:48",
      "no": 13,
@@ -84735,7 +84737,7 @@
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
-     "place": 23,
+     "place": 24,
      "points": "64.73",
      "time": "16:10",
      "no": 4,
@@ -84747,13 +84749,13 @@
      "time": "19:05",
      "no": 22,
      "warmup": 4,
-     "place": 7,
+     "place": 8,
      "points": "103.52"
     },
     {
      "name": "Zala Grum",
      "nation": "SLO",
-     "place": 20,
+     "place": 21,
      "points": "73.75",
      "time": "17:11",
      "no": 11,
@@ -84771,7 +84773,9 @@
      "nation": "RUS",
      "time": "20:14",
      "no": 28,
-     "warmup": 5
+     "warmup": 5,
+     "place": 1,
+     "points": "143.87"
     }
    ],
    "absences": {
@@ -139169,5 +139173,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "7468b9c562864ee4"
+ "rev": "bd9d8d44f5b23da0"
 }
