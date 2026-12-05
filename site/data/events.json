@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T12:05:41+03:00",
- "checked": "2026-12-05T09:37:33.603765+00:00",
+ "checked": "2026-12-05T09:41:33.553442+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83717,7 +83717,7 @@
     "Ксения Синицына"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Andrea Montesinos Cantu — 103.42\n2. Anna Elizabeth Grekul — 83.97\n3. Marketa Sukupova — 61.72\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Andrea Montesinos Cantu — 103.42\n2. Valentina Andrianova — 91.27\n3. Anna Elizabeth Grekul — 83.97\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
    "field": [
     {
      "name": "Andrea Montesinos Cantu",
@@ -83732,7 +83732,7 @@
      "nation": "GER",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "83.97"
     },
     {
@@ -83752,7 +83752,7 @@
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "61.72"
     },
     {
@@ -83777,7 +83777,9 @@
      "name": "Valentina Andrianova",
      "nation": "GER",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "91.27"
     },
     {
      "name": "Алиса Двоеглазова",
@@ -83822,15 +83824,15 @@
     },
     {
      "place": 2,
-     "name": "Anna Elizabeth Grekul",
+     "name": "Valentina Andrianova",
      "nation": "GER",
-     "points": "83.97"
+     "points": "91.27"
     },
     {
      "place": 3,
-     "name": "Marketa Sukupova",
-     "nation": "CZE",
-     "points": "61.72"
+     "name": "Anna Elizabeth Grekul",
+     "nation": "GER",
+     "points": "83.97"
     }
    ],
    "provisional": true
@@ -138263,5 +138265,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "ecef2f19a43eec05"
+ "rev": "22f24c69b0f361dc"
 }
