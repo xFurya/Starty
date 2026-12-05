@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T13:10:13+03:00",
- "checked": "2026-12-05T10:41:32.795900+00:00",
+ "checked": "2026-12-05T11:05:32.781345+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84158,13 +84158,15 @@
      "url": "https://vkvideo.ru/video-78970490_456241338"
     }
    ],
-   "desc": "Начало: 13:45 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Мария Мазур — 60.52\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Мария Мазур",
      "nation": "МСК",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "60.52"
     },
     {
      "name": "Людмила Фурсова",
@@ -84366,7 +84368,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Мария Мазур",
+     "nation": "МСК",
+     "points": "60.52"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-cs-golden-spin-of-zagreb:women-senior-pp",
@@ -138953,5 +138964,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "7822628121244666"
+ "rev": "f5a19700503255b4"
 }
