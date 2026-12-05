@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T20:50:05.306096+00:00",
+ "checked": "2026-12-05T20:54:05.257604+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85697,7 +85697,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 14,
+     "place": 15,
      "points": "42.57"
     },
     {
@@ -85713,7 +85713,7 @@
      "nation": "GRE",
      "no": 4,
      "warmup": 1,
-     "place": 12,
+     "place": 13,
      "points": "46.91"
     },
     {
@@ -85729,7 +85729,7 @@
      "nation": "AZE",
      "no": 6,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "54.31"
     },
     {
@@ -85744,14 +85744,16 @@
      "name": "Anita Straub / Andreas Straub",
      "nation": "AUT",
      "no": 16,
-     "warmup": 4
+     "warmup": 4,
+     "place": 9,
+     "points": "61.18"
     },
     {
      "name": "Hanna Jakucs / Ervin Biro",
      "nation": "HUN",
      "no": 14,
      "warmup": 4,
-     "place": 13,
+     "place": 14,
      "points": "42.92"
     },
     {
@@ -85759,7 +85761,7 @@
      "nation": "TUR",
      "no": 15,
      "warmup": 4,
-     "place": 11,
+     "place": 12,
      "points": "52.31"
     },
     {
@@ -85783,7 +85785,7 @@
      "nation": "SWE",
      "no": 8,
      "warmup": 2,
-     "place": 15,
+     "place": 16,
      "points": "35.56"
     },
     {
@@ -85805,7 +85807,7 @@
      "nation": "ESP",
      "no": 13,
      "warmup": 4,
-     "place": 9,
+     "place": 10,
      "points": "56.82"
     },
     {
@@ -139644,5 +139646,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "7adb9d04824f2718"
+ "rev": "808814d665d864af"
 }
