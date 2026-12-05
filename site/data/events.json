@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T18:43:06+03:00",
- "checked": "2026-12-05T16:30:05.357205+00:00",
+ "checked": "2026-12-05T16:34:05.932769+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84984,7 +84984,7 @@
     "Полина Тихонова / Матвей Лысов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Полина Тихонова / Матвей Лысов — 63.09\n2. Laura Balcerska / David Diadchenko — 49.86\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
+   "desc": "Промежуточные итоги:\n1. Полина Тихонова / Матвей Лысов — 63.09\n2. Laura Balcerska / David Diadchenko — 49.86\n3. Aletta Lanyi / Ilya Laurenau — 48.79\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
    "field": [
     {
      "name": "Laura Balcerska / David Diadchenko",
@@ -85006,7 +85006,9 @@
      "name": "Aletta Lanyi / Ilya Laurenau",
      "nation": "HUN",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "48.79"
     },
     {
      "name": "Iris Lahti / Oskari Liedenpohja",
@@ -85118,6 +85120,12 @@
      "name": "Laura Balcerska / David Diadchenko",
      "nation": "POL",
      "points": "49.86"
+    },
+    {
+     "place": 3,
+     "name": "Aletta Lanyi / Ilya Laurenau",
+     "nation": "HUN",
+     "points": "48.79"
     }
    ],
    "provisional": true
@@ -139141,5 +139149,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "fef82d8b1943b1dd"
+ "rev": "7de48ec8725fb050"
 }
