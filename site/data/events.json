@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T20:02:05.729569+00:00",
+ "checked": "2026-12-05T20:06:05.007444+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85423,7 +85423,7 @@
     {
      "name": "David Gouveia",
      "nation": "POR",
-     "place": 10,
+     "place": 11,
      "points": "78.70",
      "time": "21:37",
      "no": 5,
@@ -85441,7 +85441,7 @@
     {
      "name": "Guiu Oliver",
      "nation": "ESP",
-     "place": 5,
+     "place": 6,
      "points": "101.22",
      "time": "21:14",
      "no": 2,
@@ -85478,7 +85478,7 @@
     {
      "name": "Mikayel Salazaryan",
      "nation": "ARM",
-     "place": 7,
+     "place": 8,
      "points": "95.20",
      "time": "21:52",
      "no": 6,
@@ -85489,12 +85489,14 @@
      "nation": "SUI",
      "time": "22:52",
      "no": 11,
-     "warmup": 3
+     "warmup": 3,
+     "place": 5,
+     "points": "103.81"
     },
     {
      "name": "Noah Bodenstein",
      "nation": "SUI",
-     "place": 8,
+     "place": 9,
      "points": "87.37",
      "time": "21:06",
      "no": 1,
@@ -85503,7 +85505,7 @@
     {
      "name": "Oleg Melnikov",
      "nation": "KAZ",
-     "place": 9,
+     "place": 10,
      "points": "80.34",
      "time": "22:07",
      "no": 8,
@@ -85512,7 +85514,7 @@
     {
      "name": "Oliver Praetorius",
      "nation": "SWE",
-     "place": 6,
+     "place": 7,
      "points": "99.10",
      "time": "21:22",
      "no": 3,
@@ -139620,5 +139622,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "92ade68426cf50d4"
+ "rev": "2aba30b510a88e07"
 }
