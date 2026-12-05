@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T17:41:46+03:00",
- "checked": "2026-12-05T15:13:33.187356+00:00",
+ "checked": "2026-12-05T15:17:32.850290+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84514,16 +84514,14 @@
      "note": "Платно"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Iida Karhunen — 107.46\n2. Jolanda Vos — 99.46\n3. Lucia Jackova — 93.40\n\nРоссияне:\n• Камилла Нелюбова — 20:14\n• Анна Фролова — 20:21\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
+   "desc": "Промежуточные итоги:\n1. Iida Karhunen — 107.46\n\nРоссияне:\n• Камилла Нелюбова — 20:14\n• Анна Фролова — 20:21\n\nНачало: 15:40 МСК\nТрансляция: Ice-Stars.TV",
    "field": [
     {
      "name": "Michelle Dicicco",
      "nation": "ARG",
      "time": "15:46",
      "no": 1,
-     "warmup": 1,
-     "place": 14,
-     "points": "49.29"
+     "warmup": 1
     },
     {
      "name": "Mariia Kryzhova",
@@ -84537,36 +84535,28 @@
      "nation": "INA",
      "time": "16:02",
      "no": 3,
-     "warmup": 1,
-     "place": 13,
-     "points": "63.44"
+     "warmup": 1
     },
     {
      "name": "Sofiia Hryhorenko",
      "nation": "UKR",
      "time": "16:10",
      "no": 4,
-     "warmup": 1,
-     "place": 12,
-     "points": "64.73"
+     "warmup": 1
     },
     {
      "name": "Ana Scepanovic",
      "nation": "SRB",
      "time": "16:17",
      "no": 5,
-     "warmup": 1,
-     "place": 11,
-     "points": "68.90"
+     "warmup": 1
     },
     {
      "name": "Mariia Arutiunian",
      "nation": "ARM",
      "time": "16:32",
      "no": 6,
-     "warmup": 2,
-     "place": 7,
-     "points": "77.72"
+     "warmup": 2
     },
     {
      "name": "Ula Zadnikar",
@@ -84580,63 +84570,49 @@
      "nation": "POL",
      "time": "16:47",
      "no": 8,
-     "warmup": 2,
-     "place": 6,
-     "points": "78.36"
+     "warmup": 2
     },
     {
      "name": "Lucia Jackova",
      "nation": "SVK",
      "time": "16:55",
      "no": 9,
-     "warmup": 2,
-     "place": 3,
-     "points": "93.40"
+     "warmup": 2
     },
     {
      "name": "Oliwia Strokosz",
      "nation": "POL",
      "time": "17:03",
      "no": 10,
-     "warmup": 2,
-     "place": 10,
-     "points": "72.17"
+     "warmup": 2
     },
     {
      "name": "Zala Grum",
      "nation": "SLO",
      "time": "17:11",
      "no": 11,
-     "warmup": 2,
-     "place": 9,
-     "points": "73.75"
+     "warmup": 2
     },
     {
      "name": "Maxine Bautista",
      "nation": "PHI",
      "time": "17:40",
      "no": 12,
-     "warmup": 3,
-     "place": 5,
-     "points": "88.20"
+     "warmup": 3
     },
     {
      "name": "Selma Valitalo",
      "nation": "FIN",
      "time": "17:48",
      "no": 13,
-     "warmup": 3,
-     "place": 8,
-     "points": "73.88"
+     "warmup": 3
     },
     {
      "name": "Jolanda Vos",
      "nation": "NED",
      "time": "17:56",
      "no": 14,
-     "warmup": 3,
-     "place": 2,
-     "points": "99.46"
+     "warmup": 3
     },
     {
      "name": "Iida Karhunen",
@@ -84652,9 +84628,7 @@
      "nation": "ITA",
      "time": "18:12",
      "no": 16,
-     "warmup": 3,
-     "place": 4,
-     "points": "92.77"
+     "warmup": 3
     },
     {
      "name": "Livia Kaiser",
@@ -84793,18 +84767,6 @@
      "name": "Iida Karhunen",
      "nation": "FIN",
      "points": "107.46"
-    },
-    {
-     "place": 2,
-     "name": "Jolanda Vos",
-     "nation": "NED",
-     "points": "99.46"
-    },
-    {
-     "place": 3,
-     "name": "Lucia Jackova",
-     "nation": "SVK",
-     "points": "93.40"
     }
    ],
    "provisional": true
@@ -84841,13 +84803,15 @@
      "url": "https://vkvideo.ru/video-78970490_456241338"
     }
    ],
-   "desc": "Начало: 18:00 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Юлия Артемьева / Алексей Брюханов — 70.85\n\nНачало: 18:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Юлия Артемьева / Алексей Брюханов",
      "nation": "ПРМ",
      "no": 1,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "70.85"
     },
     {
      "name": "Александра Бойкова / Дмитрий Козловский",
@@ -84902,7 +84866,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Юлия Артемьева / Алексей Брюханов",
+     "nation": "ПРМ",
+     "points": "70.85"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:santa-claus-cup-3:dance-junior-rt",
@@ -139080,5 +139053,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "44a8f05361987371"
+ "rev": "5619f68ca0fbb846"
 }
