@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T11:01:49+03:00",
- "checked": "2026-12-05T09:21:01.649823+00:00",
+ "generated": "2026-12-05T12:05:41+03:00",
+ "checked": "2026-12-05T12:05:41+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83596,12 +83596,10 @@
    "desc": "Промежуточные итоги:\n1. Marketa Sukupova — 61.72\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
    "field": [
     {
-     "name": "Marketa Sukupova",
-     "nation": "CZE",
-     "no": 1,
-     "warmup": 1,
-     "place": 1,
-     "points": "61.72"
+     "name": "Andrea Montesinos Cantu",
+     "nation": "MEX",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Anna Elizabeth Grekul",
@@ -83610,22 +83608,10 @@
      "warmup": 1
     },
     {
-     "name": "Andrea Montesinos Cantu",
-     "nation": "MEX",
-     "no": 3,
-     "warmup": 1
-    },
-    {
-     "name": "Valentina Andrianova",
-     "nation": "GER",
-     "no": 4,
-     "warmup": 1
-    },
-    {
-     "name": "Terezia Pocsova",
-     "nation": "SVK",
-     "no": 5,
-     "warmup": 1
+     "name": "Brooke Gewalt",
+     "nation": "USA",
+     "no": 8,
+     "warmup": 2
     },
     {
      "name": "Julija Lovrencic",
@@ -83634,15 +83620,15 @@
      "warmup": 2
     },
     {
+     "name": "Marketa Sukupova",
+     "nation": "CZE",
+     "no": 1,
+     "warmup": 1
+    },
+    {
      "name": "Michaela Vrastakova",
      "nation": "CZE",
      "no": 7,
-     "warmup": 2
-    },
-    {
-     "name": "Brooke Gewalt",
-     "nation": "USA",
-     "no": 8,
      "warmup": 2
     },
     {
@@ -83650,6 +83636,18 @@
      "nation": "UKR",
      "no": 9,
      "warmup": 2
+    },
+    {
+     "name": "Terezia Pocsova",
+     "nation": "SVK",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Valentina Andrianova",
+     "nation": "GER",
+     "no": 4,
+     "warmup": 1
     },
     {
      "name": "Алиса Двоеглазова",
@@ -138123,5 +138121,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "5282c36ae8c339cc"
+ "rev": "421cbb848ea34947"
 }
