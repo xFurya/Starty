@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T22:29:23+03:00",
- "checked": "2026-12-05T20:38:06.160665+00:00",
+ "checked": "2026-12-05T20:46:05.257961+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85695,7 +85695,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 13,
+     "place": 14,
      "points": "42.57"
     },
     {
@@ -85711,7 +85711,7 @@
      "nation": "GRE",
      "no": 4,
      "warmup": 1,
-     "place": 11,
+     "place": 12,
      "points": "46.91"
     },
     {
@@ -85749,14 +85749,16 @@
      "nation": "HUN",
      "no": 14,
      "warmup": 4,
-     "place": 12,
+     "place": 13,
      "points": "42.92"
     },
     {
      "name": "Irmak Yucel / Filip Mencl",
      "nation": "TUR",
      "no": 15,
-     "warmup": 4
+     "warmup": 4,
+     "place": 11,
+     "points": "52.31"
     },
     {
      "name": "Iryna Pidgaina / Artem Koval",
@@ -85779,7 +85781,7 @@
      "nation": "SWE",
      "no": 8,
      "warmup": 2,
-     "place": 14,
+     "place": 15,
      "points": "35.56"
     },
     {
@@ -139640,5 +139642,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "3be7f9ce0777dcf3"
+ "rev": "f7e970ff479c4cf9"
 }
