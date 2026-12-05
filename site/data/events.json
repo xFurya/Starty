@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T20:42:46+03:00",
- "checked": "2026-12-05T18:50:04.880645+00:00",
+ "checked": "2026-12-05T18:58:05.432301+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85571,7 +85571,7 @@
     "Екатерина Андреева / Дмитрий Блинов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Zofia Grzegorzewska / Oleg Muratov — 63.83\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
+   "desc": "Промежуточные итоги:\n1. Zofia Grzegorzewska / Oleg Muratov — 63.83\n2. Corinna Huber / Patrik Huber — 42.57\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 5-й (разминка 2)\n• Екатерина Андреева / Дмитрий Блинов — 9-й (разминка 3)\n\nНачало: 21:27 МСК",
    "field": [
     {
      "name": "Zofia Grzegorzewska / Oleg Muratov",
@@ -85585,7 +85585,9 @@
      "name": "Corinna Huber / Patrik Huber",
      "nation": "AUT",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "42.57"
     },
     {
      "name": "Olivia Josephine Shilling / Leo Baeten",
@@ -85711,6 +85713,12 @@
      "name": "Zofia Grzegorzewska / Oleg Muratov",
      "nation": "POL",
      "points": "63.83"
+    },
+    {
+     "place": 2,
+     "name": "Corinna Huber / Patrik Huber",
+     "nation": "AUT",
+     "points": "42.57"
     }
    ],
    "provisional": true
@@ -139188,5 +139196,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "77cb813fb6efc76f"
+ "rev": "982a8b26f91efcc9"
 }
