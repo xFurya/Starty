@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T12:05:41+03:00",
- "checked": "2026-12-05T10:09:35.528984+00:00",
+ "checked": "2026-12-05T10:17:33.231685+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83732,14 +83732,16 @@
      "nation": "GER",
      "no": 2,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "83.97"
     },
     {
      "name": "Brooke Gewalt",
      "nation": "USA",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "92.07"
     },
     {
      "name": "Julija Lovrencic",
@@ -83754,7 +83756,7 @@
      "nation": "CZE",
      "no": 1,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "61.72"
     },
     {
@@ -83776,7 +83778,7 @@
      "nation": "SVK",
      "no": 5,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "87.62"
     },
     {
@@ -83784,7 +83786,7 @@
      "nation": "GER",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "91.27"
     },
     {
@@ -138291,5 +138293,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "edbc9d9812eb1bac"
+ "rev": "557069a4c88f7e04"
 }
