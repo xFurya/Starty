@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T18:43:06+03:00",
- "checked": "2026-12-05T16:14:05.363063+00:00",
+ "checked": "2026-12-05T16:22:05.449851+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84982,13 +84982,15 @@
     "Полина Тихонова / Матвей Лысов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
+   "desc": "Промежуточные итоги:\n1. Laura Balcerska / David Diadchenko — 49.86\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
    "field": [
     {
      "name": "Laura Balcerska / David Diadchenko",
      "nation": "POL",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "49.86"
     },
     {
      "name": "Полина Тихонова / Матвей Лысов",
@@ -85099,7 +85101,16 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Laura Balcerska / David Diadchenko",
+     "nation": "POL",
+     "points": "49.86"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-senior-kp",
@@ -139120,5 +139131,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "82ad87f19ee58eff"
+ "rev": "9f4ca9bd565f3a77"
 }
