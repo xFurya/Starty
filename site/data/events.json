@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T13:10:13+03:00",
- "checked": "2026-12-05T11:33:33.272455+00:00",
+ "generated": "2026-12-05T14:14:12+03:00",
+ "checked": "2026-12-05T14:14:12+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83855,61 +83855,99 @@
      "points": "109.87"
     }
    ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Ксения Синицына",
+     "nation": "RUS",
+     "points": "213.98"
+    },
+    {
+     "place": 2,
+     "name": "Алиса Двоеглазова",
+     "nation": "RUS",
+     "points": "192.32"
+    },
+    {
+     "place": 3,
+     "name": "Sofiia Rymshyna",
+     "nation": "UKR",
+     "points": "167.95"
+    }
+   ],
    "desc": "Итог:\n1. Ксения Синицына — 140.89\n2. Алиса Двоеглазова — 134.11\n3. Sofiia Rymshyna — 109.87\n\nИтог турнира:\n1. Ксения Синицына — 213.98\n2. Алиса Двоеглазова — 192.32\n3. Sofiia Rymshyna — 167.95\n\nПримечательное:\n• Sofiia Rymshyna — Личный рекорд за ПП: 109.87 (был 93.11)\n• Sofiia Rymshyna — Личный рекорд по сумме: 167.95 (был 146.19)\n• Ксения Синицына — Отрыв от второго места — 21.66 балла\n\nРоссияне:\n• Алиса Двоеглазова — 10-й (разминка 2)\n• Ксения Синицына — 11-й (разминка 2)\n\nНачало: 12:00 МСК",
    "field": [
     {
-     "name": "Andrea Montesinos Cantu",
-     "nation": "MEX",
-     "place": 4,
-     "points": "103.42",
-     "no": 3,
+     "name": "Marketa Sukupova",
+     "nation": "CZE",
+     "no": 1,
      "warmup": 1,
-     "final": 5
+     "place": 11,
+     "points": "61.72",
+     "final": 11
     },
     {
      "name": "Anna Elizabeth Grekul",
      "nation": "GER",
-     "place": 10,
-     "points": "83.97",
      "no": 2,
      "warmup": 1,
+     "place": 10,
+     "points": "83.97",
      "final": 10
     },
     {
-     "name": "Brooke Gewalt",
-     "nation": "USA",
-     "place": 7,
-     "points": "92.07",
-     "no": 8,
-     "warmup": 2,
-     "final": 6
+     "name": "Andrea Montesinos Cantu",
+     "nation": "MEX",
+     "no": 3,
+     "warmup": 1,
+     "place": 4,
+     "points": "103.42",
+     "final": 5
+    },
+    {
+     "name": "Valentina Andrianova",
+     "nation": "GER",
+     "no": 4,
+     "warmup": 1,
+     "place": 8,
+     "points": "91.27",
+     "final": 8
+    },
+    {
+     "name": "Terezia Pocsova",
+     "nation": "SVK",
+     "no": 5,
+     "warmup": 1,
+     "place": 9,
+     "points": "87.62",
+     "final": 9
     },
     {
      "name": "Julija Lovrencic",
      "nation": "SLO",
-     "place": 6,
-     "points": "95.88",
      "no": 6,
      "warmup": 2,
+     "place": 6,
+     "points": "95.88",
      "final": 7
-    },
-    {
-     "name": "Marketa Sukupova",
-     "nation": "CZE",
-     "place": 11,
-     "points": "61.72",
-     "no": 1,
-     "warmup": 1,
-     "final": 11
     },
     {
      "name": "Michaela Vrastakova",
      "nation": "CZE",
-     "place": 5,
-     "points": "102.22",
      "no": 7,
      "warmup": 2,
+     "place": 5,
+     "points": "102.22",
      "final": 4
+    },
+    {
+     "name": "Brooke Gewalt",
+     "nation": "USA",
+     "no": 8,
+     "warmup": 2,
+     "place": 7,
+     "points": "92.07",
+     "final": 6
     },
     {
      "name": "Sofiia Rymshyna",
@@ -83919,24 +83957,6 @@
      "place": 3,
      "points": "109.87",
      "final": 3
-    },
-    {
-     "name": "Terezia Pocsova",
-     "nation": "SVK",
-     "place": 9,
-     "points": "87.62",
-     "no": 5,
-     "warmup": 1,
-     "final": 9
-    },
-    {
-     "name": "Valentina Andrianova",
-     "nation": "GER",
-     "place": 8,
-     "points": "91.27",
-     "no": 4,
-     "warmup": 1,
-     "final": 8
     },
     {
      "name": "Алиса Двоеглазова",
@@ -83963,58 +83983,38 @@
     "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT002RS.htm",
     "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG003.htm",
     "names": {
-     "Michaela VRASTAKOVA": "Michaela Vrastakova",
+     "Kseniia SINITSYNA": "Ксения Синицына",
+     "Alisa DVOEGLAZOVA": "Алиса Двоеглазова",
+     "Sofiia RYMSHYNA": "Sofiia Rymshyna",
      "Andrea MONTESINOS CANTU": "Andrea Montesinos Cantu",
-     "Brooke GEWALT": "Brooke Gewalt",
+     "Michaela VRASTAKOVA": "Michaela Vrastakova",
      "Julija LOVRENCIC": "Julija Lovrencic",
+     "Brooke GEWALT": "Brooke Gewalt",
      "Valentina ANDRIANOVA": "Valentina Andrianova",
      "Terezia POCSOVA": "Terezia Pocsova",
      "Anna Elizabeth GREKUL": "Anna Elizabeth Grekul",
-     "Marketa SUKUPOVA": "Marketa Sukupova",
-     "Sofiia RYMSHYNA": "Sofiia Rymshyna",
-     "Alisa DVOEGLAZOVA": "Алиса Двоеглазова",
-     "Kseniia SINITSYNA": "Ксения Синицына"
+     "Marketa SUKUPOVA": "Marketa Sukupova"
     },
     "basis": "judges"
    },
-   "proto": "isu_santa-claus-cup-3.json",
    "facts": [
     {
-     "who": "Sofiia Rymshyna",
-     "text": "Личный рекорд за ПП: 109.87 (был 93.11)",
-     "kind": "score"
-    },
-    {
-     "who": "Sofiia Rymshyna",
-     "text": "Личный рекорд по сумме: 167.95 (был 146.19)",
-     "kind": "score"
-    },
-    {
-     "who": "Ксения Синицына",
+     "kind": "place",
      "text": "Отрыв от второго места — 21.66 балла",
-     "kind": "place"
+     "who": "Ксения Синицына"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд за ПП: 109.87 (был 93.11)",
+     "who": "Sofiia Rymshyna"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд по сумме: 167.95 (был 146.19)",
+     "who": "Sofiia Rymshyna"
     }
    ],
-   "total": [
-    {
-     "place": 1,
-     "name": "Ксения Синицына",
-     "nation": "RUS",
-     "points": "213.98"
-    },
-    {
-     "place": 2,
-     "name": "Алиса Двоеглазова",
-     "nation": "RUS",
-     "points": "192.32"
-    },
-    {
-     "place": 3,
-     "name": "Sofiia Rymshyna",
-     "nation": "UKR",
-     "points": "167.95"
-    }
-   ]
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:dance-senior-rt",
@@ -84158,7 +84158,27 @@
      "url": "https://vkvideo.ru/video-78970490_456241338"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Софья Муравьева — 75.71\n2. Софья Акатьева — 63.62\n3. Мария Мазур — 60.52\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Мария Мазур",
+     "nation": "МСК",
+     "points": "60.52"
+    },
+    {
+     "place": 2,
+     "name": "Екатерина Попова",
+     "nation": "АРХ",
+     "points": "55.46"
+    },
+    {
+     "place": 3,
+     "name": "Людмила Фурсова",
+     "nation": "СПБ",
+     "points": "53.39"
+    }
+   ],
+   "desc": "Промежуточные итоги:\n1. Мария Мазур — 60.52\n2. Екатерина Попова — 55.46\n3. Людмила Фурсова — 53.39\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Мария Мазур",
@@ -84173,7 +84193,7 @@
      "nation": "СПБ",
      "no": 2,
      "warmup": null,
-     "place": 5,
+     "place": 3,
      "points": "53.39"
     },
     {
@@ -84181,164 +84201,136 @@
      "nation": "АРХ",
      "no": 3,
      "warmup": null,
-     "place": 4,
-     "points": "55.46"
-    },
-    {
-     "name": "Софья Акатьева",
-     "nation": "МСК",
-     "no": 4,
-     "warmup": null,
      "place": 2,
-     "points": "63.62"
-    },
-    {
-     "name": "Софья Муравьева",
-     "nation": "МСК",
-     "no": 5,
-     "warmup": null,
-     "place": 1,
-     "points": "75.71"
-    },
-    {
-     "name": "Софья Рудь",
-     "nation": "МУР",
-     "no": 6,
-     "warmup": null
-    },
-    {
-     "name": "Полина Цурикова",
-     "nation": "МОБ",
-     "no": 7,
-     "warmup": null
+     "points": "55.46"
     },
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
-     "no": 8,
-     "warmup": null
-    },
-    {
-     "name": "Екатерина Гайдукова",
-     "nation": "КРС",
-     "no": 9,
-     "warmup": null
-    },
-    {
-     "name": "Софья Лукина",
-     "nation": "БАШ",
-     "no": 10,
-     "warmup": null
-    },
-    {
-     "name": "Анастасия Шигина",
-     "nation": "СПБ",
-     "no": 11,
-     "warmup": null
-    },
-    {
-     "name": "Вероника Попова",
-     "nation": "СПБ",
-     "no": 12,
-     "warmup": null
-    },
-    {
-     "name": "Злата Буря",
-     "nation": "МСК",
-     "no": 13,
-     "warmup": null
-    },
-    {
-     "name": "Наталия Глотова",
-     "nation": "ТУЛ",
-     "no": 14,
-     "warmup": null
-    },
-    {
-     "name": "Елизавета Вахитова",
-     "nation": "ЧЕЛ",
-     "no": 15,
-     "warmup": null
-    },
-    {
-     "name": "Ксения Гущина",
-     "nation": "СПБ",
-     "no": 16,
-     "warmup": null
-    },
-    {
-     "name": "Анна Рябова",
-     "nation": "РЯЗ",
-     "no": 17,
-     "warmup": null
-    },
-    {
-     "name": "Арина Данилова",
-     "nation": "ВРЖ",
-     "no": 18,
-     "warmup": null
-    },
-    {
-     "name": "Мария Артёмова",
-     "nation": "НВГ",
-     "no": 19,
-     "warmup": null
-    },
-    {
-     "name": "Виктория Нестерова",
-     "nation": "СПБ",
-     "no": 20,
-     "warmup": null
+     "no": 8
     },
     {
      "name": "Александра Чаткина",
      "nation": "СПБ",
-     "no": 21,
-     "warmup": null
+     "no": 21
     },
     {
-     "name": "Юлия Радионова",
-     "nation": "МСК",
-     "no": 22,
-     "warmup": null
+     "name": "Анастасия Шигина",
+     "nation": "СПБ",
+     "no": 11
+    },
+    {
+     "name": "Анна Рябова",
+     "nation": "РЯЗ",
+     "no": 17
+    },
+    {
+     "name": "Арина Данилова",
+     "nation": "ВРЖ",
+     "no": 18
     },
     {
      "name": "Арина Кудлай",
      "nation": "СПБ",
-     "no": 23,
-     "warmup": null
-    },
-    {
-     "name": "Диана Евлахина",
-     "nation": "ИВН",
-     "no": 24,
-     "warmup": null
-    },
-    {
-     "name": "Ксения Фадеева",
-     "nation": "МОБ",
-     "no": 25,
-     "warmup": null
-    },
-    {
-     "name": "Любовь Рубцова",
-     "nation": "МСК",
-     "no": 26,
-     "warmup": null
+     "no": 23
     },
     {
      "name": "Арина Кшецкая",
      "nation": "СПБ",
-     "no": 27,
-     "warmup": null
+     "no": 27
+    },
+    {
+     "name": "Вероника Попова",
+     "nation": "СПБ",
+     "no": 12
+    },
+    {
+     "name": "Виктория Нестерова",
+     "nation": "СПБ",
+     "no": 20
     },
     {
      "name": "Дарья Садкова",
      "nation": "МСК",
-     "no": 28,
-     "warmup": null
+     "no": 28
+    },
+    {
+     "name": "Диана Евлахина",
+     "nation": "ИВН",
+     "no": 24
+    },
+    {
+     "name": "Екатерина Гайдукова",
+     "nation": "КРС",
+     "no": 9
+    },
+    {
+     "name": "Елизавета Вахитова",
+     "nation": "ЧЕЛ",
+     "no": 15
+    },
+    {
+     "name": "Злата Буря",
+     "nation": "МСК",
+     "no": 13
+    },
+    {
+     "name": "Ксения Гущина",
+     "nation": "СПБ",
+     "no": 16
+    },
+    {
+     "name": "Ксения Фадеева",
+     "nation": "МОБ",
+     "no": 25
+    },
+    {
+     "name": "Любовь Рубцова",
+     "nation": "МСК",
+     "no": 26
+    },
+    {
+     "name": "Мария Артёмова",
+     "nation": "НВГ",
+     "no": 19
+    },
+    {
+     "name": "Наталия Глотова",
+     "nation": "ТУЛ",
+     "no": 14
+    },
+    {
+     "name": "Полина Цурикова",
+     "nation": "МОБ",
+     "no": 7
+    },
+    {
+     "name": "Софья Акатьева",
+     "nation": "МСК",
+     "no": 4
+    },
+    {
+     "name": "Софья Лукина",
+     "nation": "БАШ",
+     "no": 10
+    },
+    {
+     "name": "Софья Муравьева",
+     "nation": "МСК",
+     "no": 5
+    },
+    {
+     "name": "Софья Рудь",
+     "nation": "МУР",
+     "no": 6
+    },
+    {
+     "name": "Юлия Радионова",
+     "nation": "МСК",
+     "no": 22
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG011.HTM",
@@ -84346,8 +84338,8 @@
     "first": null,
     "names": {
      "Мария Ивановна МАЗУР": "Мария Мазур",
-     "Людмила Витальевна ФУРСОВА": "Людмила Фурсова",
      "Екатерина Алексеевна ПОПОВА": "Екатерина Попова",
+     "Людмила Витальевна ФУРСОВА": "Людмила Фурсова",
      "Софья Дмитриевна АКАТЬЕВА": "Софья Акатьева",
      "Софья МУРАВЬЕВА": "Софья Муравьева",
      "Софья Романовна РУДЬ": "Софья Рудь",
@@ -84376,28 +84368,7 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Софья Муравьева",
-     "nation": "МСК",
-     "points": "75.71"
-    },
-    {
-     "place": 2,
-     "name": "Софья Акатьева",
-     "nation": "МСК",
-     "points": "63.62"
-    },
-    {
-     "place": 3,
-     "name": "Мария Мазур",
-     "nation": "МСК",
-     "points": "60.52"
-    }
-   ],
-   "provisional": true
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "isu:isu-cs-golden-spin-of-zagreb:women-senior-pp",
@@ -138984,5 +138955,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "1c682e324037a4b7"
+ "rev": "942e62d05033d35d"
 }
