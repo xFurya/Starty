@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T20:42:46+03:00",
- "checked": "2026-12-05T20:42:46+03:00",
+ "checked": "2026-12-05T18:14:06.352012+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -84957,24 +84957,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Xinyu Chen / Gordei Chitipakhovian",
+     "nation": "USA",
+     "points": "64.36"
+    },
+    {
+     "place": 2,
      "name": "Милана Жабина / Вениамин Башуров",
      "nation": "RUS",
      "points": "63.40"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Полина Тихонова / Матвей Лысов",
      "nation": "RUS",
      "points": "63.09"
-    },
-    {
-     "place": 3,
-     "name": "Kristina Dobroserdova / Ярослав Нечаев",
-     "nation": "ARM",
-     "points": "55.79"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Милана Жабина / Вениамин Башуров — 63.40\n2. Полина Тихонова / Матвей Лысов — 63.09\n3. Kristina Dobroserdova / Ярослав Нечаев — 55.79\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
+   "desc": "Промежуточные итоги:\n1. Xinyu Chen / Gordei Chitipakhovian — 64.36\n2. Милана Жабина / Вениамин Башуров — 63.40\n3. Полина Тихонова / Матвей Лысов — 63.09\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
    "field": [
     {
      "name": "Laura Balcerska / David Diadchenko",
@@ -85058,13 +85058,17 @@
      "name": "Lena Zerinvary-simon / Huba Gallai",
      "nation": "HUN",
      "no": 13,
-     "warmup": 4
+     "warmup": 4,
+     "place": 12,
+     "points": "45.87"
     },
     {
      "name": "Lou-Bella Lemaire / Mael Quinquis",
      "nation": "FRA",
      "no": 12,
-     "warmup": 3
+     "warmup": 3,
+     "place": 10,
+     "points": "47.82"
     },
     {
      "name": "Lumia Sassi / Aarne Savola",
@@ -85076,13 +85080,17 @@
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
      "nation": "HUN",
      "no": 10,
-     "warmup": 3
+     "warmup": 3,
+     "place": 11,
+     "points": "47.29"
     },
     {
      "name": "Xinyu Chen / Gordei Chitipakhovian",
      "nation": "USA",
      "no": 9,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "64.36"
     }
    ],
    "provisional": true,
@@ -139128,5 +139136,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "9e791803e6897367"
+ "rev": "bb30e426747735b7"
 }
