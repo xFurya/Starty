@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T18:43:06+03:00",
- "checked": "2026-12-05T17:30:04.963274+00:00",
+ "checked": "2026-12-05T18:02:05.149576+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85037,7 +85037,7 @@
      "nation": "RUS",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.09"
     },
     {
@@ -85045,7 +85045,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "63.40"
     }
    ],
@@ -85067,14 +85067,14 @@
     "Полина Тихонова / Матвей Лысов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Милана Жабина / Вениамин Башуров — 63.40\n2. Полина Тихонова / Матвей Лысов — 63.09\n3. Kristina Dobroserdova / Ярослав Нечаев — 55.79\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
+   "desc": "Промежуточные итоги:\n1. Xinyu Chen / Gordei Chitipakhovian — 64.36\n2. Милана Жабина / Вениамин Башуров — 63.40\n3. Полина Тихонова / Матвей Лысов — 63.09\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 2-й (разминка 1)\n• Милана Жабина / Вениамин Башуров — 5-й (разминка 2)\n\nНачало: 19:07 МСК",
    "field": [
     {
      "name": "Laura Balcerska / David Diadchenko",
      "nation": "POL",
      "no": 1,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "49.86"
     },
     {
@@ -85082,7 +85082,7 @@
      "nation": "RUS",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.09"
     },
     {
@@ -85090,7 +85090,7 @@
      "nation": "HUN",
      "no": 3,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "48.79"
     },
     {
@@ -85098,7 +85098,7 @@
      "nation": "FIN",
      "no": 4,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "53.31"
     },
     {
@@ -85106,7 +85106,7 @@
      "nation": "RUS",
      "no": 5,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "63.40"
     },
     {
@@ -85114,7 +85114,7 @@
      "nation": "ARM",
      "no": 6,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "55.79"
     },
     {
@@ -85122,7 +85122,7 @@
      "nation": "SUI",
      "no": 7,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "55.21"
     },
     {
@@ -85130,32 +85130,40 @@
      "nation": "AZE",
      "no": 8,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "54.04"
     },
     {
      "name": "Xinyu Chen / Gordei Chitipakhovian",
      "nation": "USA",
      "no": 9,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "64.36"
     },
     {
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
      "nation": "HUN",
      "no": 10,
-     "warmup": 3
+     "warmup": 3,
+     "place": 11,
+     "points": "47.29"
     },
     {
      "name": "Anna Ruis / Andrew Cayden Evert",
      "nation": "AUT",
      "no": 11,
-     "warmup": 3
+     "warmup": 3,
+     "place": 12,
+     "points": "38.66"
     },
     {
      "name": "Lou-Bella Lemaire / Mael Quinquis",
      "nation": "FRA",
      "no": 12,
-     "warmup": 3
+     "warmup": 3,
+     "place": 10,
+     "points": "47.82"
     },
     {
      "name": "Lena Zerinvary-simon / Huba Gallai",
@@ -85204,21 +85212,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Xinyu Chen / Gordei Chitipakhovian",
+     "nation": "USA",
+     "points": "64.36"
+    },
+    {
+     "place": 2,
      "name": "Милана Жабина / Вениамин Башуров",
      "nation": "RUS",
      "points": "63.40"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Полина Тихонова / Матвей Лысов",
      "nation": "RUS",
      "points": "63.09"
-    },
-    {
-     "place": 3,
-     "name": "Kristina Dobroserdova / Ярослав Нечаев",
-     "nation": "ARM",
-     "points": "55.79"
     }
    ],
    "provisional": true
@@ -139242,5 +139250,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "5ed3dc80ffe12ce9"
+ "rev": "485c984d1243ae7f"
 }
