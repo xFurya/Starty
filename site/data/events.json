@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05T12:05:41+03:00",
- "checked": "2026-12-05T09:57:32.989780+00:00",
+ "checked": "2026-12-05T10:01:33.055427+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -83863,14 +83863,14 @@
      "url": "https://vkvideo.ru/video-78970490_456241338"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Елизавета Пасечник / Дарио Чиризано — 78.38\n2. Софья Тютюнина / Матвей Грачев — 70.41\n3. Диана Арнет / Мирон Суслов — 57.42\n\nНачало: 12:30 МСК\nТрансляция: VK Видео",
+   "desc": "Итог:\n1. Елизавета Пасечник / Дарио Чиризано — 78.38\n2. Софья Тютюнина / Матвей Грачев — 70.41\n3. Диана Арнет / Мирон Суслов — 57.42\n\nНачало: 12:30 МСК\nТрансляция: VK Видео",
    "live": {
     "idx": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/index.htm",
     "seg": "https://rez.fskating.spb.ru/images/result/2627/20261204Panin/SEG009.HTM",
     "cat": null,
     "first": null,
     "names": {},
-    "basis": null
+    "basis": "judges"
    },
    "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
    "podium": [
@@ -83892,8 +83892,7 @@
      "nation": "СПБ",
      "points": "57.42"
     }
-   ],
-   "provisional": true
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-senior-kp",
@@ -138288,5 +138287,5 @@
   "Yelyzaveta Babenko": "photos/f2eb34472c19e43e.jpg",
   "Алена Галкина": "photos/747d80065f46c0fa.jpg"
  },
- "rev": "3c31e2c311f9e997"
+ "rev": "7468a89efdedaa24"
 }
