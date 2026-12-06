@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T19:10:48+03:00",
- "checked": "2026-12-06T16:38:05.458499+00:00",
+ "checked": "2026-12-06T16:46:04.402927+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -86756,31 +86756,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Laura Balcerska / David Diadchenko",
+     "nation": "POL",
+     "points": "81.70"
+    },
+    {
+     "place": 2,
      "name": "Lou-Bella Lemaire / Mael Quinquis",
      "nation": "FRA",
      "points": "76.71"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Aletta Lanyi / Ilya Laurenau",
      "nation": "HUN",
      "points": "72.48"
-    },
-    {
-     "place": 3,
-     "name": "Villo Mira Szilagyi / Istvan Jaracs",
-     "nation": "HUN",
-     "points": "71.61"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Lou-Bella Lemaire / Mael Quinquis — 76.71\n2. Aletta Lanyi / Ilya Laurenau — 72.48\n3. Villo Mira Szilagyi / Istvan Jaracs — 71.61\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
+   "desc": "Промежуточные итоги:\n1. Laura Balcerska / David Diadchenko — 81.70\n2. Lou-Bella Lemaire / Mael Quinquis — 76.71\n3. Aletta Lanyi / Ilya Laurenau — 72.48\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
    "field": [
     {
      "name": "Aletta Lanyi / Ilya Laurenau",
      "nation": "HUN",
      "no": 6,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "72.48"
     },
     {
@@ -86792,7 +86792,7 @@
     {
      "name": "Anna Ruis / Andrew Cayden Evert",
      "nation": "AUT",
-     "place": 7,
+     "place": 8,
      "points": "63.47",
      "no": 1,
      "warmup": 1
@@ -86802,7 +86802,7 @@
      "nation": "FRA",
      "no": 7,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "68.26"
     },
     {
@@ -86821,12 +86821,14 @@
      "name": "Laura Balcerska / David Diadchenko",
      "nation": "POL",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "81.70"
     },
     {
      "name": "Lena Zerinvary-simon / Huba Gallai",
      "nation": "HUN",
-     "place": 4,
+     "place": 5,
      "points": "70.84",
      "no": 3,
      "warmup": 1
@@ -86840,7 +86842,7 @@
     {
      "name": "Lou-Bella Lemaire / Mael Quinquis",
      "nation": "FRA",
-     "place": 1,
+     "place": 2,
      "points": "76.71",
      "no": 5,
      "warmup": 1
@@ -86848,7 +86850,7 @@
     {
      "name": "Lumia Sassi / Aarne Savola",
      "nation": "FIN",
-     "place": 6,
+     "place": 7,
      "points": "63.66",
      "no": 2,
      "warmup": 1
@@ -86856,7 +86858,7 @@
     {
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
      "nation": "HUN",
-     "place": 3,
+     "place": 4,
      "points": "71.61",
      "no": 4,
      "warmup": 1
@@ -140102,5 +140104,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "935fff3cf703d02e"
+ "rev": "7888f882d9d8553e"
 }
