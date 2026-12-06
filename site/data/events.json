@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T17:18:13+03:00",
- "checked": "2026-12-06T14:58:04.200403+00:00",
+ "checked": "2026-12-06T15:06:03.615071+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -86527,14 +86527,14 @@
      "url": "https://vkvideo.ru/video-78970490_456241339"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Вячеслав Проценко — 151.76\n2. Даниил Самсонов — 145.70\n3. Артём Ковалёв — 140.89\n\nНачало: 16:15 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Глеб Лутфуллин — 175.04\n2. Вячеслав Проценко — 151.76\n3. Даниил Самсонов — 145.70\n\nНачало: 16:15 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Владислав Дворников",
      "nation": "МОБ",
      "no": 1,
      "warmup": null,
-     "place": 9,
+     "place": 10,
      "points": "93.49"
     },
     {
@@ -86542,7 +86542,7 @@
      "nation": "СПБ",
      "no": 2,
      "warmup": null,
-     "place": 6,
+     "place": 7,
      "points": "137.35"
     },
     {
@@ -86550,7 +86550,7 @@
      "nation": "СПБ",
      "no": 3,
      "warmup": null,
-     "place": 8,
+     "place": 9,
      "points": "122.19"
     },
     {
@@ -86558,7 +86558,7 @@
      "nation": "МОБ",
      "no": 4,
      "warmup": null,
-     "place": 3,
+     "place": 4,
      "points": "140.89"
     },
     {
@@ -86566,7 +86566,7 @@
      "nation": "МСК",
      "no": 5,
      "warmup": null,
-     "place": 2,
+     "place": 3,
      "points": "145.70"
     },
     {
@@ -86574,7 +86574,7 @@
      "nation": "СПБ",
      "no": 6,
      "warmup": null,
-     "place": 1,
+     "place": 2,
      "points": "151.76"
     },
     {
@@ -86582,7 +86582,7 @@
      "nation": "СПБ",
      "no": 7,
      "warmup": null,
-     "place": 5,
+     "place": 6,
      "points": "137.51"
     },
     {
@@ -86590,7 +86590,7 @@
      "nation": "МСК",
      "no": 8,
      "warmup": null,
-     "place": 7,
+     "place": 8,
      "points": "137.22"
     },
     {
@@ -86598,14 +86598,16 @@
      "nation": "СПБ",
      "no": 9,
      "warmup": null,
-     "place": 4,
+     "place": 5,
      "points": "139.51"
     },
     {
      "name": "Глеб Лутфуллин",
      "nation": "СПБ",
      "no": 10,
-     "warmup": null
+     "warmup": null,
+     "place": 1,
+     "points": "175.04"
     },
     {
      "name": "Илья Неретин",
@@ -86645,21 +86647,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Глеб Лутфуллин",
+     "nation": "СПБ",
+     "points": "175.04"
+    },
+    {
+     "place": 2,
      "name": "Вячеслав Проценко",
      "nation": "СПБ",
      "points": "151.76"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Даниил Самсонов",
      "nation": "МСК",
      "points": "145.70"
-    },
-    {
-     "place": 3,
-     "name": "Артём Ковалёв",
-     "nation": "МОБ",
-     "points": "140.89"
     }
    ],
    "provisional": true
@@ -140023,5 +140025,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "6f4144642a056f33"
+ "rev": "7abd70e004278275"
 }
