@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T19:10:48+03:00",
- "checked": "2026-12-06T17:54:04.846256+00:00",
+ "checked": "2026-12-06T18:22:04.548934+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87022,13 +87022,15 @@
     "Екатерина Андреева / Дмитрий Блинов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Россияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
+   "desc": "Промежуточные итоги:\n1. Rebecka Gamstedt / Filip Nilsson — 48.41\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
    "field": [
     {
      "name": "Rebecka Gamstedt / Filip Nilsson",
      "nation": "SWE",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "48.41"
     },
     {
      "name": "Corinna Huber / Patrik Huber",
@@ -87153,7 +87155,16 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json"
+   "proto": "isu_santa-claus-cup-3.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Rebecka Gamstedt / Filip Nilsson",
+     "nation": "SWE",
+     "points": "48.41"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:pairs-junior-kp",
@@ -140170,5 +140181,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "9432534f772b1f5c"
+ "rev": "1b4404741a4275e3"
 }
