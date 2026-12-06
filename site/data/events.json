@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T20:59:03+03:00",
- "checked": "2026-12-06T19:46:05.183655+00:00",
+ "checked": "2026-12-06T19:54:05.672165+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87166,14 +87166,14 @@
     "Екатерина Андреева / Дмитрий Блинов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Anita Straub / Andreas Straub — 88.63\n2. Samantha Ritter / Daniel Brykalov — 88.06\n3. Maxine Weatherby / Oleksandr Kolosovskyi — 85.87\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
+   "desc": "Промежуточные итоги:\n1. Yufei Lin / Zijian Gao — 91.20\n2. Anita Straub / Andreas Straub — 88.63\n3. Samantha Ritter / Daniel Brykalov — 88.06\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
    "field": [
     {
      "name": "Anita Straub / Andreas Straub",
      "nation": "AUT",
      "no": 8,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "88.63"
     },
     {
@@ -87181,7 +87181,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "61.20"
     },
     {
@@ -87189,7 +87189,7 @@
      "nation": "HUN",
      "no": 3,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "53.29"
     },
     {
@@ -87197,7 +87197,7 @@
      "nation": "TUR",
      "no": 5,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "73.17"
     },
     {
@@ -87217,7 +87217,7 @@
      "nation": "AZE",
      "no": 6,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "85.87"
     },
     {
@@ -87231,7 +87231,7 @@
      "nation": "GRE",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "74.79"
     },
     {
@@ -87239,7 +87239,7 @@
      "nation": "SWE",
      "no": 1,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "48.41"
     },
     {
@@ -87247,14 +87247,16 @@
      "nation": "AZE",
      "no": 9,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "88.06"
     },
     {
      "name": "Yufei Lin / Zijian Gao",
      "nation": "CHN",
      "no": 10,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "91.20"
     },
     {
      "name": "Zixi Xiao / Linghao He",
@@ -87273,7 +87275,7 @@
      "nation": "ESP",
      "no": 7,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "73.15"
     },
     {
@@ -87319,21 +87321,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Yufei Lin / Zijian Gao",
+     "nation": "CHN",
+     "points": "91.20"
+    },
+    {
+     "place": 2,
      "name": "Anita Straub / Andreas Straub",
      "nation": "AUT",
      "points": "88.63"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Samantha Ritter / Daniel Brykalov",
      "nation": "AZE",
      "points": "88.06"
-    },
-    {
-     "place": 3,
-     "name": "Maxine Weatherby / Oleksandr Kolosovskyi",
-     "nation": "AZE",
-     "points": "85.87"
     }
    ],
    "provisional": true
@@ -140353,5 +140355,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "ebba23e5ce1902be"
+ "rev": "3fe36659c2b2e0e9"
 }
