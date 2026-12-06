@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T22:29:50+03:00",
- "checked": "2026-12-06T20:34:05.163456+00:00",
+ "checked": "2026-12-06T20:46:05.320393+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87138,14 +87138,16 @@
      "nation": "RUS",
      "no": 11,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "89.99"
     },
     {
      "name": "Екатерина Андреева / Дмитрий Блинов",
      "nation": "BLR",
      "no": 16,
-     "warmup": 4
+     "warmup": 4,
+     "place": 1,
+     "points": "100.36"
     }
    ],
    "athletes": [
@@ -87171,29 +87173,29 @@
    "podium": [
     {
      "place": 1,
+     "name": "Екатерина Андреева / Дмитрий Блинов",
+     "nation": "BLR",
+     "points": "100.36"
+    },
+    {
+     "place": 2,
      "name": "Zixi Xiao / Linghao He",
      "nation": "CHN",
      "points": "96.81"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Yufei Lin / Zijian Gao",
      "nation": "CHN",
      "points": "91.20"
-    },
-    {
-     "place": 3,
-     "name": "Olivia Josephine Shilling / Leo Baeten",
-     "nation": "BEL",
-     "points": "90.82"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Zixi Xiao / Linghao He — 96.81\n2. Yufei Lin / Zijian Gao — 91.20\n3. Olivia Josephine Shilling / Leo Baeten — 90.82\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
+   "desc": "Промежуточные итоги:\n1. Екатерина Андреева / Дмитрий Блинов — 100.36\n2. Zixi Xiao / Linghao He — 96.81\n3. Yufei Lin / Zijian Gao — 91.20\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
    "field": [
     {
      "name": "Anita Straub / Andreas Straub",
      "nation": "AUT",
-     "place": 6,
+     "place": 7,
      "points": "88.63",
      "no": 8,
      "warmup": 2
@@ -87201,7 +87203,7 @@
     {
      "name": "Corinna Huber / Patrik Huber",
      "nation": "AUT",
-     "place": 13,
+     "place": 14,
      "points": "61.20",
      "no": 2,
      "warmup": 1
@@ -87209,7 +87211,7 @@
     {
      "name": "Hanna Jakucs / Ervin Biro",
      "nation": "HUN",
-     "place": 14,
+     "place": 15,
      "points": "53.29",
      "no": 3,
      "warmup": 1
@@ -87217,7 +87219,7 @@
     {
      "name": "Irmak Yucel / Filip Mencl",
      "nation": "TUR",
-     "place": 11,
+     "place": 12,
      "points": "73.17",
      "no": 5,
      "warmup": 2
@@ -87233,13 +87235,13 @@
      "nation": "HUN",
      "no": 14,
      "warmup": 4,
-     "place": 9,
+     "place": 10,
      "points": "83.73"
     },
     {
      "name": "Maxine Weatherby / Oleksandr Kolosovskyi",
      "nation": "AZE",
-     "place": 8,
+     "place": 9,
      "points": "85.87",
      "no": 6,
      "warmup": 2
@@ -87249,13 +87251,13 @@
      "nation": "BEL",
      "no": 12,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "90.82"
     },
     {
      "name": "Olympia Kalaganis / Emile Deveau",
      "nation": "GRE",
-     "place": 10,
+     "place": 11,
      "points": "74.79",
      "no": 4,
      "warmup": 1
@@ -87263,7 +87265,7 @@
     {
      "name": "Rebecka Gamstedt / Filip Nilsson",
      "nation": "SWE",
-     "place": 15,
+     "place": 16,
      "points": "48.41",
      "no": 1,
      "warmup": 1
@@ -87273,7 +87275,7 @@
      "nation": "AZE",
      "no": 9,
      "warmup": 3,
-     "place": 7,
+     "place": 8,
      "points": "88.06"
     },
     {
@@ -87281,7 +87283,7 @@
      "nation": "CHN",
      "no": 10,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "91.20"
     },
     {
@@ -87289,7 +87291,7 @@
      "nation": "CHN",
      "no": 15,
      "warmup": 4,
-     "place": 1,
+     "place": 2,
      "points": "96.81"
     },
     {
@@ -87297,13 +87299,13 @@
      "nation": "POL",
      "no": 13,
      "warmup": 4,
-     "place": 4,
+     "place": 5,
      "points": "90.50"
     },
     {
      "name": "Éliane Foroglou-gadoury / Eric Alis",
      "nation": "ESP",
-     "place": 12,
+     "place": 13,
      "points": "73.15",
      "no": 7,
      "warmup": 2
@@ -87313,14 +87315,16 @@
      "nation": "RUS",
      "no": 11,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "89.99"
     },
     {
      "name": "Екатерина Андреева / Дмитрий Блинов",
      "nation": "BLR",
      "no": 16,
-     "warmup": 4
+     "warmup": 4,
+     "place": 1,
+     "points": "100.36"
     }
    ],
    "provisional": true,
@@ -140367,5 +140371,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "079ba81c0f249a84"
+ "rev": "df61906daa082513"
 }
