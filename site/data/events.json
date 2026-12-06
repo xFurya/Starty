@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T19:10:48+03:00",
- "checked": "2026-12-06T16:54:05.038203+00:00",
+ "checked": "2026-12-06T16:58:04.925550+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -86768,31 +86768,33 @@
     },
     {
      "place": 3,
-     "name": "Lou-Bella Lemaire / Mael Quinquis",
-     "nation": "FRA",
-     "points": "76.71"
+     "name": "Anna Obrien / Drake Tong",
+     "nation": "AZE",
+     "points": "80.06"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Laura Balcerska / David Diadchenko — 81.70\n2. Iris Lahti / Oskari Liedenpohja — 80.51\n3. Lou-Bella Lemaire / Mael Quinquis — 76.71\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
+   "desc": "Промежуточные итоги:\n1. Laura Balcerska / David Diadchenko — 81.70\n2. Iris Lahti / Oskari Liedenpohja — 80.51\n3. Anna Obrien / Drake Tong — 80.06\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
    "field": [
     {
      "name": "Aletta Lanyi / Ilya Laurenau",
      "nation": "HUN",
      "no": 6,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "72.48"
     },
     {
      "name": "Anna Obrien / Drake Tong",
      "nation": "AZE",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "80.06"
     },
     {
      "name": "Anna Ruis / Andrew Cayden Evert",
      "nation": "AUT",
-     "place": 9,
+     "place": 10,
      "points": "63.47",
      "no": 1,
      "warmup": 1
@@ -86802,7 +86804,7 @@
      "nation": "FRA",
      "no": 7,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "68.26"
     },
     {
@@ -86830,7 +86832,7 @@
     {
      "name": "Lena Zerinvary-simon / Huba Gallai",
      "nation": "HUN",
-     "place": 6,
+     "place": 7,
      "points": "70.84",
      "no": 3,
      "warmup": 1
@@ -86844,7 +86846,7 @@
     {
      "name": "Lou-Bella Lemaire / Mael Quinquis",
      "nation": "FRA",
-     "place": 3,
+     "place": 4,
      "points": "76.71",
      "no": 5,
      "warmup": 1
@@ -86852,7 +86854,7 @@
     {
      "name": "Lumia Sassi / Aarne Savola",
      "nation": "FIN",
-     "place": 8,
+     "place": 9,
      "points": "63.66",
      "no": 2,
      "warmup": 1
@@ -86860,7 +86862,7 @@
     {
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
      "nation": "HUN",
-     "place": 5,
+     "place": 6,
      "points": "71.61",
      "no": 4,
      "warmup": 1
@@ -140106,5 +140108,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "96dc403d3c896aa1"
+ "rev": "2acf0c1833a2780f"
 }
