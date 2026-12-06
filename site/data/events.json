@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T20:59:03+03:00",
- "checked": "2026-12-06T19:54:05.672165+00:00",
+ "generated": "2026-12-06T22:29:50+03:00",
+ "checked": "2026-12-06T22:29:50+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87166,39 +87166,59 @@
     "Екатерина Андреева / Дмитрий Блинов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Yufei Lin / Zijian Gao — 91.20\n2. Anita Straub / Andreas Straub — 88.63\n3. Samantha Ritter / Daniel Brykalov — 88.06\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Anita Straub / Andreas Straub",
+     "nation": "AUT",
+     "points": "88.63"
+    },
+    {
+     "place": 2,
+     "name": "Maxine Weatherby / Oleksandr Kolosovskyi",
+     "nation": "AZE",
+     "points": "85.87"
+    },
+    {
+     "place": 3,
+     "name": "Olympia Kalaganis / Emile Deveau",
+     "nation": "GRE",
+     "points": "74.79"
+    }
+   ],
+   "desc": "Промежуточные итоги:\n1. Anita Straub / Andreas Straub — 88.63\n2. Maxine Weatherby / Oleksandr Kolosovskyi — 85.87\n3. Olympia Kalaganis / Emile Deveau — 74.79\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
    "field": [
     {
      "name": "Anita Straub / Andreas Straub",
      "nation": "AUT",
+     "place": 1,
+     "points": "88.63",
      "no": 8,
-     "warmup": 2,
-     "place": 2,
-     "points": "88.63"
+     "warmup": 2
     },
     {
      "name": "Corinna Huber / Patrik Huber",
      "nation": "AUT",
+     "place": 6,
+     "points": "61.20",
      "no": 2,
-     "warmup": 1,
-     "place": 8,
-     "points": "61.20"
+     "warmup": 1
     },
     {
      "name": "Hanna Jakucs / Ervin Biro",
      "nation": "HUN",
+     "place": 7,
+     "points": "53.29",
      "no": 3,
-     "warmup": 1,
-     "place": 9,
-     "points": "53.29"
+     "warmup": 1
     },
     {
      "name": "Irmak Yucel / Filip Mencl",
      "nation": "TUR",
+     "place": 4,
+     "points": "73.17",
      "no": 5,
-     "warmup": 2,
-     "place": 6,
-     "points": "73.17"
+     "warmup": 2
     },
     {
      "name": "Iryna Pidgaina / Artem Koval",
@@ -87215,10 +87235,10 @@
     {
      "name": "Maxine Weatherby / Oleksandr Kolosovskyi",
      "nation": "AZE",
+     "place": 2,
+     "points": "85.87",
      "no": 6,
-     "warmup": 2,
-     "place": 4,
-     "points": "85.87"
+     "warmup": 2
     },
     {
      "name": "Olivia Josephine Shilling / Leo Baeten",
@@ -87229,18 +87249,18 @@
     {
      "name": "Olympia Kalaganis / Emile Deveau",
      "nation": "GRE",
+     "place": 3,
+     "points": "74.79",
      "no": 4,
-     "warmup": 1,
-     "place": 5,
-     "points": "74.79"
+     "warmup": 1
     },
     {
      "name": "Rebecka Gamstedt / Filip Nilsson",
      "nation": "SWE",
+     "place": 8,
+     "points": "48.41",
      "no": 1,
-     "warmup": 1,
-     "place": 10,
-     "points": "48.41"
+     "warmup": 1
     },
     {
      "name": "Samantha Ritter / Daniel Brykalov",
@@ -87273,10 +87293,10 @@
     {
      "name": "Éliane Foroglou-gadoury / Eric Alis",
      "nation": "ESP",
+     "place": 5,
+     "points": "73.15",
      "no": 7,
-     "warmup": 2,
-     "place": 7,
-     "points": "73.15"
+     "warmup": 2
     },
     {
      "name": "Анна Коломенская / Артём Фролов",
@@ -87291,20 +87311,21 @@
      "warmup": 4
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
     "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG006.htm",
     "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT003RS.htm",
     "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG005.htm",
     "names": {
-     "Rebecka GAMSTEDT / Filip NILSSON": "Rebecka Gamstedt / Filip Nilsson",
-     "Corinna HUBER / Patrik HUBER": "Corinna Huber / Patrik Huber",
-     "Hanna JAKUCS / Ervin BIRO": "Hanna Jakucs / Ervin Biro",
-     "Olympia KALAGANIS / Emile DEVEAU": "Olympia Kalaganis / Emile Deveau",
-     "Irmak YUCEL / Filip MENCL": "Irmak Yucel / Filip Mencl",
+     "Anita STRAUB / Andreas STRAUB": "Anita Straub / Andreas Straub",
      "Maxine WEATHERBY / Oleksandr KOLOSOVSKYI": "Maxine Weatherby / Oleksandr Kolosovskyi",
      "Éliane FOROGLOU-GADOURY / Eric ALIS": "Éliane Foroglou-gadoury / Eric Alis",
-     "Anita STRAUB / Andreas STRAUB": "Anita Straub / Andreas Straub",
+     "Irmak YUCEL / Filip MENCL": "Irmak Yucel / Filip Mencl",
+     "Olympia KALAGANIS / Emile DEVEAU": "Olympia Kalaganis / Emile Deveau",
+     "Corinna HUBER / Patrik HUBER": "Corinna Huber / Patrik Huber",
+     "Hanna JAKUCS / Ervin BIRO": "Hanna Jakucs / Ervin Biro",
+     "Rebecka GAMSTEDT / Filip NILSSON": "Rebecka Gamstedt / Filip Nilsson",
      "Samantha RITTER / Daniel BRYKALOV": "Samantha Ritter / Daniel Brykalov",
      "Yufei LIN / Zijian GAO": "Yufei Lin / Zijian Gao",
      "Anna KOLOMENSKAIA / Artem FROLOV": "Анна Коломенская / Артём Фролов",
@@ -87317,28 +87338,7 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Yufei Lin / Zijian Gao",
-     "nation": "CHN",
-     "points": "91.20"
-    },
-    {
-     "place": 2,
-     "name": "Anita Straub / Andreas Straub",
-     "nation": "AUT",
-     "points": "88.63"
-    },
-    {
-     "place": 3,
-     "name": "Samantha Ritter / Daniel Brykalov",
-     "nation": "AZE",
-     "points": "88.06"
-    }
-   ],
-   "provisional": true
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "isu:isu-grand-prix-final-2026:pairs-junior-kp",
@@ -140355,5 +140355,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "3fe36659c2b2e0e9"
+ "rev": "e49b3d58af770e3a"
 }
