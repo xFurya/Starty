@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T20:59:03+03:00",
- "checked": "2026-12-06T18:46:05.142716+00:00",
+ "checked": "2026-12-06T19:02:05.290383+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87166,7 +87166,7 @@
     "Екатерина Андреева / Дмитрий Блинов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Olympia Kalaganis / Emile Deveau — 74.79\n2. Corinna Huber / Patrik Huber — 61.20\n3. Hanna Jakucs / Ervin Biro — 53.29\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
+   "desc": "Промежуточные итоги:\n1. Olympia Kalaganis / Emile Deveau — 74.79\n2. Irmak Yucel / Filip Mencl — 73.17\n3. Corinna Huber / Patrik Huber — 61.20\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
    "field": [
     {
      "name": "Anita Straub / Andreas Straub",
@@ -87179,7 +87179,7 @@
      "nation": "AUT",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "61.20"
     },
     {
@@ -87187,14 +87187,16 @@
      "nation": "HUN",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "53.29"
     },
     {
      "name": "Irmak Yucel / Filip Mencl",
      "nation": "TUR",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "73.17"
     },
     {
      "name": "Iryna Pidgaina / Artem Koval",
@@ -87233,7 +87235,7 @@
      "nation": "SWE",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "48.41"
     },
     {
@@ -87315,15 +87317,15 @@
     },
     {
      "place": 2,
-     "name": "Corinna Huber / Patrik Huber",
-     "nation": "AUT",
-     "points": "61.20"
+     "name": "Irmak Yucel / Filip Mencl",
+     "nation": "TUR",
+     "points": "73.17"
     },
     {
      "place": 3,
-     "name": "Hanna Jakucs / Ervin Biro",
-     "nation": "HUN",
-     "points": "53.29"
+     "name": "Corinna Huber / Patrik Huber",
+     "nation": "AUT",
+     "points": "61.20"
     }
    ],
    "provisional": true
@@ -140343,5 +140345,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "8440f9831b0b30e0"
+ "rev": "d680d80bae0bd92d"
 }
