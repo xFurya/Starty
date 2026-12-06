@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T19:10:48+03:00",
- "checked": "2026-12-06T17:42:05.151658+00:00",
+ "checked": "2026-12-06T17:50:05.229457+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -86727,7 +86727,7 @@
      "nation": "RUS",
      "no": 13,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "93.29"
     },
     {
@@ -86735,7 +86735,7 @@
      "nation": "RUS",
      "no": 14,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "92.55"
     }
    ],
@@ -86760,31 +86760,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Xinyu Chen / Gordei Chitipakhovian",
+     "nation": "USA",
+     "points": "96.68"
+    },
+    {
+     "place": 2,
      "name": "Полина Тихонова / Матвей Лысов",
      "nation": "RUS",
      "points": "93.29"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Милана Жабина / Вениамин Башуров",
      "nation": "RUS",
      "points": "92.55"
-    },
-    {
-     "place": 3,
-     "name": "Leonie Woodtli / Timon David Suhner",
-     "nation": "SUI",
-     "points": "89.89"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Полина Тихонова / Матвей Лысов — 93.29\n2. Милана Жабина / Вениамин Башуров — 92.55\n3. Leonie Woodtli / Timon David Suhner — 89.89\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
+   "desc": "Промежуточные итоги:\n1. Xinyu Chen / Gordei Chitipakhovian — 96.68\n2. Полина Тихонова / Матвей Лысов — 93.29\n3. Милана Жабина / Вениамин Башуров — 92.55\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
    "field": [
     {
      "name": "Aletta Lanyi / Ilya Laurenau",
      "nation": "HUN",
      "no": 6,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "72.48"
     },
     {
@@ -86792,13 +86792,13 @@
      "nation": "AZE",
      "no": 10,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "80.06"
     },
     {
      "name": "Anna Ruis / Andrew Cayden Evert",
      "nation": "AUT",
-     "place": 14,
+     "place": 15,
      "points": "63.47",
      "no": 1,
      "warmup": 1
@@ -86808,7 +86808,7 @@
      "nation": "FRA",
      "no": 7,
      "warmup": 2,
-     "place": 12,
+     "place": 13,
      "points": "68.26"
     },
     {
@@ -86816,7 +86816,7 @@
      "nation": "FIN",
      "no": 9,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "80.51"
     },
     {
@@ -86824,7 +86824,7 @@
      "nation": "ARM",
      "no": 12,
      "warmup": 3,
-     "place": 4,
+     "place": 5,
      "points": "88.06"
     },
     {
@@ -86832,13 +86832,13 @@
      "nation": "POL",
      "no": 8,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "81.70"
     },
     {
      "name": "Lena Zerinvary-simon / Huba Gallai",
      "nation": "HUN",
-     "place": 11,
+     "place": 12,
      "points": "70.84",
      "no": 3,
      "warmup": 1
@@ -86848,13 +86848,13 @@
      "nation": "SUI",
      "no": 11,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "89.89"
     },
     {
      "name": "Lou-Bella Lemaire / Mael Quinquis",
      "nation": "FRA",
-     "place": 8,
+     "place": 9,
      "points": "76.71",
      "no": 5,
      "warmup": 1
@@ -86862,7 +86862,7 @@
     {
      "name": "Lumia Sassi / Aarne Savola",
      "nation": "FIN",
-     "place": 13,
+     "place": 14,
      "points": "63.66",
      "no": 2,
      "warmup": 1
@@ -86870,7 +86870,7 @@
     {
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
      "nation": "HUN",
-     "place": 10,
+     "place": 11,
      "points": "71.61",
      "no": 4,
      "warmup": 1
@@ -86879,14 +86879,16 @@
      "name": "Xinyu Chen / Gordei Chitipakhovian",
      "nation": "USA",
      "no": 15,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "96.68"
     },
     {
      "name": "Милана Жабина / Вениамин Башуров",
      "nation": "RUS",
      "no": 14,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "92.55"
     },
     {
@@ -86894,7 +86896,7 @@
      "nation": "RUS",
      "no": 13,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "93.29"
     }
    ],
@@ -140120,5 +140122,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "b75ad3ac907e1871"
+ "rev": "37730e1a1ae9700c"
 }
