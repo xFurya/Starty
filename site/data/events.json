@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T22:29:50+03:00",
- "checked": "2026-12-06T22:29:50+03:00",
+ "checked": "2026-12-06T19:58:05.003923+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87169,29 +87169,29 @@
    "podium": [
     {
      "place": 1,
+     "name": "Yufei Lin / Zijian Gao",
+     "nation": "CHN",
+     "points": "91.20"
+    },
+    {
+     "place": 2,
      "name": "Anita Straub / Andreas Straub",
      "nation": "AUT",
      "points": "88.63"
     },
     {
-     "place": 2,
-     "name": "Maxine Weatherby / Oleksandr Kolosovskyi",
-     "nation": "AZE",
-     "points": "85.87"
-    },
-    {
      "place": 3,
-     "name": "Olympia Kalaganis / Emile Deveau",
-     "nation": "GRE",
-     "points": "74.79"
+     "name": "Samantha Ritter / Daniel Brykalov",
+     "nation": "AZE",
+     "points": "88.06"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Anita Straub / Andreas Straub — 88.63\n2. Maxine Weatherby / Oleksandr Kolosovskyi — 85.87\n3. Olympia Kalaganis / Emile Deveau — 74.79\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
+   "desc": "Промежуточные итоги:\n1. Yufei Lin / Zijian Gao — 91.20\n2. Anita Straub / Andreas Straub — 88.63\n3. Samantha Ritter / Daniel Brykalov — 88.06\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
    "field": [
     {
      "name": "Anita Straub / Andreas Straub",
      "nation": "AUT",
-     "place": 1,
+     "place": 2,
      "points": "88.63",
      "no": 8,
      "warmup": 2
@@ -87199,7 +87199,7 @@
     {
      "name": "Corinna Huber / Patrik Huber",
      "nation": "AUT",
-     "place": 6,
+     "place": 8,
      "points": "61.20",
      "no": 2,
      "warmup": 1
@@ -87207,7 +87207,7 @@
     {
      "name": "Hanna Jakucs / Ervin Biro",
      "nation": "HUN",
-     "place": 7,
+     "place": 9,
      "points": "53.29",
      "no": 3,
      "warmup": 1
@@ -87215,7 +87215,7 @@
     {
      "name": "Irmak Yucel / Filip Mencl",
      "nation": "TUR",
-     "place": 4,
+     "place": 6,
      "points": "73.17",
      "no": 5,
      "warmup": 2
@@ -87235,7 +87235,7 @@
     {
      "name": "Maxine Weatherby / Oleksandr Kolosovskyi",
      "nation": "AZE",
-     "place": 2,
+     "place": 4,
      "points": "85.87",
      "no": 6,
      "warmup": 2
@@ -87249,7 +87249,7 @@
     {
      "name": "Olympia Kalaganis / Emile Deveau",
      "nation": "GRE",
-     "place": 3,
+     "place": 5,
      "points": "74.79",
      "no": 4,
      "warmup": 1
@@ -87257,7 +87257,7 @@
     {
      "name": "Rebecka Gamstedt / Filip Nilsson",
      "nation": "SWE",
-     "place": 8,
+     "place": 10,
      "points": "48.41",
      "no": 1,
      "warmup": 1
@@ -87293,7 +87293,7 @@
     {
      "name": "Éliane Foroglou-gadoury / Eric Alis",
      "nation": "ESP",
-     "place": 5,
+     "place": 7,
      "points": "73.15",
      "no": 7,
      "warmup": 2
@@ -140355,5 +140355,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "e49b3d58af770e3a"
+ "rev": "8910d3dc444b2e03"
 }
