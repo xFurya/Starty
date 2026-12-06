@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T17:45:03+03:00",
- "checked": "2026-12-06T16:30:04.545688+00:00",
+ "generated": "2026-12-06T19:10:48+03:00",
+ "checked": "2026-12-06T19:10:48+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -85967,6 +85967,53 @@
     }
    ],
    "desc": "Итог:\n1. Елизавета Пасечник / Дарио Чиризано — 112.38\n2. Софья Тютюнина / Матвей Грачев — 101.47\n3. Диана Арнет / Мирон Суслов — 77.59\n\nИтог турнира:\n1. Елизавета Пасечник / Дарио Чиризано — 190.76\n2. Софья Тютюнина / Матвей Грачев — 171.88\n3. Диана Арнет / Мирон Суслов — 135.01\n\nПримечательное:\n• Елизавета Пасечник / Дарио Чиризано — Отрыв от второго места — 18.88 балла\n\nНачало: 10:00 МСК\nТрансляция: VK Видео",
+   "facts": [
+    {
+     "who": "Елизавета Пасечник / Дарио Чиризано",
+     "text": "Отрыв от второго места — 18.88 балла",
+     "kind": "place"
+    }
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Елизавета Пасечник / Дарио Чиризано",
+     "nation": "МСК",
+     "points": "112.38"
+    },
+    {
+     "place": 2,
+     "name": "Софья Тютюнина / Матвей Грачев",
+     "nation": "МСК",
+     "points": "101.47"
+    },
+    {
+     "place": 3,
+     "name": "Диана Арнет / Мирон Суслов",
+     "nation": "СПБ",
+     "points": "77.59"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Елизавета Пасечник / Дарио Чиризано",
+     "nation": "МСК",
+     "points": "190.76"
+    },
+    {
+     "place": 2,
+     "name": "Софья Тютюнина / Матвей Грачев",
+     "nation": "МСК",
+     "points": "171.88"
+    },
+    {
+     "place": 3,
+     "name": "Диана Арнет / Мирон Суслов",
+     "nation": "СПБ",
+     "points": "135.01"
+    }
+   ],
    "field": [
     {
      "name": "Диана Арнет / Мирон Суслов",
@@ -86008,54 +86055,7 @@
     },
     "basis": "judges"
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Елизавета Пасечник / Дарио Чиризано",
-     "nation": "МСК",
-     "points": "112.38"
-    },
-    {
-     "place": 2,
-     "name": "Софья Тютюнина / Матвей Грачев",
-     "nation": "МСК",
-     "points": "101.47"
-    },
-    {
-     "place": 3,
-     "name": "Диана Арнет / Мирон Суслов",
-     "nation": "СПБ",
-     "points": "77.59"
-    }
-   ],
-   "total": [
-    {
-     "place": 1,
-     "name": "Елизавета Пасечник / Дарио Чиризано",
-     "nation": "МСК",
-     "points": "190.76"
-    },
-    {
-     "place": 2,
-     "name": "Софья Тютюнина / Матвей Грачев",
-     "nation": "МСК",
-     "points": "171.88"
-    },
-    {
-     "place": 3,
-     "name": "Диана Арнет / Мирон Суслов",
-     "nation": "СПБ",
-     "points": "135.01"
-    }
-   ],
-   "facts": [
-    {
-     "who": "Елизавета Пасечник / Дарио Чиризано",
-     "text": "Отрыв от второго места — 18.88 балла",
-     "kind": "place"
-    }
-   ]
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:women-senior-pp",
@@ -86101,6 +86101,46 @@
     }
    ],
    "desc": "Итог:\n1. Арина Кудлай — 136.01\n2. Любовь Рубцова — 135.48\n3. Ксения Гущина — 132.00\n\nИтог турнира:\n1. Любовь Рубцова — 208.56\n2. Арина Кудлай — 207.43\n3. Софья Муравьева — 205.86\n\nНачало: 11:30 МСК\nТрансляция: VK Видео",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Арина Кудлай",
+     "nation": "СПБ",
+     "points": "136.01"
+    },
+    {
+     "place": 2,
+     "name": "Любовь Рубцова",
+     "nation": "МОБ",
+     "points": "135.48"
+    },
+    {
+     "place": 3,
+     "name": "Ксения Гущина",
+     "nation": "СПБ",
+     "points": "132.00"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Любовь Рубцова",
+     "nation": "МОБ",
+     "points": "208.56"
+    },
+    {
+     "place": 2,
+     "name": "Арина Кудлай",
+     "nation": "СПБ",
+     "points": "207.43"
+    },
+    {
+     "place": 3,
+     "name": "Софья Муравьева",
+     "nation": "МСК",
+     "points": "205.86"
+    }
+   ],
    "field": [
     {
      "name": "Ксения Фадеева",
@@ -86292,47 +86332,7 @@
     },
     "basis": "judges"
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Арина Кудлай",
-     "nation": "СПБ",
-     "points": "136.01"
-    },
-    {
-     "place": 2,
-     "name": "Любовь Рубцова",
-     "nation": "МОБ",
-     "points": "135.48"
-    },
-    {
-     "place": 3,
-     "name": "Ксения Гущина",
-     "nation": "СПБ",
-     "points": "132.00"
-    }
-   ],
-   "total": [
-    {
-     "place": 1,
-     "name": "Любовь Рубцова",
-     "nation": "МОБ",
-     "points": "208.56"
-    },
-    {
-     "place": 2,
-     "name": "Арина Кудлай",
-     "nation": "СПБ",
-     "points": "207.43"
-    },
-    {
-     "place": 3,
-     "name": "Софья Муравьева",
-     "nation": "МСК",
-     "points": "205.86"
-    }
-   ]
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pairs-senior-pp",
@@ -86367,6 +86367,46 @@
     }
    ],
    "desc": "Итог:\n1. Анастасия Мишина / Александр Галлямов — 144.52\n2. Александра Бойкова / Дмитрий Козловский — 135.61\n3. Алена Кривоносова / Андрей Анисимов — 113.71\n\nИтог турнира:\n1. Анастасия Мишина / Александр Галлямов — 224.47\n2. Александра Бойкова / Дмитрий Козловский — 212.17\n3. София Диана Касинс / Александр Брегей — 181.08\n\nНачало: 14:30 МСК\nТрансляция: VK Видео",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Анастасия Мишина / Александр Галлямов",
+     "nation": "СПБ",
+     "points": "144.52"
+    },
+    {
+     "place": 2,
+     "name": "Александра Бойкова / Дмитрий Козловский",
+     "nation": "СПБ",
+     "points": "135.61"
+    },
+    {
+     "place": 3,
+     "name": "Алена Кривоносова / Андрей Анисимов",
+     "nation": "МСК",
+     "points": "113.71"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Анастасия Мишина / Александр Галлямов",
+     "nation": "СПБ",
+     "points": "224.47"
+    },
+    {
+     "place": 2,
+     "name": "Александра Бойкова / Дмитрий Козловский",
+     "nation": "СПБ",
+     "points": "212.17"
+    },
+    {
+     "place": 3,
+     "name": "София Диана Касинс / Александр Брегей",
+     "nation": "СПБ",
+     "points": "181.08"
+    }
+   ],
    "field": [
     {
      "name": "Алена Кривоносова / Андрей Анисимов",
@@ -86448,47 +86488,7 @@
     },
     "basis": "judges"
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Анастасия Мишина / Александр Галлямов",
-     "nation": "СПБ",
-     "points": "144.52"
-    },
-    {
-     "place": 2,
-     "name": "Александра Бойкова / Дмитрий Козловский",
-     "nation": "СПБ",
-     "points": "135.61"
-    },
-    {
-     "place": 3,
-     "name": "Алена Кривоносова / Андрей Анисимов",
-     "nation": "МСК",
-     "points": "113.71"
-    }
-   ],
-   "total": [
-    {
-     "place": 1,
-     "name": "Анастасия Мишина / Александр Галлямов",
-     "nation": "СПБ",
-     "points": "224.47"
-    },
-    {
-     "place": 2,
-     "name": "Александра Бойкова / Дмитрий Козловский",
-     "nation": "СПБ",
-     "points": "212.17"
-    },
-    {
-     "place": 3,
-     "name": "София Диана Касинс / Александр Брегей",
-     "nation": "СПБ",
-     "points": "181.08"
-    }
-   ]
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:men-senior-pp",
@@ -86528,6 +86528,53 @@
     }
    ],
    "desc": "Итог:\n1. Глеб Лутфуллин — 175.04\n2. Илья Неретин — 158.07\n3. Вячеслав Проценко — 151.76\n\nИтог турнира:\n1. Глеб Лутфуллин — 260.57\n2. Илья Неретин — 245.27\n3. Иван Конихин — 233.17\n\nПримечательное:\n• Глеб Лутфуллин — Отрыв от второго места — 15.30 балла\n\nНачало: 16:15 МСК\nТрансляция: VK Видео",
+   "facts": [
+    {
+     "who": "Глеб Лутфуллин",
+     "text": "Отрыв от второго места — 15.30 балла",
+     "kind": "place"
+    }
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Глеб Лутфуллин",
+     "nation": "СПБ",
+     "points": "175.04"
+    },
+    {
+     "place": 2,
+     "name": "Илья Неретин",
+     "nation": "СПБ",
+     "points": "158.07"
+    },
+    {
+     "place": 3,
+     "name": "Вячеслав Проценко",
+     "nation": "СПБ",
+     "points": "151.76"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Глеб Лутфуллин",
+     "nation": "СПБ",
+     "points": "260.57"
+    },
+    {
+     "place": 2,
+     "name": "Илья Неретин",
+     "nation": "СПБ",
+     "points": "245.27"
+    },
+    {
+     "place": 3,
+     "name": "Иван Конихин",
+     "nation": "МСК",
+     "points": "233.17"
+    }
+   ],
    "field": [
     {
      "name": "Владислав Дворников",
@@ -86659,54 +86706,7 @@
     },
     "basis": "judges"
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Глеб Лутфуллин",
-     "nation": "СПБ",
-     "points": "175.04"
-    },
-    {
-     "place": 2,
-     "name": "Илья Неретин",
-     "nation": "СПБ",
-     "points": "158.07"
-    },
-    {
-     "place": 3,
-     "name": "Вячеслав Проценко",
-     "nation": "СПБ",
-     "points": "151.76"
-    }
-   ],
-   "total": [
-    {
-     "place": 1,
-     "name": "Глеб Лутфуллин",
-     "nation": "СПБ",
-     "points": "260.57"
-    },
-    {
-     "place": 2,
-     "name": "Илья Неретин",
-     "nation": "СПБ",
-     "points": "245.27"
-    },
-    {
-     "place": 3,
-     "name": "Иван Конихин",
-     "nation": "МСК",
-     "points": "233.17"
-    }
-   ],
-   "facts": [
-    {
-     "who": "Глеб Лутфуллин",
-     "text": "Отрыв от второго места — 15.30 балла",
-     "kind": "place"
-    }
-   ]
+   "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json"
   },
   {
    "id": "isu:santa-claus-cup-3:dance-junior-pt",
@@ -86753,48 +86753,28 @@
     "Полина Тихонова / Матвей Лысов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Lou-Bella Lemaire / Mael Quinquis — 76.71\n2. Aletta Lanyi / Ilya Laurenau — 72.48\n3. Villo Mira Szilagyi / Istvan Jaracs — 71.61\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
-   "field": [
+   "podium": [
     {
-     "name": "Anna Ruis / Andrew Cayden Evert",
-     "nation": "AUT",
-     "no": 1,
-     "warmup": 1,
-     "place": 6,
-     "points": "63.47"
+     "place": 1,
+     "name": "Lou-Bella Lemaire / Mael Quinquis",
+     "nation": "FRA",
+     "points": "76.71"
     },
     {
-     "name": "Lumia Sassi / Aarne Savola",
-     "nation": "FIN",
-     "no": 2,
-     "warmup": 1,
-     "place": 5,
-     "points": "63.66"
-    },
-    {
-     "name": "Lena Zerinvary-simon / Huba Gallai",
-     "nation": "HUN",
-     "no": 3,
-     "warmup": 1,
-     "place": 4,
-     "points": "70.84"
-    },
-    {
+     "place": 2,
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
      "nation": "HUN",
-     "no": 4,
-     "warmup": 1,
-     "place": 3,
      "points": "71.61"
     },
     {
-     "name": "Lou-Bella Lemaire / Mael Quinquis",
-     "nation": "FRA",
-     "no": 5,
-     "warmup": 1,
-     "place": 1,
-     "points": "76.71"
-    },
+     "place": 3,
+     "name": "Lena Zerinvary-simon / Huba Gallai",
+     "nation": "HUN",
+     "points": "70.84"
+    }
+   ],
+   "desc": "Промежуточные итоги:\n1. Lou-Bella Lemaire / Mael Quinquis — 76.71\n2. Villo Mira Szilagyi / Istvan Jaracs — 71.61\n3. Lena Zerinvary-simon / Huba Gallai — 70.84\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
+   "field": [
     {
      "name": "Aletta Lanyi / Ilya Laurenau",
      "nation": "HUN",
@@ -86804,15 +86784,23 @@
      "points": "72.48"
     },
     {
-     "name": "Emi Dufour / Juan Carlos Maravilla",
-     "nation": "FRA",
-     "no": 7,
+     "name": "Anna Obrien / Drake Tong",
+     "nation": "AZE",
+     "no": 10,
      "warmup": 2
     },
     {
-     "name": "Laura Balcerska / David Diadchenko",
-     "nation": "POL",
-     "no": 8,
+     "name": "Anna Ruis / Andrew Cayden Evert",
+     "nation": "AUT",
+     "place": 5,
+     "points": "63.47",
+     "no": 1,
+     "warmup": 1
+    },
+    {
+     "name": "Emi Dufour / Juan Carlos Maravilla",
+     "nation": "FRA",
+     "no": 7,
      "warmup": 2
     },
     {
@@ -86822,10 +86810,24 @@
      "warmup": 2
     },
     {
-     "name": "Anna Obrien / Drake Tong",
-     "nation": "AZE",
-     "no": 10,
+     "name": "Kristina Dobroserdova / Ярослав Нечаев",
+     "nation": "ARM",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Laura Balcerska / David Diadchenko",
+     "nation": "POL",
+     "no": 8,
      "warmup": 2
+    },
+    {
+     "name": "Lena Zerinvary-simon / Huba Gallai",
+     "nation": "HUN",
+     "place": 3,
+     "points": "70.84",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Leonie Woodtli / Timon David Suhner",
@@ -86834,15 +86836,33 @@
      "warmup": 3
     },
     {
-     "name": "Kristina Dobroserdova / Ярослав Нечаев",
-     "nation": "ARM",
-     "no": 12,
-     "warmup": 3
+     "name": "Lou-Bella Lemaire / Mael Quinquis",
+     "nation": "FRA",
+     "place": 1,
+     "points": "76.71",
+     "no": 5,
+     "warmup": 1
     },
     {
-     "name": "Полина Тихонова / Матвей Лысов",
-     "nation": "RUS",
-     "no": 13,
+     "name": "Lumia Sassi / Aarne Savola",
+     "nation": "FIN",
+     "place": 4,
+     "points": "63.66",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Villo Mira Szilagyi / Istvan Jaracs",
+     "nation": "HUN",
+     "place": 2,
+     "points": "71.61",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Xinyu Chen / Gordei Chitipakhovian",
+     "nation": "USA",
+     "no": 15,
      "warmup": 3
     },
     {
@@ -86852,23 +86872,24 @@
      "warmup": 3
     },
     {
-     "name": "Xinyu Chen / Gordei Chitipakhovian",
-     "nation": "USA",
-     "no": 15,
+     "name": "Полина Тихонова / Матвей Лысов",
+     "nation": "RUS",
+     "no": 13,
      "warmup": 3
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
     "seg": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG012.htm",
     "cat": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/CAT006RS.htm",
     "first": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/SEG011.htm",
     "names": {
-     "Anna RUIS / Andrew Cayden EVERT": "Anna Ruis / Andrew Cayden Evert",
-     "Lumia SASSI / Aarne SAVOLA": "Lumia Sassi / Aarne Savola",
-     "Lena ZERINVARY-SIMON / Huba GALLAI": "Lena Zerinvary-simon / Huba Gallai",
-     "Villo Mira SZILAGYI / Istvan JARACS": "Villo Mira Szilagyi / Istvan Jaracs",
      "Lou-Bella LEMAIRE / Mael QUINQUIS": "Lou-Bella Lemaire / Mael Quinquis",
+     "Villo Mira SZILAGYI / Istvan JARACS": "Villo Mira Szilagyi / Istvan Jaracs",
+     "Lena ZERINVARY-SIMON / Huba GALLAI": "Lena Zerinvary-simon / Huba Gallai",
+     "Lumia SASSI / Aarne SAVOLA": "Lumia Sassi / Aarne Savola",
+     "Anna RUIS / Andrew Cayden EVERT": "Anna Ruis / Andrew Cayden Evert",
      "Aletta LANYI / Ilya LAURENAU": "Aletta Lanyi / Ilya Laurenau",
      "Emi DUFOUR / Juan Carlos MARAVILLA": "Emi Dufour / Juan Carlos Maravilla",
      "Laura BALCERSKA / David DIADCHENKO": "Laura Balcerska / David Diadchenko",
@@ -86882,28 +86903,7 @@
     },
     "basis": null
    },
-   "proto": "isu_santa-claus-cup-3.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Lou-Bella Lemaire / Mael Quinquis",
-     "nation": "FRA",
-     "points": "76.71"
-    },
-    {
-     "place": 2,
-     "name": "Aletta Lanyi / Ilya Laurenau",
-     "nation": "HUN",
-     "points": "72.48"
-    },
-    {
-     "place": 3,
-     "name": "Villo Mira Szilagyi / Istvan Jaracs",
-     "nation": "HUN",
-     "points": "71.61"
-    }
-   ],
-   "provisional": true
+   "proto": "isu_santa-claus-cup-3.json"
   },
   {
    "id": "isu:santa-claus-cup-3:dance-senior-pt",
@@ -140100,5 +140100,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "368aa7dee2ac2ac4"
+ "rev": "3f4506f5b411db8d"
 }
