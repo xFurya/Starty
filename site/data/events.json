@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T19:10:48+03:00",
- "checked": "2026-12-06T17:30:05.306401+00:00",
+ "checked": "2026-12-06T17:38:04.780572+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -86726,7 +86726,9 @@
      "name": "Полина Тихонова / Матвей Лысов",
      "nation": "RUS",
      "no": 13,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "93.29"
     },
     {
      "name": "Милана Жабина / Вениамин Башуров",
@@ -86756,31 +86758,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Полина Тихонова / Матвей Лысов",
+     "nation": "RUS",
+     "points": "93.29"
+    },
+    {
+     "place": 2,
      "name": "Leonie Woodtli / Timon David Suhner",
      "nation": "SUI",
      "points": "89.89"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Kristina Dobroserdova / Ярослав Нечаев",
      "nation": "ARM",
      "points": "88.06"
-    },
-    {
-     "place": 3,
-     "name": "Laura Balcerska / David Diadchenko",
-     "nation": "POL",
-     "points": "81.70"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Leonie Woodtli / Timon David Suhner — 89.89\n2. Kristina Dobroserdova / Ярослав Нечаев — 88.06\n3. Laura Balcerska / David Diadchenko — 81.70\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
+   "desc": "Промежуточные итоги:\n1. Полина Тихонова / Матвей Лысов — 93.29\n2. Leonie Woodtli / Timon David Suhner — 89.89\n3. Kristina Dobroserdova / Ярослав Нечаев — 88.06\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
    "field": [
     {
      "name": "Aletta Lanyi / Ilya Laurenau",
      "nation": "HUN",
      "no": 6,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "72.48"
     },
     {
@@ -86788,13 +86790,13 @@
      "nation": "AZE",
      "no": 10,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "80.06"
     },
     {
      "name": "Anna Ruis / Andrew Cayden Evert",
      "nation": "AUT",
-     "place": 12,
+     "place": 13,
      "points": "63.47",
      "no": 1,
      "warmup": 1
@@ -86804,7 +86806,7 @@
      "nation": "FRA",
      "no": 7,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "68.26"
     },
     {
@@ -86812,7 +86814,7 @@
      "nation": "FIN",
      "no": 9,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "80.51"
     },
     {
@@ -86820,7 +86822,7 @@
      "nation": "ARM",
      "no": 12,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "88.06"
     },
     {
@@ -86828,13 +86830,13 @@
      "nation": "POL",
      "no": 8,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "81.70"
     },
     {
      "name": "Lena Zerinvary-simon / Huba Gallai",
      "nation": "HUN",
-     "place": 9,
+     "place": 10,
      "points": "70.84",
      "no": 3,
      "warmup": 1
@@ -86844,13 +86846,13 @@
      "nation": "SUI",
      "no": 11,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "89.89"
     },
     {
      "name": "Lou-Bella Lemaire / Mael Quinquis",
      "nation": "FRA",
-     "place": 6,
+     "place": 7,
      "points": "76.71",
      "no": 5,
      "warmup": 1
@@ -86858,7 +86860,7 @@
     {
      "name": "Lumia Sassi / Aarne Savola",
      "nation": "FIN",
-     "place": 11,
+     "place": 12,
      "points": "63.66",
      "no": 2,
      "warmup": 1
@@ -86866,7 +86868,7 @@
     {
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
      "nation": "HUN",
-     "place": 8,
+     "place": 9,
      "points": "71.61",
      "no": 4,
      "warmup": 1
@@ -86887,7 +86889,9 @@
      "name": "Полина Тихонова / Матвей Лысов",
      "nation": "RUS",
      "no": 13,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "93.29"
     }
    ],
    "provisional": true,
@@ -140112,5 +140116,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "dee4d1fb7cce3e68"
+ "rev": "d5a68bc108cfd54e"
 }
