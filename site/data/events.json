@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T17:45:03+03:00",
- "checked": "2026-12-06T15:46:03.359891+00:00",
+ "checked": "2026-12-06T15:54:04.284591+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -86753,21 +86753,23 @@
     "Полина Тихонова / Матвей Лысов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Anna Ruis / Andrew Cayden Evert — 63.47\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
+   "desc": "Промежуточные итоги:\n1. Lumia Sassi / Aarne Savola — 63.66\n2. Anna Ruis / Andrew Cayden Evert — 63.47\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
    "field": [
     {
      "name": "Anna Ruis / Andrew Cayden Evert",
      "nation": "AUT",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "63.47"
     },
     {
      "name": "Lumia Sassi / Aarne Savola",
      "nation": "FIN",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "63.66"
     },
     {
      "name": "Lena Zerinvary-simon / Huba Gallai",
@@ -86876,6 +86878,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Lumia Sassi / Aarne Savola",
+     "nation": "FIN",
+     "points": "63.66"
+    },
+    {
+     "place": 2,
      "name": "Anna Ruis / Andrew Cayden Evert",
      "nation": "AUT",
      "points": "63.47"
@@ -140078,5 +140086,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "57c56cb6f16f95d1"
+ "rev": "d53b4b8dbe3ab11c"
 }
