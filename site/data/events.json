@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T17:45:03+03:00",
- "checked": "2026-12-06T16:02:03.713452+00:00",
+ "checked": "2026-12-06T16:10:08.524214+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -86753,14 +86753,14 @@
     "Полина Тихонова / Матвей Лысов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Lena Zerinvary-simon / Huba Gallai — 70.84\n2. Lumia Sassi / Aarne Savola — 63.66\n3. Anna Ruis / Andrew Cayden Evert — 63.47\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
+   "desc": "Промежуточные итоги:\n1. Villo Mira Szilagyi / Istvan Jaracs — 71.61\n2. Lena Zerinvary-simon / Huba Gallai — 70.84\n3. Lumia Sassi / Aarne Savola — 63.66\n\nРоссияне:\n• Полина Тихонова / Матвей Лысов — 13-й (разминка 3)\n• Милана Жабина / Вениамин Башуров — 14-й (разминка 3)\n\nНачало: 18:20 МСК",
    "field": [
     {
      "name": "Anna Ruis / Andrew Cayden Evert",
      "nation": "AUT",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "63.47"
     },
     {
@@ -86768,7 +86768,7 @@
      "nation": "FIN",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.66"
     },
     {
@@ -86776,14 +86776,16 @@
      "nation": "HUN",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "70.84"
     },
     {
      "name": "Villo Mira Szilagyi / Istvan Jaracs",
      "nation": "HUN",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "71.61"
     },
     {
      "name": "Lou-Bella Lemaire / Mael Quinquis",
@@ -86880,21 +86882,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Villo Mira Szilagyi / Istvan Jaracs",
+     "nation": "HUN",
+     "points": "71.61"
+    },
+    {
+     "place": 2,
      "name": "Lena Zerinvary-simon / Huba Gallai",
      "nation": "HUN",
      "points": "70.84"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Lumia Sassi / Aarne Savola",
      "nation": "FIN",
      "points": "63.66"
-    },
-    {
-     "place": 3,
-     "name": "Anna Ruis / Andrew Cayden Evert",
-     "nation": "AUT",
-     "points": "63.47"
     }
    ],
    "provisional": true
@@ -140094,5 +140096,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "93c7a23ee62bcb0a"
+ "rev": "6a340331ecb8b06e"
 }
