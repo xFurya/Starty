@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T17:45:03+03:00",
- "checked": "2026-12-06T15:18:03.401662+00:00",
+ "checked": "2026-12-06T15:22:04.201252+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -86527,7 +86527,7 @@
      "url": "https://vkvideo.ru/video-78970490_456241339"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Глеб Лутфуллин — 175.04\n2. Илья Неретин — 158.07\n3. Вячеслав Проценко — 151.76\n\nНачало: 16:15 МСК\nТрансляция: VK Видео",
+   "desc": "Итог:\n1. Глеб Лутфуллин — 175.04\n2. Илья Неретин — 158.07\n3. Вячеслав Проценко — 151.76\n\nИтог турнира:\n1. Глеб Лутфуллин — 260.57\n2. Илья Неретин — 245.27\n3. Иван Конихин — 233.17\n\nПримечательное:\n• Глеб Лутфуллин — Отрыв от второго места — 15.30 балла\n\nНачало: 16:15 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Владислав Дворников",
@@ -86535,7 +86535,8 @@
      "no": 1,
      "warmup": null,
      "place": 12,
-     "points": "93.49"
+     "points": "93.49",
+     "final": 12
     },
     {
      "name": "Артур Даниелян",
@@ -86543,7 +86544,8 @@
      "no": 2,
      "warmup": null,
      "place": 9,
-     "points": "137.35"
+     "points": "137.35",
+     "final": 10
     },
     {
      "name": "Федор Зонов",
@@ -86551,7 +86553,8 @@
      "no": 3,
      "warmup": null,
      "place": 11,
-     "points": "122.19"
+     "points": "122.19",
+     "final": 11
     },
     {
      "name": "Артём Ковалёв",
@@ -86559,7 +86562,8 @@
      "no": 4,
      "warmup": null,
      "place": 6,
-     "points": "140.89"
+     "points": "140.89",
+     "final": 9
     },
     {
      "name": "Даниил Самсонов",
@@ -86567,7 +86571,8 @@
      "no": 5,
      "warmup": null,
      "place": 4,
-     "points": "145.70"
+     "points": "145.70",
+     "final": 6
     },
     {
      "name": "Вячеслав Проценко",
@@ -86575,7 +86580,8 @@
      "no": 6,
      "warmup": null,
      "place": 3,
-     "points": "151.76"
+     "points": "151.76",
+     "final": 4
     },
     {
      "name": "Михаил Полянский",
@@ -86583,7 +86589,8 @@
      "no": 7,
      "warmup": null,
      "place": 8,
-     "points": "137.51"
+     "points": "137.51",
+     "final": 8
     },
     {
      "name": "Артемий Маринин",
@@ -86591,7 +86598,8 @@
      "no": 8,
      "warmup": null,
      "place": 10,
-     "points": "137.22"
+     "points": "137.22",
+     "final": 7
     },
     {
      "name": "Семен Соловьев",
@@ -86599,7 +86607,8 @@
      "no": 9,
      "warmup": null,
      "place": 7,
-     "points": "139.51"
+     "points": "139.51",
+     "final": 5
     },
     {
      "name": "Глеб Лутфуллин",
@@ -86607,7 +86616,8 @@
      "no": 10,
      "warmup": null,
      "place": 1,
-     "points": "175.04"
+     "points": "175.04",
+     "final": 1
     },
     {
      "name": "Илья Неретин",
@@ -86615,7 +86625,8 @@
      "no": 11,
      "warmup": null,
      "place": 2,
-     "points": "158.07"
+     "points": "158.07",
+     "final": 2
     },
     {
      "name": "Иван Конихин",
@@ -86623,7 +86634,8 @@
      "no": 12,
      "warmup": null,
      "place": 5,
-     "points": "142.97"
+     "points": "142.97",
+     "final": 3
     }
    ],
    "live": {
@@ -86645,7 +86657,7 @@
      "Илья Евгеньевич НЕРЕТИН": "Илья Неретин",
      "Иван Витальевич КОНИХИН": "Иван Конихин"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "fsr_vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026.json",
    "podium": [
@@ -86668,7 +86680,33 @@
      "points": "151.76"
     }
    ],
-   "provisional": true
+   "total": [
+    {
+     "place": 1,
+     "name": "Глеб Лутфуллин",
+     "nation": "СПБ",
+     "points": "260.57"
+    },
+    {
+     "place": 2,
+     "name": "Илья Неретин",
+     "nation": "СПБ",
+     "points": "245.27"
+    },
+    {
+     "place": 3,
+     "name": "Иван Конихин",
+     "nation": "МСК",
+     "points": "233.17"
+    }
+   ],
+   "facts": [
+    {
+     "who": "Глеб Лутфуллин",
+     "text": "Отрыв от второго места — 15.30 балла",
+     "kind": "place"
+    }
+   ]
   },
   {
    "id": "isu:santa-claus-cup-3:dance-junior-pt",
@@ -140029,5 +140067,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "c2b4e24ef89e3dc0"
+ "rev": "fdddfd11af9a4a58"
 }
