@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06T20:59:03+03:00",
- "checked": "2026-12-06T18:26:05.433130+00:00",
+ "checked": "2026-12-06T18:38:05.369390+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87166,7 +87166,7 @@
     "Екатерина Андреева / Дмитрий Блинов"
    ],
    "src": "https://hunskate.hu/external/mukorcsolya/2026_2027/Iceclassic2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Corinna Huber / Patrik Huber — 61.20\n2. Rebecka Gamstedt / Filip Nilsson — 48.41\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
+   "desc": "Промежуточные итоги:\n1. Corinna Huber / Patrik Huber — 61.20\n2. Hanna Jakucs / Ervin Biro — 53.29\n3. Rebecka Gamstedt / Filip Nilsson — 48.41\n\nРоссияне:\n• Анна Коломенская / Артём Фролов — 11-й (разминка 3)\n• Екатерина Андреева / Дмитрий Блинов — 16-й (разминка 4)\n\nНачало: 20:54 МСК",
    "field": [
     {
      "name": "Anita Straub / Andreas Straub",
@@ -87186,7 +87186,9 @@
      "name": "Hanna Jakucs / Ervin Biro",
      "nation": "HUN",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "53.29"
     },
     {
      "name": "Irmak Yucel / Filip Mencl",
@@ -87229,7 +87231,7 @@
      "nation": "SWE",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "48.41"
     },
     {
@@ -87311,6 +87313,12 @@
     },
     {
      "place": 2,
+     "name": "Hanna Jakucs / Ervin Biro",
+     "nation": "HUN",
+     "points": "53.29"
+    },
+    {
+     "place": 3,
      "name": "Rebecka Gamstedt / Filip Nilsson",
      "nation": "SWE",
      "points": "48.41"
@@ -140333,5 +140341,5 @@
   "Lou-Bella Lemaire": "photos/49c1c0b3d9718a28.jpg",
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg"
  },
- "rev": "670c4cd9357c9aae"
+ "rev": "22bf827c16bac759"
 }
