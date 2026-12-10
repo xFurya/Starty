@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T12:08:43+03:00",
- "checked": "2026-12-10T10:34:04.057449+00:00",
+ "checked": "2026-12-10T10:38:04.156340+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87978,7 +87978,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Daniel Grassl — 102.41\n2. Adam Siao Him Fa — 83.94\n3. Mihhail Selevko — 75.54\n\nНачало: 13:05 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Daniel Grassl — 102.41\n2. Kevin Aymoz — 92.96\n3. Adam Siao Him Fa — 83.94\n\nНачало: 13:05 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Daniel Grassl",
@@ -87995,7 +87995,7 @@
      "time": "13:19",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "83.94"
     },
     {
@@ -88004,7 +88004,7 @@
      "time": "13:25",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "75.54"
     },
     {
@@ -88012,7 +88012,9 @@
      "nation": "FRA",
      "time": "13:32",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "92.96"
     },
     {
      "name": "Kao Miura",
@@ -88065,15 +88067,15 @@
     },
     {
      "place": 2,
-     "name": "Adam Siao Him Fa",
+     "name": "Kevin Aymoz",
      "nation": "FRA",
-     "points": "83.94"
+     "points": "92.96"
     },
     {
      "place": 3,
-     "name": "Mihhail Selevko",
-     "nation": "EST",
-     "points": "75.54"
+     "name": "Adam Siao Him Fa",
+     "nation": "FRA",
+     "points": "83.94"
     }
    ],
    "provisional": true
@@ -141196,5 +141198,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "eb2abf07d8ab329c"
+ "rev": "631eb69d15a32657"
 }
