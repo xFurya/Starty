@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:edusport-throphy-2026:men-junior-kp@starty
+DTSTAMP:20261210T211946Z
+DTSTART;TZID=Europe/Moscow:20261210T160000
+DTEND;TZID=Europe/Moscow:20261210T182500
+SUMMARY:EduSport Trophy — юноши КП
+DESCRIPTION:Итог:\n1. Yehor Kurtsev — 74.21\n2. Jakub Tykal — 70.45
+ \n3. Oscar Oliver — 56.51\n\nПримечательное:\n• Yehor Ku
+ rtsev — Личный рекорд за КП: 74.21 (был 71.39)\n• J
+ akub Tykal — Личный рекорд за КП: 70.45 (был 58.95)\n
+ \nНачало: 16:00 МСК
+LOCATION:Bucharest\, Romania
+URL:https://xfurya.github.io/Starty/#e=isu:edusport-throphy-2026:men-junior
+ -kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EduSport Trophy — юноши КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
