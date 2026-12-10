@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T10:55:53+03:00",
- "checked": "2026-12-10T08:43:03.836717+00:00",
+ "checked": "2026-12-10T08:51:04.425509+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87813,7 +87813,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Mei Okada — 74.73\n2. Sumika Kanazawa — 70.24\n3. Yuxuan Liu — 67.77\n\nРоссияне:\n• София Дзепка — 11:48\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Hana Bath — 75.40\n2. Mei Okada — 74.73\n3. Sumika Kanazawa — 70.24\n\nРоссияне:\n• София Дзепка — 11:48\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yuxuan Liu",
@@ -87821,7 +87821,7 @@
      "time": "11:18",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "67.77"
     },
     {
@@ -87830,7 +87830,7 @@
      "time": "11:24",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "66.66"
     },
     {
@@ -87839,7 +87839,7 @@
      "time": "11:30",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "70.24"
     },
     {
@@ -87848,7 +87848,7 @@
      "time": "11:36",
      "no": 4,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "74.73"
     },
     {
@@ -87856,7 +87856,9 @@
      "nation": "AUS",
      "time": "11:42",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "75.40"
     },
     {
      "name": "София Дзепка",
@@ -87895,21 +87897,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Hana Bath",
+     "nation": "AUS",
+     "points": "75.40"
+    },
+    {
+     "place": 2,
      "name": "Mei Okada",
      "nation": "JPN",
      "points": "74.73"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Sumika Kanazawa",
      "nation": "JPN",
      "points": "70.24"
-    },
-    {
-     "place": 3,
-     "name": "Yuxuan Liu",
-     "nation": "CHN",
-     "points": "67.77"
     }
    ],
    "provisional": true
@@ -141111,5 +141113,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "b95d6dcf894e0d27"
+ "rev": "847ba64106c14c89"
 }
