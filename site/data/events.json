@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T14:02:53+03:00",
- "checked": "2026-12-10T14:02:53+03:00",
+ "checked": "2026-12-10T11:34:04.384170+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87996,7 +87996,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Anastasiia Gubanova — 62.29\n\nРоссияне:\n• Александра Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Niina Petrokina — 74.74\n2. Anastasiia Gubanova — 62.29\n\nРоссияне:\n• Александра Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Anastasiia Gubanova",
@@ -88004,7 +88004,7 @@
      "time": "14:18",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "62.29"
     },
     {
@@ -88012,7 +88012,9 @@
      "nation": "EST",
      "time": "14:24",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "74.74"
     },
     {
      "name": "Александра Трусова",
@@ -88073,6 +88075,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Niina Petrokina",
+     "nation": "EST",
+     "points": "74.74"
+    },
+    {
+     "place": 2,
      "name": "Anastasiia Gubanova",
      "nation": "GEO",
      "points": "62.29"
@@ -141119,5 +141127,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "344e9de8af48f527"
+ "rev": "558568ce743b8b17"
 }
