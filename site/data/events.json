@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T04:43:39+03:00",
- "checked": "2026-12-10T06:34:05.048669+00:00",
+ "checked": "2026-12-10T06:38:05.305839+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87454,7 +87454,9 @@
      "nation": "RUS",
      "time": "09:30",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "71.31"
     }
    ],
    "athletes": [
@@ -87477,7 +87479,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Таисия Гусева / Даниил Овчинников — 71.91\n2. Anita Mapelli / Noah Quesada Grau — 62.32\n3. Reagan Moss / Jakub Galbavy — 55.34\n\nРоссияне:\n• Таисия Гусева / Даниил Овчинников — 08:52\n• Полина Шешелева / Егор Карнаухов — 09:30\n\nНачало: 08:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Таисия Гусева / Даниил Овчинников — 71.91\n2. Полина Шешелева / Егор Карнаухов — 71.31\n3. Anita Mapelli / Noah Quesada Grau — 62.32\n\nПримечательное:\n• Таисия Гусева / Даниил Овчинников — Личный рекорд за КП: 71.91 (был 70.48)\n• Таисия Гусева / Даниил Овчинников — Лучшая среди юниоров оценка сезона за КП: 71.91\n• Полина Шешелева / Егор Карнаухов — Личный рекорд за КП: 71.31 (был 65.54)\n• Anita Mapelli / Noah Quesada Grau — Личный рекорд за КП: 62.32 (был 61.66)\n\nРоссияне:\n• Таисия Гусева / Даниил Овчинников — 08:52\n• Полина Шешелева / Егор Карнаухов — 09:30\n\nНачало: 08:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Таисия Гусева / Даниил Овчинников",
@@ -87494,7 +87496,7 @@
      "time": "08:58",
      "no": 2,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "51.06"
     },
     {
@@ -87503,7 +87505,7 @@
      "time": "09:04",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "52.62"
     },
     {
@@ -87512,7 +87514,7 @@
      "time": "09:18",
      "no": 4,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "55.34"
     },
     {
@@ -87521,7 +87523,7 @@
      "time": "09:24",
      "no": 5,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "62.32"
     },
     {
@@ -87529,7 +87531,9 @@
      "nation": "RUS",
      "time": "09:30",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "71.31"
     }
    ],
    "live": {
@@ -87545,7 +87549,7 @@
      "Anita MAPELLI / Noah QUESADA GRAU": "Anita Mapelli / Noah Quesada Grau",
      "Polina SHESHELEVA / Egor KARNAUKHOV": "Полина Шешелева / Егор Карнаухов"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "personal": {
       "Таисия Гусева / Даниил Овчинников": 70.48,
@@ -87567,18 +87571,39 @@
     },
     {
      "place": 2,
-     "name": "Anita Mapelli / Noah Quesada Grau",
-     "nation": "ESP",
-     "points": "62.32"
+     "name": "Полина Шешелева / Егор Карнаухов",
+     "nation": "RUS",
+     "points": "71.31"
     },
     {
      "place": 3,
-     "name": "Reagan Moss / Jakub Galbavy",
-     "nation": "USA",
-     "points": "55.34"
+     "name": "Anita Mapelli / Noah Quesada Grau",
+     "nation": "ESP",
+     "points": "62.32"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Таисия Гусева / Даниил Овчинников",
+     "text": "Личный рекорд за КП: 71.91 (был 70.48)",
+     "kind": "score"
+    },
+    {
+     "who": "Таисия Гусева / Даниил Овчинников",
+     "text": "Лучшая среди юниоров оценка сезона за КП: 71.91",
+     "kind": "score"
+    },
+    {
+     "who": "Полина Шешелева / Егор Карнаухов",
+     "text": "Личный рекорд за КП: 71.31 (был 65.54)",
+     "kind": "score"
+    },
+    {
+     "who": "Anita Mapelli / Noah Quesada Grau",
+     "text": "Личный рекорд за КП: 62.32 (был 61.66)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:isu-grand-prix-final-2026:men-junior-kp",
@@ -140956,5 +140981,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "5cae6b80cd946918"
+ "rev": "1ddd687fba9d40ef"
 }
