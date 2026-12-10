@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T12:08:43+03:00",
- "checked": "2026-12-10T10:22:03.864153+00:00",
+ "checked": "2026-12-10T10:26:03.676731+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87978,7 +87978,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Daniel Grassl — 102.41\n\nНачало: 13:05 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Daniel Grassl — 102.41\n2. Adam Siao Him Fa — 83.94\n\nНачало: 13:05 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Daniel Grassl",
@@ -87994,7 +87994,9 @@
      "nation": "FRA",
      "time": "13:19",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "83.94"
     },
     {
      "name": "Mihhail Selevko",
@@ -88058,6 +88060,12 @@
      "name": "Daniel Grassl",
      "nation": "ITA",
      "points": "102.41"
+    },
+    {
+     "place": 2,
+     "name": "Adam Siao Him Fa",
+     "nation": "FRA",
+     "points": "83.94"
     }
    ],
    "provisional": true
@@ -141180,5 +141188,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "89e95b8757df568b"
+ "rev": "72d1f1fef9a44cc7"
 }
