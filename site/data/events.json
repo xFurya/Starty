@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T10:55:53+03:00",
- "checked": "2026-12-10T08:51:04.425509+00:00",
+ "checked": "2026-12-10T08:55:03.718836+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87790,7 +87790,9 @@
      "nation": "RUS",
      "time": "11:48",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 6,
+     "points": "64.38"
     }
    ],
    "athletes": [
@@ -87865,7 +87867,9 @@
      "nation": "RUS",
      "time": "11:48",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 6,
+     "points": "64.38"
     }
    ],
    "live": {
@@ -141113,5 +141117,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "847ba64106c14c89"
+ "rev": "3d3ec054114a29d7"
 }
