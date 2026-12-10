@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T15:10:45+03:00",
- "checked": "2026-12-10T15:10:45+03:00",
+ "checked": "2026-12-10T12:38:03.638157+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -88170,7 +88170,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Arianna Soldati / Nicholas Tagliabue — 57.95\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 16:00\n\nНачало: 15:15 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Zoe Bianchi / Daniel Basile — 63.18\n2. Arianna Soldati / Nicholas Tagliabue — 57.95\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 16:00\n\nНачало: 15:15 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Arianna Soldati / Nicholas Tagliabue",
@@ -88178,7 +88178,7 @@
      "time": "15:21",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "57.95"
     },
     {
@@ -88186,7 +88186,9 @@
      "nation": "ITA",
      "time": "15:28",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "63.18"
     },
     {
      "name": "Hana Maria Aboian / Daniil Veselukhin",
@@ -88246,6 +88248,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Zoe Bianchi / Daniel Basile",
+     "nation": "ITA",
+     "points": "63.18"
+    },
+    {
+     "place": 2,
      "name": "Arianna Soldati / Nicholas Tagliabue",
      "nation": "ITA",
      "points": "57.95"
@@ -141207,5 +141215,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "3b38b1d5ec61c12a"
+ "rev": "c625ec7a6e871509"
 }
