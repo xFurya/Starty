@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T09:49:48+03:00",
- "checked": "2026-12-10T07:45:34.658483+00:00",
+ "generated": "2026-12-10T10:55:53+03:00",
+ "checked": "2026-12-10T10:55:53+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87583,24 +87583,24 @@
    },
    "facts": [
     {
-     "who": "Таисия Гусева / Даниил Овчинников",
+     "kind": "score",
      "text": "Лучшая среди юниоров оценка сезона за КП: 71.91",
-     "kind": "score"
+     "who": "Таисия Гусева / Даниил Овчинников"
     },
     {
-     "who": "Таисия Гусева / Даниил Овчинников",
+     "kind": "score",
      "text": "Личный рекорд за КП: 71.91 (был 70.48)",
-     "kind": "score"
+     "who": "Таисия Гусева / Даниил Овчинников"
     },
     {
-     "who": "Полина Шешелева / Егор Карнаухов",
+     "kind": "score",
      "text": "Личный рекорд за КП: 71.31 (был 65.54)",
-     "kind": "score"
+     "who": "Полина Шешелева / Егор Карнаухов"
     },
     {
-     "who": "Anita Mapelli / Noah Quesada Grau",
+     "kind": "score",
      "text": "Личный рекорд за КП: 62.32 (был 61.66)",
-     "kind": "score"
+     "who": "Anita Mapelli / Noah Quesada Grau"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -87625,11 +87625,11 @@
     {
      "name": "Лев Лазарев",
      "nation": "RUS",
-     "time": "10:38",
      "no": 6,
      "warmup": 1,
      "place": 1,
-     "points": "87.60"
+     "points": "87.60",
+     "time": "10:38"
     }
    ],
    "athletes": [
@@ -87652,89 +87652,6 @@
      "segment_verified": true
     }
    ],
-   "desc": "Итог:\n1. Лев Лазарев — 87.60\n2. Yanhao Li — 85.64\n3. Hiro Kaewtathip — 80.52\n\nПримечательное:\n• Лев Лазарев — Личный рекорд за КП: 87.60 (был 86.76)\n• Лев Лазарев — Лучшая среди юниоров оценка сезона за КП: 87.60\n\nРоссияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
-   "field": [
-    {
-     "name": "Yanhao Li",
-     "nation": "NZL",
-     "time": "10:08",
-     "no": 1,
-     "warmup": 1,
-     "place": 2,
-     "points": "85.64"
-    },
-    {
-     "name": "Daiya Ebihara",
-     "nation": "JPN",
-     "time": "10:14",
-     "no": 2,
-     "warmup": 1,
-     "place": 4,
-     "points": "75.58"
-    },
-    {
-     "name": "Habin Choi",
-     "nation": "KOR",
-     "time": "10:20",
-     "no": 3,
-     "warmup": 1,
-     "place": 5,
-     "points": "72.72"
-    },
-    {
-     "name": "Ean Weiler",
-     "nation": "SUI",
-     "time": "10:26",
-     "no": 4,
-     "warmup": 1,
-     "place": 6,
-     "points": "69.21"
-    },
-    {
-     "name": "Hiro Kaewtathip",
-     "nation": "THA",
-     "time": "10:32",
-     "no": 5,
-     "warmup": 1,
-     "place": 3,
-     "points": "80.52"
-    },
-    {
-     "name": "Лев Лазарев",
-     "nation": "RUS",
-     "time": "10:38",
-     "no": 6,
-     "warmup": 1,
-     "place": 1,
-     "points": "87.60"
-    }
-   ],
-   "live": {
-    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
-    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG009.htm",
-    "cat": null,
-    "first": null,
-    "names": {
-     "Yanhao LI": "Yanhao Li",
-     "Daiya EBIHARA": "Daiya Ebihara",
-     "Habin CHOI": "Habin Choi",
-     "Ean WEILER": "Ean Weiler",
-     "Hiro KAEWTATHIP": "Hiro Kaewtathip",
-     "Lev LAZAREV": "Лев Лазарев"
-    },
-    "basis": "judges",
-    "record_marks": {
-     "personal": {
-      "Лев Лазарев": 86.76,
-      "Yanhao Li": 86.65,
-      "Hiro Kaewtathip": 83.67,
-      "Daiya Ebihara": 81.53,
-      "Ean Weiler": 81.17,
-      "Habin Choi": 78.53
-     }
-    }
-   },
-   "proto": "isu_isu-grand-prix-final-2026.json",
    "podium": [
     {
      "place": 1,
@@ -87755,18 +87672,101 @@
      "points": "80.52"
     }
    ],
-   "facts": [
+   "desc": "Итог:\n1. Лев Лазарев — 87.60\n2. Yanhao Li — 85.64\n3. Hiro Kaewtathip — 80.52\n\nПримечательное:\n• Лев Лазарев — Личный рекорд за КП: 87.60 (был 86.76)\n• Лев Лазарев — Лучшая среди юниоров оценка сезона за КП: 87.60\n\nРоссияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
+   "field": [
     {
-     "who": "Лев Лазарев",
-     "text": "Личный рекорд за КП: 87.60 (был 86.76)",
-     "kind": "score"
+     "name": "Yanhao Li",
+     "nation": "NZL",
+     "no": 1,
+     "warmup": 1,
+     "place": 2,
+     "points": "85.64",
+     "time": "10:08"
     },
+    {
+     "name": "Daiya Ebihara",
+     "nation": "JPN",
+     "no": 2,
+     "warmup": 1,
+     "place": 4,
+     "points": "75.58",
+     "time": "10:14"
+    },
+    {
+     "name": "Habin Choi",
+     "nation": "KOR",
+     "no": 3,
+     "warmup": 1,
+     "place": 5,
+     "points": "72.72",
+     "time": "10:20"
+    },
+    {
+     "name": "Ean Weiler",
+     "nation": "SUI",
+     "no": 4,
+     "warmup": 1,
+     "place": 6,
+     "points": "69.21",
+     "time": "10:26"
+    },
+    {
+     "name": "Hiro Kaewtathip",
+     "nation": "THA",
+     "no": 5,
+     "warmup": 1,
+     "place": 3,
+     "points": "80.52",
+     "time": "10:32"
+    },
+    {
+     "name": "Лев Лазарев",
+     "nation": "RUS",
+     "no": 6,
+     "warmup": 1,
+     "place": 1,
+     "points": "87.60",
+     "time": "10:38"
+    }
+   ],
+   "live": {
+    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
+    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG009.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Lev LAZAREV": "Лев Лазарев",
+     "Yanhao LI": "Yanhao Li",
+     "Hiro KAEWTATHIP": "Hiro Kaewtathip",
+     "Daiya EBIHARA": "Daiya Ebihara",
+     "Habin CHOI": "Habin Choi",
+     "Ean WEILER": "Ean Weiler"
+    },
+    "basis": "judges",
+    "record_marks": {
+     "personal": {
+      "Лев Лазарев": 86.76,
+      "Yanhao Li": 86.65,
+      "Hiro Kaewtathip": 83.67,
+      "Daiya Ebihara": 81.53,
+      "Ean Weiler": 81.17,
+      "Habin Choi": 78.53
+     }
+    }
+   },
+   "facts": [
     {
      "who": "Лев Лазарев",
      "text": "Лучшая среди юниоров оценка сезона за КП: 87.60",
      "kind": "score"
+    },
+    {
+     "who": "Лев Лазарев",
+     "text": "Личный рекорд за КП: 87.60 (был 86.76)",
+     "kind": "score"
     }
-   ]
+   ],
+   "proto": "isu_isu-grand-prix-final-2026.json"
   },
   {
    "id": "isu:isu-grand-prix-final-2026:women-junior-kp",
@@ -89371,7 +89371,7 @@
    "seg": "ПП",
    "title": "Финал Гран-при — юноши ПП",
    "start": "2026-12-12T11:00:00+03:00",
-   "end": "2026-12-12T11:50:00+03:00",
+   "end": "2026-12-12T11:51:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -89381,7 +89381,10 @@
    "ours": [
     {
      "name": "Лев Лазарев",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "11:43",
+     "no": 6,
+     "warmup": 1
     }
    ],
    "athletes": [
@@ -89404,31 +89407,49 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• Лев Лазарев\n\nНачало: 11:00 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Россияне:\n• Лев Лазарев — 11:43\n\nНачало: 11:00 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
-     "name": "Daiya Ebihara",
-     "nation": "JPN"
-    },
-    {
      "name": "Ean Weiler",
-     "nation": "SUI"
+     "nation": "SUI",
+     "time": "11:08",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Habin Choi",
-     "nation": "KOR"
+     "nation": "KOR",
+     "time": "11:15",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Daiya Ebihara",
+     "nation": "JPN",
+     "time": "11:22",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Hiro Kaewtathip",
-     "nation": "THA"
+     "nation": "THA",
+     "time": "11:29",
+     "no": 4,
+     "warmup": 1
     },
     {
      "name": "Yanhao Li",
-     "nation": "NZL"
+     "nation": "NZL",
+     "time": "11:36",
+     "no": 5,
+     "warmup": 1
     },
     {
      "name": "Лев Лазарев",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "11:43",
+     "no": 6,
+     "warmup": 1
     }
    ],
    "live": {
@@ -89437,12 +89458,12 @@
     "cat": "https://results.isu.org/results/season2627/gpf2026/CAT005RS.htm",
     "first": "https://results.isu.org/results/season2627/gpf2026/SEG009.htm",
     "names": {
-     "Lev LAZAREV": "Лев Лазарев",
-     "Daiya EBIHARA": "Daiya Ebihara",
-     "Habin CHOI": "Habin Choi",
-     "Yanhao LI": "Yanhao Li",
      "Ean WEILER": "Ean Weiler",
-     "Hiro KAEWTATHIP": "Hiro Kaewtathip"
+     "Habin CHOI": "Habin Choi",
+     "Daiya EBIHARA": "Daiya Ebihara",
+     "Hiro KAEWTATHIP": "Hiro Kaewtathip",
+     "Yanhao LI": "Yanhao Li",
+     "Lev LAZAREV": "Лев Лазарев"
     },
     "basis": null
    },
@@ -141061,5 +141082,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "f603693a52fd125e"
+ "rev": "c3171969b464cd37"
 }
