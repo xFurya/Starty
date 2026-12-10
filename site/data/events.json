@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T09:49:48+03:00",
- "checked": "2026-12-10T07:17:35.493517+00:00",
+ "checked": "2026-12-10T07:21:34.732788+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87650,7 +87650,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Yanhao Li — 85.64\n\nРоссияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Yanhao Li — 85.64\n2. Daiya Ebihara — 75.58\n\nРоссияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yanhao Li",
@@ -87666,7 +87666,9 @@
      "nation": "JPN",
      "time": "10:14",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "75.58"
     },
     {
      "name": "Habin Choi",
@@ -87729,6 +87731,12 @@
      "name": "Yanhao Li",
      "nation": "NZL",
      "points": "85.64"
+    },
+    {
+     "place": 2,
+     "name": "Daiya Ebihara",
+     "nation": "JPN",
+     "points": "75.58"
     }
    ],
    "provisional": true
@@ -141026,5 +141034,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "40ca7da93bb94f29"
+ "rev": "178fe4b8b3d1f35e"
 }
