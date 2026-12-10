@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T10:55:53+03:00",
- "checked": "2026-12-10T10:55:53+03:00",
+ "checked": "2026-12-10T08:27:04.174031+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87813,14 +87813,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• София Дзепка — 11:48\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Yuxuan Liu — 67.77\n\nРоссияне:\n• София Дзепка — 11:48\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yuxuan Liu",
      "nation": "CHN",
      "time": "11:18",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "67.77"
     },
     {
      "name": "Yihan Wang",
@@ -87883,7 +87885,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Yuxuan Liu",
+     "nation": "CHN",
+     "points": "67.77"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:men-senior-kp",
@@ -141082,5 +141093,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "c3171969b464cd37"
+ "rev": "b5943565a853a18b"
 }
