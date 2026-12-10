@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T04:43:39+03:00",
- "checked": "2026-12-10T04:43:39+03:00",
+ "checked": "2026-12-10T06:02:04.921777+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87445,7 +87445,9 @@
      "nation": "RUS",
      "time": "08:52",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "71.91"
     },
     {
      "name": "Полина Шешелева / Егор Карнаухов",
@@ -87475,14 +87477,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• Таисия Гусева / Даниил Овчинников — 08:52\n• Полина Шешелева / Егор Карнаухов — 09:30\n\nНачало: 08:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Таисия Гусева / Даниил Овчинников — 71.91\n\nРоссияне:\n• Таисия Гусева / Даниил Овчинников — 08:52\n• Полина Шешелева / Егор Карнаухов — 09:30\n\nНачало: 08:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Таисия Гусева / Даниил Овчинников",
      "nation": "RUS",
      "time": "08:52",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "71.91"
     },
     {
      "name": "Sofia Jarmoc / Luke Witkowski",
@@ -87545,7 +87549,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Таисия Гусева / Даниил Овчинников",
+     "nation": "RUS",
+     "points": "71.91"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:men-junior-kp",
@@ -140923,5 +140936,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "60bc2d5a44d76e6b"
+ "rev": "d9006f19eefa1337"
 }
