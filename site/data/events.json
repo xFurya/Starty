@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T16:20:03+03:00",
- "checked": "2026-12-10T16:20:03+03:00",
+ "checked": "2026-12-10T13:51:04.623681+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -88464,7 +88464,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Christina Carreira / Anthony Ponomarenko — 80.50\n\nНачало: 16:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Christina Carreira / Anthony Ponomarenko — 80.50\n2. Diana Davis / Gleb Smolkin — 78.51\n\nНачало: 16:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Christina Carreira / Anthony Ponomarenko",
@@ -88480,7 +88480,9 @@
      "nation": "GEO",
      "time": "16:43",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "78.51"
     },
     {
      "name": "Evgeniia Lopareva / Geoffrey Brissaud",
@@ -88544,6 +88546,12 @@
      "name": "Christina Carreira / Anthony Ponomarenko",
      "nation": "USA",
      "points": "80.50"
+    },
+    {
+     "place": 2,
+     "name": "Diana Davis / Gleb Smolkin",
+     "nation": "GEO",
+     "points": "78.51"
     }
    ],
    "provisional": true
@@ -141424,5 +141432,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "fc75fedc5d609960"
+ "rev": "935c4433c73cf553"
 }
