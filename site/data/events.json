@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T04:43:39+03:00",
- "checked": "2026-12-10T06:38:05.305839+00:00",
+ "generated": "2026-12-10T09:49:48+03:00",
+ "checked": "2026-12-10T09:49:48+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87432,7 +87432,7 @@
    "seg": "КП",
    "title": "Финал Гран-при — юниорские пары КП",
    "start": "2026-12-10T08:45:00+03:00",
-   "end": "2026-12-10T09:38:00+03:00",
+   "end": "2026-12-10T09:35:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -87443,20 +87443,20 @@
     {
      "name": "Таисия Гусева / Даниил Овчинников",
      "nation": "RUS",
-     "time": "08:52",
      "no": 1,
      "warmup": 1,
      "place": 1,
-     "points": "71.91"
+     "points": "71.91",
+     "time": "08:52"
     },
     {
      "name": "Полина Шешелева / Егор Карнаухов",
      "nation": "RUS",
-     "time": "09:30",
      "no": 6,
      "warmup": 2,
      "place": 2,
-     "points": "71.31"
+     "points": "71.31",
+     "time": "09:30"
     }
    ],
    "athletes": [
@@ -87475,93 +87475,10 @@
     },
     {
      "name": "YouTube ISU",
-     "url": "https://www.youtube.com/@SkatingISU/streams",
-     "note": "Все эфиры канала"
+     "url": "https://www.youtube.com/watch?v=EpEhus_KMd0",
+     "segment_verified": true
     }
    ],
-   "desc": "Итог:\n1. Таисия Гусева / Даниил Овчинников — 71.91\n2. Полина Шешелева / Егор Карнаухов — 71.31\n3. Anita Mapelli / Noah Quesada Grau — 62.32\n\nПримечательное:\n• Таисия Гусева / Даниил Овчинников — Личный рекорд за КП: 71.91 (был 70.48)\n• Таисия Гусева / Даниил Овчинников — Лучшая среди юниоров оценка сезона за КП: 71.91\n• Полина Шешелева / Егор Карнаухов — Личный рекорд за КП: 71.31 (был 65.54)\n• Anita Mapelli / Noah Quesada Grau — Личный рекорд за КП: 62.32 (был 61.66)\n\nРоссияне:\n• Таисия Гусева / Даниил Овчинников — 08:52\n• Полина Шешелева / Егор Карнаухов — 09:30\n\nНачало: 08:45 МСК\nТрансляция: Okko / YouTube ISU",
-   "field": [
-    {
-     "name": "Таисия Гусева / Даниил Овчинников",
-     "nation": "RUS",
-     "time": "08:52",
-     "no": 1,
-     "warmup": 1,
-     "place": 1,
-     "points": "71.91"
-    },
-    {
-     "name": "Sofia Jarmoc / Luke Witkowski",
-     "nation": "USA",
-     "time": "08:58",
-     "no": 2,
-     "warmup": 1,
-     "place": 6,
-     "points": "51.06"
-    },
-    {
-     "name": "Debora Anna Cohen / Lukas Vochozka",
-     "nation": "CZE",
-     "time": "09:04",
-     "no": 3,
-     "warmup": 1,
-     "place": 5,
-     "points": "52.62"
-    },
-    {
-     "name": "Reagan Moss / Jakub Galbavy",
-     "nation": "USA",
-     "time": "09:18",
-     "no": 4,
-     "warmup": 2,
-     "place": 4,
-     "points": "55.34"
-    },
-    {
-     "name": "Anita Mapelli / Noah Quesada Grau",
-     "nation": "ESP",
-     "time": "09:24",
-     "no": 5,
-     "warmup": 2,
-     "place": 3,
-     "points": "62.32"
-    },
-    {
-     "name": "Полина Шешелева / Егор Карнаухов",
-     "nation": "RUS",
-     "time": "09:30",
-     "no": 6,
-     "warmup": 2,
-     "place": 2,
-     "points": "71.31"
-    }
-   ],
-   "live": {
-    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
-    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG013.htm",
-    "cat": null,
-    "first": null,
-    "names": {
-     "Taisiia GUSEVA / Daniil OVCHINNIKOV": "Таисия Гусева / Даниил Овчинников",
-     "Sofia JARMOC / Luke WITKOWSKI": "Sofia Jarmoc / Luke Witkowski",
-     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
-     "Reagan MOSS / Jakub GALBAVY": "Reagan Moss / Jakub Galbavy",
-     "Anita MAPELLI / Noah QUESADA GRAU": "Anita Mapelli / Noah Quesada Grau",
-     "Polina SHESHELEVA / Egor KARNAUKHOV": "Полина Шешелева / Егор Карнаухов"
-    },
-    "basis": "judges",
-    "record_marks": {
-     "personal": {
-      "Таисия Гусева / Даниил Овчинников": 70.48,
-      "Полина Шешелева / Егор Карнаухов": 65.54,
-      "Anita Mapelli / Noah Quesada Grau": 61.66,
-      "Reagan Moss / Jakub Galbavy": 56.32,
-      "Sofia Jarmoc / Luke Witkowski": 55.0,
-      "Debora Anna Cohen / Lukas Vochozka": 53.26
-     }
-    }
-   },
-   "proto": "isu_isu-grand-prix-final-2026.json",
    "podium": [
     {
      "place": 1,
@@ -87582,15 +87499,97 @@
      "points": "62.32"
     }
    ],
+   "desc": "Итог:\n1. Таисия Гусева / Даниил Овчинников — 71.91\n2. Полина Шешелева / Егор Карнаухов — 71.31\n3. Anita Mapelli / Noah Quesada Grau — 62.32\n\nПримечательное:\n• Таисия Гусева / Даниил Овчинников — Личный рекорд за КП: 71.91 (был 70.48)\n• Таисия Гусева / Даниил Овчинников — Лучшая среди юниоров оценка сезона за КП: 71.91\n• Полина Шешелева / Егор Карнаухов — Личный рекорд за КП: 71.31 (был 65.54)\n• Anita Mapelli / Noah Quesada Grau — Личный рекорд за КП: 62.32 (был 61.66)\n\nРоссияне:\n• Таисия Гусева / Даниил Овчинников — 08:52\n• Полина Шешелева / Егор Карнаухов — 09:30\n\nНачало: 08:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "field": [
+    {
+     "name": "Таисия Гусева / Даниил Овчинников",
+     "nation": "RUS",
+     "no": 1,
+     "warmup": 1,
+     "place": 1,
+     "points": "71.91",
+     "time": "08:52"
+    },
+    {
+     "name": "Sofia Jarmoc / Luke Witkowski",
+     "nation": "USA",
+     "no": 2,
+     "warmup": 1,
+     "place": 6,
+     "points": "51.06",
+     "time": "08:58"
+    },
+    {
+     "name": "Debora Anna Cohen / Lukas Vochozka",
+     "nation": "CZE",
+     "no": 3,
+     "warmup": 1,
+     "place": 5,
+     "points": "52.62",
+     "time": "09:04"
+    },
+    {
+     "name": "Reagan Moss / Jakub Galbavy",
+     "nation": "USA",
+     "no": 4,
+     "warmup": 2,
+     "place": 4,
+     "points": "55.34",
+     "time": "09:18"
+    },
+    {
+     "name": "Anita Mapelli / Noah Quesada Grau",
+     "nation": "ESP",
+     "no": 5,
+     "warmup": 2,
+     "place": 3,
+     "points": "62.32",
+     "time": "09:24"
+    },
+    {
+     "name": "Полина Шешелева / Егор Карнаухов",
+     "nation": "RUS",
+     "no": 6,
+     "warmup": 2,
+     "place": 2,
+     "points": "71.31",
+     "time": "09:30"
+    }
+   ],
+   "live": {
+    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
+    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG013.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Taisiia GUSEVA / Daniil OVCHINNIKOV": "Таисия Гусева / Даниил Овчинников",
+     "Polina SHESHELEVA / Egor KARNAUKHOV": "Полина Шешелева / Егор Карнаухов",
+     "Anita MAPELLI / Noah QUESADA GRAU": "Anita Mapelli / Noah Quesada Grau",
+     "Reagan MOSS / Jakub GALBAVY": "Reagan Moss / Jakub Galbavy",
+     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
+     "Sofia JARMOC / Luke WITKOWSKI": "Sofia Jarmoc / Luke Witkowski"
+    },
+    "basis": "judges",
+    "record_marks": {
+     "personal": {
+      "Таисия Гусева / Даниил Овчинников": 70.48,
+      "Полина Шешелева / Егор Карнаухов": 65.54,
+      "Anita Mapelli / Noah Quesada Grau": 61.66,
+      "Reagan Moss / Jakub Galbavy": 56.32,
+      "Sofia Jarmoc / Luke Witkowski": 55.0,
+      "Debora Anna Cohen / Lukas Vochozka": 53.26
+     }
+    }
+   },
    "facts": [
     {
      "who": "Таисия Гусева / Даниил Овчинников",
-     "text": "Личный рекорд за КП: 71.91 (был 70.48)",
+     "text": "Лучшая среди юниоров оценка сезона за КП: 71.91",
      "kind": "score"
     },
     {
      "who": "Таисия Гусева / Даниил Овчинников",
-     "text": "Лучшая среди юниоров оценка сезона за КП: 71.91",
+     "text": "Личный рекорд за КП: 71.91 (был 70.48)",
      "kind": "score"
     },
     {
@@ -87603,7 +87602,8 @@
      "text": "Личный рекорд за КП: 62.32 (был 61.66)",
      "kind": "score"
     }
-   ]
+   ],
+   "proto": "isu_isu-grand-prix-final-2026.json"
   },
   {
    "id": "isu:isu-grand-prix-final-2026:men-junior-kp",
@@ -87646,8 +87646,8 @@
     },
     {
      "name": "YouTube ISU",
-     "url": "https://www.youtube.com/@SkatingISU/streams",
-     "note": "Все эфиры канала"
+     "url": "https://www.youtube.com/watch?v=PXQhbBlqzG8",
+     "segment_verified": true
     }
    ],
    "desc": "Россияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
@@ -88303,7 +88303,7 @@
    "seg": "ПП",
    "title": "Финал Гран-при — юниорские пары ПП",
    "start": "2026-12-11T09:45:00+03:00",
-   "end": "2026-12-11T10:40:00+03:00",
+   "end": "2026-12-11T10:44:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -88313,11 +88313,17 @@
    "ours": [
     {
      "name": "Полина Шешелева / Егор Карнаухов",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "10:28",
+     "no": 5,
+     "warmup": 2
     },
     {
      "name": "Таисия Гусева / Даниил Овчинников",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "10:35",
+     "no": 6,
+     "warmup": 2
     }
    ],
    "athletes": [
@@ -88340,31 +88346,49 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• Полина Шешелева / Егор Карнаухов\n• Таисия Гусева / Даниил Овчинников\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Россияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
-     "name": "Anita Mapelli / Noah Quesada Grau",
-     "nation": "ESP"
+     "name": "Sofia Jarmoc / Luke Witkowski",
+     "nation": "USA",
+     "time": "09:52",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
-     "nation": "CZE"
+     "nation": "CZE",
+     "time": "09:59",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Reagan Moss / Jakub Galbavy",
-     "nation": "USA"
+     "nation": "USA",
+     "time": "10:06",
+     "no": 3,
+     "warmup": 1
     },
     {
-     "name": "Sofia Jarmoc / Luke Witkowski",
-     "nation": "USA"
+     "name": "Anita Mapelli / Noah Quesada Grau",
+     "nation": "ESP",
+     "time": "10:21",
+     "no": 4,
+     "warmup": 2
     },
     {
      "name": "Полина Шешелева / Егор Карнаухов",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "10:28",
+     "no": 5,
+     "warmup": 2
     },
     {
      "name": "Таисия Гусева / Даниил Овчинников",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "10:35",
+     "no": 6,
+     "warmup": 2
     }
    ],
    "live": {
@@ -88373,14 +88397,24 @@
     "cat": "https://results.isu.org/results/season2627/gpf2026/CAT007RS.htm",
     "first": "https://results.isu.org/results/season2627/gpf2026/SEG013.htm",
     "names": {
-     "Taisiia GUSEVA / Daniil OVCHINNIKOV": "Таисия Гусева / Даниил Овчинников",
-     "Polina SHESHELEVA / Egor KARNAUKHOV": "Полина Шешелева / Егор Карнаухов",
-     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
-     "Anita MAPELLI / Noah QUESADA GRAU": "Anita Mapelli / Noah Quesada Grau",
      "Sofia JARMOC / Luke WITKOWSKI": "Sofia Jarmoc / Luke Witkowski",
-     "Reagan MOSS / Jakub GALBAVY": "Reagan Moss / Jakub Galbavy"
+     "Debora Anna COHEN / Lukas VOCHOZKA": "Debora Anna Cohen / Lukas Vochozka",
+     "Reagan MOSS / Jakub GALBAVY": "Reagan Moss / Jakub Galbavy",
+     "Anita MAPELLI / Noah QUESADA GRAU": "Anita Mapelli / Noah Quesada Grau",
+     "Polina SHESHELEVA / Egor KARNAUKHOV": "Полина Шешелева / Егор Карнаухов",
+     "Taisiia GUSEVA / Daniil OVCHINNIKOV": "Таисия Гусева / Даниил Овчинников"
     },
-    "basis": null
+    "basis": null,
+    "record_marks": {
+     "personal": {
+      "Полина Шешелева / Егор Карнаухов": 127.53,
+      "Таисия Гусева / Даниил Овчинников": 126.43,
+      "Anita Mapelli / Noah Quesada Grau": 105.15,
+      "Sofia Jarmoc / Luke Witkowski": 94.66,
+      "Reagan Moss / Jakub Galbavy": 94.19,
+      "Debora Anna Cohen / Lukas Vochozka": 90.23
+     }
+    }
    },
    "proto": "isu_isu-grand-prix-final-2026.json"
   },
@@ -140981,5 +141015,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "1ddd687fba9d40ef"
+ "rev": "6a2a891847ed99a4"
 }

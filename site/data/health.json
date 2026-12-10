@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-10T04:43:39+03:00",
+ "at": "2026-12-10T09:49:48+03:00",
  "ok": false,
  "season": "2026-07-01",
  "problems": [
@@ -8,7 +8,7 @@
    "kind": "source_down",
    "source": "Golden Skate",
    "where": "",
-   "detail": "не ответил 68 полных сбора подряд: fail",
+   "detail": "не ответил 69 полных сбора подряд: fail",
    "key": "source_down:Golden Skate",
    "since": "2026-12-01T03:20:06+03:00"
   }
@@ -20,7 +20,7 @@
   "ФФКМ": 18
  },
  "fails": {
-  "Golden Skate": 68,
+  "Golden Skate": 69,
   "ISU": 0,
   "Самара": 0,
   "ФФККР": 0,
