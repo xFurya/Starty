@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T14:02:53+03:00",
- "checked": "2026-12-10T11:38:03.498480+00:00",
+ "checked": "2026-12-10T11:46:03.723611+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87974,7 +87974,7 @@
      "time": "14:30",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "75.38"
     }
    ],
@@ -87998,7 +87998,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Александра Трусова — 75.38\n2. Niina Petrokina — 74.74\n3. Anastasiia Gubanova — 62.29\n\nРоссияне:\n• Александра Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Mone Chiba — 76.49\n2. Александра Трусова — 75.38\n3. Niina Petrokina — 74.74\n\nРоссияне:\n• Александра Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Anastasiia Gubanova",
@@ -88006,7 +88006,7 @@
      "time": "14:18",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "62.29"
     },
     {
@@ -88015,7 +88015,7 @@
      "time": "14:24",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "74.74"
     },
     {
@@ -88024,7 +88024,7 @@
      "time": "14:30",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "75.38"
     },
     {
@@ -88032,7 +88032,9 @@
      "nation": "JPN",
      "time": "14:37",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "76.49"
     },
     {
      "name": "Ami Nakai",
@@ -88079,21 +88081,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Mone Chiba",
+     "nation": "JPN",
+     "points": "76.49"
+    },
+    {
+     "place": 2,
      "name": "Александра Трусова",
      "nation": "RUS",
      "points": "75.38"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Niina Petrokina",
      "nation": "EST",
      "points": "74.74"
-    },
-    {
-     "place": 3,
-     "name": "Anastasiia Gubanova",
-     "nation": "GEO",
-     "points": "62.29"
     }
    ],
    "provisional": true
@@ -141137,5 +141139,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "d3088b8f762d023f"
+ "rev": "884e0d71a9d38e6b"
 }
