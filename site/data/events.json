@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T10:55:53+03:00",
- "checked": "2026-12-10T08:27:04.174031+00:00",
+ "checked": "2026-12-10T08:31:04.246491+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87813,7 +87813,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Yuxuan Liu — 67.77\n\nРоссияне:\n• София Дзепка — 11:48\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Yuxuan Liu — 67.77\n2. Yihan Wang — 66.66\n\nРоссияне:\n• София Дзепка — 11:48\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yuxuan Liu",
@@ -87829,7 +87829,9 @@
      "nation": "CHN",
      "time": "11:24",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "66.66"
     },
     {
      "name": "Sumika Kanazawa",
@@ -87892,6 +87894,12 @@
      "name": "Yuxuan Liu",
      "nation": "CHN",
      "points": "67.77"
+    },
+    {
+     "place": 2,
+     "name": "Yihan Wang",
+     "nation": "CHN",
+     "points": "66.66"
     }
    ],
    "provisional": true
@@ -141093,5 +141101,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "b5943565a853a18b"
+ "rev": "5cc1b2b82e8b19e8"
 }
