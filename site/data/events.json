@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T09:49:48+03:00",
- "checked": "2026-12-10T09:49:48+03:00",
+ "checked": "2026-12-10T07:17:35.493517+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87650,14 +87650,16 @@
      "segment_verified": true
     }
    ],
-   "desc": "Россияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Yanhao Li — 85.64\n\nРоссияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yanhao Li",
      "nation": "NZL",
      "time": "10:08",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "85.64"
     },
     {
      "name": "Daiya Ebihara",
@@ -87720,7 +87722,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Yanhao Li",
+     "nation": "NZL",
+     "points": "85.64"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:women-junior-kp",
@@ -141015,5 +141026,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "6a2a891847ed99a4"
+ "rev": "40ca7da93bb94f29"
 }
