@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T15:10:45+03:00",
- "checked": "2026-12-10T13:10:52.726963+00:00",
+ "checked": "2026-12-10T13:43:03.615152+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -88320,14 +88320,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Начало: 16:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Christina Carreira / Anthony Ponomarenko — 80.50\n\nНачало: 16:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Christina Carreira / Anthony Ponomarenko",
      "nation": "USA",
      "time": "16:36",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "80.50"
     },
     {
      "name": "Diana Davis / Gleb Smolkin",
@@ -88391,7 +88393,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Christina Carreira / Anthony Ponomarenko",
+     "nation": "USA",
+     "points": "80.50"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:pairs-junior-pp",
@@ -141237,5 +141248,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "3cc30df90686084b"
+ "rev": "4eec81b10c43d96e"
 }
