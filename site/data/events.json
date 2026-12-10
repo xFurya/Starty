@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T16:20:03+03:00",
- "checked": "2026-12-10T14:15:05.293549+00:00",
+ "checked": "2026-12-10T14:19:05.377354+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -88464,7 +88464,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Christina Carreira / Anthony Ponomarenko — 80.50\n2. Lilah Fear / Lewis Gibson — 79.85\n3. Diana Davis / Gleb Smolkin — 78.51\n\nНачало: 16:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Emilea Zingas / Vadym Kolesnik — 84.52\n2. Christina Carreira / Anthony Ponomarenko — 80.50\n3. Lilah Fear / Lewis Gibson — 79.85\n\nНачало: 16:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Christina Carreira / Anthony Ponomarenko",
@@ -88472,7 +88472,7 @@
      "time": "16:36",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "80.50"
     },
     {
@@ -88481,7 +88481,7 @@
      "time": "16:43",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "78.51"
     },
     {
@@ -88490,7 +88490,7 @@
      "time": "16:49",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "65.18"
     },
     {
@@ -88499,7 +88499,7 @@
      "time": "17:02",
      "no": 4,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "79.85"
     },
     {
@@ -88507,7 +88507,9 @@
      "nation": "USA",
      "time": "17:09",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "84.52"
     },
     {
      "name": "Laurence Fournier Beaudry / Guillaume Cizeron",
@@ -88547,21 +88549,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Emilea Zingas / Vadym Kolesnik",
+     "nation": "USA",
+     "points": "84.52"
+    },
+    {
+     "place": 2,
      "name": "Christina Carreira / Anthony Ponomarenko",
      "nation": "USA",
      "points": "80.50"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Lilah Fear / Lewis Gibson",
      "nation": "GBR",
      "points": "79.85"
-    },
-    {
-     "place": 3,
-     "name": "Diana Davis / Gleb Smolkin",
-     "nation": "GEO",
-     "points": "78.51"
     }
    ],
    "provisional": true
@@ -141442,5 +141444,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "a28cfa93ae613d25"
+ "rev": "8f039fef9fb48248"
 }
