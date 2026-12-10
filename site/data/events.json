@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T12:08:43+03:00",
- "checked": "2026-12-10T10:38:04.156340+00:00",
+ "checked": "2026-12-10T10:46:04.511593+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -88004,7 +88004,7 @@
      "time": "13:25",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "75.54"
     },
     {
@@ -88021,7 +88021,9 @@
      "nation": "JPN",
      "time": "13:38",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 4,
+     "points": "82.50"
     },
     {
      "name": "Ilia Malinin",
@@ -141198,5 +141200,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "631eb69d15a32657"
+ "rev": "ff2a7ebdf9538c8a"
 }
