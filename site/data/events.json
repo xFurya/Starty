@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T10:55:53+03:00",
- "checked": "2026-12-10T08:59:03.801009+00:00",
+ "generated": "2026-12-10T12:08:43+03:00",
+ "checked": "2026-12-10T12:08:43+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87756,14 +87756,14 @@
    },
    "facts": [
     {
-     "who": "Лев Лазарев",
+     "kind": "score",
      "text": "Лучшая среди юниоров оценка сезона за КП: 87.60",
-     "kind": "score"
+     "who": "Лев Лазарев"
     },
     {
-     "who": "Лев Лазарев",
+     "kind": "score",
      "text": "Личный рекорд за КП: 87.60 (был 86.76)",
-     "kind": "score"
+     "who": "Лев Лазарев"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -87788,11 +87788,11 @@
     {
      "name": "София Дзепка",
      "nation": "RUS",
-     "time": "11:48",
      "no": 6,
      "warmup": 1,
      "place": 6,
-     "points": "64.38"
+     "points": "64.38",
+     "time": "11:48"
     }
    ],
    "athletes": [
@@ -87811,93 +87811,10 @@
     },
     {
      "name": "YouTube ISU",
-     "url": "https://www.youtube.com/@SkatingISU/streams",
-     "note": "Все эфиры канала"
+     "url": "https://www.youtube.com/watch?v=Ts3DB67xTaQ",
+     "segment_verified": true
     }
    ],
-   "desc": "Итог:\n1. Hana Bath — 75.40\n2. Mei Okada — 74.73\n3. Sumika Kanazawa — 70.24\n\nПримечательное:\n• Hana Bath — Личный рекорд за КП: 75.40 (был 69.06)\n• Hana Bath — Лучшая среди юниоров оценка сезона за КП: 75.40\n• Mei Okada — Личный рекорд за КП: 74.73 (был 74.27)\n\nРоссияне:\n• София Дзепка — 11:48\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
-   "field": [
-    {
-     "name": "Yuxuan Liu",
-     "nation": "CHN",
-     "time": "11:18",
-     "no": 1,
-     "warmup": 1,
-     "place": 4,
-     "points": "67.77"
-    },
-    {
-     "name": "Yihan Wang",
-     "nation": "CHN",
-     "time": "11:24",
-     "no": 2,
-     "warmup": 1,
-     "place": 5,
-     "points": "66.66"
-    },
-    {
-     "name": "Sumika Kanazawa",
-     "nation": "JPN",
-     "time": "11:30",
-     "no": 3,
-     "warmup": 1,
-     "place": 3,
-     "points": "70.24"
-    },
-    {
-     "name": "Mei Okada",
-     "nation": "JPN",
-     "time": "11:36",
-     "no": 4,
-     "warmup": 1,
-     "place": 2,
-     "points": "74.73"
-    },
-    {
-     "name": "Hana Bath",
-     "nation": "AUS",
-     "time": "11:42",
-     "no": 5,
-     "warmup": 1,
-     "place": 1,
-     "points": "75.40"
-    },
-    {
-     "name": "София Дзепка",
-     "nation": "RUS",
-     "time": "11:48",
-     "no": 6,
-     "warmup": 1,
-     "place": 6,
-     "points": "64.38"
-    }
-   ],
-   "live": {
-    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
-    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG011.htm",
-    "cat": null,
-    "first": null,
-    "names": {
-     "Yuxuan LIU": "Yuxuan Liu",
-     "Yihan WANG": "Yihan Wang",
-     "Sumika KANAZAWA": "Sumika Kanazawa",
-     "Mei OKADA": "Mei Okada",
-     "Hana BATH": "Hana Bath",
-     "Sofiia DZEPKA": "София Дзепка"
-    },
-    "basis": "judges",
-    "record_marks": {
-     "personal": {
-      "Mei Okada": 74.27,
-      "Yihan Wang": 73.38,
-      "София Дзепка": 72.74,
-      "Sumika Kanazawa": 70.38,
-      "Yuxuan Liu": 70.1,
-      "Hana Bath": 69.06
-     }
-    }
-   },
-   "proto": "isu_isu-grand-prix-final-2026.json",
    "podium": [
     {
      "place": 1,
@@ -87918,15 +87835,102 @@
      "points": "70.24"
     }
    ],
+   "desc": "Итог:\n1. Hana Bath — 75.40\n2. Mei Okada — 74.73\n3. Sumika Kanazawa — 70.24\n\nПримечательное:\n• Hana Bath — Тройной аксель\n• Hana Bath — Личный рекорд за КП: 75.40 (был 69.06)\n• Hana Bath — Лучшая среди юниоров оценка сезона за КП: 75.40\n• Mei Okada — Личный рекорд за КП: 74.73 (был 74.27)\n\nРоссияне:\n• София Дзепка — 11:48\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "field": [
+    {
+     "name": "Yuxuan Liu",
+     "nation": "CHN",
+     "no": 1,
+     "warmup": 1,
+     "place": 4,
+     "points": "67.77",
+     "time": "11:18"
+    },
+    {
+     "name": "Yihan Wang",
+     "nation": "CHN",
+     "no": 2,
+     "warmup": 1,
+     "place": 5,
+     "points": "66.66",
+     "time": "11:24"
+    },
+    {
+     "name": "Sumika Kanazawa",
+     "nation": "JPN",
+     "no": 3,
+     "warmup": 1,
+     "place": 3,
+     "points": "70.24",
+     "time": "11:30"
+    },
+    {
+     "name": "Mei Okada",
+     "nation": "JPN",
+     "no": 4,
+     "warmup": 1,
+     "place": 2,
+     "points": "74.73",
+     "time": "11:36"
+    },
+    {
+     "name": "Hana Bath",
+     "nation": "AUS",
+     "no": 5,
+     "warmup": 1,
+     "place": 1,
+     "points": "75.40",
+     "time": "11:42"
+    },
+    {
+     "name": "София Дзепка",
+     "nation": "RUS",
+     "no": 6,
+     "warmup": 1,
+     "place": 6,
+     "points": "64.38",
+     "time": "11:48"
+    }
+   ],
+   "live": {
+    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
+    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG011.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Hana BATH": "Hana Bath",
+     "Mei OKADA": "Mei Okada",
+     "Sumika KANAZAWA": "Sumika Kanazawa",
+     "Yuxuan LIU": "Yuxuan Liu",
+     "Yihan WANG": "Yihan Wang",
+     "Sofiia DZEPKA": "София Дзепка"
+    },
+    "basis": "judges",
+    "record_marks": {
+     "personal": {
+      "Mei Okada": 74.27,
+      "Yihan Wang": 73.38,
+      "София Дзепка": 72.74,
+      "Sumika Kanazawa": 70.38,
+      "Yuxuan Liu": 70.1,
+      "Hana Bath": 69.06
+     }
+    }
+   },
    "facts": [
     {
      "who": "Hana Bath",
-     "text": "Личный рекорд за КП: 75.40 (был 69.06)",
+     "text": "Лучшая среди юниоров оценка сезона за КП: 75.40",
      "kind": "score"
     },
     {
      "who": "Hana Bath",
-     "text": "Лучшая среди юниоров оценка сезона за КП: 75.40",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "Hana Bath",
+     "text": "Личный рекорд за КП: 75.40 (был 69.06)",
      "kind": "score"
     },
     {
@@ -87934,7 +87938,8 @@
      "text": "Личный рекорд за КП: 74.73 (был 74.27)",
      "kind": "score"
     }
-   ]
+   ],
+   "proto": "isu_isu-grand-prix-final-2026.json"
   },
   {
    "id": "isu:isu-grand-prix-final-2026:men-senior-kp",
@@ -88597,7 +88602,17 @@
      "Arianna SOLDATI / Nicholas TAGLIABUE": "Arianna Soldati / Nicholas Tagliabue",
      "Hana Maria ABOIAN / Daniil VESELUKHIN": "Hana Maria Aboian / Daniil Veselukhin"
     },
-    "basis": null
+    "basis": null,
+    "record_marks": {
+     "personal": {
+      "Darya Grimm / Grigorii Rodin": 102.38,
+      "Мария Фефелова / Артём Валов": 100.76,
+      "Hana Maria Aboian / Daniil Veselukhin": 100.41,
+      "Ambre Perrier Gianesini / Samuel Blanc Klaperman": 99.16,
+      "Zoe Bianchi / Daniel Basile": 96.9,
+      "Arianna Soldati / Nicholas Tagliabue": 91.86
+     }
+    }
    },
    "proto": "isu_isu-grand-prix-final-2026.json"
   },
@@ -88610,7 +88625,7 @@
    "seg": "ПП",
    "title": "Финал Гран-при — девушки ПП",
    "start": "2026-12-11T12:30:00+03:00",
-   "end": "2026-12-11T13:20:00+03:00",
+   "end": "2026-12-11T13:21:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -88620,7 +88635,10 @@
    "ours": [
     {
      "name": "София Дзепка",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "12:38",
+     "no": 1,
+     "warmup": 1
     }
    ],
    "athletes": [
@@ -88643,31 +88661,49 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• София Дзепка\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Россияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
-     "name": "Hana Bath",
-     "nation": "AUS"
-    },
-    {
-     "name": "Mei Okada",
-     "nation": "JPN"
-    },
-    {
-     "name": "Sumika Kanazawa",
-     "nation": "JPN"
+     "name": "София Дзепка",
+     "nation": "RUS",
+     "time": "12:38",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Yihan Wang",
-     "nation": "CHN"
+     "nation": "CHN",
+     "time": "12:45",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Yuxuan Liu",
-     "nation": "CHN"
+     "nation": "CHN",
+     "time": "12:52",
+     "no": 3,
+     "warmup": 1
     },
     {
-     "name": "София Дзепка",
-     "nation": "RUS"
+     "name": "Sumika Kanazawa",
+     "nation": "JPN",
+     "time": "12:59",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Mei Okada",
+     "nation": "JPN",
+     "time": "13:06",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Hana Bath",
+     "nation": "AUS",
+     "time": "13:13",
+     "no": 6,
+     "warmup": 1
     }
    ],
    "live": {
@@ -88677,11 +88713,11 @@
     "first": "https://results.isu.org/results/season2627/gpf2026/SEG011.htm",
     "names": {
      "Sofiia DZEPKA": "София Дзепка",
-     "Hana BATH": "Hana Bath",
-     "Yuxuan LIU": "Yuxuan Liu",
      "Yihan WANG": "Yihan Wang",
+     "Yuxuan LIU": "Yuxuan Liu",
      "Sumika KANAZAWA": "Sumika Kanazawa",
-     "Mei OKADA": "Mei Okada"
+     "Mei OKADA": "Mei Okada",
+     "Hana BATH": "Hana Bath"
     },
     "basis": null
    },
@@ -141133,5 +141169,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "29a9c404c6eaa35e"
+ "rev": "e71f76fc7b0a1d89"
 }
