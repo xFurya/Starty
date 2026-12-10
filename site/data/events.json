@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T14:02:53+03:00",
- "checked": "2026-12-10T11:58:03.981788+00:00",
+ "checked": "2026-12-10T12:30:04.883937+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -88160,14 +88160,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• Мария Фефелова / Артём Валов — 16:00\n\nНачало: 15:15 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Arianna Soldati / Nicholas Tagliabue — 57.95\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 16:00\n\nНачало: 15:15 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Arianna Soldati / Nicholas Tagliabue",
      "nation": "ITA",
      "time": "15:21",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "57.95"
     },
     {
      "name": "Zoe Bianchi / Daniel Basile",
@@ -88230,7 +88232,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Arianna Soldati / Nicholas Tagliabue",
+     "nation": "ITA",
+     "points": "57.95"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:dance-senior-rt",
@@ -141154,5 +141165,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "1d9d5e1ecb83fd29"
+ "rev": "a5a791f04b21d2a4"
 }
