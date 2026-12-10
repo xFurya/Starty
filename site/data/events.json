@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T09:49:48+03:00",
- "checked": "2026-12-10T07:41:34.530053+00:00",
+ "checked": "2026-12-10T07:45:34.658483+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87627,7 +87627,9 @@
      "nation": "RUS",
      "time": "10:38",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "87.60"
     }
    ],
    "athletes": [
@@ -87650,7 +87652,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Yanhao Li — 85.64\n2. Hiro Kaewtathip — 80.52\n3. Daiya Ebihara — 75.58\n\nРоссияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Лев Лазарев — 87.60\n2. Yanhao Li — 85.64\n3. Hiro Kaewtathip — 80.52\n\nПримечательное:\n• Лев Лазарев — Личный рекорд за КП: 87.60 (был 86.76)\n• Лев Лазарев — Лучшая среди юниоров оценка сезона за КП: 87.60\n\nРоссияне:\n• Лев Лазарев — 10:38\n\nНачало: 10:00 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yanhao Li",
@@ -87658,7 +87660,7 @@
      "time": "10:08",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "85.64"
     },
     {
@@ -87667,7 +87669,7 @@
      "time": "10:14",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "75.58"
     },
     {
@@ -87676,7 +87678,7 @@
      "time": "10:20",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "72.72"
     },
     {
@@ -87685,7 +87687,7 @@
      "time": "10:26",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "69.21"
     },
     {
@@ -87694,7 +87696,7 @@
      "time": "10:32",
      "no": 5,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "80.52"
     },
     {
@@ -87702,7 +87704,9 @@
      "nation": "RUS",
      "time": "10:38",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "87.60"
     }
    ],
    "live": {
@@ -87718,7 +87722,7 @@
      "Hiro KAEWTATHIP": "Hiro Kaewtathip",
      "Lev LAZAREV": "Лев Лазарев"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "personal": {
       "Лев Лазарев": 86.76,
@@ -87734,24 +87738,35 @@
    "podium": [
     {
      "place": 1,
+     "name": "Лев Лазарев",
+     "nation": "RUS",
+     "points": "87.60"
+    },
+    {
+     "place": 2,
      "name": "Yanhao Li",
      "nation": "NZL",
      "points": "85.64"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Hiro Kaewtathip",
      "nation": "THA",
      "points": "80.52"
-    },
-    {
-     "place": 3,
-     "name": "Daiya Ebihara",
-     "nation": "JPN",
-     "points": "75.58"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Лев Лазарев",
+     "text": "Личный рекорд за КП: 87.60 (был 86.76)",
+     "kind": "score"
+    },
+    {
+     "who": "Лев Лазарев",
+     "text": "Лучшая среди юниоров оценка сезона за КП: 87.60",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:isu-grand-prix-final-2026:women-junior-kp",
@@ -141046,5 +141061,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "d4acae15467620c0"
+ "rev": "f603693a52fd125e"
 }
