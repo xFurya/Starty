@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T12:08:43+03:00",
- "checked": "2026-12-10T10:46:04.511593+00:00",
+ "checked": "2026-12-10T10:54:04.405002+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87978,7 +87978,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Daniel Grassl — 102.41\n2. Kevin Aymoz — 92.96\n3. Adam Siao Him Fa — 83.94\n\nНачало: 13:05 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Ilia Malinin — 102.90\n2. Daniel Grassl — 102.41\n3. Kevin Aymoz — 92.96\n\nПримечательное:\n• Daniel Grassl — Личный рекорд за КП: 102.41 (был 99.10)\n\nНачало: 13:05 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Daniel Grassl",
@@ -87986,7 +87986,7 @@
      "time": "13:13",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "102.41"
     },
     {
@@ -87995,7 +87995,7 @@
      "time": "13:19",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "83.94"
     },
     {
@@ -88004,7 +88004,7 @@
      "time": "13:25",
      "no": 3,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "75.54"
     },
     {
@@ -88013,7 +88013,7 @@
      "time": "13:32",
      "no": 4,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "92.96"
     },
     {
@@ -88022,7 +88022,7 @@
      "time": "13:38",
      "no": 5,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "82.50"
     },
     {
@@ -88030,7 +88030,9 @@
      "nation": "USA",
      "time": "13:44",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "102.90"
     }
    ],
    "live": {
@@ -88046,7 +88048,7 @@
      "Kao MIURA": "Kao Miura",
      "Ilia MALININ": "Ilia Malinin"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "world": 114.81,
      "personal": {
@@ -88063,24 +88065,30 @@
    "podium": [
     {
      "place": 1,
+     "name": "Ilia Malinin",
+     "nation": "USA",
+     "points": "102.90"
+    },
+    {
+     "place": 2,
      "name": "Daniel Grassl",
      "nation": "ITA",
      "points": "102.41"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Kevin Aymoz",
      "nation": "FRA",
      "points": "92.96"
-    },
-    {
-     "place": 3,
-     "name": "Adam Siao Him Fa",
-     "nation": "FRA",
-     "points": "83.94"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Daniel Grassl",
+     "text": "Личный рекорд за КП: 102.41 (был 99.10)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:isu-grand-prix-final-2026:women-senior-kp",
@@ -141200,5 +141208,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "ff2a7ebdf9538c8a"
+ "rev": "fde74e2365dfe2e5"
 }
