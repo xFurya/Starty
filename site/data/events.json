@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T14:02:53+03:00",
- "checked": "2026-12-10T11:54:04.339224+00:00",
+ "checked": "2026-12-10T11:58:03.981788+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87974,7 +87974,7 @@
      "time": "14:30",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "75.38"
     }
    ],
@@ -87998,7 +87998,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Ami Nakai — 82.02\n2. Mone Chiba — 76.49\n3. Александра Трусова — 75.38\n\nРоссияне:\n• Александра Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Mao Shimada — 85.11\n2. Ami Nakai — 82.02\n3. Mone Chiba — 76.49\n\nПримечательное:\n• Mao Shimada — Личный рекорд за КП: 85.11 (был 82.11)\n• Mao Shimada — Лучшая в мире оценка сезона за КП: 85.11\n\nРоссияне:\n• Александра Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Anastasiia Gubanova",
@@ -88006,7 +88006,7 @@
      "time": "14:18",
      "no": 1,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "62.29"
     },
     {
@@ -88015,7 +88015,7 @@
      "time": "14:24",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "74.74"
     },
     {
@@ -88024,7 +88024,7 @@
      "time": "14:30",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "75.38"
     },
     {
@@ -88033,7 +88033,7 @@
      "time": "14:37",
      "no": 4,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "76.49"
     },
     {
@@ -88042,7 +88042,7 @@
      "time": "14:43",
      "no": 5,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "82.02"
     },
     {
@@ -88050,7 +88050,9 @@
      "nation": "JPN",
      "time": "14:49",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "85.11"
     }
    ],
    "live": {
@@ -88066,7 +88068,7 @@
      "Ami NAKAI": "Ami Nakai",
      "Mao SHIMADA": "Mao Shimada"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "world": 87.42,
      "personal": {
@@ -88083,24 +88085,35 @@
    "podium": [
     {
      "place": 1,
+     "name": "Mao Shimada",
+     "nation": "JPN",
+     "points": "85.11"
+    },
+    {
+     "place": 2,
      "name": "Ami Nakai",
      "nation": "JPN",
      "points": "82.02"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Mone Chiba",
      "nation": "JPN",
      "points": "76.49"
-    },
-    {
-     "place": 3,
-     "name": "Александра Трусова",
-     "nation": "RUS",
-     "points": "75.38"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Mao Shimada",
+     "text": "Личный рекорд за КП: 85.11 (был 82.11)",
+     "kind": "score"
+    },
+    {
+     "who": "Mao Shimada",
+     "text": "Лучшая в мире оценка сезона за КП: 85.11",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:isu-grand-prix-final-2026:dance-junior-rt",
@@ -141141,5 +141154,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "02fdd0e9973ff4da"
+ "rev": "1d9d5e1ecb83fd29"
 }
