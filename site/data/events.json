@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T14:02:53+03:00",
- "checked": "2026-12-10T12:30:04.883937+00:00",
+ "generated": "2026-12-10T15:10:45+03:00",
+ "checked": "2026-12-10T15:10:45+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87939,14 +87939,14 @@
    },
    "facts": [
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "Четверной аксель",
-     "kind": "element"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Daniel Grassl",
+     "kind": "score",
      "text": "Личный рекорд за КП: 102.41 (был 99.10)",
-     "kind": "score"
+     "who": "Daniel Grassl"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -87960,7 +87960,7 @@
    "seg": "КП",
    "title": "Финал Гран-при — женщины КП",
    "start": "2026-12-10T14:10:00+03:00",
-   "end": "2026-12-10T14:56:00+03:00",
+   "end": "2026-12-10T14:55:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -87971,11 +87971,11 @@
     {
      "name": "Александра Трусова",
      "nation": "RUS",
-     "time": "14:30",
      "no": 3,
      "warmup": 1,
      "place": 4,
-     "points": "75.38"
+     "points": "75.38",
+     "time": "14:30"
     }
    ],
    "athletes": [
@@ -87998,90 +87998,6 @@
      "segment_verified": true
     }
    ],
-   "desc": "Итог:\n1. Mao Shimada — 85.11\n2. Ami Nakai — 82.02\n3. Mone Chiba — 76.49\n\nПримечательное:\n• Mao Shimada — Личный рекорд за КП: 85.11 (был 82.11)\n• Mao Shimada — Лучшая в мире оценка сезона за КП: 85.11\n\nРоссияне:\n• Александра Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляция: Okko / YouTube ISU",
-   "field": [
-    {
-     "name": "Anastasiia Gubanova",
-     "nation": "GEO",
-     "time": "14:18",
-     "no": 1,
-     "warmup": 1,
-     "place": 6,
-     "points": "62.29"
-    },
-    {
-     "name": "Niina Petrokina",
-     "nation": "EST",
-     "time": "14:24",
-     "no": 2,
-     "warmup": 1,
-     "place": 5,
-     "points": "74.74"
-    },
-    {
-     "name": "Александра Трусова",
-     "nation": "RUS",
-     "time": "14:30",
-     "no": 3,
-     "warmup": 1,
-     "place": 4,
-     "points": "75.38"
-    },
-    {
-     "name": "Mone Chiba",
-     "nation": "JPN",
-     "time": "14:37",
-     "no": 4,
-     "warmup": 1,
-     "place": 3,
-     "points": "76.49"
-    },
-    {
-     "name": "Ami Nakai",
-     "nation": "JPN",
-     "time": "14:43",
-     "no": 5,
-     "warmup": 1,
-     "place": 2,
-     "points": "82.02"
-    },
-    {
-     "name": "Mao Shimada",
-     "nation": "JPN",
-     "time": "14:49",
-     "no": 6,
-     "warmup": 1,
-     "place": 1,
-     "points": "85.11"
-    }
-   ],
-   "live": {
-    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
-    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG003.htm",
-    "cat": null,
-    "first": null,
-    "names": {
-     "Anastasiia GUBANOVA": "Anastasiia Gubanova",
-     "Niina PETROKINA": "Niina Petrokina",
-     "Alexandra IGNATOVA": "Александра Трусова",
-     "Mone CHIBA": "Mone Chiba",
-     "Ami NAKAI": "Ami Nakai",
-     "Mao SHIMADA": "Mao Shimada"
-    },
-    "basis": "judges",
-    "record_marks": {
-     "world": 87.42,
-     "personal": {
-      "Ami Nakai": 82.2,
-      "Mao Shimada": 82.11,
-      "Mone Chiba": 78.45,
-      "Александра Трусова": 77.69,
-      "Niina Petrokina": 77.24,
-      "Anastasiia Gubanova": 75.05
-     }
-    }
-   },
-   "proto": "isu_isu-grand-prix-final-2026.json",
    "podium": [
     {
      "place": 1,
@@ -88102,18 +88018,112 @@
      "points": "76.49"
     }
    ],
-   "facts": [
+   "desc": "Итог:\n1. Mao Shimada — 85.11\n2. Ami Nakai — 82.02\n3. Mone Chiba — 76.49\n\nПримечательное:\n• Mao Shimada — Тройной аксель\n• Mao Shimada — Личный рекорд за КП: 85.11 (был 82.11)\n• Mao Shimada — Лучшая в мире оценка сезона за КП: 85.11\n• Ami Nakai — Тройной аксель\n\nРоссияне:\n• Александра Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "field": [
     {
-     "who": "Mao Shimada",
-     "text": "Личный рекорд за КП: 85.11 (был 82.11)",
-     "kind": "score"
+     "name": "Anastasiia Gubanova",
+     "nation": "GEO",
+     "no": 1,
+     "warmup": 1,
+     "place": 6,
+     "points": "62.29",
+     "time": "14:18"
     },
+    {
+     "name": "Niina Petrokina",
+     "nation": "EST",
+     "no": 2,
+     "warmup": 1,
+     "place": 5,
+     "points": "74.74",
+     "time": "14:24"
+    },
+    {
+     "name": "Александра Трусова",
+     "nation": "RUS",
+     "no": 3,
+     "warmup": 1,
+     "place": 4,
+     "points": "75.38",
+     "time": "14:30"
+    },
+    {
+     "name": "Mone Chiba",
+     "nation": "JPN",
+     "no": 4,
+     "warmup": 1,
+     "place": 3,
+     "points": "76.49",
+     "time": "14:37"
+    },
+    {
+     "name": "Ami Nakai",
+     "nation": "JPN",
+     "no": 5,
+     "warmup": 1,
+     "place": 2,
+     "points": "82.02",
+     "time": "14:43"
+    },
+    {
+     "name": "Mao Shimada",
+     "nation": "JPN",
+     "no": 6,
+     "warmup": 1,
+     "place": 1,
+     "points": "85.11",
+     "time": "14:49"
+    }
+   ],
+   "live": {
+    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
+    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG003.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Mao SHIMADA": "Mao Shimada",
+     "Ami NAKAI": "Ami Nakai",
+     "Mone CHIBA": "Mone Chiba",
+     "Alexandra IGNATOVA": "Александра Трусова",
+     "Niina PETROKINA": "Niina Petrokina",
+     "Anastasiia GUBANOVA": "Anastasiia Gubanova"
+    },
+    "basis": "judges",
+    "record_marks": {
+     "world": 87.42,
+     "personal": {
+      "Ami Nakai": 82.2,
+      "Mao Shimada": 82.11,
+      "Mone Chiba": 78.45,
+      "Александра Трусова": 77.69,
+      "Niina Petrokina": 77.24,
+      "Anastasiia Gubanova": 75.05
+     }
+    }
+   },
+   "facts": [
     {
      "who": "Mao Shimada",
      "text": "Лучшая в мире оценка сезона за КП: 85.11",
      "kind": "score"
+    },
+    {
+     "who": "Mao Shimada",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "Ami Nakai",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "Mao Shimada",
+     "text": "Личный рекорд за КП: 85.11 (был 82.11)",
+     "kind": "score"
     }
-   ]
+   ],
+   "proto": "isu_isu-grand-prix-final-2026.json"
   },
   {
    "id": "isu:isu-grand-prix-final-2026:dance-junior-rt",
@@ -88156,8 +88166,8 @@
     },
     {
      "name": "YouTube ISU",
-     "url": "https://www.youtube.com/@SkatingISU/streams",
-     "note": "Все эфиры канала"
+     "url": "https://www.youtube.com/watch?v=WoClzDJAZGE",
+     "segment_verified": true
     }
    ],
    "desc": "Промежуточные итоги:\n1. Arianna Soldati / Nicholas Tagliabue — 57.95\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 16:00\n\nНачало: 15:15 МСК\nТрансляция: Okko / YouTube ISU",
@@ -89114,7 +89124,18 @@
      "Daniel GRASSL": "Daniel Grassl",
      "Ilia MALININ": "Ilia Malinin"
     },
-    "basis": null
+    "basis": null,
+    "record_marks": {
+     "world": 238.24,
+     "personal": {
+      "Ilia Malinin": 238.24,
+      "Adam Siao Him Fa": 207.17,
+      "Daniel Grassl": 194.72,
+      "Kevin Aymoz": 190.84,
+      "Kao Miura": 190.35,
+      "Mihhail Selevko": 169.98
+     }
+    }
    },
    "proto": "isu_isu-grand-prix-final-2026.json"
   },
@@ -89807,7 +89828,7 @@
    "seg": "ПП",
    "title": "Финал Гран-при — женщины ПП",
    "start": "2026-12-12T14:25:00+03:00",
-   "end": "2026-12-12T15:15:00+03:00",
+   "end": "2026-12-12T15:19:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -89817,7 +89838,10 @@
    "ours": [
     {
      "name": "Александра Трусова",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "14:48",
+     "no": 3,
+     "warmup": 1
     }
    ],
    "athletes": [
@@ -89840,31 +89864,49 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• Александра Трусова\n\nНачало: 14:25 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Россияне:\n• Александра Трусова — 14:48\n\nНачало: 14:25 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
-     "name": "Ami Nakai",
-     "nation": "JPN"
-    },
-    {
      "name": "Anastasiia Gubanova",
-     "nation": "GEO"
-    },
-    {
-     "name": "Mao Shimada",
-     "nation": "JPN"
-    },
-    {
-     "name": "Mone Chiba",
-     "nation": "JPN"
+     "nation": "GEO",
+     "time": "14:33",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Niina Petrokina",
-     "nation": "EST"
+     "nation": "EST",
+     "time": "14:40",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Александра Трусова",
-     "nation": "RUS"
+     "nation": "RUS",
+     "time": "14:48",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Mone Chiba",
+     "nation": "JPN",
+     "time": "14:56",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Ami Nakai",
+     "nation": "JPN",
+     "time": "15:03",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Mao Shimada",
+     "nation": "JPN",
+     "time": "15:11",
+     "no": 6,
+     "warmup": 1
     }
    ],
    "live": {
@@ -89873,9 +89915,9 @@
     "cat": "https://results.isu.org/results/season2627/gpf2026/CAT002RS.htm",
     "first": "https://results.isu.org/results/season2627/gpf2026/SEG003.htm",
     "names": {
-     "Alexandra IGNATOVA": "Александра Трусова",
-     "Niina PETROKINA": "Niina Petrokina",
      "Anastasiia GUBANOVA": "Anastasiia Gubanova",
+     "Niina PETROKINA": "Niina Petrokina",
+     "Alexandra IGNATOVA": "Александра Трусова",
      "Mone CHIBA": "Mone Chiba",
      "Ami NAKAI": "Ami Nakai",
      "Mao SHIMADA": "Mao Shimada"
@@ -141165,5 +141207,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "a5a791f04b21d2a4"
+ "rev": "3b38b1d5ec61c12a"
 }
