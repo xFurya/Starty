@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T16:20:03+03:00",
- "checked": "2026-12-10T14:19:05.377354+00:00",
+ "checked": "2026-12-10T14:27:05.135848+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -88464,7 +88464,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Emilea Zingas / Vadym Kolesnik — 84.52\n2. Christina Carreira / Anthony Ponomarenko — 80.50\n3. Lilah Fear / Lewis Gibson — 79.85\n\nНачало: 16:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Laurence Fournier Beaudry / Guillaume Cizeron — 85.46\n2. Emilea Zingas / Vadym Kolesnik — 84.52\n3. Christina Carreira / Anthony Ponomarenko — 80.50\n\nПримечательное:\n• Emilea Zingas / Vadym Kolesnik — Личный рекорд за РТ: 84.52 (был 84.21)\n\nНачало: 16:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Christina Carreira / Anthony Ponomarenko",
@@ -88472,7 +88472,7 @@
      "time": "16:36",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "80.50"
     },
     {
@@ -88481,7 +88481,7 @@
      "time": "16:43",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "78.51"
     },
     {
@@ -88490,7 +88490,7 @@
      "time": "16:49",
      "no": 3,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "65.18"
     },
     {
@@ -88499,7 +88499,7 @@
      "time": "17:02",
      "no": 4,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "79.85"
     },
     {
@@ -88508,7 +88508,7 @@
      "time": "17:09",
      "no": 5,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "84.52"
     },
     {
@@ -88516,7 +88516,9 @@
      "nation": "FRA",
      "time": "17:15",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "85.46"
     }
    ],
    "live": {
@@ -88532,7 +88534,7 @@
      "Emilea ZINGAS / Vadym KOLESNIK": "Emilea Zingas / Vadym Kolesnik",
      "Laurence FOURNIER BEAUDRY / Guillaume CIZERON": "Laurence Fournier Beaudry / Guillaume Cizeron"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "world": 93.91,
      "personal": {
@@ -88549,24 +88551,30 @@
    "podium": [
     {
      "place": 1,
+     "name": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "nation": "FRA",
+     "points": "85.46"
+    },
+    {
+     "place": 2,
      "name": "Emilea Zingas / Vadym Kolesnik",
      "nation": "USA",
      "points": "84.52"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Christina Carreira / Anthony Ponomarenko",
      "nation": "USA",
      "points": "80.50"
-    },
-    {
-     "place": 3,
-     "name": "Lilah Fear / Lewis Gibson",
-     "nation": "GBR",
-     "points": "79.85"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Emilea Zingas / Vadym Kolesnik",
+     "text": "Личный рекорд за РТ: 84.52 (был 84.21)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:isu-grand-prix-final-2026:pairs-junior-pp",
@@ -141444,5 +141452,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "8f039fef9fb48248"
+ "rev": "81b911c8194d0fa8"
 }
