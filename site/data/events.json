@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T12:08:43+03:00",
- "checked": "2026-12-10T12:08:43+03:00",
+ "checked": "2026-12-10T10:22:03.864153+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -87978,14 +87978,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Начало: 13:05 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Daniel Grassl — 102.41\n\nНачало: 13:05 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Daniel Grassl",
      "nation": "ITA",
      "time": "13:13",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "102.41"
     },
     {
      "name": "Adam Siao Him Fa",
@@ -88049,7 +88051,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Daniel Grassl",
+     "nation": "ITA",
+     "points": "102.41"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:women-senior-kp",
@@ -141169,5 +141180,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "e71f76fc7b0a1d89"
+ "rev": "89e95b8757df568b"
 }
