@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10T15:10:45+03:00",
- "checked": "2026-12-10T12:58:04.569135+00:00",
+ "checked": "2026-12-10T13:02:05.493661+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -88178,7 +88178,7 @@
      "time": "15:21",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "57.95"
     },
     {
@@ -88213,7 +88213,9 @@
      "nation": "GER",
      "time": "15:54",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "61.24"
     },
     {
      "name": "Мария Фефелова / Артём Валов",
@@ -141225,5 +141227,5 @@
   "Emi Dufour": "photos/fb1dc54fa581bfc4.jpg",
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg"
  },
- "rev": "93718b42f9f8fa49"
+ "rev": "f81788b9e201db57"
 }
