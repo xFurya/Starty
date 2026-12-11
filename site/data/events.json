@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T10:55:17+03:00",
- "checked": "2026-12-11T08:18:41.627188+00:00",
+ "checked": "2026-12-11T08:22:40.295635+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89871,23 +89871,23 @@
     },
     {
      "place": 2,
-     "name": "Mark Lysychenko",
-     "nation": "UKR",
-     "points": "92.70"
+     "name": "Christopher Konstantinos Manis",
+     "nation": "GRE",
+     "points": "93.62"
     },
     {
      "place": 3,
-     "name": "Matvey Sokolov",
-     "nation": "ISR",
-     "points": "89.73"
+     "name": "Mark Lysychenko",
+     "nation": "UKR",
+     "points": "92.70"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Wei Te Juan — 94.26\n2. Mark Lysychenko — 92.70\n3. Matvey Sokolov — 89.73\n\nНачало: 09:50 МСК",
+   "desc": "Промежуточные итоги:\n1. Wei Te Juan — 94.26\n2. Christopher Konstantinos Manis — 93.62\n3. Mark Lysychenko — 92.70\n\nНачало: 09:50 МСК",
    "field": [
     {
      "name": "Atilla Arda Sahinolanlar",
      "nation": "TUR",
-     "place": 10,
+     "place": 11,
      "points": "63.87",
      "time": "09:56",
      "no": 1,
@@ -89905,12 +89905,14 @@
      "nation": "GRE",
      "time": "11:13",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "93.62"
     },
     {
      "name": "Davide Tomas",
      "nation": "ITA",
-     "place": 6,
+     "place": 7,
      "points": "85.87",
      "time": "10:17",
      "no": 4,
@@ -89926,7 +89928,7 @@
     {
      "name": "Ege Alacan",
      "nation": "TUR",
-     "place": 9,
+     "place": 10,
      "points": "68.10",
      "time": "10:38",
      "no": 6,
@@ -89935,7 +89937,7 @@
     {
      "name": "Giovanni Avolio",
      "nation": "ITA",
-     "place": 7,
+     "place": 8,
      "points": "75.94",
      "time": "10:24",
      "no": 5,
@@ -89951,7 +89953,7 @@
     {
      "name": "Mark Lysychenko",
      "nation": "UKR",
-     "place": 2,
+     "place": 3,
      "points": "92.70",
      "time": "10:10",
      "no": 3,
@@ -89963,7 +89965,7 @@
      "time": "10:59",
      "no": 9,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "89.30"
     },
     {
@@ -89972,13 +89974,13 @@
      "time": "11:06",
      "no": 10,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "89.73"
     },
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 8,
+     "place": 9,
      "points": "72.54",
      "time": "10:03",
      "no": 2,
@@ -89994,7 +89996,7 @@
     {
      "name": "Razvan Cionac",
      "nation": "ROU",
-     "place": 5,
+     "place": 6,
      "points": "87.72",
      "time": "10:52",
      "no": 8,
@@ -144194,5 +144196,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "4bc42176ee2ece62"
+ "rev": "eea6d9cf0677a539"
 }
