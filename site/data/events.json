@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T11:59:29+03:00",
- "checked": "2026-12-11T09:50:40.533972+00:00",
+ "checked": "2026-12-11T09:54:40.384311+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90376,7 +90376,7 @@
     "Yan To Chan"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Daria Maria Cocan — 22.19\n\nНачало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Angel Delevaque — 55.39\n2. Daria Maria Cocan — 22.19\n\nНачало: 12:30 МСК",
    "field": [
     {
      "name": "Daria Maria Cocan",
@@ -90384,7 +90384,7 @@
      "time": "12:36",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "22.19"
     },
     {
@@ -90392,7 +90392,9 @@
      "nation": "NED",
      "time": "12:42",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "55.39"
     },
     {
      "name": "Lucca Dijkhuizen",
@@ -90738,6 +90740,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Angel Delevaque",
+     "nation": "NED",
+     "points": "55.39"
+    },
+    {
+     "place": 2,
      "name": "Daria Maria Cocan",
      "nation": "ROU",
      "points": "22.19"
@@ -90792,7 +90800,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. София Дзепка — 133.10\n\nРоссияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. София Дзепка — 133.10\n2. Yihan Wang — 127.61\n\nРоссияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "София Дзепка",
@@ -90808,7 +90816,9 @@
      "nation": "CHN",
      "time": "12:45",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "127.61"
     },
     {
      "name": "Yuxuan Liu",
@@ -90871,6 +90881,12 @@
      "name": "София Дзепка",
      "nation": "RUS",
      "points": "133.10"
+    },
+    {
+     "place": 2,
+     "name": "Yihan Wang",
+     "nation": "CHN",
+     "points": "127.61"
     }
    ],
    "provisional": true
@@ -144364,5 +144380,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "2b18fa6f9f9d94cf"
+ "rev": "6ec4216fc8f898ef"
 }
