@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T11:59:29+03:00",
- "checked": "2026-12-11T10:06:40.764463+00:00",
+ "checked": "2026-12-11T10:10:40.325613+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90384,7 +90384,7 @@
      "time": "12:36",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "22.19"
     },
     {
@@ -90419,7 +90419,9 @@
      "nation": "ROU",
      "time": "12:58",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 4,
+     "points": "24.19"
     },
     {
      "name": "Anissa Mamaev",
@@ -144400,5 +144402,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "1e2ce855579b1b6e"
+ "rev": "963c1194e4112f04"
 }
