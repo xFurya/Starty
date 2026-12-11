@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T08:48:54+03:00",
- "checked": "2026-12-11T08:48:54+03:00",
+ "checked": "2026-12-11T07:02:40.161246+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89824,14 +89824,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Sofia Jarmoc / Luke Witkowski — 86.94\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Sofia Jarmoc / Luke Witkowski",
      "nation": "USA",
      "time": "09:52",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "86.94"
     },
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
@@ -89894,7 +89896,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Sofia Jarmoc / Luke Witkowski",
+     "nation": "USA",
+     "points": "86.94"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:edusport-throphy-2026:men-junior-pp",
@@ -144211,5 +144222,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "dcd36bee629258e5"
+ "rev": "e09acfdddcc23247"
 }
