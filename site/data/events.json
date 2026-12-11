@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T12:39:12.865880+00:00",
+ "checked": "2026-12-11T12:43:10.881800+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91660,24 +91660,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Daniel Grassl",
+     "nation": "ITA",
+     "points": "184.60"
+    },
+    {
+     "place": 2,
      "name": "Adam Siao Him Fa",
      "nation": "FRA",
      "points": "176.42"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Kevin Aymoz",
      "nation": "FRA",
      "points": "174.83"
-    },
-    {
-     "place": 3,
-     "name": "Kao Miura",
-     "nation": "JPN",
-     "points": "156.66"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Adam Siao Him Fa — 176.42\n2. Kevin Aymoz — 174.83\n3. Kao Miura — 156.66\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Daniel Grassl — 184.60\n2. Adam Siao Him Fa — 176.42\n3. Kevin Aymoz — 174.83\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Adam Siao Him Fa",
@@ -91685,7 +91685,7 @@
      "time": "15:18",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "176.42"
     },
     {
@@ -91693,7 +91693,9 @@
      "nation": "ITA",
      "time": "15:33",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "184.60"
     },
     {
      "name": "Ilia Malinin",
@@ -91705,7 +91707,7 @@
     {
      "name": "Kao Miura",
      "nation": "JPN",
-     "place": 3,
+     "place": 4,
      "points": "156.66",
      "time": "15:10",
      "no": 2,
@@ -91717,13 +91719,13 @@
      "time": "15:26",
      "no": 4,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "174.83"
     },
     {
      "name": "Mihhail Selevko",
      "nation": "EST",
-     "place": 4,
+     "place": 5,
      "points": "155.21",
      "time": "15:03",
      "no": 1,
@@ -144877,5 +144879,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "25039baef0d11b80"
+ "rev": "05d51ac1d622b32b"
 }
