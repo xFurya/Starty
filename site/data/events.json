@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T14:07:16+03:00",
- "checked": "2026-12-11T12:26:40.557428+00:00",
+ "generated": "2026-12-11T15:11:47+03:00",
+ "checked": "2026-12-11T15:11:47+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90510,7 +90510,6 @@
     "Maiia Bohdan",
     "Mara Nicolau",
     "Martina Lucchi",
-    "Mya Milne",
     "Nadja Savic",
     "Natalia Runcanu",
     "Nikol Kuperman",
@@ -90655,6 +90654,69 @@
      "time": "14:00"
     },
     {
+     "name": "Sofia Lamprinou",
+     "nation": "GRE",
+     "no": 13,
+     "warmup": 3,
+     "place": 11,
+     "points": "40.82",
+     "time": "14:05"
+    },
+    {
+     "name": "Sonia Milik",
+     "nation": "ROU",
+     "no": 14,
+     "warmup": 3,
+     "place": 16,
+     "points": "30.02",
+     "time": "14:11"
+    },
+    {
+     "name": "Ilenia Boschetti",
+     "nation": "ITA",
+     "no": 15,
+     "warmup": 3,
+     "place": 15,
+     "points": "33.63",
+     "time": "14:16"
+    },
+    {
+     "name": "Nikol Kuperman",
+     "nation": "ISR",
+     "no": 16,
+     "warmup": 4,
+     "place": 12,
+     "points": "38.86",
+     "time": "14:28"
+    },
+    {
+     "name": "Leyli Akhundova",
+     "nation": "AZE",
+     "no": 18,
+     "warmup": 4,
+     "place": 6,
+     "points": "45.51",
+     "time": "14:39"
+    },
+    {
+     "name": "Julia Vaha-ruohola",
+     "nation": "FIN",
+     "no": 19,
+     "warmup": 4,
+     "place": 2,
+     "points": "56.41",
+     "time": "14:45"
+    },
+    {
+     "name": "Lelle Agota Molnar",
+     "nation": "ROU",
+     "no": 20,
+     "warmup": 4,
+     "place": 5,
+     "points": "49.13",
+     "time": "14:50"
+    },
+    {
      "name": "Adria Liliac",
      "nation": "ROU",
      "time": "17:18",
@@ -90725,29 +90787,11 @@
      "warmup": 7
     },
     {
-     "name": "Ilenia Boschetti",
-     "nation": "ITA",
-     "time": "14:16",
-     "no": 15,
-     "warmup": 3,
-     "place": 15,
-     "points": "33.63"
-    },
-    {
      "name": "Jazlynn Höppener",
      "nation": "NED",
      "time": "16:51",
      "no": 32,
      "warmup": 7
-    },
-    {
-     "name": "Julia Vaha-ruohola",
-     "nation": "FIN",
-     "time": "14:45",
-     "no": 19,
-     "warmup": 4,
-     "place": 2,
-     "points": "56.41"
     },
     {
      "name": "Ketevan Makharadze",
@@ -90762,24 +90806,6 @@
      "time": "17:30",
      "no": 38,
      "warmup": 8
-    },
-    {
-     "name": "Lelle Agota Molnar",
-     "nation": "ROU",
-     "time": "14:50",
-     "no": 20,
-     "warmup": 4,
-     "place": 5,
-     "points": "49.13"
-    },
-    {
-     "name": "Leyli Akhundova",
-     "nation": "AZE",
-     "time": "14:39",
-     "no": 18,
-     "warmup": 4,
-     "place": 6,
-     "points": "45.51"
     },
     {
      "name": "Lia Lyubenova",
@@ -90810,27 +90836,11 @@
      "warmup": 6
     },
     {
-     "name": "Mya Milne",
-     "nation": "GBR",
-     "time": "14:34",
-     "no": 17,
-     "warmup": 4
-    },
-    {
      "name": "Natalia Runcanu",
      "nation": "ROU",
      "time": "17:36",
      "no": 39,
      "warmup": 8
-    },
-    {
-     "name": "Nikol Kuperman",
-     "nation": "ISR",
-     "time": "14:28",
-     "no": 16,
-     "warmup": 4,
-     "place": 12,
-     "points": "38.86"
     },
     {
      "name": "Oleksandra Deliamure",
@@ -90854,24 +90864,6 @@
      "warmup": 7
     },
     {
-     "name": "Sofia Lamprinou",
-     "nation": "GRE",
-     "time": "14:05",
-     "no": 13,
-     "warmup": 3,
-     "place": 11,
-     "points": "40.82"
-    },
-    {
-     "name": "Sonia Milik",
-     "nation": "ROU",
-     "time": "14:11",
-     "no": 14,
-     "warmup": 3,
-     "place": 16,
-     "points": "30.02"
-    },
-    {
      "name": "Veronika Lucko",
      "nation": "GBR",
      "time": "16:07",
@@ -90886,6 +90878,11 @@
      "warmup": 6
     }
    ],
+   "absences": {
+    "Mya Milne": {
+     "status": "WD"
+    }
+   },
    "provisional": true,
    "live": {
     "idx": "https://www.frponline.ro/html2/edust2026/index.htm",
@@ -90894,25 +90891,24 @@
     "first": null,
     "names": {
      "Elina GOIDINA": "Elina Goidina",
+     "Julia VAHA-RUOHOLA": "Julia Vaha-ruohola",
      "Angel DELEVAQUE": "Angel Delevaque",
      "Lucca DIJKHUIZEN": "Lucca Dijkhuizen",
+     "Lelle Agota MOLNAR": "Lelle Agota Molnar",
+     "Leyli AKHUNDOVA": "Leyli Akhundova",
      "Giulia OTTONELLI": "Giulia Ottonelli",
      "Nadja SAVIC": "Nadja Savic",
      "Oliviia ZHEREBKO": "Oliviia Zherebko",
      "Aleksandra JANIKOWSKA": "Aleksandra Janikowska",
+     "Sofia LAMPRINOU": "Sofia Lamprinou",
+     "Nikol KUPERMAN": "Nikol Kuperman",
      "Dot BERVOETS": "Dot Bervoets",
      "Maiia BOHDAN": "Maiia Bohdan",
+     "Ilenia BOSCHETTI": "Ilenia Boschetti",
+     "Sonia MILIK": "Sonia Milik",
      "Anissa MAMAEV": "Anissa Mamaev",
      "Iris Victoria CIUREZU": "Iris Victoria Ciurezu",
      "Daria Maria COCAN": "Daria Maria Cocan",
-     "Sofia LAMPRINOU": "Sofia Lamprinou",
-     "Sonia MILIK": "Sonia Milik",
-     "Ilenia BOSCHETTI": "Ilenia Boschetti",
-     "Nikol KUPERMAN": "Nikol Kuperman",
-     "Mya MILNE": "Mya Milne",
-     "Leyli AKHUNDOVA": "Leyli Akhundova",
-     "Julia VAHA-RUOHOLA": "Julia Vaha-ruohola",
-     "Lelle Agota MOLNAR": "Lelle Agota Molnar",
      "Rebecca LO CASCIO": "Rebecca Lo Cascio",
      "Mara NICOLAU": "Mara Nicolau",
      "Andreea Cristiana Maria LAZAR": "Andreea Cristiana Maria Lazar",
@@ -91140,7 +91136,7 @@
    "seg": "КП",
    "title": "Финал Гран-при — пары КП",
    "start": "2026-12-11T13:40:00+03:00",
-   "end": "2026-12-11T14:34:00+03:00",
+   "end": "2026-12-11T14:30:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -91218,31 +91214,31 @@
      "time": "14:00"
     },
     {
-     "name": "Anastasiia Metelkina / Luka Berulava",
-     "nation": "GEO",
-     "time": "14:20",
-     "no": 5,
-     "warmup": 2,
-     "place": 2,
-     "points": "76.97"
-    },
-    {
      "name": "Lia Pereira / Trennt Michaud",
      "nation": "CAN",
-     "time": "14:14",
      "no": 4,
      "warmup": 2,
      "place": 3,
-     "points": "74.65"
+     "points": "74.65",
+     "time": "14:14"
+    },
+    {
+     "name": "Anastasiia Metelkina / Luka Berulava",
+     "nation": "GEO",
+     "no": 5,
+     "warmup": 2,
+     "place": 2,
+     "points": "76.97",
+     "time": "14:20"
     },
     {
      "name": "Minerva Fabienne Hase / Nikita Volodin",
      "nation": "GER",
-     "time": "14:26",
      "no": 6,
      "warmup": 2,
      "place": 1,
-     "points": "79.33"
+     "points": "79.33",
+     "time": "14:26"
     }
    ],
    "live": {
@@ -91251,12 +91247,12 @@
     "cat": null,
     "first": null,
     "names": {
+     "Minerva Fabienne HASE / Nikita VOLODIN": "Minerva Fabienne Hase / Nikita Volodin",
+     "Anastasiia METELKINA / Luka BERULAVA": "Anastasiia Metelkina / Luka Berulava",
+     "Lia PEREIRA / Trennt MICHAUD": "Lia Pereira / Trennt Michaud",
      "Annika HOCKE / Robert KUNKEL": "Annika Hocke / Robert Kunkel",
      "Yuna NAGAOKA / Sumitada MORIGUCHI": "Yuna Nagaoka / Sumitada Moriguchi",
-     "Alisa EFIMOVA / Misha MITROFANOV": "Alisa Efimova / Misha Mitrofanov",
-     "Lia PEREIRA / Trennt MICHAUD": "Lia Pereira / Trennt Michaud",
-     "Anastasiia METELKINA / Luka BERULAVA": "Anastasiia Metelkina / Luka Berulava",
-     "Minerva Fabienne HASE / Nikita VOLODIN": "Minerva Fabienne Hase / Nikita Volodin"
+     "Alisa EFIMOVA / Misha MITROFANOV": "Alisa Efimova / Misha Mitrofanov"
     },
     "basis": "judges",
     "record_marks": {
@@ -91385,6 +91381,96 @@
      "time": "14:07"
     },
     {
+     "name": "Арина Ореховская",
+     "nation": "ОРЕ",
+     "no": 5,
+     "warmup": 1,
+     "place": 2,
+     "points": "66.21",
+     "time": "14:12"
+    },
+    {
+     "name": "Ксения Денисова",
+     "nation": "ВЛГ",
+     "no": 6,
+     "warmup": 2,
+     "place": 7,
+     "points": "52.91",
+     "time": "14:24"
+    },
+    {
+     "name": "Анастасия Докучаева",
+     "nation": "ЧЕЛ",
+     "no": 7,
+     "warmup": 2,
+     "place": 11,
+     "points": "46.48",
+     "time": "14:29"
+    },
+    {
+     "name": "Владислава Прокофьева",
+     "nation": "ТЮМ",
+     "no": 8,
+     "warmup": 2,
+     "place": 8,
+     "points": "50.35",
+     "time": "14:34"
+    },
+    {
+     "name": "Мелания Демиденко",
+     "nation": "НСО",
+     "no": 9,
+     "warmup": 2,
+     "place": 1,
+     "points": "67.05",
+     "time": "14:39"
+    },
+    {
+     "name": "Олеся Пермякова",
+     "nation": "МРД",
+     "no": 11,
+     "warmup": 2,
+     "place": 14,
+     "points": "35.04",
+     "time": "14:49"
+    },
+    {
+     "name": "София Хасанова",
+     "nation": "БАШ",
+     "no": 12,
+     "warmup": 3,
+     "place": 9,
+     "points": "47.07",
+     "time": "15:01"
+    },
+    {
+     "name": "Мия Зимина",
+     "nation": "КЛД",
+     "no": 13,
+     "warmup": 3,
+     "place": 13,
+     "points": "36.32",
+     "time": "15:06"
+    },
+    {
+     "name": "Екатерина Цепелева",
+     "nation": "ВОЛ",
+     "no": 14,
+     "warmup": 3,
+     "place": 10,
+     "points": "47.02",
+     "time": "15:11"
+    },
+    {
+     "name": "Вера Козвонина",
+     "nation": "КУР",
+     "no": 15,
+     "warmup": 3,
+     "place": 12,
+     "points": "44.98",
+     "time": "15:16"
+    },
+    {
      "name": "Августина Устинова",
      "nation": "ТУЛ",
      "time": "16:35",
@@ -91406,15 +91492,6 @@
      "warmup": 4
     },
     {
-     "name": "Анастасия Докучаева",
-     "nation": "ЧЕЛ",
-     "time": "14:29",
-     "no": 7,
-     "warmup": 2,
-     "place": 12,
-     "points": "46.48"
-    },
-    {
      "name": "Анастасия Романова",
      "nation": "КОС",
      "time": "15:21",
@@ -91422,24 +91499,6 @@
      "warmup": 3,
      "place": 14,
      "points": "42.08"
-    },
-    {
-     "name": "Арина Ореховская",
-     "nation": "ОРЕ",
-     "time": "14:12",
-     "no": 5,
-     "warmup": 1,
-     "place": 2,
-     "points": "66.21"
-    },
-    {
-     "name": "Вера Козвонина",
-     "nation": "КУР",
-     "time": "15:16",
-     "no": 15,
-     "warmup": 3,
-     "place": 13,
-     "points": "44.98"
     },
     {
      "name": "Вероника Кравченко",
@@ -91454,15 +91513,6 @@
      "time": "16:30",
      "no": 24,
      "warmup": 5
-    },
-    {
-     "name": "Владислава Прокофьева",
-     "nation": "ТЮМ",
-     "time": "14:34",
-     "no": 8,
-     "warmup": 2,
-     "place": 9,
-     "points": "50.35"
     },
     {
      "name": "Дарья Автомонова",
@@ -91486,29 +91536,11 @@
      "warmup": 4
     },
     {
-     "name": "Екатерина Цепелева",
-     "nation": "ВОЛ",
-     "time": "15:11",
-     "no": 14,
-     "warmup": 3,
-     "place": 11,
-     "points": "47.02"
-    },
-    {
      "name": "Ирина Гаращук",
      "nation": "МРД",
      "time": "16:18",
      "no": 23,
      "warmup": 4
-    },
-    {
-     "name": "Ксения Денисова",
-     "nation": "ВЛГ",
-     "time": "14:24",
-     "no": 6,
-     "warmup": 2,
-     "place": 7,
-     "points": "52.91"
     },
     {
      "name": "Маргарита Игонова",
@@ -91520,47 +91552,11 @@
      "points": "52.38"
     },
     {
-     "name": "Мелания Демиденко",
-     "nation": "НСО",
-     "time": "14:39",
-     "no": 9,
-     "warmup": 2,
-     "place": 1,
-     "points": "67.05"
-    },
-    {
      "name": "Милана Гагарина",
      "nation": "ИВА",
      "time": "16:45",
      "no": 27,
      "warmup": 5
-    },
-    {
-     "name": "Мия Зимина",
-     "nation": "КЛД",
-     "time": "15:06",
-     "no": 13,
-     "warmup": 3,
-     "place": 15,
-     "points": "36.32"
-    },
-    {
-     "name": "Олеся Пермякова",
-     "nation": "МРД",
-     "time": "14:49",
-     "no": 11,
-     "warmup": 2,
-     "place": 16,
-     "points": "35.04"
-    },
-    {
-     "name": "София Хасанова",
-     "nation": "БАШ",
-     "time": "15:01",
-     "no": 12,
-     "warmup": 3,
-     "place": 10,
-     "points": "47.07"
     },
     {
      "name": "Ульяна Голубева",
@@ -91577,6 +91573,11 @@
      "warmup": 5
     }
    ],
+   "absences": {
+    "Василиса Курлова": {
+     "status": "WD"
+    }
+   },
    "provisional": true,
    "live": {
     "idx": "https://fsrussia.ru/results/2627/mordovian_ornament2026/index.htm",
@@ -91584,20 +91585,20 @@
     "cat": null,
     "first": null,
     "names": {
+     "Мелания ДЕМИДЕНКО": "Мелания Демиденко",
+     "Арина ОРЕХОВСКАЯ": "Арина Ореховская",
      "Варвара ГАРИБЯН": "Варвара Гарибян",
      "Варвара КОНДРАТЬЕВА": "Варвара Кондратьева",
      "Ульяна ЛУКЬЯНОВА": "Ульяна Лукьянова",
      "Анисия ЕФИМОВА": "Анисия Ефимова",
-     "Арина ОРЕХОВСКАЯ": "Арина Ореховская",
      "Ксения ДЕНИСОВА": "Ксения Денисова",
-     "Анастасия ДОКУЧАЕВА": "Анастасия Докучаева",
      "Владислава ПРОКОФЬЕВА": "Владислава Прокофьева",
-     "Мелания ДЕМИДЕНКО": "Мелания Демиденко",
-     "Олеся ПЕРМЯКОВА": "Олеся Пермякова",
      "София ХАСАНОВА": "София Хасанова",
-     "Мия ЗИМИНА": "Мия Зимина",
      "Екатерина ЦЕПЕЛЕВА": "Екатерина Цепелева",
+     "Анастасия ДОКУЧАЕВА": "Анастасия Докучаева",
      "Вера КОЗВОНИНА": "Вера Козвонина",
+     "Мия ЗИМИНА": "Мия Зимина",
+     "Олеся ПЕРМЯКОВА": "Олеся Пермякова",
      "Анастасия РОМАНОВА": "Анастасия Романова",
      "Маргарита ИГОНОВА": "Маргарита Игонова",
      "Амалия КУСТОВА": "Амалия Кустова",
@@ -91650,30 +91651,26 @@
     },
     {
      "name": "YouTube ISU",
-     "url": "https://www.youtube.com/@SkatingISU/streams",
-     "note": "Все эфиры канала"
+     "url": "https://www.youtube.com/watch?v=LQgrO8FhtAQ",
+     "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Adam Siao Him Fa — 176.42\n2. Kao Miura — 156.66\n3. Mihhail Selevko — 155.21\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
-   "field": [
+   "podium": [
     {
-     "name": "Mihhail Selevko",
-     "nation": "EST",
-     "time": "15:03",
-     "no": 1,
-     "warmup": 1,
-     "place": 3,
-     "points": "155.21"
-    },
-    {
+     "place": 1,
      "name": "Kao Miura",
      "nation": "JPN",
-     "time": "15:10",
-     "no": 2,
-     "warmup": 1,
-     "place": 2,
      "points": "156.66"
     },
+    {
+     "place": 2,
+     "name": "Mihhail Selevko",
+     "nation": "EST",
+     "points": "155.21"
+    }
+   ],
+   "desc": "Промежуточные итоги:\n1. Kao Miura — 156.66\n2. Mihhail Selevko — 155.21\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
+   "field": [
     {
      "name": "Adam Siao Him Fa",
      "nation": "FRA",
@@ -91682,13 +91679,6 @@
      "warmup": 1,
      "place": 1,
      "points": "176.42"
-    },
-    {
-     "name": "Kevin Aymoz",
-     "nation": "FRA",
-     "time": "15:26",
-     "no": 4,
-     "warmup": 1
     },
     {
      "name": "Daniel Grassl",
@@ -91703,16 +91693,42 @@
      "time": "15:41",
      "no": 6,
      "warmup": 1
+    },
+    {
+     "name": "Kao Miura",
+     "nation": "JPN",
+     "place": 1,
+     "points": "156.66",
+     "time": "15:10",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Kevin Aymoz",
+     "nation": "FRA",
+     "time": "15:26",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Mihhail Selevko",
+     "nation": "EST",
+     "place": 2,
+     "points": "155.21",
+     "time": "15:03",
+     "no": 1,
+     "warmup": 1
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
     "seg": "https://results.isu.org/results/season2627/gpf2026/SEG002.htm",
     "cat": "https://results.isu.org/results/season2627/gpf2026/CAT001RS.htm",
     "first": "https://results.isu.org/results/season2627/gpf2026/SEG001.htm",
     "names": {
-     "Mihhail SELEVKO": "Mihhail Selevko",
      "Kao MIURA": "Kao Miura",
+     "Mihhail SELEVKO": "Mihhail Selevko",
      "Adam SIAO HIM FA": "Adam Siao Him Fa",
      "Kevin AYMOZ": "Kevin Aymoz",
      "Daniel GRASSL": "Daniel Grassl",
@@ -92950,7 +92966,7 @@
    "seg": "ПП",
    "title": "Финал Гран-при — пары ПП",
    "start": "2026-12-12T12:35:00+03:00",
-   "end": "2026-12-12T13:30:00+03:00",
+   "end": "2026-12-12T13:38:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -92982,27 +92998,45 @@
    "field": [
     {
      "name": "Alisa Efimova / Misha Mitrofanov",
-     "nation": "USA"
-    },
-    {
-     "name": "Anastasiia Metelkina / Luka Berulava",
-     "nation": "GEO"
-    },
-    {
-     "name": "Annika Hocke / Robert Kunkel",
-     "nation": "GER"
-    },
-    {
-     "name": "Lia Pereira / Trennt Michaud",
-     "nation": "CAN"
-    },
-    {
-     "name": "Minerva Fabienne Hase / Nikita Volodin",
-     "nation": "GER"
+     "nation": "USA",
+     "time": "12:42",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Yuna Nagaoka / Sumitada Moriguchi",
-     "nation": "JPN"
+     "nation": "JPN",
+     "time": "12:50",
+     "no": 2,
+     "warmup": 1
+    },
+    {
+     "name": "Annika Hocke / Robert Kunkel",
+     "nation": "GER",
+     "time": "12:58",
+     "no": 3,
+     "warmup": 1
+    },
+    {
+     "name": "Lia Pereira / Trennt Michaud",
+     "nation": "CAN",
+     "time": "13:13",
+     "no": 4,
+     "warmup": 2
+    },
+    {
+     "name": "Anastasiia Metelkina / Luka Berulava",
+     "nation": "GEO",
+     "time": "13:21",
+     "no": 5,
+     "warmup": 2
+    },
+    {
+     "name": "Minerva Fabienne Hase / Nikita Volodin",
+     "nation": "GER",
+     "time": "13:29",
+     "no": 6,
+     "warmup": 2
     }
    ],
    "live": {
@@ -93011,12 +93045,12 @@
     "cat": "https://results.isu.org/results/season2627/gpf2026/CAT003RS.htm",
     "first": "https://results.isu.org/results/season2627/gpf2026/SEG005.htm",
     "names": {
+     "Alisa EFIMOVA / Misha MITROFANOV": "Alisa Efimova / Misha Mitrofanov",
+     "Yuna NAGAOKA / Sumitada MORIGUCHI": "Yuna Nagaoka / Sumitada Moriguchi",
+     "Annika HOCKE / Robert KUNKEL": "Annika Hocke / Robert Kunkel",
      "Lia PEREIRA / Trennt MICHAUD": "Lia Pereira / Trennt Michaud",
      "Anastasiia METELKINA / Luka BERULAVA": "Anastasiia Metelkina / Luka Berulava",
-     "Minerva Fabienne HASE / Nikita VOLODIN": "Minerva Fabienne Hase / Nikita Volodin",
-     "Annika HOCKE / Robert KUNKEL": "Annika Hocke / Robert Kunkel",
-     "Yuna NAGAOKA / Sumitada MORIGUCHI": "Yuna Nagaoka / Sumitada Moriguchi",
-     "Alisa EFIMOVA / Misha MITROFANOV": "Alisa Efimova / Misha Mitrofanov"
+     "Minerva Fabienne HASE / Nikita VOLODIN": "Minerva Fabienne Hase / Nikita Volodin"
     },
     "basis": null,
     "record_marks": {
@@ -93289,7 +93323,18 @@
      "Ami NAKAI": "Ami Nakai",
      "Mao SHIMADA": "Mao Shimada"
     },
-    "basis": null
+    "basis": null,
+    "record_marks": {
+     "world": 185.29,
+     "personal": {
+      "Александра Трусова": 177.13,
+      "Mao Shimada": 156.16,
+      "Ami Nakai": 154.61,
+      "Mone Chiba": 150.02,
+      "Niina Petrokina": 145.53,
+      "Anastasiia Gubanova": 141.39
+     }
+    }
    },
    "proto": "isu_isu-grand-prix-final-2026.json"
   },
@@ -144843,5 +144888,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "09a408fb580d82cb"
+ "rev": "bb82f12d9579eb30"
 }
