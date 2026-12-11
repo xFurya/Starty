@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T12:59:11.770052+00:00",
+ "checked": "2026-12-11T13:03:11.859342+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 23,
+     "place": 24,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 21,
+     "place": 22,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90595,7 +90595,7 @@
      "nation": "UZB",
      "no": 6,
      "warmup": 2,
-     "place": 20,
+     "place": 21,
      "points": "29.81",
      "time": "13:10"
     },
@@ -90667,7 +90667,7 @@
      "nation": "ROU",
      "no": 14,
      "warmup": 3,
-     "place": 19,
+     "place": 20,
      "points": "30.02",
      "time": "14:11"
     },
@@ -90676,7 +90676,7 @@
      "nation": "ITA",
      "no": 15,
      "warmup": 3,
-     "place": 18,
+     "place": 19,
      "points": "33.63",
      "time": "14:16"
     },
@@ -90831,7 +90831,7 @@
      "time": "15:33",
      "no": 22,
      "warmup": 5,
-     "place": 22,
+     "place": 23,
      "points": "22.74"
     },
     {
@@ -90853,7 +90853,9 @@
      "nation": "UKR",
      "time": "15:49",
      "no": 25,
-     "warmup": 5
+     "warmup": 5,
+     "place": 18,
+     "points": "34.29"
     },
     {
      "name": "Rebecca Lo Cascio",
@@ -91411,7 +91413,7 @@
      "nation": "ЧЕЛ",
      "no": 7,
      "warmup": 2,
-     "place": 14,
+     "place": 15,
      "points": "46.48",
      "time": "14:29"
     },
@@ -91438,7 +91440,7 @@
      "nation": "МРД",
      "no": 11,
      "warmup": 2,
-     "place": 18,
+     "place": 19,
      "points": "35.04",
      "time": "14:49"
     },
@@ -91447,7 +91449,7 @@
      "nation": "БАШ",
      "no": 12,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "47.07",
      "time": "15:01"
     },
@@ -91456,7 +91458,7 @@
      "nation": "КЛД",
      "no": 13,
      "warmup": 3,
-     "place": 17,
+     "place": 18,
      "points": "36.32",
      "time": "15:06"
     },
@@ -91465,7 +91467,7 @@
      "nation": "ВОЛ",
      "no": 14,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "47.02",
      "time": "15:11"
     },
@@ -91474,7 +91476,7 @@
      "nation": "КУР",
      "no": 15,
      "warmup": 3,
-     "place": 15,
+     "place": 16,
      "points": "44.98",
      "time": "15:16"
     },
@@ -91507,7 +91509,7 @@
      "time": "15:21",
      "no": 16,
      "warmup": 3,
-     "place": 16,
+     "place": 17,
      "points": "42.08"
     },
     {
@@ -91529,7 +91531,9 @@
      "nation": "ХМА",
      "time": "16:03",
      "no": 20,
-     "warmup": 4
+     "warmup": 4,
+     "place": 12,
+     "points": "48.81"
     },
     {
      "name": "Дарья Балясникова",
@@ -144916,5 +144920,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "86bac94af40f6bbd"
+ "rev": "eca3e91987b28168"
 }
