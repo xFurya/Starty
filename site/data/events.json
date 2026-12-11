@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T13:03:25+03:00",
- "checked": "2026-12-11T13:03:25+03:00",
+ "checked": "2026-12-11T10:30:41.750845+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90539,19 +90539,19 @@
     },
     {
      "place": 3,
-     "name": "Dot Bervoets",
-     "nation": "BEL",
-     "points": "38.30"
+     "name": "Oliviia Zherebko",
+     "nation": "UKR",
+     "points": "42.81"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Angel Delevaque — 55.39\n2. Lucca Dijkhuizen — 53.40\n3. Dot Bervoets — 38.30\n\nНачало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Angel Delevaque — 55.39\n2. Lucca Dijkhuizen — 53.40\n3. Oliviia Zherebko — 42.81\n\nНачало: 12:30 МСК",
    "field": [
     {
      "name": "Daria Maria Cocan",
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 5,
+     "place": 7,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90578,7 +90578,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90587,7 +90587,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 4,
+     "place": 6,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90617,7 +90617,9 @@
      "nation": "UZB",
      "time": "13:10",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "29.81"
     },
     {
      "name": "Anna Caselli",
@@ -90813,7 +90815,9 @@
      "nation": "UKR",
      "time": "13:16",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "42.81"
     },
     {
      "name": "Rebecca Lo Cascio",
@@ -90933,11 +90937,12 @@
     {
      "name": "София Дзепка",
      "nation": "RUS",
-     "place": 1,
+     "place": 2,
      "points": "133.10",
      "time": "12:38",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "final": 4
     }
    ],
    "athletes": [
@@ -90963,31 +90968,34 @@
    "podium": [
     {
      "place": 1,
+     "name": "Hana Bath",
+     "nation": "AUS",
+     "points": "133.11"
+    },
+    {
+     "place": 2,
      "name": "София Дзепка",
      "nation": "RUS",
      "points": "133.10"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Sumika Kanazawa",
      "nation": "JPN",
      "points": "130.49"
-    },
-    {
-     "place": 3,
-     "name": "Yihan Wang",
-     "nation": "CHN",
-     "points": "127.61"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. София Дзепка — 133.10\n2. Sumika Kanazawa — 130.49\n3. Yihan Wang — 127.61\n\nРоссияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Hana Bath — 133.11\n2. София Дзепка — 133.10\n3. Sumika Kanazawa — 130.49\n\nИтог турнира:\n1. Hana Bath — 208.51\n2. Mei Okada — 201.25\n3. Sumika Kanazawa — 200.73\n\nПримечательное:\n• Hana Bath — Тройной аксель\n• София Дзепка — Четверной тулуп\n\nРоссияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Hana Bath",
      "nation": "AUS",
      "time": "13:13",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "133.11",
+     "final": 1
     },
     {
      "name": "Mei Okada",
@@ -91002,41 +91010,44 @@
     {
      "name": "Sumika Kanazawa",
      "nation": "JPN",
-     "place": 2,
+     "place": 3,
      "points": "130.49",
      "time": "12:59",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "final": 3
     },
     {
      "name": "Yihan Wang",
      "nation": "CHN",
-     "place": 3,
+     "place": 4,
      "points": "127.61",
      "time": "12:45",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "final": 6
     },
     {
      "name": "Yuxuan Liu",
      "nation": "CHN",
-     "place": 4,
+     "place": 5,
      "points": "127.18",
      "time": "12:52",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "final": 5
     },
     {
      "name": "София Дзепка",
      "nation": "RUS",
-     "place": 1,
+     "place": 2,
      "points": "133.10",
      "time": "12:38",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "final": 4
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
     "seg": "https://results.isu.org/results/season2627/gpf2026/SEG012.htm",
@@ -91062,7 +91073,39 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "facts": [
+    {
+     "who": "Hana Bath",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "София Дзепка",
+     "text": "Четверной тулуп",
+     "kind": "element"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Hana Bath",
+     "nation": "AUS",
+     "points": "208.51"
+    },
+    {
+     "place": 2,
+     "name": "Mei Okada",
+     "nation": "JPN",
+     "points": "201.25"
+    },
+    {
+     "place": 3,
+     "name": "Sumika Kanazawa",
+     "nation": "JPN",
+     "points": "200.73"
+    }
+   ]
   },
   {
    "id": "isu:isu-grand-prix-final-2026:pairs-senior-kp",
@@ -144673,5 +144716,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "6d1ab53e08dcd84c"
+ "rev": "be594b615d57edc0"
 }
