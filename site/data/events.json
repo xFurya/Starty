@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T08:48:54+03:00",
- "checked": "2026-12-11T07:06:39.438242+00:00",
+ "checked": "2026-12-11T07:10:39.626839+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89949,14 +89949,16 @@
     "Yoanis Apostolu"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Начало: 09:50 МСК",
+   "desc": "Промежуточные итоги:\n1. Atilla Arda Sahinolanlar — 63.87\n\nНачало: 09:50 МСК",
    "field": [
     {
      "name": "Atilla Arda Sahinolanlar",
      "nation": "TUR",
      "time": "09:56",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "63.87"
     },
     {
      "name": "Oleksii Naidenko",
@@ -90097,7 +90099,16 @@
     },
     "basis": null
    },
-   "proto": "isu_edusport-throphy-2026.json"
+   "proto": "isu_edusport-throphy-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Atilla Arda Sahinolanlar",
+     "nation": "TUR",
+     "points": "63.87"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:dance-junior-pt",
@@ -144230,5 +144241,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "31769db155bcb6dc"
+ "rev": "c1df563706046340"
 }
