@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T12:51:10.808008+00:00",
+ "checked": "2026-12-11T12:55:11.460092+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 22,
+     "place": 23,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90577,7 +90577,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 15,
+     "place": 16,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 20,
+     "place": 21,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90595,7 +90595,7 @@
      "nation": "UZB",
      "no": 6,
      "warmup": 2,
-     "place": 19,
+     "place": 20,
      "points": "29.81",
      "time": "13:10"
     },
@@ -90649,7 +90649,7 @@
      "nation": "UKR",
      "no": 12,
      "warmup": 3,
-     "place": 16,
+     "place": 17,
      "points": "35.79",
      "time": "14:00"
     },
@@ -90667,7 +90667,7 @@
      "nation": "ROU",
      "no": 14,
      "warmup": 3,
-     "place": 18,
+     "place": 19,
      "points": "30.02",
      "time": "14:11"
     },
@@ -90676,7 +90676,7 @@
      "nation": "ITA",
      "no": 15,
      "warmup": 3,
-     "place": 17,
+     "place": 18,
      "points": "33.63",
      "time": "14:16"
     },
@@ -90685,7 +90685,7 @@
      "nation": "ISR",
      "no": 16,
      "warmup": 4,
-     "place": 14,
+     "place": 15,
      "points": "38.86",
      "time": "14:28"
     },
@@ -90744,7 +90744,9 @@
      "nation": "FRA",
      "time": "15:44",
      "no": 24,
-     "warmup": 5
+     "warmup": 5,
+     "place": 14,
+     "points": "39.86"
     },
     {
      "name": "Cen Si Lai",
@@ -90829,7 +90831,7 @@
      "time": "15:33",
      "no": 22,
      "warmup": 5,
-     "place": 21,
+     "place": 22,
      "points": "22.74"
     },
     {
@@ -91409,7 +91411,7 @@
      "nation": "ЧЕЛ",
      "no": 7,
      "warmup": 2,
-     "place": 12,
+     "place": 13,
      "points": "46.48",
      "time": "14:29"
     },
@@ -91418,7 +91420,7 @@
      "nation": "ТЮМ",
      "no": 8,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "50.35",
      "time": "14:34"
     },
@@ -91436,7 +91438,7 @@
      "nation": "МРД",
      "no": 11,
      "warmup": 2,
-     "place": 16,
+     "place": 17,
      "points": "35.04",
      "time": "14:49"
     },
@@ -91445,7 +91447,7 @@
      "nation": "БАШ",
      "no": 12,
      "warmup": 3,
-     "place": 10,
+     "place": 11,
      "points": "47.07",
      "time": "15:01"
     },
@@ -91454,7 +91456,7 @@
      "nation": "КЛД",
      "no": 13,
      "warmup": 3,
-     "place": 15,
+     "place": 16,
      "points": "36.32",
      "time": "15:06"
     },
@@ -91463,7 +91465,7 @@
      "nation": "ВОЛ",
      "no": 14,
      "warmup": 3,
-     "place": 11,
+     "place": 12,
      "points": "47.02",
      "time": "15:11"
     },
@@ -91472,7 +91474,7 @@
      "nation": "КУР",
      "no": 15,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "44.98",
      "time": "15:16"
     },
@@ -91495,7 +91497,9 @@
      "nation": "КАР",
      "time": "15:53",
      "no": 18,
-     "warmup": 4
+     "warmup": 4,
+     "place": 9,
+     "points": "50.66"
     },
     {
      "name": "Анастасия Романова",
@@ -91503,7 +91507,7 @@
      "time": "15:21",
      "no": 16,
      "warmup": 3,
-     "place": 14,
+     "place": 15,
      "points": "42.08"
     },
     {
@@ -144910,5 +144914,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "68d6f7bc77990411"
+ "rev": "7f766d080e7876e2"
 }
