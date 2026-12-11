@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T12:43:10.881800+00:00",
+ "checked": "2026-12-11T12:47:11.649976+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 20,
+     "place": 21,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90826,7 +90826,9 @@
      "nation": "ROU",
      "time": "15:33",
      "no": 22,
-     "warmup": 5
+     "warmup": 5,
+     "place": 20,
+     "points": "22.74"
     },
     {
      "name": "Martina Lucchi",
@@ -144879,5 +144881,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "05d51ac1d622b32b"
+ "rev": "e3cb4dd621758736"
 }
