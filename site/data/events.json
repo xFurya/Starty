@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T20:34:46+03:00",
- "checked": "2026-12-11T19:15:08.782653+00:00",
+ "checked": "2026-12-11T19:23:09.257293+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92736,7 +92736,7 @@
      "nation": "ROU",
      "no": 4,
      "warmup": 1,
-     "place": 14,
+     "place": 15,
      "points": "37.44",
      "time": "20:35"
     },
@@ -92745,7 +92745,7 @@
      "nation": "BEL",
      "no": 5,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "44.53",
      "time": "20:41"
     },
@@ -92787,7 +92787,7 @@
      "time": "21:00",
      "no": 7,
      "warmup": 2,
-     "place": 15,
+     "place": 16,
      "points": "31.17"
     },
     {
@@ -92796,7 +92796,7 @@
      "time": "21:59",
      "no": 14,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "40.43"
     },
     {
@@ -92804,7 +92804,9 @@
      "nation": "NED",
      "time": "22:30",
      "no": 18,
-     "warmup": 4
+     "warmup": 4,
+     "place": 9,
+     "points": "45.16"
     },
     {
      "name": "Julia van Dijk",
@@ -92835,7 +92837,7 @@
      "time": "22:12",
      "no": 16,
      "warmup": 3,
-     "place": 16,
+     "place": 17,
      "points": "28.24"
     },
     {
@@ -92869,7 +92871,7 @@
      "time": "21:06",
      "no": 8,
      "warmup": 2,
-     "place": 12,
+     "place": 13,
      "points": "41.94"
     },
     {
@@ -92878,7 +92880,7 @@
      "time": "22:05",
      "no": 15,
      "warmup": 3,
-     "place": 10,
+     "place": 11,
      "points": "44.26"
     },
     {
@@ -92887,7 +92889,7 @@
      "time": "21:18",
      "no": 10,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "43.32"
     }
    ],
@@ -145450,5 +145452,5 @@
   "Yan To Chan": "photos/738ba9694b898205.jpg",
   "Beat Schuemperli": "photos/7fc20277e62fae03.jpg"
  },
- "rev": "fd7da6557e2b732a"
+ "rev": "b293e2276a198b23"
 }
