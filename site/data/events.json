@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T14:07:16+03:00",
- "checked": "2026-12-11T12:06:41.066744+00:00",
+ "checked": "2026-12-11T12:10:43.056895+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91411,7 +91411,7 @@
      "time": "14:29",
      "no": 7,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "46.48"
     },
     {
@@ -91486,7 +91486,9 @@
      "nation": "ВОЛ",
      "time": "15:11",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 10,
+     "points": "47.02"
     },
     {
      "name": "Ирина Гаращук",
@@ -91533,7 +91535,7 @@
      "time": "15:06",
      "no": 13,
      "warmup": 3,
-     "place": 11,
+     "place": 12,
      "points": "36.32"
     },
     {
@@ -91542,7 +91544,7 @@
      "time": "14:49",
      "no": 11,
      "warmup": 2,
-     "place": 12,
+     "place": 13,
      "points": "35.04"
     },
     {
@@ -91646,14 +91648,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Начало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Mihhail Selevko — 155.21\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Mihhail Selevko",
      "nation": "EST",
      "time": "15:03",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "155.21"
     },
     {
      "name": "Kao Miura",
@@ -91717,7 +91721,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Mihhail Selevko",
+     "nation": "EST",
+     "points": "155.21"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:dance-senior-pt",
@@ -144808,5 +144821,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "9df099ffc36cd71e"
+ "rev": "e88a1b00d7d74fa3"
 }
