@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T19:31:49+03:00",
- "checked": "2026-12-11T17:42:03.171021+00:00",
+ "checked": "2026-12-11T17:46:02.892844+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92713,7 +92713,7 @@
      "time": "20:35",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "37.44"
     },
     {
@@ -92721,7 +92721,9 @@
      "nation": "BEL",
      "time": "20:41",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 4,
+     "points": "44.53"
     },
     {
      "name": "Julia van Dijk",
@@ -145413,5 +145415,5 @@
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg",
   "Yan To Chan": "photos/738ba9694b898205.jpg"
  },
- "rev": "5861fbccf85c140d"
+ "rev": "f60d92c4493b5b9e"
 }
