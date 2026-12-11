@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T13:03:25+03:00",
- "checked": "2026-12-11T10:38:40.343036+00:00",
+ "checked": "2026-12-11T10:46:40.231188+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90551,7 +90551,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90578,7 +90578,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90587,7 +90587,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90618,7 +90618,7 @@
      "time": "13:10",
      "no": 6,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "29.81"
     },
     {
@@ -90791,7 +90791,9 @@
      "nation": "SRB",
      "time": "13:32",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "43.47"
     },
     {
      "name": "Natalia Runcanu",
@@ -90820,7 +90822,7 @@
      "time": "13:16",
      "no": 7,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "42.81"
     },
     {
@@ -144720,5 +144722,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "59fc49ad7c2a0f39"
+ "rev": "1287fb98c51cb013"
 }
