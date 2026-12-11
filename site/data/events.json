@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T16:15:55+03:00",
- "checked": "2026-12-11T14:11:11.071632+00:00",
+ "checked": "2026-12-11T14:15:11.140033+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 32,
+     "place": 33,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90577,7 +90577,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 23,
+     "place": 24,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 30,
+     "place": 31,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90595,7 +90595,7 @@
      "nation": "UZB",
      "no": 6,
      "warmup": 2,
-     "place": 29,
+     "place": 30,
      "points": "29.81",
      "time": "13:10"
     },
@@ -90649,7 +90649,7 @@
      "nation": "UKR",
      "no": 12,
      "warmup": 3,
-     "place": 25,
+     "place": 26,
      "points": "35.79",
      "time": "14:00"
     },
@@ -90667,7 +90667,7 @@
      "nation": "ROU",
      "no": 14,
      "warmup": 3,
-     "place": 28,
+     "place": 29,
      "points": "30.02",
      "time": "14:11"
     },
@@ -90676,7 +90676,7 @@
      "nation": "ITA",
      "no": 15,
      "warmup": 3,
-     "place": 27,
+     "place": 28,
      "points": "33.63",
      "time": "14:16"
     },
@@ -90685,7 +90685,7 @@
      "nation": "ISR",
      "no": 16,
      "warmup": 4,
-     "place": 22,
+     "place": 23,
      "points": "38.86",
      "time": "14:28"
     },
@@ -90730,7 +90730,7 @@
      "nation": "ROU",
      "no": 22,
      "warmup": 5,
-     "place": 31,
+     "place": 32,
      "points": "22.74",
      "time": "15:33"
     },
@@ -90757,7 +90757,7 @@
      "nation": "UKR",
      "no": 25,
      "warmup": 5,
-     "place": 26,
+     "place": 27,
      "points": "34.29",
      "time": "15:49"
     },
@@ -90844,7 +90844,9 @@
      "nation": "ITA",
      "time": "17:02",
      "no": 34,
-     "warmup": 7
+     "warmup": 7,
+     "place": 22,
+     "points": "39.15"
     },
     {
      "name": "Jazlynn Höppener",
@@ -90900,7 +90902,7 @@
      "time": "16:23",
      "no": 30,
      "warmup": 6,
-     "place": 24,
+     "place": 25,
      "points": "36.78"
     }
    ],
@@ -91889,7 +91891,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Laurence Fournier Beaudry / Guillaume Cizeron — 130.23\n2. Emilea Zingas / Vadym Kolesnik — 121.25\n3. Lilah Fear / Lewis Gibson — 116.87\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Laurence Fournier Beaudry / Guillaume Cizeron — 130.23\n2. Emilea Zingas / Vadym Kolesnik — 121.25\n3. Lilah Fear / Lewis Gibson — 116.87\n\nИтог турнира:\n1. Laurence Fournier Beaudry / Guillaume Cizeron — 215.69\n2. Emilea Zingas / Vadym Kolesnik — 205.77\n3. Christina Carreira / Anthony Ponomarenko — 197.18\n\nПримечательное:\n• Laurence Fournier Beaudry / Guillaume Cizeron — Лучшая в мире оценка сезона за ПТ: 130.23\n• Laurence Fournier Beaudry / Guillaume Cizeron — Лучшая в мире сумма сезона: 215.69\n• Laurence Fournier Beaudry / Guillaume Cizeron — Отрыв от второго места — 9.92 балла\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Christina Carreira / Anthony Ponomarenko",
@@ -91898,7 +91900,8 @@
      "no": 4,
      "warmup": 2,
      "place": 4,
-     "points": "116.68"
+     "points": "116.68",
+     "final": 3
     },
     {
      "name": "Diana Davis / Gleb Smolkin",
@@ -91907,7 +91910,8 @@
      "no": 2,
      "warmup": 1,
      "place": 5,
-     "points": "116.31"
+     "points": "116.31",
+     "final": 5
     },
     {
      "name": "Emilea Zingas / Vadym Kolesnik",
@@ -91916,7 +91920,8 @@
      "no": 5,
      "warmup": 2,
      "place": 2,
-     "points": "121.25"
+     "points": "121.25",
+     "final": 2
     },
     {
      "name": "Evgeniia Lopareva / Geoffrey Brissaud",
@@ -91925,7 +91930,8 @@
      "no": 1,
      "warmup": 1,
      "place": 6,
-     "points": "110.83"
+     "points": "110.83",
+     "final": 6
     },
     {
      "name": "Laurence Fournier Beaudry / Guillaume Cizeron",
@@ -91934,7 +91940,8 @@
      "no": 6,
      "warmup": 2,
      "place": 1,
-     "points": "130.23"
+     "points": "130.23",
+     "final": 1
     },
     {
      "name": "Lilah Fear / Lewis Gibson",
@@ -91943,7 +91950,8 @@
      "no": 3,
      "warmup": 1,
      "place": 3,
-     "points": "116.87"
+     "points": "116.87",
+     "final": 4
     }
    ],
    "live": {
@@ -91959,7 +91967,7 @@
      "Emilea ZINGAS / Vadym KOLESNIK": "Emilea Zingas / Vadym Kolesnik",
      "Laurence FOURNIER BEAUDRY / Guillaume CIZERON": "Laurence Fournier Beaudry / Guillaume Cizeron"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "world": 138.41,
      "personal": {
@@ -91993,7 +92001,43 @@
      "points": "116.87"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "text": "Лучшая в мире оценка сезона за ПТ: 130.23",
+     "kind": "score"
+    },
+    {
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "text": "Лучшая в мире сумма сезона: 215.69",
+     "kind": "score"
+    },
+    {
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "text": "Отрыв от второго места — 9.92 балла",
+     "kind": "place"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "nation": "FRA",
+     "points": "215.69"
+    },
+    {
+     "place": 2,
+     "name": "Emilea Zingas / Vadym Kolesnik",
+     "nation": "USA",
+     "points": "205.77"
+    },
+    {
+     "place": 3,
+     "name": "Christina Carreira / Anthony Ponomarenko",
+     "nation": "USA",
+     "points": "197.18"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:women-senior-kp",
@@ -145003,5 +145047,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "56f7f3c071d35471"
+ "rev": "9d5f0845c8e2e3db"
 }
