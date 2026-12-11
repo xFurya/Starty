@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T09:51:47+03:00",
- "checked": "2026-12-11T07:42:40.266610+00:00",
+ "checked": "2026-12-11T07:46:39.840353+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89796,7 +89796,8 @@
      "no": 5,
      "warmup": 2,
      "place": 1,
-     "points": "123.83"
+     "points": "123.83",
+     "final": 1
     },
     {
      "name": "Таисия Гусева / Даниил Овчинников",
@@ -89805,7 +89806,8 @@
      "no": 6,
      "warmup": 2,
      "place": 2,
-     "points": "120.84"
+     "points": "120.84",
+     "final": 2
     }
    ],
    "athletes": [
@@ -89828,7 +89830,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Полина Шешелева / Егор Карнаухов — 123.83\n2. Таисия Гусева / Даниил Овчинников — 120.84\n3. Anita Mapelli / Noah Quesada Grau — 103.42\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Полина Шешелева / Егор Карнаухов — 123.83\n2. Таисия Гусева / Даниил Овчинников — 120.84\n3. Anita Mapelli / Noah Quesada Grau — 103.42\n\nИтог турнира:\n1. Полина Шешелева / Егор Карнаухов — 195.14\n2. Таисия Гусева / Даниил Овчинников — 192.75\n3. Anita Mapelli / Noah Quesada Grau — 165.74\n\nПримечательное:\n• Полина Шешелева / Егор Карнаухов — Личный рекорд по сумме: 195.14 (был 191.84)\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Anita Mapelli / Noah Quesada Grau",
@@ -89837,7 +89839,8 @@
      "no": 4,
      "warmup": 2,
      "place": 3,
-     "points": "103.42"
+     "points": "103.42",
+     "final": 3
     },
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
@@ -89846,7 +89849,8 @@
      "no": 2,
      "warmup": 1,
      "place": 5,
-     "points": "88.56"
+     "points": "88.56",
+     "final": 5
     },
     {
      "name": "Reagan Moss / Jakub Galbavy",
@@ -89855,7 +89859,8 @@
      "no": 3,
      "warmup": 1,
      "place": 4,
-     "points": "88.71"
+     "points": "88.71",
+     "final": 4
     },
     {
      "name": "Sofia Jarmoc / Luke Witkowski",
@@ -89864,7 +89869,8 @@
      "no": 1,
      "warmup": 1,
      "place": 6,
-     "points": "86.94"
+     "points": "86.94",
+     "final": 6
     },
     {
      "name": "Полина Шешелева / Егор Карнаухов",
@@ -89873,7 +89879,8 @@
      "no": 5,
      "warmup": 2,
      "place": 1,
-     "points": "123.83"
+     "points": "123.83",
+     "final": 1
     },
     {
      "name": "Таисия Гусева / Даниил Овчинников",
@@ -89882,7 +89889,8 @@
      "no": 6,
      "warmup": 2,
      "place": 2,
-     "points": "120.84"
+     "points": "120.84",
+     "final": 2
     }
    ],
    "live": {
@@ -89898,7 +89906,7 @@
      "Polina SHESHELEVA / Egor KARNAUKHOV": "Полина Шешелева / Егор Карнаухов",
      "Taisiia GUSEVA / Daniil OVCHINNIKOV": "Таисия Гусева / Даниил Овчинников"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "personal": {
       "Полина Шешелева / Егор Карнаухов": 127.53,
@@ -89931,7 +89939,33 @@
      "points": "103.42"
     }
    ],
-   "provisional": true
+   "total": [
+    {
+     "place": 1,
+     "name": "Полина Шешелева / Егор Карнаухов",
+     "nation": "RUS",
+     "points": "195.14"
+    },
+    {
+     "place": 2,
+     "name": "Таисия Гусева / Даниил Овчинников",
+     "nation": "RUS",
+     "points": "192.75"
+    },
+    {
+     "place": 3,
+     "name": "Anita Mapelli / Noah Quesada Grau",
+     "nation": "ESP",
+     "points": "165.74"
+    }
+   ],
+   "facts": [
+    {
+     "who": "Полина Шешелева / Егор Карнаухов",
+     "text": "Личный рекорд по сумме: 195.14 (был 191.84)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:edusport-throphy-2026:men-junior-pp",
@@ -144279,5 +144313,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "b54dcb3b4c1f63d8"
+ "rev": "e8cb5456f5c7acfb"
 }
