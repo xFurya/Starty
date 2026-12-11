@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T13:03:25+03:00",
- "checked": "2026-12-11T11:22:40.751792+00:00",
+ "checked": "2026-12-11T11:26:40.751945+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90551,7 +90551,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 13,
+     "place": 14,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90587,7 +90587,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 12,
+     "place": 13,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90620,7 +90620,7 @@
      "time": "13:10",
      "no": 6,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "29.81"
     },
     {
@@ -90857,7 +90857,9 @@
      "nation": "ROU",
      "time": "14:11",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 11,
+     "points": "30.02"
     },
     {
      "name": "Veronika Lucko",
@@ -91156,7 +91158,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Lia Pereira / Trennt Michaud — 74.65\n2. Annika Hocke / Robert Kunkel — 69.55\n3. Yuna Nagaoka / Sumitada Moriguchi — 69.32\n\nНачало: 13:40 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Anastasiia Metelkina / Luka Berulava — 76.97\n2. Lia Pereira / Trennt Michaud — 74.65\n3. Annika Hocke / Robert Kunkel — 69.55\n\nНачало: 13:40 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yuna Nagaoka / Sumitada Moriguchi",
@@ -91164,7 +91166,7 @@
      "time": "13:47",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "69.32"
     },
     {
@@ -91173,7 +91175,7 @@
      "time": "13:53",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "68.71"
     },
     {
@@ -91182,7 +91184,7 @@
      "time": "14:00",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "69.55"
     },
     {
@@ -91191,7 +91193,7 @@
      "time": "14:14",
      "no": 4,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "74.65"
     },
     {
@@ -91199,7 +91201,9 @@
      "nation": "GEO",
      "time": "14:20",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "76.97"
     },
     {
      "name": "Minerva Fabienne Hase / Nikita Volodin",
@@ -91239,21 +91243,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Anastasiia Metelkina / Luka Berulava",
+     "nation": "GEO",
+     "points": "76.97"
+    },
+    {
+     "place": 2,
      "name": "Lia Pereira / Trennt Michaud",
      "nation": "CAN",
      "points": "74.65"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Annika Hocke / Robert Kunkel",
      "nation": "GER",
      "points": "69.55"
-    },
-    {
-     "place": 3,
-     "name": "Yuna Nagaoka / Sumitada Moriguchi",
-     "nation": "JPN",
-     "points": "69.32"
     }
    ],
    "provisional": true
@@ -144788,5 +144792,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "918a3d29b778f78a"
+ "rev": "ff86409083c0b8b9"
 }
