@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T13:03:25+03:00",
- "checked": "2026-12-11T11:18:41.140101+00:00",
+ "checked": "2026-12-11T11:22:40.751792+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91156,7 +91156,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Annika Hocke / Robert Kunkel — 69.55\n2. Yuna Nagaoka / Sumitada Moriguchi — 69.32\n3. Alisa Efimova / Misha Mitrofanov — 68.71\n\nНачало: 13:40 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Lia Pereira / Trennt Michaud — 74.65\n2. Annika Hocke / Robert Kunkel — 69.55\n3. Yuna Nagaoka / Sumitada Moriguchi — 69.32\n\nНачало: 13:40 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yuna Nagaoka / Sumitada Moriguchi",
@@ -91164,7 +91164,7 @@
      "time": "13:47",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "69.32"
     },
     {
@@ -91173,7 +91173,7 @@
      "time": "13:53",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "68.71"
     },
     {
@@ -91182,7 +91182,7 @@
      "time": "14:00",
      "no": 3,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "69.55"
     },
     {
@@ -91190,7 +91190,9 @@
      "nation": "CAN",
      "time": "14:14",
      "no": 4,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "74.65"
     },
     {
      "name": "Anastasiia Metelkina / Luka Berulava",
@@ -91237,21 +91239,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Lia Pereira / Trennt Michaud",
+     "nation": "CAN",
+     "points": "74.65"
+    },
+    {
+     "place": 2,
      "name": "Annika Hocke / Robert Kunkel",
      "nation": "GER",
      "points": "69.55"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Yuna Nagaoka / Sumitada Moriguchi",
      "nation": "JPN",
      "points": "69.32"
-    },
-    {
-     "place": 3,
-     "name": "Alisa Efimova / Misha Mitrofanov",
-     "nation": "USA",
-     "points": "68.71"
     }
    ],
    "provisional": true
@@ -144786,5 +144788,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "4af8a79128af7960"
+ "rev": "918a3d29b778f78a"
 }
