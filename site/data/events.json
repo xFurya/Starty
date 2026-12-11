@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T17:23:27+03:00",
- "checked": "2026-12-11T14:55:11.435065+00:00",
+ "checked": "2026-12-11T14:59:11.067941+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 39,
+     "place": 40,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90577,7 +90577,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 28,
+     "place": 29,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 37,
+     "place": 38,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90595,7 +90595,7 @@
      "nation": "UZB",
      "no": 6,
      "warmup": 2,
-     "place": 35,
+     "place": 36,
      "points": "29.81",
      "time": "13:10"
     },
@@ -90649,7 +90649,7 @@
      "nation": "UKR",
      "no": 12,
      "warmup": 3,
-     "place": 30,
+     "place": 31,
      "points": "35.79",
      "time": "14:00"
     },
@@ -90667,7 +90667,7 @@
      "nation": "ROU",
      "no": 14,
      "warmup": 3,
-     "place": 34,
+     "place": 35,
      "points": "30.02",
      "time": "14:11"
     },
@@ -90676,7 +90676,7 @@
      "nation": "ITA",
      "no": 15,
      "warmup": 3,
-     "place": 33,
+     "place": 34,
      "points": "33.63",
      "time": "14:16"
     },
@@ -90730,7 +90730,7 @@
      "nation": "ROU",
      "no": 22,
      "warmup": 5,
-     "place": 38,
+     "place": 39,
      "points": "22.74",
      "time": "15:33"
     },
@@ -90757,7 +90757,7 @@
      "nation": "UKR",
      "no": 25,
      "warmup": 5,
-     "place": 32,
+     "place": 33,
      "points": "34.29",
      "time": "15:49"
     },
@@ -90802,7 +90802,7 @@
      "nation": "HKG",
      "no": 30,
      "warmup": 6,
-     "place": 29,
+     "place": 30,
      "points": "36.78",
      "time": "16:23"
     },
@@ -90874,7 +90874,9 @@
      "nation": "ITA",
      "time": "17:47",
      "no": 41,
-     "warmup": 8
+     "warmup": 8,
+     "place": 28,
+     "points": "38.69"
     },
     {
      "name": "Ekaterina Balaganskaia",
@@ -90889,7 +90891,7 @@
      "time": "17:41",
      "no": 40,
      "warmup": 8,
-     "place": 36,
+     "place": 37,
      "points": "26.72"
     },
     {
@@ -90914,7 +90916,7 @@
      "time": "17:36",
      "no": 39,
      "warmup": 8,
-     "place": 31,
+     "place": 32,
      "points": "35.59"
     }
    ],
@@ -92100,7 +92102,7 @@
      "url": "https://vkvideo.ru/video712647720_456239419"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Анна Рябова — 67.42\n2. Екатерина Кольцова — 63.15\n3. Виктория Ушакова — 39.20\n\nНачало: 17:20 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Анна Рябова — 67.42\n2. Екатерина Кольцова — 63.15\n3. Арина Мариничева — 59.87\n\nНачало: 17:20 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Надежда Ничик",
@@ -92108,7 +92110,7 @@
      "time": "17:27",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "35.82"
     },
     {
@@ -92126,7 +92128,7 @@
      "time": "17:37",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "39.20"
     },
     {
@@ -92143,7 +92145,9 @@
      "nation": "КАР",
      "time": "17:55",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "59.87"
     },
     {
      "name": "Валерия Мельникова",
@@ -92288,9 +92292,9 @@
     },
     {
      "place": 3,
-     "name": "Виктория Ушакова",
-     "nation": "РОС",
-     "points": "39.20"
+     "name": "Арина Мариничева",
+     "nation": "КАР",
+     "points": "59.87"
     }
    ],
    "provisional": true
@@ -145176,5 +145180,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "48c4a19bb05f8b4f"
+ "rev": "7b6d029ecc1d14d1"
 }
