@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T09:51:47+03:00",
- "checked": "2026-12-11T07:30:39.984227+00:00",
+ "checked": "2026-12-11T07:38:39.921905+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89794,7 +89794,9 @@
      "nation": "RUS",
      "time": "10:28",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "123.83"
     },
     {
      "name": "Таисия Гусева / Даниил Овчинников",
@@ -89824,7 +89826,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Anita Mapelli / Noah Quesada Grau — 103.42\n2. Reagan Moss / Jakub Galbavy — 88.71\n3. Debora Anna Cohen / Lukas Vochozka — 88.56\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Полина Шешелева / Егор Карнаухов — 123.83\n2. Anita Mapelli / Noah Quesada Grau — 103.42\n3. Reagan Moss / Jakub Galbavy — 88.71\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Anita Mapelli / Noah Quesada Grau",
@@ -89832,7 +89834,7 @@
      "time": "10:21",
      "no": 4,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "103.42"
     },
     {
@@ -89841,7 +89843,7 @@
      "time": "09:59",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "88.56"
     },
     {
@@ -89850,7 +89852,7 @@
      "time": "10:06",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "88.71"
     },
     {
@@ -89859,7 +89861,7 @@
      "time": "09:52",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "86.94"
     },
     {
@@ -89867,7 +89869,9 @@
      "nation": "RUS",
      "time": "10:28",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "123.83"
     },
     {
      "name": "Таисия Гусева / Даниил Овчинников",
@@ -89906,21 +89910,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Полина Шешелева / Егор Карнаухов",
+     "nation": "RUS",
+     "points": "123.83"
+    },
+    {
+     "place": 2,
      "name": "Anita Mapelli / Noah Quesada Grau",
      "nation": "ESP",
      "points": "103.42"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Reagan Moss / Jakub Galbavy",
      "nation": "USA",
      "points": "88.71"
-    },
-    {
-     "place": 3,
-     "name": "Debora Anna Cohen / Lukas Vochozka",
-     "nation": "CZE",
-     "points": "88.56"
     }
    ],
    "provisional": true
@@ -89959,7 +89963,7 @@
     "Yoanis Apostolu"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Mark Lysychenko — 92.70\n2. Davide Tomas — 85.87\n3. Oleksii Naidenko — 72.54\n\nНачало: 09:50 МСК",
+   "desc": "Промежуточные итоги:\n1. Mark Lysychenko — 92.70\n2. Davide Tomas — 85.87\n3. Giovanni Avolio — 75.94\n\nНачало: 09:50 МСК",
    "field": [
     {
      "name": "Atilla Arda Sahinolanlar",
@@ -89967,7 +89971,7 @@
      "time": "09:56",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "63.87"
     },
     {
@@ -90012,7 +90016,9 @@
      "nation": "ITA",
      "time": "10:24",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "75.94"
     },
     {
      "name": "Jakub Tykal",
@@ -90050,7 +90056,7 @@
      "time": "10:03",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "72.54"
     },
     {
@@ -90131,9 +90137,9 @@
     },
     {
      "place": 3,
-     "name": "Oleksii Naidenko",
-     "nation": "UKR",
-     "points": "72.54"
+     "name": "Giovanni Avolio",
+     "nation": "ITA",
+     "points": "75.94"
     }
    ],
    "provisional": true
@@ -144269,5 +144275,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "1965d3930cd4a798"
+ "rev": "bad8b461ab3dcc19"
 }
