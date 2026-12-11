@@ -147,7 +147,9 @@
 ["https://www.frponline.ro/html2/edust2026/FSKMSINGLES-JUNIOR----QUAL000100--_JudgesDetailsperSkater.pdf", "EduSport Trophy", "2026-12-10", "men", "junior", "КП", "EduSport Trophy"],
 ["https://www.frponline.ro/html2/edust2026/FSKXICEDANCEJUNIOR----QUAL000100--_JudgesDetailsperSkater.pdf", "EduSport Trophy", "2026-12-08", "dance", "junior", "РТ", "EduSport Trophy"],
 ["https://www.frponline.ro/html2/edust2026/FSKXICEDANCEJUNIOR----FNL-000100--_JudgesDetailsperSkater.pdf", "EduSport Trophy", "2026-12-09", "dance", "junior", "ПТ", "EduSport Trophy"],
-["https://results.isu.org/results/season2627/gpf2026/FSKXPAIRS---JUNIOR----FNL-000100--_JudgesDetailsperSkater.pdf", "Финал Гран-при", "2026-12-11", "pairs", "junior", "ПП", "ISU"]
+["https://results.isu.org/results/season2627/gpf2026/FSKXPAIRS---JUNIOR----FNL-000100--_JudgesDetailsperSkater.pdf", "Финал Гран-при", "2026-12-11", "pairs", "junior", "ПП", "ISU"],
+["https://results.isu.org/results/season2627/gpf2026/FSKXICEDANCEJUNIOR----FNL-000100--_JudgesDetailsperSkater.pdf", "Финал Гран-при", "2026-12-11", "dance", "junior", "ПТ", "ISU"],
+["https://www.frponline.ro/html2/edust2026/FSKMSINGLES-JUNIOR----FNL-000100--_JudgesDetailsperSkater.pdf", "EduSport Trophy", "2026-12-11", "men", "junior", "ПП", "EduSport Trophy"]
 ],
 "ath": {
 "aboian hana maria / danil veseluhin": {"c": ["USA"], "el": {"Kp4": [1, 10, null, null]}, "k": "dance", "n": "Hana Maria ABOIAN / Daniil VESELUKHIN"},
@@ -213,7 +215,7 @@
 "ean veiler": {"c": ["SUI"], "el": {"3A": [1, 136, 8.0, 136]}, "k": "men", "n": "Ean WEILER"},
 "egadze nika": {"c": ["GEO"], "el": {"3A": [2, 67, 8.0, 67], "4S": [2, 76, null, null], "4S+1Eu+3S+2A+SEQ": [1, 76, 17.3, 76], "4S+3T": [1, 76, 13.9, 76], "4T": [1, 67, null, null], "4T+2T": [1, 67, 10.8, 67]}, "k": "men", "n": "Nika EGADZE", "q": [2, 76, "4S 4S"]},
 "egor nikitin": {"c": ["ИВА"], "el": {"3A": [1, 65, 8.0, 65]}, "k": "men", "n": "Егор НИКИТИН"},
-"ehor kurcev": {"c": ["UKR"], "el": {"3A": [1, 144, 8.0, 144]}, "k": "men", "n": "Yehor KURTSEV"},
+"ehor kurcev": {"c": ["UKR"], "el": {"3A": [3, 144, 8.0, 144], "3A+1Eu+3S+2A+SEQ": [1, 149, 15.6, 149], "4T": [1, 149, 9.5, 149]}, "k": "men", "n": "Yehor KURTSEV"},
 "elias saed": {"c": ["SWE"], "el": {"3A": [4, 0, 8.0, 0], "3A+1Eu+2S+2A+SEQ": [1, 60, 12.6, 60], "3A+1Eu+3S+2A+SEQ": [1, 1, 15.6, 1]}, "k": "men", "n": "Elias SAYED"},
 "elizaveta shichina / drozd pavel": {"c": ["МОС"], "el": {"Kp4": [1, 36, null, null]}, "k": "dance", "n": "Елизавета ШИЧИНА / Павел ДРОЗД"},
 "emilea zingas / kolesnik vadim": {"c": ["USA"], "el": {"Kp4": [2, 45, null, null]}, "k": "dance", "n": "Emilea ZINGAS / Vadym KOLESNIK"},
@@ -243,7 +245,7 @@
 "hiro kaevtathip": {"c": ["THA"], "el": {"3A": [1, 136, 8.0, 136]}, "k": "men", "n": "Hiro KAEWTATHIP"},
 "hiungeom kim": {"c": ["KOR"], "el": {"3A": [1, 56, 8.0, 56], "4T": [1, 56, 9.5, 56]}, "k": "men", "n": "Hyungyeom KIM"},
 "hrulev iaroslav": {"c": ["МОС"], "el": {"3A": [4, 30, 8.0, 30], "3A+3T": [1, 100, 12.2, 100], "4S": [1, 35, 9.7, 35]}, "k": "men", "n": "Ярослав ХРУЛЕВ"},
-"iakub tikal": {"c": ["CZE"], "el": {"3A": [4, 104, 8.0, 104], "3A+2A+SEQ": [1, 113, 11.3, 113]}, "k": "men", "n": "Jakub TYKAL"},
+"iakub tikal": {"c": ["CZE"], "el": {"3A": [5, 104, 8.0, 104], "3A+2A+SEQ": [1, 113, 11.3, 113]}, "k": "men", "n": "Jakub TYKAL"},
 "iamamoto sota": {"c": ["JPN"], "el": {"3A": [1, 37, 8.0, 37], "4T": [2, 37, 9.5, 37]}, "k": "men", "n": "Sota YAMAMOTO"},
 "ianhao li": {"c": ["NZL"], "el": {"3A": [1, 136, 8.0, 136]}, "k": "men", "n": "Yanhao LI"},
 "iatara kristina / artem gamanov": {"c": [], "el": {"Kp4": [2, 87, null, null]}, "k": "dance", "n": "Кристина ЯТТАРА / Артем ГАМАНОВ"},
@@ -307,6 +309,7 @@
 "nikita starostin": {"c": ["GER"], "el": {"3A": [3, 98, 8.0, 98], "3A+1Eu+3S+2A+SEQ": [1, 121, 15.6, 121], "4S": [2, 89, 9.7, 89]}, "k": "men", "n": "Nikita STAROSTIN"},
 "nikolai ugozhaev": {"c": ["СПБ", "AIN2"], "el": {"3A": [4, 40, 8.0, 40], "3A+1Eu+3S+2A+SEQ": [2, 48, 15.6, 48], "4F": [4, 40, 11.0, 40], "4Lz": [5, 40, 11.5, 132], "4Lz+2T": [1, 48, 12.8, 48], "4Lz+3T": [3, 40, 15.7, 40], "4T": [2, 48, 9.5, 48]}, "k": "men", "n": "Николай УГОЖАЕВ", "q": [4, 132, "4Lz 4T 4F 4Lz"]},
 "novikov vadim": {"c": ["UKR"], "el": {"3A": [1, 0, 8.0, 0]}, "k": "men", "n": "Vadym NOVIKOV"},
+"oliver oscar": {"c": ["POL"], "el": {"3A": [1, 149, 8.0, 149]}, "k": "men", "n": "Oscar OLIVER"},
 "oliver praetorius": {"c": ["SWE"], "el": {"3A": [1, 132, null, null], "3A+1Eu+3S+2A+SEQ": [1, 132, 15.6, 132], "4S": [1, 132, 9.7, 132]}, "k": "men", "n": "Oliver PRAETORIUS"},
 "platon zhilcov": {"c": [], "el": {"3A": [1, 90, 8.0, 90]}, "k": "men", "n": "Платон ЖИЛЬЦОВ"},
 "polina tihonova / lisov matvei": {"c": ["AIN2"], "el": {"Kp4": [1, 130, null, null]}, "k": "dance", "n": "Polina TIKHONOVA / Matvei LYSOV"},
