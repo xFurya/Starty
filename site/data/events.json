@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T11:59:29+03:00",
- "checked": "2026-12-11T09:26:41.143576+00:00",
+ "checked": "2026-12-11T09:46:41.483856+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90756,7 +90756,9 @@
      "nation": "RUS",
      "time": "12:38",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "133.10"
     }
    ],
    "athletes": [
@@ -90779,14 +90781,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Россияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. София Дзепка — 133.10\n\nРоссияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "София Дзепка",
      "nation": "RUS",
      "time": "12:38",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "133.10"
     },
     {
      "name": "Yihan Wang",
@@ -90849,7 +90853,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "София Дзепка",
+     "nation": "RUS",
+     "points": "133.10"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:pairs-senior-kp",
@@ -144340,5 +144353,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "9f3c888f077bc64c"
+ "rev": "2a06f096a7e127b8"
 }
