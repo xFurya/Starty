@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T11:59:29+03:00",
- "checked": "2026-12-11T10:10:40.325613+00:00",
+ "checked": "2026-12-11T10:14:40.532417+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90855,7 +90855,9 @@
      "nation": "JPN",
      "time": "13:06",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 5,
+     "points": "126.52"
     },
     {
      "name": "Hana Bath",
@@ -144402,5 +144404,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "963c1194e4112f04"
+ "rev": "10a44797346a7d1d"
 }
