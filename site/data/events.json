@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T18:27:56+03:00",
- "checked": "2026-12-11T16:19:11.556519+00:00",
+ "checked": "2026-12-11T16:23:11.023365+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92378,7 +92378,7 @@
      "nation": "AND",
      "no": 1,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "57.55",
      "time": "18:21"
     },
@@ -92396,7 +92396,7 @@
      "nation": "HKG",
      "no": 3,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "63.92",
      "time": "18:33"
     },
@@ -92415,7 +92415,7 @@
      "time": "18:46",
      "no": 5,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "49.79"
     },
     {
@@ -92424,7 +92424,7 @@
      "time": "18:40",
      "no": 4,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "48.90"
     },
     {
@@ -92433,7 +92433,7 @@
      "time": "19:05",
      "no": 7,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "51.18"
     },
     {
@@ -92442,7 +92442,7 @@
      "time": "19:23",
      "no": 10,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "56.55"
     },
     {
@@ -92466,7 +92466,9 @@
      "nation": "FIN",
      "time": "19:29",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "65.66"
     }
    ],
    "provisional": true,
@@ -145252,5 +145254,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "14a4b038228c73c3"
+ "rev": "3d4406b0f488ee2c"
 }
