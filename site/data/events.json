@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T14:07:16+03:00",
- "checked": "2026-12-11T11:30:41.431170+00:00",
+ "checked": "2026-12-11T11:34:40.315330+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91163,31 +91163,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Minerva Fabienne Hase / Nikita Volodin",
+     "nation": "GER",
+     "points": "79.33"
+    },
+    {
+     "place": 2,
      "name": "Anastasiia Metelkina / Luka Berulava",
      "nation": "GEO",
      "points": "76.97"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Lia Pereira / Trennt Michaud",
      "nation": "CAN",
      "points": "74.65"
-    },
-    {
-     "place": 3,
-     "name": "Annika Hocke / Robert Kunkel",
-     "nation": "GER",
-     "points": "69.55"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Anastasiia Metelkina / Luka Berulava — 76.97\n2. Lia Pereira / Trennt Michaud — 74.65\n3. Annika Hocke / Robert Kunkel — 69.55\n\nНачало: 13:40 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Minerva Fabienne Hase / Nikita Volodin — 79.33\n2. Anastasiia Metelkina / Luka Berulava — 76.97\n3. Lia Pereira / Trennt Michaud — 74.65\n\nНачало: 13:40 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Yuna Nagaoka / Sumitada Moriguchi",
      "nation": "JPN",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "69.32",
      "time": "13:47"
     },
@@ -91196,7 +91196,7 @@
      "nation": "USA",
      "no": 2,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "68.71",
      "time": "13:53"
     },
@@ -91205,7 +91205,7 @@
      "nation": "GER",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "69.55",
      "time": "14:00"
     },
@@ -91215,7 +91215,7 @@
      "time": "14:20",
      "no": 5,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "76.97"
     },
     {
@@ -91224,7 +91224,7 @@
      "time": "14:14",
      "no": 4,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "74.65"
     },
     {
@@ -91232,10 +91232,11 @@
      "nation": "GER",
      "time": "14:26",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "79.33"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
     "seg": "https://results.isu.org/results/season2627/gpf2026/SEG005.htm",
@@ -91249,7 +91250,7 @@
      "Anastasiia METELKINA / Luka BERULAVA": "Anastasiia Metelkina / Luka Berulava",
      "Minerva Fabienne HASE / Nikita VOLODIN": "Minerva Fabienne Hase / Nikita Volodin"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "world": 84.41,
      "personal": {
@@ -91401,7 +91402,9 @@
      "nation": "ЧЕЛ",
      "time": "14:29",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 7,
+     "points": "46.48"
     },
     {
      "name": "Анастасия Романова",
@@ -144787,5 +144790,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "68232bdcc4f692ef"
+ "rev": "82ad6eeaed0d73e0"
 }
