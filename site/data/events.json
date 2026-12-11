@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T19:31:49+03:00",
- "checked": "2026-12-11T17:14:02.424358+00:00",
+ "checked": "2026-12-11T17:22:02.187422+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92538,7 +92538,7 @@
      "url": "https://vkvideo.ru/video712647720_456239419"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Юрий Сидоров — 61.73\n\nНачало: 20:05 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Владислав Левичев — 68.68\n2. Юрий Сидоров — 61.73\n\nНачало: 20:05 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Юрий Сидоров",
@@ -92546,7 +92546,7 @@
      "time": "20:12",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "61.73"
     },
     {
@@ -92554,7 +92554,9 @@
      "nation": "ОРЕ",
      "time": "20:17",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "68.68"
     },
     {
      "name": "Илья Молянов",
@@ -92612,6 +92614,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Владислав Левичев",
+     "nation": "ОРЕ",
+     "points": "68.68"
+    },
+    {
+     "place": 2,
      "name": "Юрий Сидоров",
      "nation": "САМ",
      "points": "61.73"
@@ -92658,14 +92666,16 @@
     "Tara Prasad"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Начало: 20:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Ana Sofia Beschea — 50.64\n\nНачало: 20:10 МСК",
    "field": [
     {
      "name": "Ana Sofia Beschea",
      "nation": "ROU",
      "time": "20:16",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "50.64"
     },
     {
      "name": "Krista Georgieva",
@@ -92846,7 +92856,16 @@
     },
     "basis": null
    },
-   "proto": "isu_edusport-throphy-2026.json"
+   "proto": "isu_edusport-throphy-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Ana Sofia Beschea",
+     "nation": "ROU",
+     "points": "50.64"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:edusport-throphy-2026:women-junior-pp",
@@ -145364,5 +145383,5 @@
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg",
   "Yan To Chan": "photos/738ba9694b898205.jpg"
  },
- "rev": "691c9721638f97b0"
+ "rev": "257a2f06e11c0966"
 }
