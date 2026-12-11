@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T17:23:27+03:00",
- "checked": "2026-12-11T15:31:11.157939+00:00",
+ "checked": "2026-12-11T15:39:11.523411+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92343,7 +92343,7 @@
     "Valtter Virtanen"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Tamir Kuperman — 87.01\n2. Raul Garcia Shibinskiy — 57.55\n\nНачало: 18:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Tamir Kuperman — 87.01\n2. Jarvis Ho — 63.92\n3. Raul Garcia Shibinskiy — 57.55\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Raul Garcia Shibinskiy",
@@ -92351,7 +92351,7 @@
      "time": "18:21",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "57.55"
     },
     {
@@ -92368,7 +92368,9 @@
      "nation": "HKG",
      "time": "18:33",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "63.92"
     },
     {
      "name": "Dillon Judge",
@@ -92457,6 +92459,12 @@
     },
     {
      "place": 2,
+     "name": "Jarvis Ho",
+     "nation": "HKG",
+     "points": "63.92"
+    },
+    {
+     "place": 3,
      "name": "Raul Garcia Shibinskiy",
      "nation": "AND",
      "points": "57.55"
@@ -145215,5 +145223,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "6da893b2703c1a9e"
+ "rev": "e2ab794c331401ce"
 }
