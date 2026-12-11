@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T09:51:47+03:00",
- "checked": "2026-12-11T07:18:39.986774+00:00",
+ "checked": "2026-12-11T07:26:39.434884+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89957,7 +89957,7 @@
     "Yoanis Apostolu"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Oleksii Naidenko — 72.54\n2. Atilla Arda Sahinolanlar — 63.87\n\nНачало: 09:50 МСК",
+   "desc": "Промежуточные итоги:\n1. Mark Lysychenko — 92.70\n2. Oleksii Naidenko — 72.54\n3. Atilla Arda Sahinolanlar — 63.87\n\nНачало: 09:50 МСК",
    "field": [
     {
      "name": "Atilla Arda Sahinolanlar",
@@ -89965,7 +89965,7 @@
      "time": "09:56",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.87"
     },
     {
@@ -90022,7 +90022,9 @@
      "nation": "UKR",
      "time": "10:10",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "92.70"
     },
     {
      "name": "Mark Makarenko",
@@ -90044,7 +90046,7 @@
      "time": "10:03",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "72.54"
     },
     {
@@ -90113,12 +90115,18 @@
    "podium": [
     {
      "place": 1,
+     "name": "Mark Lysychenko",
+     "nation": "UKR",
+     "points": "92.70"
+    },
+    {
+     "place": 2,
      "name": "Oleksii Naidenko",
      "nation": "UKR",
      "points": "72.54"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Atilla Arda Sahinolanlar",
      "nation": "TUR",
      "points": "63.87"
@@ -144257,5 +144265,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "67b6a9163459c447"
+ "rev": "079470ce63192af7"
 }
