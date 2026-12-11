@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T13:03:25+03:00",
- "checked": "2026-12-11T10:34:40.775334+00:00",
+ "checked": "2026-12-11T10:38:40.343036+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90527,31 +90527,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Elina Goidina",
+     "nation": "EST",
+     "points": "57.54"
+    },
+    {
+     "place": 2,
      "name": "Angel Delevaque",
      "nation": "NED",
      "points": "55.39"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Lucca Dijkhuizen",
      "nation": "NED",
      "points": "53.40"
-    },
-    {
-     "place": 3,
-     "name": "Giulia Ottonelli",
-     "nation": "ITA",
-     "points": "43.98"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Angel Delevaque — 55.39\n2. Lucca Dijkhuizen — 53.40\n3. Giulia Ottonelli — 43.98\n\nНачало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Elina Goidina — 57.54\n2. Angel Delevaque — 55.39\n3. Lucca Dijkhuizen — 53.40\n\nНачало: 12:30 МСК",
    "field": [
     {
      "name": "Daria Maria Cocan",
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90560,7 +90560,7 @@
      "nation": "NED",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "55.39",
      "time": "12:42"
     },
@@ -90569,7 +90569,7 @@
      "nation": "NED",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "53.40",
      "time": "12:47"
     },
@@ -90578,7 +90578,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90587,7 +90587,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90618,7 +90618,7 @@
      "time": "13:10",
      "no": 6,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "29.81"
     },
     {
@@ -90661,7 +90661,9 @@
      "nation": "EST",
      "time": "13:27",
      "no": 9,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "57.54"
     },
     {
      "name": "Eva Maria Popescu",
@@ -90683,7 +90685,7 @@
      "time": "13:21",
      "no": 8,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "43.98"
     },
     {
@@ -90818,7 +90820,7 @@
      "time": "13:16",
      "no": 7,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "42.81"
     },
     {
@@ -144718,5 +144720,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "46c9dbd39651499e"
+ "rev": "59fc49ad7c2a0f39"
 }
