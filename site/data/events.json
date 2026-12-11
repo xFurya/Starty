@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T19:31:49+03:00",
- "checked": "2026-12-11T19:31:49+03:00",
+ "checked": "2026-12-11T17:14:02.424358+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92538,14 +92538,16 @@
      "url": "https://vkvideo.ru/video712647720_456239419"
     }
    ],
-   "desc": "Начало: 20:05 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Юрий Сидоров — 61.73\n\nНачало: 20:05 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Юрий Сидоров",
      "nation": "САМ",
      "time": "20:12",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "61.73"
     },
     {
      "name": "Владислав Левичев",
@@ -92606,7 +92608,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Юрий Сидоров",
+     "nation": "САМ",
+     "points": "61.73"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:edusport-throphy-2026:women-senior-kp",
@@ -145353,5 +145364,5 @@
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg",
   "Yan To Chan": "photos/738ba9694b898205.jpg"
  },
- "rev": "13a8ab93e0b8d74b"
+ "rev": "691c9721638f97b0"
 }
