@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T19:31:49+03:00",
- "checked": "2026-12-11T17:34:04.589663+00:00",
+ "checked": "2026-12-11T17:38:02.577756+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92572,7 +92572,9 @@
      "nation": "СВЕ",
      "time": "20:34",
      "no": 4,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "55.08"
     },
     {
      "name": "Станислав Гунтасов",
@@ -92708,7 +92710,9 @@
      "nation": "ROU",
      "time": "20:35",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 4,
+     "points": "37.44"
     },
     {
      "name": "Ilona van Steenberghe",
@@ -145407,5 +145411,5 @@
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg",
   "Yan To Chan": "photos/738ba9694b898205.jpg"
  },
- "rev": "15086a95d864945b"
+ "rev": "e59c6e3b0cb7e1bf"
 }
