@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T13:23:12.419845+00:00",
+ "checked": "2026-12-11T13:27:11.353451+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91851,14 +91851,16 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Начало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Evgeniia Lopareva / Geoffrey Brissaud — 110.83\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Evgeniia Lopareva / Geoffrey Brissaud",
      "nation": "FRA",
      "time": "16:16",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "110.83"
     },
     {
      "name": "Diana Davis / Gleb Smolkin",
@@ -91922,7 +91924,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Evgeniia Lopareva / Geoffrey Brissaud",
+     "nation": "FRA",
+     "points": "110.83"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:women-senior-kp",
@@ -144932,5 +144943,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "5c5105c4cd2cb2cc"
+ "rev": "92f612d6f19ffba4"
 }
