@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T13:31:11.364494+00:00",
+ "checked": "2026-12-11T13:35:11.220544+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 28,
+     "place": 29,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 26,
+     "place": 27,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90595,7 +90595,7 @@
      "nation": "UZB",
      "no": 6,
      "warmup": 2,
-     "place": 25,
+     "place": 26,
      "points": "29.81",
      "time": "13:10"
     },
@@ -90649,7 +90649,7 @@
      "nation": "UKR",
      "no": 12,
      "warmup": 3,
-     "place": 21,
+     "place": 22,
      "points": "35.79",
      "time": "14:00"
     },
@@ -90667,7 +90667,7 @@
      "nation": "ROU",
      "no": 14,
      "warmup": 3,
-     "place": 24,
+     "place": 25,
      "points": "30.02",
      "time": "14:11"
     },
@@ -90676,7 +90676,7 @@
      "nation": "ITA",
      "no": 15,
      "warmup": 3,
-     "place": 23,
+     "place": 24,
      "points": "33.63",
      "time": "14:16"
     },
@@ -90835,7 +90835,7 @@
      "time": "15:33",
      "no": 22,
      "warmup": 5,
-     "place": 27,
+     "place": 28,
      "points": "22.74"
     },
     {
@@ -90860,7 +90860,7 @@
      "time": "15:49",
      "no": 25,
      "warmup": 5,
-     "place": 22,
+     "place": 23,
      "points": "34.29"
     },
     {
@@ -90893,7 +90893,9 @@
      "nation": "HKG",
      "time": "16:23",
      "no": 30,
-     "warmup": 6
+     "warmup": 6,
+     "place": 21,
+     "points": "36.78"
     }
    ],
    "absences": {
@@ -91855,7 +91857,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Evgeniia Lopareva / Geoffrey Brissaud — 110.83\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Diana Davis / Gleb Smolkin — 116.31\n2. Evgeniia Lopareva / Geoffrey Brissaud — 110.83\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Evgeniia Lopareva / Geoffrey Brissaud",
@@ -91863,7 +91865,7 @@
      "time": "16:16",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "110.83"
     },
     {
@@ -91871,7 +91873,9 @@
      "nation": "GEO",
      "time": "16:24",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "116.31"
     },
     {
      "name": "Lilah Fear / Lewis Gibson",
@@ -91932,6 +91936,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Diana Davis / Gleb Smolkin",
+     "nation": "GEO",
+     "points": "116.31"
+    },
+    {
+     "place": 2,
      "name": "Evgeniia Lopareva / Geoffrey Brissaud",
      "nation": "FRA",
      "points": "110.83"
@@ -144947,5 +144957,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "7c17cdb584e492c7"
+ "rev": "c28e76d4097ced3f"
 }
