@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T17:23:27+03:00",
- "checked": "2026-12-11T15:51:11.863018+00:00",
+ "generated": "2026-12-11T18:27:56+03:00",
+ "checked": "2026-12-11T18:27:56+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90473,7 +90473,7 @@
    "seg": "КП",
    "title": "EduSport Trophy — девушки КП",
    "start": "2026-12-11T12:30:00+03:00",
-   "end": "2026-12-11T18:05:00+03:00",
+   "end": "2026-12-11T18:30:00+03:00",
    "venue": "Bucharest, Romania",
    "intl": true,
    "broadcast": [],
@@ -90493,7 +90493,6 @@
     "Ekaterina Balaganskaia",
     "Elina Goidina",
     "Eva Maria Popescu",
-    "Ginevra Antonina Volante",
     "Giulia Ottonelli",
     "Gulia Todeschini",
     "Ilenia Boschetti",
@@ -90870,60 +90869,56 @@
      "time": "17:18"
     },
     {
-     "name": "Anna Caselli",
-     "nation": "ITA",
-     "time": "17:47",
-     "no": 41,
-     "warmup": 8,
-     "place": 29,
-     "points": "38.69"
-    },
-    {
-     "name": "Ekaterina Balaganskaia",
-     "nation": "SRB",
-     "time": "17:52",
-     "no": 42,
-     "warmup": 8,
-     "place": 21,
-     "points": "41.71"
-    },
-    {
-     "name": "Eva Maria Popescu",
-     "nation": "ROU",
-     "time": "17:41",
-     "no": 40,
-     "warmup": 8,
-     "place": 38,
-     "points": "26.72"
-    },
-    {
-     "name": "Ginevra Antonina Volante",
-     "nation": "ITA",
-     "time": "17:58",
-     "no": 43,
-     "warmup": 8
-    },
-    {
      "name": "Lea Marie Castlunger",
      "nation": "ITA",
-     "time": "17:30",
      "no": 38,
      "warmup": 8,
      "place": 12,
-     "points": "46.44"
+     "points": "46.44",
+     "time": "17:30"
     },
     {
      "name": "Natalia Runcanu",
      "nation": "ROU",
-     "time": "17:36",
      "no": 39,
      "warmup": 8,
      "place": 33,
-     "points": "35.59"
+     "points": "35.59",
+     "time": "17:36"
+    },
+    {
+     "name": "Eva Maria Popescu",
+     "nation": "ROU",
+     "no": 40,
+     "warmup": 8,
+     "place": 38,
+     "points": "26.72",
+     "time": "17:41"
+    },
+    {
+     "name": "Anna Caselli",
+     "nation": "ITA",
+     "no": 41,
+     "warmup": 8,
+     "place": 29,
+     "points": "38.69",
+     "time": "17:47"
+    },
+    {
+     "name": "Ekaterina Balaganskaia",
+     "nation": "SRB",
+     "no": 42,
+     "warmup": 8,
+     "place": 21,
+     "points": "41.71",
+     "time": "17:52"
     }
    ],
    "absences": {
     "Mya Milne": {
+     "status": "WD"
+    },
+    "Ginevra Antonina Volante": {
      "status": "WD"
     }
    },
@@ -90944,6 +90939,7 @@
      "Lucca DIJKHUIZEN": "Lucca Dijkhuizen",
      "Lelle Agota MOLNAR": "Lelle Agota Molnar",
      "Cen Si LAI": "Cen Si Lai",
+     "Lea Marie CASTLUNGER": "Lea Marie Castlunger",
      "Leyli AKHUNDOVA": "Leyli Akhundova",
      "Giulia OTTONELLI": "Giulia Ottonelli",
      "Adria LILIAC": "Adria Liliac",
@@ -90952,6 +90948,7 @@
      "Oliviia ZHEREBKO": "Oliviia Zherebko",
      "Sofia GADDO": "Sofia Gaddo",
      "Jazlynn HÖPPENER": "Jazlynn Höppener",
+     "Ekaterina BALAGANSKAIA": "Ekaterina Balaganskaia",
      "Aleksandra JANIKOWSKA": "Aleksandra Janikowska",
      "Sofia LAMPRINOU": "Sofia Lamprinou",
      "Andreea Cristiana Maria LAZAR": "Andreea Cristiana Maria Lazar",
@@ -90959,33 +90956,30 @@
      "Anne-Sophie HEURTEBIS": "Anne-Sophie Heurtebis",
      "Gulia TODESCHINI": "Gulia Todeschini",
      "Nikol KUPERMAN": "Nikol Kuperman",
+     "Anna CASELLI": "Anna Caselli",
      "Dot BERVOETS": "Dot Bervoets",
      "Yan To CHAN": "Yan To Chan",
      "Maiia BOHDAN": "Maiia Bohdan",
+     "Natalia RUNCANU": "Natalia Runcanu",
      "Oleksandra DELIAMURE": "Oleksandra Deliamure",
      "Ilenia BOSCHETTI": "Ilenia Boschetti",
      "Sonia MILIK": "Sonia Milik",
      "Anissa MAMAEV": "Anissa Mamaev",
+     "Eva Maria POPESCU": "Eva Maria Popescu",
      "Iris Victoria CIUREZU": "Iris Victoria Ciurezu",
      "Mara NICOLAU": "Mara Nicolau",
-     "Daria Maria COCAN": "Daria Maria Cocan",
-     "Lea Marie CASTLUNGER": "Lea Marie Castlunger",
-     "Natalia RUNCANU": "Natalia Runcanu",
-     "Eva Maria POPESCU": "Eva Maria Popescu",
-     "Anna CASELLI": "Anna Caselli",
-     "Ekaterina BALAGANSKAIA": "Ekaterina Balaganskaia",
-     "Ginevra Antonina VOLANTE": "Ginevra Antonina Volante"
+     "Daria Maria COCAN": "Daria Maria Cocan"
     },
     "basis": "judges"
    },
-   "proto": "isu_edusport-throphy-2026.json",
    "facts": [
     {
-     "who": "Lilou Remeysen",
+     "kind": "score",
      "text": "Личный рекорд за КП: 60.63 (был 55.56)",
-     "kind": "score"
+     "who": "Lilou Remeysen"
     }
-   ]
+   ],
+   "proto": "isu_edusport-throphy-2026.json"
   },
   {
    "id": "isu:isu-grand-prix-final-2026:women-junior-pp",
@@ -92044,14 +92038,14 @@
    },
    "facts": [
     {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "kind": "element",
      "text": "Все судьи — +5 за ChAJ1",
-     "kind": "element"
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     },
     {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "kind": "score",
      "text": "Лучшая в мире оценка сезона за ПТ: 130.23",
-     "kind": "score"
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     },
     {
      "kind": "score",
@@ -92110,193 +92104,6 @@
      "url": "https://vkvideo.ru/video712647720_456239419"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Анна Рябова — 67.42\n2. Валерия Мельникова — 67.21\n3. Олеся Козлова — 66.36\n\nНачало: 17:20 МСК\nТрансляция: VK Видео",
-   "field": [
-    {
-     "name": "Надежда Ничик",
-     "nation": "КЛД",
-     "time": "17:27",
-     "no": 1,
-     "warmup": 1,
-     "place": 11,
-     "points": "35.82"
-    },
-    {
-     "name": "Анна Рябова",
-     "nation": "РЯЗ",
-     "time": "17:32",
-     "no": 2,
-     "warmup": 1,
-     "place": 1,
-     "points": "67.42"
-    },
-    {
-     "name": "Виктория Ушакова",
-     "nation": "РОС",
-     "time": "17:37",
-     "no": 3,
-     "warmup": 1,
-     "place": 10,
-     "points": "39.20"
-    },
-    {
-     "name": "Екатерина Кольцова",
-     "nation": "КОС",
-     "time": "17:42",
-     "no": 4,
-     "warmup": 1,
-     "place": 4,
-     "points": "63.15"
-    },
-    {
-     "name": "Арина Мариничева",
-     "nation": "КАР",
-     "time": "17:55",
-     "no": 5,
-     "warmup": 2,
-     "place": 5,
-     "points": "59.87"
-    },
-    {
-     "name": "Валерия Мельникова",
-     "nation": "ТВЕ",
-     "time": "18:00",
-     "no": 6,
-     "warmup": 2,
-     "place": 2,
-     "points": "67.21"
-    },
-    {
-     "name": "Анастасия Фурсова",
-     "nation": "БЕЛ",
-     "time": "18:05",
-     "no": 7,
-     "warmup": 2,
-     "place": 6,
-     "points": "57.34"
-    },
-    {
-     "name": "Диана Евлахина",
-     "nation": "ИВА",
-     "time": "18:10",
-     "no": 8,
-     "warmup": 2,
-     "place": 9,
-     "points": "54.73"
-    },
-    {
-     "name": "Таисия Лепихина",
-     "nation": "ВОЛ",
-     "time": "18:15",
-     "no": 9,
-     "warmup": 2,
-     "place": 7,
-     "points": "55.61"
-    },
-    {
-     "name": "Олеся Козлова",
-     "nation": "САМ",
-     "time": "18:42",
-     "no": 10,
-     "warmup": 3,
-     "place": 3,
-     "points": "66.36"
-    },
-    {
-     "name": "Залина Капачева",
-     "nation": "ЯАО",
-     "time": "18:47",
-     "no": 11,
-     "warmup": 3,
-     "place": 8,
-     "points": "55.08"
-    },
-    {
-     "name": "Екатерина Ципухина",
-     "nation": "МОС",
-     "time": "18:52",
-     "no": 12,
-     "warmup": 3
-    },
-    {
-     "name": "Мария Котова",
-     "nation": "ТАТ",
-     "time": "18:57",
-     "no": 13,
-     "warmup": 3
-    },
-    {
-     "name": "Ульяна Третьякова",
-     "nation": "МРД",
-     "time": "19:02",
-     "no": 14,
-     "warmup": 3
-    },
-    {
-     "name": "Полина Цурикова",
-     "nation": "МОБ",
-     "time": "19:15",
-     "no": 15,
-     "warmup": 4
-    },
-    {
-     "name": "Вероника Попова",
-     "nation": "СПБ",
-     "time": "19:20",
-     "no": 16,
-     "warmup": 4
-    },
-    {
-     "name": "Мария Артёмова",
-     "nation": "НВГ",
-     "time": "19:25",
-     "no": 17,
-     "warmup": 4
-    },
-    {
-     "name": "Дарья Чернова",
-     "nation": "КУР",
-     "time": "19:30",
-     "no": 18,
-     "warmup": 4
-    },
-    {
-     "name": "Анастасия Быкова",
-     "nation": "КРД",
-     "time": "19:35",
-     "no": 19,
-     "warmup": 4
-    }
-   ],
-   "live": {
-    "idx": "https://fsrussia.ru/results/2627/mordovian_ornament2026/index.htm",
-    "seg": "https://fsrussia.ru/results/2627/mordovian_ornament2026/SEG003.htm",
-    "cat": null,
-    "first": null,
-    "names": {
-     "Надежда НИЧИК": "Надежда Ничик",
-     "Анна РЯБОВА": "Анна Рябова",
-     "Виктория УШАКОВА": "Виктория Ушакова",
-     "Екатерина КОЛЬЦОВА": "Екатерина Кольцова",
-     "Арина МАРИНИЧЕВА": "Арина Мариничева",
-     "Валерия МЕЛЬНИКОВА": "Валерия Мельникова",
-     "Анастасия ФУРСОВА": "Анастасия Фурсова",
-     "Диана ЕВЛАХИНА": "Диана Евлахина",
-     "Таисия ЛЕПИХИНА": "Таисия Лепихина",
-     "Олеся КОЗЛОВА": "Олеся Козлова",
-     "Залина КАПАЧЕВА": "Залина Капачева",
-     "Екатерина ЦИПУХИНА": "Екатерина Ципухина",
-     "Мария КОТОВА": "Мария Котова",
-     "Ульяна ТРЕТЬЯКОВА": "Ульяна Третьякова",
-     "Полина ЦУРИКОВА": "Полина Цурикова",
-     "Вероника ПОПОВА": "Вероника Попова",
-     "Мария АРТЁМОВА": "Мария Артёмова",
-     "Дарья ЧЕРНОВА": "Дарья Чернова",
-     "Анастасия БЫКОВА": "Анастасия Быкова"
-    },
-    "basis": null
-   },
-   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json",
    "podium": [
     {
      "place": 1,
@@ -92317,7 +92124,190 @@
      "points": "66.36"
     }
    ],
-   "provisional": true
+   "desc": "Промежуточные итоги:\n1. Анна Рябова — 67.42\n2. Валерия Мельникова — 67.21\n3. Екатерина Кольцова — 63.15\n\nНачало: 17:20 МСК\nТрансляция: VK Видео",
+   "field": [
+    {
+     "name": "Надежда Ничик",
+     "nation": "КЛД",
+     "no": 1,
+     "warmup": 1,
+     "place": 9,
+     "points": "35.82",
+     "time": "17:27"
+    },
+    {
+     "name": "Анна Рябова",
+     "nation": "РЯЗ",
+     "no": 2,
+     "warmup": 1,
+     "place": 1,
+     "points": "67.42",
+     "time": "17:32"
+    },
+    {
+     "name": "Виктория Ушакова",
+     "nation": "РОС",
+     "no": 3,
+     "warmup": 1,
+     "place": 8,
+     "points": "39.20",
+     "time": "17:37"
+    },
+    {
+     "name": "Екатерина Кольцова",
+     "nation": "КОС",
+     "no": 4,
+     "warmup": 1,
+     "place": 3,
+     "points": "63.15",
+     "time": "17:42"
+    },
+    {
+     "name": "Арина Мариничева",
+     "nation": "КАР",
+     "no": 5,
+     "warmup": 2,
+     "place": 4,
+     "points": "59.87",
+     "time": "17:55"
+    },
+    {
+     "name": "Валерия Мельникова",
+     "nation": "ТВЕ",
+     "no": 6,
+     "warmup": 2,
+     "place": 2,
+     "points": "67.21",
+     "time": "18:00"
+    },
+    {
+     "name": "Анастасия Фурсова",
+     "nation": "БЕЛ",
+     "no": 7,
+     "warmup": 2,
+     "place": 5,
+     "points": "57.34",
+     "time": "18:05"
+    },
+    {
+     "name": "Диана Евлахина",
+     "nation": "ИВА",
+     "no": 8,
+     "warmup": 2,
+     "place": 7,
+     "points": "54.73",
+     "time": "18:10"
+    },
+    {
+     "name": "Таисия Лепихина",
+     "nation": "ВОЛ",
+     "no": 9,
+     "warmup": 2,
+     "place": 6,
+     "points": "55.61",
+     "time": "18:15"
+    },
+    {
+     "name": "Анастасия Быкова",
+     "nation": "КРД",
+     "time": "19:35",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Вероника Попова",
+     "nation": "СПБ",
+     "time": "19:20",
+     "no": 16,
+     "warmup": 4
+    },
+    {
+     "name": "Дарья Чернова",
+     "nation": "КУР",
+     "time": "19:30",
+     "no": 18,
+     "warmup": 4
+    },
+    {
+     "name": "Екатерина Ципухина",
+     "nation": "МОС",
+     "time": "18:52",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Залина Капачева",
+     "nation": "ЯАО",
+     "time": "18:47",
+     "no": 11,
+     "warmup": 3
+    },
+    {
+     "name": "Мария Артёмова",
+     "nation": "НВГ",
+     "time": "19:25",
+     "no": 17,
+     "warmup": 4
+    },
+    {
+     "name": "Мария Котова",
+     "nation": "ТАТ",
+     "time": "18:57",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Олеся Козлова",
+     "nation": "САМ",
+     "time": "18:42",
+     "no": 10,
+     "warmup": 3
+    },
+    {
+     "name": "Полина Цурикова",
+     "nation": "МОБ",
+     "time": "19:15",
+     "no": 15,
+     "warmup": 4
+    },
+    {
+     "name": "Ульяна Третьякова",
+     "nation": "МРД",
+     "time": "19:02",
+     "no": 14,
+     "warmup": 3
+    }
+   ],
+   "provisional": true,
+   "live": {
+    "idx": "https://fsrussia.ru/results/2627/mordovian_ornament2026/index.htm",
+    "seg": "https://fsrussia.ru/results/2627/mordovian_ornament2026/SEG003.htm",
+    "cat": null,
+    "first": null,
+    "names": {
+     "Анна РЯБОВА": "Анна Рябова",
+     "Валерия МЕЛЬНИКОВА": "Валерия Мельникова",
+     "Екатерина КОЛЬЦОВА": "Екатерина Кольцова",
+     "Арина МАРИНИЧЕВА": "Арина Мариничева",
+     "Анастасия ФУРСОВА": "Анастасия Фурсова",
+     "Таисия ЛЕПИХИНА": "Таисия Лепихина",
+     "Диана ЕВЛАХИНА": "Диана Евлахина",
+     "Виктория УШАКОВА": "Виктория Ушакова",
+     "Надежда НИЧИК": "Надежда Ничик",
+     "Олеся КОЗЛОВА": "Олеся Козлова",
+     "Залина КАПАЧЕВА": "Залина Капачева",
+     "Екатерина ЦИПУХИНА": "Екатерина Ципухина",
+     "Мария КОТОВА": "Мария Котова",
+     "Ульяна ТРЕТЬЯКОВА": "Ульяна Третьякова",
+     "Полина ЦУРИКОВА": "Полина Цурикова",
+     "Вероника ПОПОВА": "Вероника Попова",
+     "Мария АРТЁМОВА": "Мария Артёмова",
+     "Дарья ЧЕРНОВА": "Дарья Чернова",
+     "Анастасия БЫКОВА": "Анастасия Быкова"
+    },
+    "basis": null
+   },
+   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
   },
   {
    "id": "isu:edusport-throphy-2026:men-senior-kp",
@@ -92347,34 +92337,68 @@
     "Valtter Virtanen"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Tamir Kuperman",
+     "nation": "ISR",
+     "points": "87.01"
+    },
+    {
+     "place": 2,
+     "name": "Jarvis Ho",
+     "nation": "HKG",
+     "points": "63.92"
+    },
+    {
+     "place": 3,
+     "name": "Raul Garcia Shibinskiy",
+     "nation": "AND",
+     "points": "57.55"
+    }
+   ],
    "desc": "Промежуточные итоги:\n1. Tamir Kuperman — 87.01\n2. Jarvis Ho — 63.92\n3. Raul Garcia Shibinskiy — 57.55\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Raul Garcia Shibinskiy",
      "nation": "AND",
-     "time": "18:21",
      "no": 1,
      "warmup": 1,
      "place": 3,
-     "points": "57.55"
+     "points": "57.55",
+     "time": "18:21"
     },
     {
      "name": "Tamir Kuperman",
      "nation": "ISR",
-     "time": "18:27",
      "no": 2,
      "warmup": 1,
      "place": 1,
-     "points": "87.01"
+     "points": "87.01",
+     "time": "18:27"
     },
     {
      "name": "Jarvis Ho",
      "nation": "HKG",
-     "time": "18:33",
      "no": 3,
      "warmup": 1,
      "place": 2,
-     "points": "63.92"
+     "points": "63.92",
+     "time": "18:33"
+    },
+    {
+     "name": "Alexander Zlatkov",
+     "nation": "BUL",
+     "time": "19:11",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Beat Schuemperli",
+     "nation": "BUL",
+     "time": "18:46",
+     "no": 5,
+     "warmup": 1
     },
     {
      "name": "Dillon Judge",
@@ -92386,40 +92410,10 @@
      "points": "48.90"
     },
     {
-     "name": "Beat Schuemperli",
-     "nation": "BUL",
-     "time": "18:46",
-     "no": 5,
-     "warmup": 1,
-     "place": 4,
-     "points": "49.79"
-    },
-    {
-     "name": "Makar Suntsev",
-     "nation": "FIN",
-     "time": "18:58",
-     "no": 6,
-     "warmup": 2
-    },
-    {
      "name": "Ho Yin Vincent Li",
      "nation": "HKG",
      "time": "19:05",
      "no": 7,
-     "warmup": 2
-    },
-    {
-     "name": "Alexander Zlatkov",
-     "nation": "BUL",
-     "time": "19:11",
-     "no": 8,
-     "warmup": 2
-    },
-    {
-     "name": "Mikayel Salazaryan",
-     "nation": "ARM",
-     "time": "19:17",
-     "no": 9,
      "warmup": 2
     },
     {
@@ -92430,6 +92424,20 @@
      "warmup": 2
     },
     {
+     "name": "Makar Suntsev",
+     "nation": "FIN",
+     "time": "18:58",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Mikayel Salazaryan",
+     "nation": "ARM",
+     "time": "19:17",
+     "no": 9,
+     "warmup": 2
+    },
+    {
      "name": "Valtter Virtanen",
      "nation": "FIN",
      "time": "19:29",
@@ -92437,15 +92445,16 @@
      "warmup": 2
     }
    ],
+   "provisional": true,
    "live": {
     "idx": "https://www.frponline.ro/html2/edust2026/index.htm",
     "seg": "https://www.frponline.ro/html2/edust2026/SEG001.htm",
     "cat": null,
     "first": null,
     "names": {
-     "Raul GARCIA SHIBINSKIY": "Raul Garcia Shibinskiy",
      "Tamir KUPERMAN": "Tamir Kuperman",
      "Jarvis HO": "Jarvis Ho",
+     "Raul GARCIA SHIBINSKIY": "Raul Garcia Shibinskiy",
      "Dillon JUDGE": "Dillon Judge",
      "Beat SCHUEMPERLI": "Beat Schuemperli",
      "Makar SUNTSEV": "Makar Suntsev",
@@ -131259,7 +131268,8 @@
    "c": "UZB",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "511ee9f57bda"
   },
   {
    "n": "Klim Tsoy",
@@ -131318,7 +131328,8 @@
    "c": "ITA",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "0a11d43c52a3"
   },
   {
    "n": "Zarah Wood / Flavien Giniaux",
@@ -132409,7 +132420,8 @@
    "c": "SWE",
    "k": "",
    "was": "W",
-   "y": "2025/26"
+   "y": "2025/26",
+   "p": "0be1b14abfe1"
   },
   {
    "n": "Isabella Vanderlaat",
@@ -133012,7 +133024,8 @@
    "c": "ROU",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "a8d47dfd63f3"
   },
   {
    "n": "Aurora Pezzo",
@@ -134775,14 +134788,16 @@
    "c": "ITA",
    "k": "",
    "was": "W",
-   "y": "2025/26"
+   "y": "2025/26",
+   "p": "ce9f8ff86552"
   },
   {
    "n": "Iris Victoria Ciurezu",
    "c": "ROU",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "767afafa9719"
   },
   {
    "n": "Raffaella Adele Koncius / Alexey Shchepetov",
@@ -134896,7 +134911,8 @@
    "c": "ROU",
    "k": "",
    "was": "W",
-   "y": "2026/27"
+   "y": "2026/27",
+   "p": "6f4f5fb017f0"
   },
   {
    "n": "Anne-Maire Wolf / Max Liebers",
@@ -135274,7 +135290,8 @@
    "c": "LTU",
    "k": "",
    "was": "W",
-   "y": "2025/26"
+   "y": "2025/26",
+   "p": "6dba78bf22da"
   },
   {
    "n": "Alan Andrearczyk",
@@ -135712,7 +135729,8 @@
    "c": "FIN",
    "k": "",
    "was": "W",
-   "y": "2025/26"
+   "y": "2025/26",
+   "p": "0aa37ed05203"
   },
   {
    "n": "Elizaveta Novik / Oleksandr Kuharevskij",
@@ -145231,5 +145249,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "fc3989225db44f02"
+ "rev": "3aa97af4ceb5185b"
 }
