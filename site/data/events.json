@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T10:55:17+03:00",
- "checked": "2026-12-11T10:55:17+03:00",
+ "checked": "2026-12-11T08:18:41.627188+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89877,17 +89877,17 @@
     },
     {
      "place": 3,
-     "name": "Razvan Cionac",
-     "nation": "ROU",
-     "points": "87.72"
+     "name": "Matvey Sokolov",
+     "nation": "ISR",
+     "points": "89.73"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Wei Te Juan — 94.26\n2. Mark Lysychenko — 92.70\n3. Razvan Cionac — 87.72\n\nНачало: 09:50 МСК",
+   "desc": "Промежуточные итоги:\n1. Wei Te Juan — 94.26\n2. Mark Lysychenko — 92.70\n3. Matvey Sokolov — 89.73\n\nНачало: 09:50 МСК",
    "field": [
     {
      "name": "Atilla Arda Sahinolanlar",
      "nation": "TUR",
-     "place": 8,
+     "place": 10,
      "points": "63.87",
      "time": "09:56",
      "no": 1,
@@ -89910,7 +89910,7 @@
     {
      "name": "Davide Tomas",
      "nation": "ITA",
-     "place": 4,
+     "place": 6,
      "points": "85.87",
      "time": "10:17",
      "no": 4,
@@ -89926,7 +89926,7 @@
     {
      "name": "Ege Alacan",
      "nation": "TUR",
-     "place": 7,
+     "place": 9,
      "points": "68.10",
      "time": "10:38",
      "no": 6,
@@ -89935,7 +89935,7 @@
     {
      "name": "Giovanni Avolio",
      "nation": "ITA",
-     "place": 5,
+     "place": 7,
      "points": "75.94",
      "time": "10:24",
      "no": 5,
@@ -89963,7 +89963,7 @@
      "time": "10:59",
      "no": 9,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "89.30"
     },
     {
@@ -89971,12 +89971,14 @@
      "nation": "ISR",
      "time": "11:06",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 3,
+     "points": "89.73"
     },
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 6,
+     "place": 8,
      "points": "72.54",
      "time": "10:03",
      "no": 2,
@@ -89992,13 +89994,11 @@
     {
      "name": "Razvan Cionac",
      "nation": "ROU",
-     "place": 3,
+     "place": 5,
      "points": "87.72",
      "time": "10:52",
      "no": 8,
-     "warmup": 2,
-     "place": 4,
-     "points": "87.72"
+     "warmup": 2
     },
     {
      "name": "Wei Te Juan",
@@ -90007,9 +90007,7 @@
      "points": "94.26",
      "time": "10:45",
      "no": 7,
-     "warmup": 2,
-     "place": 1,
-     "points": "94.26"
+     "warmup": 2
     },
     {
      "name": "Yehor Kurtsev",
@@ -144196,5 +144194,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "57fd493858db6487"
+ "rev": "4bc42176ee2ece62"
 }
