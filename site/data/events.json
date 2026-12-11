@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T18:27:56+03:00",
- "checked": "2026-12-11T16:27:11.498076+00:00",
+ "checked": "2026-12-11T16:31:13.824651+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92131,7 +92131,7 @@
      "nation": "КЛД",
      "no": 1,
      "warmup": 1,
-     "place": 17,
+     "place": 18,
      "points": "35.82",
      "time": "17:27"
     },
@@ -92149,7 +92149,7 @@
      "nation": "РОС",
      "no": 3,
      "warmup": 1,
-     "place": 16,
+     "place": 17,
      "points": "39.20",
      "time": "17:37"
     },
@@ -92228,7 +92228,9 @@
      "nation": "КУР",
      "time": "19:30",
      "no": 18,
-     "warmup": 4
+     "warmup": 4,
+     "place": 16,
+     "points": "45.21"
     },
     {
      "name": "Екатерина Ципухина",
@@ -145267,5 +145269,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "434d59319cd13fcc"
+ "rev": "fc0e9a7064e617e1"
 }
