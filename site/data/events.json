@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T18:27:56+03:00",
- "checked": "2026-12-11T16:23:11.023365+00:00",
+ "checked": "2026-12-11T16:27:11.498076+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92131,7 +92131,7 @@
      "nation": "КЛД",
      "no": 1,
      "warmup": 1,
-     "place": 16,
+     "place": 17,
      "points": "35.82",
      "time": "17:27"
     },
@@ -92149,7 +92149,7 @@
      "nation": "РОС",
      "no": 3,
      "warmup": 1,
-     "place": 15,
+     "place": 16,
      "points": "39.20",
      "time": "17:37"
     },
@@ -92194,7 +92194,7 @@
      "nation": "ИВА",
      "no": 8,
      "warmup": 2,
-     "place": 13,
+     "place": 14,
      "points": "54.73",
      "time": "18:10"
     },
@@ -92203,7 +92203,7 @@
      "nation": "ВОЛ",
      "no": 9,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "55.61",
      "time": "18:15"
     },
@@ -92220,7 +92220,7 @@
      "time": "19:20",
      "no": 16,
      "warmup": 4,
-     "place": 10,
+     "place": 11,
      "points": "55.66"
     },
     {
@@ -92245,7 +92245,7 @@
      "time": "18:47",
      "no": 11,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "55.08"
     },
     {
@@ -92253,7 +92253,9 @@
      "nation": "НВГ",
      "time": "19:25",
      "no": 17,
-     "warmup": 4
+     "warmup": 4,
+     "place": 10,
+     "points": "56.09"
     },
     {
      "name": "Мария Котова",
@@ -92288,7 +92290,7 @@
      "time": "19:02",
      "no": 14,
      "warmup": 3,
-     "place": 14,
+     "place": 15,
      "points": "49.57"
     }
    ],
@@ -92371,7 +92373,7 @@
      "points": "66.29"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Tamir Kuperman — 87.01\n2. Makar Suntsev — 68.56\n3. Alexander Zlatkov — 66.29\n\nНачало: 18:15 МСК",
+   "desc": "Итог:\n1. Tamir Kuperman — 87.01\n2. Makar Suntsev — 68.56\n3. Alexander Zlatkov — 66.29\n\nПримечательное:\n• Tamir Kuperman — Личный рекорд за КП: 87.01 (был 83.13)\n• Alexander Zlatkov — Личный рекорд за КП: 66.29 (был 64.77)\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Raul Garcia Shibinskiy",
@@ -92471,7 +92473,6 @@
      "points": "65.66"
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://www.frponline.ro/html2/edust2026/index.htm",
     "seg": "https://www.frponline.ro/html2/edust2026/SEG001.htm",
@@ -92490,9 +92491,21 @@
      "Lap Kan Lincoln YUEN": "Lap Kan Lincoln Yuen",
      "Valtter VIRTANEN": "Valtter Virtanen"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_edusport-throphy-2026.json"
+   "proto": "isu_edusport-throphy-2026.json",
+   "facts": [
+    {
+     "who": "Tamir Kuperman",
+     "text": "Личный рекорд за КП: 87.01 (был 83.13)",
+     "kind": "score"
+    },
+    {
+     "who": "Alexander Zlatkov",
+     "text": "Личный рекорд за КП: 66.29 (был 64.77)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:men-senior-kp",
@@ -145254,5 +145267,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "3d4406b0f488ee2c"
+ "rev": "434d59319cd13fcc"
 }
