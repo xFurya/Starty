@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T16:15:55+03:00",
- "checked": "2026-12-11T13:43:11.242569+00:00",
+ "checked": "2026-12-11T13:51:11.297906+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91452,7 +91452,7 @@
      "nation": "МРД",
      "no": 11,
      "warmup": 2,
-     "place": 25,
+     "place": 26,
      "points": "35.04",
      "time": "14:49"
     },
@@ -91470,7 +91470,7 @@
      "nation": "КЛД",
      "no": 13,
      "warmup": 3,
-     "place": 24,
+     "place": 25,
      "points": "36.32",
      "time": "15:06"
     },
@@ -91497,7 +91497,7 @@
      "nation": "КОС",
      "no": 16,
      "warmup": 3,
-     "place": 23,
+     "place": 24,
      "points": "42.08",
      "time": "15:21"
     },
@@ -91603,7 +91603,9 @@
      "nation": "ИВА",
      "time": "16:45",
      "no": 27,
-     "warmup": 5
+     "warmup": 5,
+     "place": 23,
+     "points": "44.56"
     },
     {
      "name": "Яна Казеннова",
@@ -144988,5 +144990,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "535cfcd9fa3a155f"
+ "rev": "0b7e26a7f25c7668"
 }
