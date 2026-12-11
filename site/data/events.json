@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T08:48:54+03:00",
- "checked": "2026-12-11T07:02:40.161246+00:00",
+ "checked": "2026-12-11T07:06:39.438242+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89824,7 +89824,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Sofia Jarmoc / Luke Witkowski — 86.94\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Debora Anna Cohen / Lukas Vochozka — 88.56\n2. Sofia Jarmoc / Luke Witkowski — 86.94\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Sofia Jarmoc / Luke Witkowski",
@@ -89832,7 +89832,7 @@
      "time": "09:52",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "86.94"
     },
     {
@@ -89840,7 +89840,9 @@
      "nation": "CZE",
      "time": "09:59",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "88.56"
     },
     {
      "name": "Reagan Moss / Jakub Galbavy",
@@ -89900,6 +89902,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Debora Anna Cohen / Lukas Vochozka",
+     "nation": "CZE",
+     "points": "88.56"
+    },
+    {
+     "place": 2,
      "name": "Sofia Jarmoc / Luke Witkowski",
      "nation": "USA",
      "points": "86.94"
@@ -144222,5 +144230,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "e09acfdddcc23247"
+ "rev": "31769db155bcb6dc"
 }
