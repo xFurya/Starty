@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T10:55:17+03:00",
- "checked": "2026-12-11T08:22:40.295635+00:00",
+ "checked": "2026-12-11T08:26:41.023736+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90100,14 +90100,16 @@
      "segment_verified": true
     }
    ],
-   "desc": "Россияне:\n• Мария Фефелова / Артём Валов — 11:52\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Arianna Soldati / Nicholas Tagliabue — 87.74\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 11:52\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Arianna Soldati / Nicholas Tagliabue",
      "nation": "ITA",
      "time": "11:16",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "87.74"
     },
     {
      "name": "Darya Grimm / Grigorii Rodin",
@@ -90170,7 +90172,16 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Arianna Soldati / Nicholas Tagliabue",
+     "nation": "ITA",
+     "points": "87.74"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:edusport-throphy-2026:women-junior-kp",
@@ -144196,5 +144207,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "eea6d9cf0677a539"
+ "rev": "8df4effdc002ddc6"
 }
