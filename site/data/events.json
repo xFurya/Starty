@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T16:15:55+03:00",
- "checked": "2026-12-11T13:51:11.297906+00:00",
+ "checked": "2026-12-11T13:55:11.664048+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91452,7 +91452,7 @@
      "nation": "МРД",
      "no": 11,
      "warmup": 2,
-     "place": 26,
+     "place": 27,
      "points": "35.04",
      "time": "14:49"
     },
@@ -91470,7 +91470,7 @@
      "nation": "КЛД",
      "no": 13,
      "warmup": 3,
-     "place": 25,
+     "place": 26,
      "points": "36.32",
      "time": "15:06"
     },
@@ -91488,7 +91488,7 @@
      "nation": "КУР",
      "no": 15,
      "warmup": 3,
-     "place": 22,
+     "place": 23,
      "points": "44.98",
      "time": "15:16"
     },
@@ -91497,7 +91497,7 @@
      "nation": "КОС",
      "no": 16,
      "warmup": 3,
-     "place": 24,
+     "place": 25,
      "points": "42.08",
      "time": "15:21"
     },
@@ -91587,7 +91587,9 @@
      "nation": "МРД",
      "time": "16:50",
      "no": 28,
-     "warmup": 5
+     "warmup": 5,
+     "place": 22,
+     "points": "45.14"
     },
     {
      "name": "Вероника Шиленкова",
@@ -91604,7 +91606,7 @@
      "time": "16:45",
      "no": 27,
      "warmup": 5,
-     "place": 23,
+     "place": 24,
      "points": "44.56"
     },
     {
@@ -91882,14 +91884,16 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Lilah Fear / Lewis Gibson — 116.87\n2. Diana Davis / Gleb Smolkin — 116.31\n3. Evgeniia Lopareva / Geoffrey Brissaud — 110.83\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Lilah Fear / Lewis Gibson — 116.87\n2. Christina Carreira / Anthony Ponomarenko — 116.68\n3. Diana Davis / Gleb Smolkin — 116.31\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Christina Carreira / Anthony Ponomarenko",
      "nation": "USA",
      "time": "16:46",
      "no": 4,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "116.68"
     },
     {
      "name": "Diana Davis / Gleb Smolkin",
@@ -91897,7 +91901,7 @@
      "time": "16:24",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "116.31"
     },
     {
@@ -91913,7 +91917,7 @@
      "time": "16:16",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "110.83"
     },
     {
@@ -91969,15 +91973,15 @@
     },
     {
      "place": 2,
-     "name": "Diana Davis / Gleb Smolkin",
-     "nation": "GEO",
-     "points": "116.31"
+     "name": "Christina Carreira / Anthony Ponomarenko",
+     "nation": "USA",
+     "points": "116.68"
     },
     {
      "place": 3,
-     "name": "Evgeniia Lopareva / Geoffrey Brissaud",
-     "nation": "FRA",
-     "points": "110.83"
+     "name": "Diana Davis / Gleb Smolkin",
+     "nation": "GEO",
+     "points": "116.31"
     }
    ],
    "provisional": true
@@ -144990,5 +144994,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "0b7e26a7f25c7668"
+ "rev": "ed6ed326e907d921"
 }
