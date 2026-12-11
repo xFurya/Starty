@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T17:23:27+03:00",
- "checked": "2026-12-11T15:07:11.287601+00:00",
+ "checked": "2026-12-11T15:11:10.742533+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92118,7 +92118,7 @@
      "time": "17:27",
      "no": 1,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "35.82"
     },
     {
@@ -92136,7 +92136,7 @@
      "time": "17:37",
      "no": 3,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "39.20"
     },
     {
@@ -92171,7 +92171,9 @@
      "nation": "БЕЛ",
      "time": "18:05",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 5,
+     "points": "57.34"
     },
     {
      "name": "Диана Евлахина",
@@ -145190,5 +145192,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "0b02de0b95d1205b"
+ "rev": "4d092c4b067a8f2b"
 }
