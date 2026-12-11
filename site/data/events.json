@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T17:23:27+03:00",
- "checked": "2026-12-11T15:03:11.197590+00:00",
+ "checked": "2026-12-11T15:07:11.287601+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90543,7 +90543,7 @@
      "points": "57.54"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Lilou Remeysen — 60.63\n2. Veronika Lucko — 59.60\n3. Elina Goidina — 57.54\n\nНачало: 12:30 МСК",
+   "desc": "Итог:\n1. Lilou Remeysen — 60.63\n2. Veronika Lucko — 59.60\n3. Elina Goidina — 57.54\n\nПримечательное:\n• Lilou Remeysen — Личный рекорд за КП: 60.63 (был 55.56)\n\nНачало: 12:30 МСК",
    "field": [
     {
      "name": "Daria Maria Cocan",
@@ -90927,7 +90927,6 @@
      "status": "WD"
     }
    },
-   "provisional": true,
    "live": {
     "idx": "https://www.frponline.ro/html2/edust2026/index.htm",
     "seg": "https://www.frponline.ro/html2/edust2026/SEG009.htm",
@@ -90977,9 +90976,16 @@
      "Ekaterina BALAGANSKAIA": "Ekaterina Balaganskaia",
      "Ginevra Antonina VOLANTE": "Ginevra Antonina Volante"
     },
-    "basis": null
+    "basis": "judges"
    },
-   "proto": "isu_edusport-throphy-2026.json"
+   "proto": "isu_edusport-throphy-2026.json",
+   "facts": [
+    {
+     "who": "Lilou Remeysen",
+     "text": "Личный рекорд за КП: 60.63 (был 55.56)",
+     "kind": "score"
+    }
+   ]
   },
   {
    "id": "isu:isu-grand-prix-final-2026:women-junior-pp",
@@ -145184,5 +145190,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "33012a88ee237e77"
+ "rev": "0b02de0b95d1205b"
 }
