@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T15:11:47+03:00",
+ "checked": "2026-12-11T12:35:02.482240+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91403,7 +91403,7 @@
      "nation": "ЧЕЛ",
      "no": 7,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "46.48",
      "time": "14:29"
     },
@@ -91412,7 +91412,7 @@
      "nation": "ТЮМ",
      "no": 8,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "50.35",
      "time": "14:34"
     },
@@ -91430,7 +91430,7 @@
      "nation": "МРД",
      "no": 11,
      "warmup": 2,
-     "place": 14,
+     "place": 16,
      "points": "35.04",
      "time": "14:49"
     },
@@ -91439,7 +91439,7 @@
      "nation": "БАШ",
      "no": 12,
      "warmup": 3,
-     "place": 9,
+     "place": 10,
      "points": "47.07",
      "time": "15:01"
     },
@@ -91448,7 +91448,7 @@
      "nation": "КЛД",
      "no": 13,
      "warmup": 3,
-     "place": 13,
+     "place": 15,
      "points": "36.32",
      "time": "15:06"
     },
@@ -91457,7 +91457,7 @@
      "nation": "ВОЛ",
      "no": 14,
      "warmup": 3,
-     "place": 10,
+     "place": 11,
      "points": "47.02",
      "time": "15:11"
     },
@@ -91466,7 +91466,7 @@
      "nation": "КУР",
      "no": 15,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "44.98",
      "time": "15:16"
     },
@@ -91658,18 +91658,24 @@
    "podium": [
     {
      "place": 1,
-     "name": "Kao Miura",
-     "nation": "JPN",
-     "points": "156.66"
+     "name": "Adam Siao Him Fa",
+     "nation": "FRA",
+     "points": "176.42"
     },
     {
      "place": 2,
-     "name": "Mihhail Selevko",
-     "nation": "EST",
-     "points": "155.21"
+     "name": "Kevin Aymoz",
+     "nation": "FRA",
+     "points": "174.83"
+    },
+    {
+     "place": 3,
+     "name": "Kao Miura",
+     "nation": "JPN",
+     "points": "156.66"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Kao Miura — 156.66\n2. Mihhail Selevko — 155.21\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Adam Siao Him Fa — 176.42\n2. Kevin Aymoz — 174.83\n3. Kao Miura — 156.66\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Adam Siao Him Fa",
@@ -91697,7 +91703,7 @@
     {
      "name": "Kao Miura",
      "nation": "JPN",
-     "place": 1,
+     "place": 3,
      "points": "156.66",
      "time": "15:10",
      "no": 2,
@@ -91708,12 +91714,14 @@
      "nation": "FRA",
      "time": "15:26",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "174.83"
     },
     {
      "name": "Mihhail Selevko",
      "nation": "EST",
-     "place": 2,
+     "place": 4,
      "points": "155.21",
      "time": "15:03",
      "no": 1,
@@ -91747,28 +91755,7 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Adam Siao Him Fa",
-     "nation": "FRA",
-     "points": "176.42"
-    },
-    {
-     "place": 2,
-     "name": "Kao Miura",
-     "nation": "JPN",
-     "points": "156.66"
-    },
-    {
-     "place": 3,
-     "name": "Mihhail Selevko",
-     "nation": "EST",
-     "points": "155.21"
-    }
-   ],
-   "provisional": true
+   "proto": "isu_isu-grand-prix-final-2026.json"
   },
   {
    "id": "isu:isu-grand-prix-final-2026:dance-senior-pt",
@@ -144888,5 +144875,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "bb82f12d9579eb30"
+ "rev": "69a446c7018e76f1"
 }
