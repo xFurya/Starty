@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T11:59:29+03:00",
- "checked": "2026-12-11T10:02:42.971755+00:00",
+ "checked": "2026-12-11T10:06:40.764463+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90376,7 +90376,7 @@
     "Yan To Chan"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Angel Delevaque — 55.39\n2. Lucca Dijkhuizen — 53.40\n3. Daria Maria Cocan — 22.19\n\nНачало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Angel Delevaque — 55.39\n2. Lucca Dijkhuizen — 53.40\n3. Dot Bervoets — 38.30\n\nНачало: 12:30 МСК",
    "field": [
     {
      "name": "Daria Maria Cocan",
@@ -90384,7 +90384,7 @@
      "time": "12:36",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "22.19"
     },
     {
@@ -90410,7 +90410,9 @@
      "nation": "BEL",
      "time": "12:53",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "38.30"
     },
     {
      "name": "Iris Victoria Ciurezu",
@@ -90754,9 +90756,9 @@
     },
     {
      "place": 3,
-     "name": "Daria Maria Cocan",
-     "nation": "ROU",
-     "points": "22.19"
+     "name": "Dot Bervoets",
+     "nation": "BEL",
+     "points": "38.30"
     }
    ],
    "provisional": true
@@ -90808,7 +90810,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. София Дзепка — 133.10\n2. Yihan Wang — 127.61\n3. Yuxuan Liu — 127.18\n\nРоссияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. София Дзепка — 133.10\n2. Sumika Kanazawa — 130.49\n3. Yihan Wang — 127.61\n\nРоссияне:\n• София Дзепка — 12:38\n\nНачало: 12:30 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "София Дзепка",
@@ -90825,7 +90827,7 @@
      "time": "12:45",
      "no": 2,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "127.61"
     },
     {
@@ -90834,7 +90836,7 @@
      "time": "12:52",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "127.18"
     },
     {
@@ -90842,7 +90844,9 @@
      "nation": "JPN",
      "time": "12:59",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "130.49"
     },
     {
      "name": "Mei Okada",
@@ -90894,15 +90898,15 @@
     },
     {
      "place": 2,
-     "name": "Yihan Wang",
-     "nation": "CHN",
-     "points": "127.61"
+     "name": "Sumika Kanazawa",
+     "nation": "JPN",
+     "points": "130.49"
     },
     {
      "place": 3,
-     "name": "Yuxuan Liu",
+     "name": "Yihan Wang",
      "nation": "CHN",
-     "points": "127.18"
+     "points": "127.61"
     }
    ],
    "provisional": true
@@ -144396,5 +144400,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "2392010724cfbf63"
+ "rev": "1e2ce855579b1b6e"
 }
