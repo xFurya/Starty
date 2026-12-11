@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T16:15:55+03:00",
- "checked": "2026-12-11T13:55:11.664048+00:00",
+ "checked": "2026-12-11T13:59:11.611258+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91364,7 +91364,7 @@
      "points": "62.28"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Мелания Демиденко — 67.05\n2. Арина Ореховская — 66.21\n3. Ирина Гаращук — 62.28\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
+   "desc": "Итог:\n1. Мелания Демиденко — 67.05\n2. Арина Ореховская — 66.21\n3. Ирина Гаращук — 62.28\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Анисия Ефимова",
@@ -91452,7 +91452,7 @@
      "nation": "МРД",
      "no": 11,
      "warmup": 2,
-     "place": 27,
+     "place": 28,
      "points": "35.04",
      "time": "14:49"
     },
@@ -91470,7 +91470,7 @@
      "nation": "КЛД",
      "no": 13,
      "warmup": 3,
-     "place": 26,
+     "place": 27,
      "points": "36.32",
      "time": "15:06"
     },
@@ -91497,7 +91497,7 @@
      "nation": "КОС",
      "no": 16,
      "warmup": 3,
-     "place": 25,
+     "place": 26,
      "points": "42.08",
      "time": "15:21"
     },
@@ -91614,7 +91614,9 @@
      "nation": "ПРИ",
      "time": "16:55",
      "no": 29,
-     "warmup": 5
+     "warmup": 5,
+     "place": 25,
+     "points": "42.89"
     }
    ],
    "absences": {
@@ -91622,7 +91624,6 @@
      "status": "WD"
     }
    },
-   "provisional": true,
    "live": {
     "idx": "https://fsrussia.ru/results/2627/mordovian_ornament2026/index.htm",
     "seg": "https://fsrussia.ru/results/2627/mordovian_ornament2026/SEG007.htm",
@@ -91658,7 +91659,7 @@
      "Вероника КРАВЧЕНКО": "Вероника Кравченко",
      "Яна КАЗЕННОВА": "Яна Казеннова"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
   },
@@ -144994,5 +144995,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "ed6ed326e907d921"
+ "rev": "3ab875d3d5cea60f"
 }
