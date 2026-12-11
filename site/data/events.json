@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T13:03:25+03:00",
- "checked": "2026-12-11T10:54:40.431614+00:00",
+ "checked": "2026-12-11T10:58:40.745485+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91288,14 +91288,16 @@
      "url": "https://vkvideo.ru/video712647720_456239419"
     }
    ],
-   "desc": "Начало: 13:45 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Анисия Ефимова — 58.61\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Анисия Ефимова",
      "nation": "КЛЖ",
      "time": "13:52",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "58.61"
     },
     {
      "name": "Варвара Гарибян",
@@ -91532,7 +91534,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Анисия Ефимова",
+     "nation": "КЛЖ",
+     "points": "58.61"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:men-senior-pp",
@@ -144733,5 +144744,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "7eee87ab66bc7312"
+ "rev": "17bee6a544130dc4"
 }
