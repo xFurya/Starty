@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T14:07:16+03:00",
- "checked": "2026-12-11T12:22:40.417787+00:00",
+ "checked": "2026-12-11T12:26:40.557428+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91411,7 +91411,7 @@
      "time": "14:29",
      "no": 7,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "46.48"
     },
     {
@@ -91420,7 +91420,7 @@
      "time": "15:21",
      "no": 16,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "42.08"
     },
     {
@@ -91438,7 +91438,7 @@
      "time": "15:16",
      "no": 15,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "44.98"
     },
     {
@@ -91461,7 +91461,7 @@
      "time": "14:34",
      "no": 8,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "50.35"
     },
     {
@@ -91491,7 +91491,7 @@
      "time": "15:11",
      "no": 14,
      "warmup": 3,
-     "place": 10,
+     "place": 11,
      "points": "47.02"
     },
     {
@@ -91515,7 +91515,9 @@
      "nation": "ТАТ",
      "time": "15:26",
      "no": 17,
-     "warmup": 3
+     "warmup": 3,
+     "place": 8,
+     "points": "52.38"
     },
     {
      "name": "Мелания Демиденко",
@@ -91539,7 +91541,7 @@
      "time": "15:06",
      "no": 13,
      "warmup": 3,
-     "place": 14,
+     "place": 15,
      "points": "36.32"
     },
     {
@@ -91548,7 +91550,7 @@
      "time": "14:49",
      "no": 11,
      "warmup": 2,
-     "place": 15,
+     "place": 16,
      "points": "35.04"
     },
     {
@@ -91557,7 +91559,7 @@
      "time": "15:01",
      "no": 12,
      "warmup": 3,
-     "place": 9,
+     "place": 10,
      "points": "47.07"
     },
     {
@@ -91652,7 +91654,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Kao Miura — 156.66\n2. Mihhail Selevko — 155.21\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Adam Siao Him Fa — 176.42\n2. Kao Miura — 156.66\n3. Mihhail Selevko — 155.21\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Mihhail Selevko",
@@ -91660,7 +91662,7 @@
      "time": "15:03",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "155.21"
     },
     {
@@ -91669,7 +91671,7 @@
      "time": "15:10",
      "no": 2,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "156.66"
     },
     {
@@ -91677,7 +91679,9 @@
      "nation": "FRA",
      "time": "15:18",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "176.42"
     },
     {
      "name": "Kevin Aymoz",
@@ -91731,12 +91735,18 @@
    "podium": [
     {
      "place": 1,
+     "name": "Adam Siao Him Fa",
+     "nation": "FRA",
+     "points": "176.42"
+    },
+    {
+     "place": 2,
      "name": "Kao Miura",
      "nation": "JPN",
      "points": "156.66"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Mihhail Selevko",
      "nation": "EST",
      "points": "155.21"
@@ -144833,5 +144843,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "b6c0145a8d7fb60d"
+ "rev": "09a408fb580d82cb"
 }
