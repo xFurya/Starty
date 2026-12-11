@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T17:23:27+03:00",
- "checked": "2026-12-11T15:19:11.872538+00:00",
+ "checked": "2026-12-11T15:27:13.736868+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92343,14 +92343,16 @@
     "Valtter Virtanen"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Начало: 18:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Raul Garcia Shibinskiy — 57.55\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Raul Garcia Shibinskiy",
      "nation": "AND",
      "time": "18:21",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "57.55"
     },
     {
      "name": "Tamir Kuperman",
@@ -92443,7 +92445,16 @@
     },
     "basis": null
    },
-   "proto": "isu_edusport-throphy-2026.json"
+   "proto": "isu_edusport-throphy-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Raul Garcia Shibinskiy",
+     "nation": "AND",
+     "points": "57.55"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:men-senior-kp",
@@ -145196,5 +145207,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "f369bd704b81cc8d"
+ "rev": "827dff63640c65ae"
 }
