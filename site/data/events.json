@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T08:48:54+03:00",
- "checked": "2026-12-11T07:10:39.626839+00:00",
+ "generated": "2026-12-11T09:51:47+03:00",
+ "checked": "2026-12-11T09:51:47+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89820,20 +89820,18 @@
     },
     {
      "name": "YouTube ISU",
-     "url": "https://www.youtube.com/@SkatingISU/streams",
-     "note": "Все эфиры канала"
+     "url": "https://www.youtube.com/watch?v=purQwaOH8d8",
+     "segment_verified": true
     }
    ],
    "desc": "Промежуточные итоги:\n1. Debora Anna Cohen / Lukas Vochozka — 88.56\n2. Sofia Jarmoc / Luke Witkowski — 86.94\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
-     "name": "Sofia Jarmoc / Luke Witkowski",
-     "nation": "USA",
-     "time": "09:52",
-     "no": 1,
-     "warmup": 1,
-     "place": 2,
-     "points": "86.94"
+     "name": "Anita Mapelli / Noah Quesada Grau",
+     "nation": "ESP",
+     "time": "10:21",
+     "no": 4,
+     "warmup": 2
     },
     {
      "name": "Debora Anna Cohen / Lukas Vochozka",
@@ -89852,11 +89850,11 @@
      "warmup": 1
     },
     {
-     "name": "Anita Mapelli / Noah Quesada Grau",
-     "nation": "ESP",
-     "time": "10:21",
-     "no": 4,
-     "warmup": 2
+     "name": "Sofia Jarmoc / Luke Witkowski",
+     "nation": "USA",
+     "time": "09:52",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Полина Шешелева / Егор Карнаухов",
@@ -89961,18 +89959,18 @@
      "points": "63.87"
     },
     {
-     "name": "Oleksii Naidenko",
+     "name": "Bohdan Pomohaibo",
      "nation": "UKR",
-     "time": "10:03",
-     "no": 2,
-     "warmup": 1
+     "time": "11:43",
+     "no": 13,
+     "warmup": 3
     },
     {
-     "name": "Mark Lysychenko",
-     "nation": "UKR",
-     "time": "10:10",
-     "no": 3,
-     "warmup": 1
+     "name": "Christopher Konstantinos Manis",
+     "nation": "GRE",
+     "time": "11:13",
+     "no": 11,
+     "warmup": 2
     },
     {
      "name": "Davide Tomas",
@@ -89982,11 +89980,11 @@
      "warmup": 1
     },
     {
-     "name": "Giovanni Avolio",
+     "name": "Edoardo Luigi Profaizer",
      "nation": "ITA",
-     "time": "10:24",
-     "no": 5,
-     "warmup": 1
+     "time": "11:36",
+     "no": 12,
+     "warmup": 3
     },
     {
      "name": "Ege Alacan",
@@ -89996,18 +89994,25 @@
      "warmup": 2
     },
     {
-     "name": "Wei Te Juan",
-     "nation": "TPE",
-     "time": "10:45",
-     "no": 7,
-     "warmup": 2
+     "name": "Giovanni Avolio",
+     "nation": "ITA",
+     "time": "10:24",
+     "no": 5,
+     "warmup": 1
     },
     {
-     "name": "Razvan Cionac",
-     "nation": "ROU",
-     "time": "10:52",
-     "no": 8,
-     "warmup": 2
+     "name": "Jakub Tykal",
+     "nation": "CZE",
+     "time": "12:04",
+     "no": 16,
+     "warmup": 3
+    },
+    {
+     "name": "Mark Lysychenko",
+     "nation": "UKR",
+     "time": "10:10",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Mark Makarenko",
@@ -90024,32 +90029,11 @@
      "warmup": 2
     },
     {
-     "name": "Christopher Konstantinos Manis",
-     "nation": "GRE",
-     "time": "11:13",
-     "no": 11,
-     "warmup": 2
-    },
-    {
-     "name": "Edoardo Luigi Profaizer",
-     "nation": "ITA",
-     "time": "11:36",
-     "no": 12,
-     "warmup": 3
-    },
-    {
-     "name": "Bohdan Pomohaibo",
+     "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "time": "11:43",
-     "no": 13,
-     "warmup": 3
-    },
-    {
-     "name": "Yoanis Apostolu",
-     "nation": "BUL",
-     "time": "11:50",
-     "no": 14,
-     "warmup": 3
+     "time": "10:03",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Oscar Oliver",
@@ -90059,17 +90043,31 @@
      "warmup": 3
     },
     {
-     "name": "Jakub Tykal",
-     "nation": "CZE",
-     "time": "12:04",
-     "no": 16,
-     "warmup": 3
+     "name": "Razvan Cionac",
+     "nation": "ROU",
+     "time": "10:52",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Wei Te Juan",
+     "nation": "TPE",
+     "time": "10:45",
+     "no": 7,
+     "warmup": 2
     },
     {
      "name": "Yehor Kurtsev",
      "nation": "UKR",
      "time": "12:11",
      "no": 17,
+     "warmup": 3
+    },
+    {
+     "name": "Yoanis Apostolu",
+     "nation": "BUL",
+     "time": "11:50",
+     "no": 14,
      "warmup": 3
     }
    ],
@@ -144241,5 +144239,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "c1df563706046340"
+ "rev": "abf71f5d1dc3a155"
 }
