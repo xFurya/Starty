@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T19:31:49+03:00",
- "checked": "2026-12-11T17:26:01.910203+00:00",
+ "checked": "2026-12-11T17:30:02.587157+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92674,7 +92674,7 @@
     "Tara Prasad"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Ana Sofia Beschea — 50.64\n\nНачало: 20:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Ana Sofia Beschea — 50.64\n2. Krista Georgieva — 47.03\n\nНачало: 20:10 МСК",
    "field": [
     {
      "name": "Ana Sofia Beschea",
@@ -92690,7 +92690,9 @@
      "nation": "BUL",
      "time": "20:22",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "47.03"
     },
     {
      "name": "Khrystyna Haliareta",
@@ -92871,6 +92873,12 @@
      "name": "Ana Sofia Beschea",
      "nation": "ROU",
      "points": "50.64"
+    },
+    {
+     "place": 2,
+     "name": "Krista Georgieva",
+     "nation": "BUL",
+     "points": "47.03"
     }
    ],
    "provisional": true
@@ -145391,5 +145399,5 @@
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg",
   "Yan To Chan": "photos/738ba9694b898205.jpg"
  },
- "rev": "774117dea23d2c81"
+ "rev": "bd306e1e519c7ea7"
 }
