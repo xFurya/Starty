@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T18:27:56+03:00",
- "checked": "2026-12-11T16:15:11.236100+00:00",
+ "checked": "2026-12-11T16:19:11.556519+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92131,7 +92131,7 @@
      "nation": "КЛД",
      "no": 1,
      "warmup": 1,
-     "place": 15,
+     "place": 16,
      "points": "35.82",
      "time": "17:27"
     },
@@ -92149,7 +92149,7 @@
      "nation": "РОС",
      "no": 3,
      "warmup": 1,
-     "place": 14,
+     "place": 15,
      "points": "39.20",
      "time": "17:37"
     },
@@ -92194,7 +92194,7 @@
      "nation": "ИВА",
      "no": 8,
      "warmup": 2,
-     "place": 12,
+     "place": 13,
      "points": "54.73",
      "time": "18:10"
     },
@@ -92203,7 +92203,7 @@
      "nation": "ВОЛ",
      "no": 9,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "55.61",
      "time": "18:15"
     },
@@ -92219,7 +92219,9 @@
      "nation": "СПБ",
      "time": "19:20",
      "no": 16,
-     "warmup": 4
+     "warmup": 4,
+     "place": 10,
+     "points": "55.66"
     },
     {
      "name": "Дарья Чернова",
@@ -92243,7 +92245,7 @@
      "time": "18:47",
      "no": 11,
      "warmup": 3,
-     "place": 11,
+     "place": 12,
      "points": "55.08"
     },
     {
@@ -92286,7 +92288,7 @@
      "time": "19:02",
      "no": 14,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "49.57"
     }
    ],
@@ -92413,7 +92415,7 @@
      "time": "18:46",
      "no": 5,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "49.79"
     },
     {
@@ -92422,7 +92424,7 @@
      "time": "18:40",
      "no": 4,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "48.90"
     },
     {
@@ -92431,7 +92433,7 @@
      "time": "19:05",
      "no": 7,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "51.18"
     },
     {
@@ -92439,7 +92441,9 @@
      "nation": "HKG",
      "time": "19:23",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "56.55"
     },
     {
      "name": "Makar Suntsev",
@@ -145248,5 +145252,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "3dabdba95eb2ebd1"
+ "rev": "14a4b038228c73c3"
 }
