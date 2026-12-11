@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T16:15:55+03:00",
- "checked": "2026-12-11T14:43:10.802417+00:00",
+ "generated": "2026-12-11T17:23:27+03:00",
+ "checked": "2026-12-11T17:23:27+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 37,
+     "place": 36,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90577,7 +90577,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 28,
+     "place": 27,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 35,
+     "place": 34,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90595,7 +90595,7 @@
      "nation": "UZB",
      "no": 6,
      "warmup": 2,
-     "place": 34,
+     "place": 33,
      "points": "29.81",
      "time": "13:10"
     },
@@ -90604,7 +90604,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 18,
+     "place": 17,
      "points": "42.81",
      "time": "13:16"
     },
@@ -90631,7 +90631,7 @@
      "nation": "SRB",
      "no": 10,
      "warmup": 2,
-     "place": 16,
+     "place": 15,
      "points": "43.47",
      "time": "13:32"
     },
@@ -90640,7 +90640,7 @@
      "nation": "POL",
      "no": 11,
      "warmup": 3,
-     "place": 21,
+     "place": 20,
      "points": "41.62",
      "time": "13:54"
     },
@@ -90649,7 +90649,7 @@
      "nation": "UKR",
      "no": 12,
      "warmup": 3,
-     "place": 30,
+     "place": 29,
      "points": "35.79",
      "time": "14:00"
     },
@@ -90658,7 +90658,7 @@
      "nation": "GRE",
      "no": 13,
      "warmup": 3,
-     "place": 22,
+     "place": 21,
      "points": "40.82",
      "time": "14:05"
     },
@@ -90667,7 +90667,7 @@
      "nation": "ROU",
      "no": 14,
      "warmup": 3,
-     "place": 33,
+     "place": 32,
      "points": "30.02",
      "time": "14:11"
     },
@@ -90676,7 +90676,7 @@
      "nation": "ITA",
      "no": 15,
      "warmup": 3,
-     "place": 32,
+     "place": 31,
      "points": "33.63",
      "time": "14:16"
     },
@@ -90685,7 +90685,7 @@
      "nation": "ISR",
      "no": 16,
      "warmup": 4,
-     "place": 27,
+     "place": 26,
      "points": "38.86",
      "time": "14:28"
     },
@@ -90730,7 +90730,7 @@
      "nation": "ROU",
      "no": 22,
      "warmup": 5,
-     "place": 36,
+     "place": 35,
      "points": "22.74",
      "time": "15:33"
     },
@@ -90739,7 +90739,7 @@
      "nation": "ROU",
      "no": 23,
      "warmup": 5,
-     "place": 23,
+     "place": 22,
      "points": "40.50",
      "time": "15:38"
     },
@@ -90748,7 +90748,7 @@
      "nation": "FRA",
      "no": 24,
      "warmup": 5,
-     "place": 25,
+     "place": 24,
      "points": "39.86",
      "time": "15:44"
     },
@@ -90757,7 +90757,7 @@
      "nation": "UKR",
      "no": 25,
      "warmup": 5,
-     "place": 31,
+     "place": 30,
      "points": "34.29",
      "time": "15:49"
     },
@@ -90784,18 +90784,90 @@
      "nation": "ITA",
      "no": 28,
      "warmup": 6,
-     "place": 17,
+     "place": 16,
      "points": "43.19",
      "time": "16:12"
     },
     {
+     "name": "Lilou Remeysen",
+     "nation": "BEL",
+     "no": 29,
+     "warmup": 6,
+     "place": 1,
+     "points": "60.63",
+     "time": "16:18"
+    },
+    {
+     "name": "Yan To Chan",
+     "nation": "HKG",
+     "no": 30,
+     "warmup": 6,
+     "place": 28,
+     "points": "36.78",
+     "time": "16:23"
+    },
+    {
+     "name": "Lia Lyubenova",
+     "nation": "BUL",
+     "no": 31,
+     "warmup": 6,
+     "place": 7,
+     "points": "55.12",
+     "time": "16:29"
+    },
+    {
+     "name": "Jazlynn Höppener",
+     "nation": "NED",
+     "no": 32,
+     "warmup": 30,
+     "place": 19,
+     "points": "41.74",
+     "time": "16:51"
+    },
+    {
+     "name": "Cen Si Lai",
+     "nation": "TPE",
+     "no": 33,
+     "warmup": 30,
+     "place": 11,
+     "points": "47.07",
+     "time": "16:56"
+    },
+    {
+     "name": "Gulia Todeschini",
+     "nation": "ITA",
+     "no": 34,
+     "warmup": 30,
+     "place": 25,
+     "points": "39.15",
+     "time": "17:02"
+    },
+    {
+     "name": "Clara Toniolo",
+     "nation": "SWE",
+     "no": 35,
+     "warmup": 30,
+     "place": 23,
+     "points": "40.35",
+     "time": "17:07"
+    },
+    {
+     "name": "Sofia Gaddo",
+     "nation": "ITA",
+     "no": 36,
+     "warmup": 30,
+     "place": 18,
+     "points": "42.46",
+     "time": "17:13"
+    },
+    {
      "name": "Adria Liliac",
      "nation": "ROU",
-     "time": "17:18",
      "no": 37,
-     "warmup": 7,
-     "place": 15,
-     "points": "43.75"
+     "warmup": 30,
+     "place": 14,
+     "points": "43.75",
+     "time": "17:18"
     },
     {
      "name": "Anna Caselli",
@@ -90803,24 +90875,6 @@
      "time": "17:47",
      "no": 41,
      "warmup": 8
-    },
-    {
-     "name": "Cen Si Lai",
-     "nation": "TPE",
-     "time": "16:56",
-     "no": 33,
-     "warmup": 7,
-     "place": 11,
-     "points": "47.07"
-    },
-    {
-     "name": "Clara Toniolo",
-     "nation": "SWE",
-     "time": "17:07",
-     "no": 35,
-     "warmup": 7,
-     "place": 24,
-     "points": "40.35"
     },
     {
      "name": "Ekaterina Balaganskaia",
@@ -90844,24 +90898,6 @@
      "warmup": 8
     },
     {
-     "name": "Gulia Todeschini",
-     "nation": "ITA",
-     "time": "17:02",
-     "no": 34,
-     "warmup": 7,
-     "place": 26,
-     "points": "39.15"
-    },
-    {
-     "name": "Jazlynn Höppener",
-     "nation": "NED",
-     "time": "16:51",
-     "no": 32,
-     "warmup": 7,
-     "place": 20,
-     "points": "41.74"
-    },
-    {
      "name": "Lea Marie Castlunger",
      "nation": "ITA",
      "time": "17:30",
@@ -90871,47 +90907,11 @@
      "points": "46.44"
     },
     {
-     "name": "Lia Lyubenova",
-     "nation": "BUL",
-     "time": "16:29",
-     "no": 31,
-     "warmup": 6,
-     "place": 7,
-     "points": "55.12"
-    },
-    {
-     "name": "Lilou Remeysen",
-     "nation": "BEL",
-     "time": "16:18",
-     "no": 29,
-     "warmup": 6,
-     "place": 1,
-     "points": "60.63"
-    },
-    {
      "name": "Natalia Runcanu",
      "nation": "ROU",
      "time": "17:36",
      "no": 39,
      "warmup": 8
-    },
-    {
-     "name": "Sofia Gaddo",
-     "nation": "ITA",
-     "time": "17:13",
-     "no": 36,
-     "warmup": 7,
-     "place": 19,
-     "points": "42.46"
-    },
-    {
-     "name": "Yan To Chan",
-     "nation": "HKG",
-     "time": "16:23",
-     "no": 30,
-     "warmup": 6,
-     "place": 29,
-     "points": "36.78"
     }
    ],
    "absences": {
@@ -90926,25 +90926,34 @@
     "cat": null,
     "first": null,
     "names": {
+     "Lilou REMEYSEN": "Lilou Remeysen",
      "Veronika LUCKO": "Veronika Lucko",
      "Elina GOIDINA": "Elina Goidina",
      "Julia VAHA-RUOHOLA": "Julia Vaha-ruohola",
      "Ketevan MAKHARADZE": "Ketevan Makharadze",
      "Angel DELEVAQUE": "Angel Delevaque",
+     "Lia LYUBENOVA": "Lia Lyubenova",
      "Rebecca LO CASCIO": "Rebecca Lo Cascio",
      "Lucca DIJKHUIZEN": "Lucca Dijkhuizen",
      "Lelle Agota MOLNAR": "Lelle Agota Molnar",
+     "Cen Si LAI": "Cen Si Lai",
      "Leyli AKHUNDOVA": "Leyli Akhundova",
      "Giulia OTTONELLI": "Giulia Ottonelli",
+     "Adria LILIAC": "Adria Liliac",
      "Nadja SAVIC": "Nadja Savic",
      "Martina LUCCHI": "Martina Lucchi",
      "Oliviia ZHEREBKO": "Oliviia Zherebko",
+     "Sofia GADDO": "Sofia Gaddo",
+     "Jazlynn HÖPPENER": "Jazlynn Höppener",
      "Aleksandra JANIKOWSKA": "Aleksandra Janikowska",
      "Sofia LAMPRINOU": "Sofia Lamprinou",
      "Andreea Cristiana Maria LAZAR": "Andreea Cristiana Maria Lazar",
+     "Clara TONIOLO": "Clara Toniolo",
      "Anne-Sophie HEURTEBIS": "Anne-Sophie Heurtebis",
+     "Gulia TODESCHINI": "Gulia Todeschini",
      "Nikol KUPERMAN": "Nikol Kuperman",
      "Dot BERVOETS": "Dot Bervoets",
+     "Yan To CHAN": "Yan To Chan",
      "Maiia BOHDAN": "Maiia Bohdan",
      "Oleksandra DELIAMURE": "Oleksandra Deliamure",
      "Ilenia BOSCHETTI": "Ilenia Boschetti",
@@ -90953,15 +90962,6 @@
      "Iris Victoria CIUREZU": "Iris Victoria Ciurezu",
      "Mara NICOLAU": "Mara Nicolau",
      "Daria Maria COCAN": "Daria Maria Cocan",
-     "Lilou REMEYSEN": "Lilou Remeysen",
-     "Yan To CHAN": "Yan To Chan",
-     "Lia LYUBENOVA": "Lia Lyubenova",
-     "Jazlynn HÖPPENER": "Jazlynn Höppener",
-     "Cen Si LAI": "Cen Si Lai",
-     "Gulia TODESCHINI": "Gulia Todeschini",
-     "Clara TONIOLO": "Clara Toniolo",
-     "Sofia GADDO": "Sofia Gaddo",
-     "Adria LILIAC": "Adria Liliac",
      "Lea Marie CASTLUNGER": "Lea Marie Castlunger",
      "Natalia RUNCANU": "Natalia Runcanu",
      "Eva Maria POPESCU": "Eva Maria Popescu",
@@ -91314,7 +91314,7 @@
    "seg": "КП",
    "title": "Мордовские узоры — девушки КП",
    "start": "2026-12-11T13:45:00+03:00",
-   "end": "2026-12-11T17:02:00+03:00",
+   "end": "2026-12-11T17:50:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -91579,58 +91579,58 @@
      "time": "16:18"
     },
     {
+     "name": "Вероника Шиленкова",
+     "nation": "МРД",
+     "no": 24,
+     "warmup": 5,
+     "place": 5,
+     "points": "60.93",
+     "time": "16:30"
+    },
+    {
      "name": "Августина Устинова",
      "nation": "ТУЛ",
-     "time": "16:35",
      "no": 25,
      "warmup": 5,
      "place": 15,
-     "points": "50.57"
+     "points": "50.57",
+     "time": "16:35"
     },
     {
      "name": "Александра Одинцова",
      "nation": "МРД",
-     "time": "16:40",
      "no": 26,
      "warmup": 5,
      "place": 7,
-     "points": "59.16"
-    },
-    {
-     "name": "Вероника Кравченко",
-     "nation": "МРД",
-     "time": "16:50",
-     "no": 28,
-     "warmup": 5,
-     "place": 22,
-     "points": "45.14"
-    },
-    {
-     "name": "Вероника Шиленкова",
-     "nation": "МРД",
-     "time": "16:30",
-     "no": 24,
-     "warmup": 5,
-     "place": 5,
-     "points": "60.93"
+     "points": "59.16",
+     "time": "16:40"
     },
     {
      "name": "Милана Гагарина",
      "nation": "ИВА",
-     "time": "16:45",
      "no": 27,
      "warmup": 5,
      "place": 24,
-     "points": "44.56"
+     "points": "44.56",
+     "time": "16:45"
+    },
+    {
+     "name": "Вероника Кравченко",
+     "nation": "МРД",
+     "no": 28,
+     "warmup": 5,
+     "place": 22,
+     "points": "45.14",
+     "time": "16:50"
     },
     {
      "name": "Яна Казеннова",
      "nation": "ПРИ",
-     "time": "16:55",
      "no": 29,
      "warmup": 5,
      "place": 25,
-     "points": "42.89"
+     "points": "42.89",
+     "time": "16:55"
     }
    ],
    "absences": {
@@ -91648,7 +91648,9 @@
      "Арина ОРЕХОВСКАЯ": "Арина Ореховская",
      "Ирина ГАРАЩУК": "Ирина Гаращук",
      "Варвара ГАРИБЯН": "Варвара Гарибян",
+     "Вероника ШИЛЕНКОВА": "Вероника Шиленкова",
      "Варвара КОНДРАТЬЕВА": "Варвара Кондратьева",
+     "Александра ОДИНЦОВА": "Александра Одинцова",
      "Ульяна ЛУКЬЯНОВА": "Ульяна Лукьянова",
      "Анисия ЕФИМОВА": "Анисия Ефимова",
      "Ксения ДЕНИСОВА": "Ксения Денисова",
@@ -91656,22 +91658,20 @@
      "Ульяна ГОЛУБЕВА": "Ульяна Голубева",
      "Дарья КОБИЦКАЯ": "Дарья Кобицкая",
      "Амалия КУСТОВА": "Амалия Кустова",
+     "Августина УСТИНОВА": "Августина Устинова",
      "Дарья БАЛЯСНИКОВА": "Дарья Балясникова",
      "Владислава ПРОКОФЬЕВА": "Владислава Прокофьева",
      "Дарья АВТОМОНОВА": "Дарья Автомонова",
      "София ХАСАНОВА": "София Хасанова",
      "Екатерина ЦЕПЕЛЕВА": "Екатерина Цепелева",
      "Анастасия ДОКУЧАЕВА": "Анастасия Докучаева",
+     "Вероника КРАВЧЕНКО": "Вероника Кравченко",
      "Вера КОЗВОНИНА": "Вера Козвонина",
+     "Милана ГАГАРИНА": "Милана Гагарина",
+     "Яна КАЗЕННОВА": "Яна Казеннова",
      "Анастасия РОМАНОВА": "Анастасия Романова",
      "Мия ЗИМИНА": "Мия Зимина",
-     "Олеся ПЕРМЯКОВА": "Олеся Пермякова",
-     "Вероника ШИЛЕНКОВА": "Вероника Шиленкова",
-     "Августина УСТИНОВА": "Августина Устинова",
-     "Александра ОДИНЦОВА": "Александра Одинцова",
-     "Милана ГАГАРИНА": "Милана Гагарина",
-     "Вероника КРАВЧЕНКО": "Вероника Кравченко",
-     "Яна КАЗЕННОВА": "Яна Казеннова"
+     "Олеся ПЕРМЯКОВА": "Олеся Пермякова"
     },
     "basis": "judges"
    },
@@ -91845,19 +91845,19 @@
    },
    "facts": [
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "Четверной аксель",
-     "kind": "element"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "Секвенция 4Lz+3A+3A",
-     "kind": "element"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "6 четверных в программе: 4F, 4A, 4T, 4Lz, 4Lz, 4S",
-     "kind": "element"
+     "who": "Ilia Malinin"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -91871,7 +91871,7 @@
    "seg": "ПТ",
    "title": "Финал Гран-при — танцы ПТ",
    "start": "2026-12-11T16:10:00+03:00",
-   "end": "2026-12-11T17:10:00+03:00",
+   "end": "2026-12-11T17:05:00+03:00",
    "venue": "Chongqing, China",
    "intl": true,
    "broadcast": [
@@ -91899,96 +91899,6 @@
      "segment_verified": true
     }
    ],
-   "desc": "Итог:\n1. Laurence Fournier Beaudry / Guillaume Cizeron — 130.23\n2. Emilea Zingas / Vadym Kolesnik — 121.25\n3. Lilah Fear / Lewis Gibson — 116.87\n\nИтог турнира:\n1. Laurence Fournier Beaudry / Guillaume Cizeron — 215.69\n2. Emilea Zingas / Vadym Kolesnik — 205.77\n3. Christina Carreira / Anthony Ponomarenko — 197.18\n\nПримечательное:\n• Laurence Fournier Beaudry / Guillaume Cizeron — Лучшая в мире оценка сезона за ПТ: 130.23\n• Laurence Fournier Beaudry / Guillaume Cizeron — Лучшая в мире сумма сезона: 215.69\n• Laurence Fournier Beaudry / Guillaume Cizeron — Отрыв от второго места — 9.92 балла\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
-   "field": [
-    {
-     "name": "Christina Carreira / Anthony Ponomarenko",
-     "nation": "USA",
-     "time": "16:46",
-     "no": 4,
-     "warmup": 2,
-     "place": 4,
-     "points": "116.68",
-     "final": 3
-    },
-    {
-     "name": "Diana Davis / Gleb Smolkin",
-     "nation": "GEO",
-     "time": "16:24",
-     "no": 2,
-     "warmup": 1,
-     "place": 5,
-     "points": "116.31",
-     "final": 5
-    },
-    {
-     "name": "Emilea Zingas / Vadym Kolesnik",
-     "nation": "USA",
-     "time": "16:54",
-     "no": 5,
-     "warmup": 2,
-     "place": 2,
-     "points": "121.25",
-     "final": 2
-    },
-    {
-     "name": "Evgeniia Lopareva / Geoffrey Brissaud",
-     "nation": "FRA",
-     "time": "16:16",
-     "no": 1,
-     "warmup": 1,
-     "place": 6,
-     "points": "110.83",
-     "final": 6
-    },
-    {
-     "name": "Laurence Fournier Beaudry / Guillaume Cizeron",
-     "nation": "FRA",
-     "time": "17:02",
-     "no": 6,
-     "warmup": 2,
-     "place": 1,
-     "points": "130.23",
-     "final": 1
-    },
-    {
-     "name": "Lilah Fear / Lewis Gibson",
-     "nation": "GBR",
-     "time": "16:32",
-     "no": 3,
-     "warmup": 1,
-     "place": 3,
-     "points": "116.87",
-     "final": 4
-    }
-   ],
-   "live": {
-    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
-    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG008.htm",
-    "cat": "https://results.isu.org/results/season2627/gpf2026/CAT004RS.htm",
-    "first": "https://results.isu.org/results/season2627/gpf2026/SEG007.htm",
-    "names": {
-     "Evgeniia LOPAREVA / Geoffrey BRISSAUD": "Evgeniia Lopareva / Geoffrey Brissaud",
-     "Diana DAVIS / Gleb SMOLKIN": "Diana Davis / Gleb Smolkin",
-     "Lilah FEAR / Lewis GIBSON": "Lilah Fear / Lewis Gibson",
-     "Christina CARREIRA / Anthony PONOMARENKO": "Christina Carreira / Anthony Ponomarenko",
-     "Emilea ZINGAS / Vadym KOLESNIK": "Emilea Zingas / Vadym Kolesnik",
-     "Laurence FOURNIER BEAUDRY / Guillaume CIZERON": "Laurence Fournier Beaudry / Guillaume Cizeron"
-    },
-    "basis": "judges",
-    "record_marks": {
-     "world": 138.41,
-     "personal": {
-      "Laurence Fournier Beaudry / Guillaume Cizeron": 138.07,
-      "Lilah Fear / Lewis Gibson": 130.26,
-      "Emilea Zingas / Vadym Kolesnik": 124.99,
-      "Evgeniia Lopareva / Geoffrey Brissaud": 124.01,
-      "Diana Davis / Gleb Smolkin": 123.44,
-      "Christina Carreira / Anthony Ponomarenko": 123.37
-     }
-    }
-   },
-   "proto": "isu_isu-grand-prix-final-2026.json",
    "podium": [
     {
      "place": 1,
@@ -92007,23 +91917,6 @@
      "name": "Lilah Fear / Lewis Gibson",
      "nation": "GBR",
      "points": "116.87"
-    }
-   ],
-   "facts": [
-    {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
-     "text": "Лучшая в мире оценка сезона за ПТ: 130.23",
-     "kind": "score"
-    },
-    {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
-     "text": "Лучшая в мире сумма сезона: 215.69",
-     "kind": "score"
-    },
-    {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
-     "text": "Отрыв от второго места — 9.92 балла",
-     "kind": "place"
     }
    ],
    "total": [
@@ -92045,7 +91938,119 @@
      "nation": "USA",
      "points": "197.18"
     }
-   ]
+   ],
+   "desc": "Итог:\n1. Laurence Fournier Beaudry / Guillaume Cizeron — 130.23\n2. Emilea Zingas / Vadym Kolesnik — 121.25\n3. Lilah Fear / Lewis Gibson — 116.87\n\nИтог турнира:\n1. Laurence Fournier Beaudry / Guillaume Cizeron — 215.69\n2. Emilea Zingas / Vadym Kolesnik — 205.77\n3. Christina Carreira / Anthony Ponomarenko — 197.18\n\nПримечательное:\n• Laurence Fournier Beaudry / Guillaume Cizeron — Все судьи — +5 за ChAJ1\n• Laurence Fournier Beaudry / Guillaume Cizeron — Лучшая в мире оценка сезона за ПТ: 130.23\n• Laurence Fournier Beaudry / Guillaume Cizeron — Лучшая в мире сумма сезона: 215.69\n• Laurence Fournier Beaudry / Guillaume Cizeron — Отрыв от второго места — 9.92 балла\n\nНачало: 16:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "field": [
+    {
+     "name": "Evgeniia Lopareva / Geoffrey Brissaud",
+     "nation": "FRA",
+     "no": 1,
+     "warmup": 1,
+     "place": 6,
+     "points": "110.83",
+     "final": 6,
+     "time": "16:16"
+    },
+    {
+     "name": "Diana Davis / Gleb Smolkin",
+     "nation": "GEO",
+     "no": 2,
+     "warmup": 1,
+     "place": 5,
+     "points": "116.31",
+     "final": 5,
+     "time": "16:24"
+    },
+    {
+     "name": "Lilah Fear / Lewis Gibson",
+     "nation": "GBR",
+     "no": 3,
+     "warmup": 1,
+     "place": 3,
+     "points": "116.87",
+     "final": 4,
+     "time": "16:32"
+    },
+    {
+     "name": "Christina Carreira / Anthony Ponomarenko",
+     "nation": "USA",
+     "no": 4,
+     "warmup": 2,
+     "place": 4,
+     "points": "116.68",
+     "final": 3,
+     "time": "16:46"
+    },
+    {
+     "name": "Emilea Zingas / Vadym Kolesnik",
+     "nation": "USA",
+     "no": 5,
+     "warmup": 2,
+     "place": 2,
+     "points": "121.25",
+     "final": 2,
+     "time": "16:54"
+    },
+    {
+     "name": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "nation": "FRA",
+     "no": 6,
+     "warmup": 2,
+     "place": 1,
+     "points": "130.23",
+     "final": 1,
+     "time": "17:02"
+    }
+   ],
+   "live": {
+    "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
+    "seg": "https://results.isu.org/results/season2627/gpf2026/SEG008.htm",
+    "cat": "https://results.isu.org/results/season2627/gpf2026/CAT004RS.htm",
+    "first": "https://results.isu.org/results/season2627/gpf2026/SEG007.htm",
+    "names": {
+     "Laurence FOURNIER BEAUDRY / Guillaume CIZERON": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "Emilea ZINGAS / Vadym KOLESNIK": "Emilea Zingas / Vadym Kolesnik",
+     "Lilah FEAR / Lewis GIBSON": "Lilah Fear / Lewis Gibson",
+     "Christina CARREIRA / Anthony PONOMARENKO": "Christina Carreira / Anthony Ponomarenko",
+     "Diana DAVIS / Gleb SMOLKIN": "Diana Davis / Gleb Smolkin",
+     "Evgeniia LOPAREVA / Geoffrey BRISSAUD": "Evgeniia Lopareva / Geoffrey Brissaud"
+    },
+    "basis": "judges",
+    "record_marks": {
+     "world": 138.41,
+     "personal": {
+      "Laurence Fournier Beaudry / Guillaume Cizeron": 138.07,
+      "Lilah Fear / Lewis Gibson": 130.26,
+      "Emilea Zingas / Vadym Kolesnik": 124.99,
+      "Evgeniia Lopareva / Geoffrey Brissaud": 124.01,
+      "Diana Davis / Gleb Smolkin": 123.44,
+      "Christina Carreira / Anthony Ponomarenko": 123.37
+     }
+    }
+   },
+   "facts": [
+    {
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "text": "Все судьи — +5 за ChAJ1",
+     "kind": "element"
+    },
+    {
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "text": "Лучшая в мире оценка сезона за ПТ: 130.23",
+     "kind": "score"
+    },
+    {
+     "kind": "score",
+     "text": "Лучшая в мире сумма сезона: 215.69",
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
+    },
+    {
+     "kind": "place",
+     "text": "Отрыв от второго места — 9.92 балла",
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
+    }
+   ],
+   "proto": "isu_isu-grand-prix-final-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:women-senior-kp",
@@ -93999,7 +94004,7 @@
    "seg": "ПП",
    "title": "Мордовские узоры — девушки ПП",
    "start": "2026-12-13T10:00:00+03:00",
-   "end": "2026-12-13T14:45:00+03:00",
+   "end": "2026-12-13T13:35:00+03:00",
    "venue": "Саранск",
    "intl": false,
    "broadcast": [
@@ -94016,7 +94021,6 @@
     "Арина Ореховская",
     "Варвара Гарибян",
     "Варвара Кондратьева",
-    "Василиса Курлова",
     "Вера Козвонина",
     "Вероника Кравченко",
     "Вероника Шиленкова",
@@ -94047,120 +94051,200 @@
    "desc": "Начало: 10:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
-     "name": "Августина Устинова",
-     "nation": "ТУЛ"
-    },
-    {
-     "name": "Александра Одинцова",
-     "nation": "МРД"
-    },
-    {
-     "name": "Амалия Кустова",
-     "nation": "КАР"
-    },
-    {
-     "name": "Анастасия Докучаева",
-     "nation": "ЧЕЛ"
-    },
-    {
-     "name": "Анастасия Романова",
-     "nation": "КОС"
-    },
-    {
-     "name": "Анисия Ефимова",
-     "nation": "КЛЖ"
-    },
-    {
-     "name": "Арина Ореховская",
-     "nation": "ОРЕ"
-    },
-    {
-     "name": "Варвара Гарибян",
-     "nation": "НВГ"
-    },
-    {
-     "name": "Варвара Кондратьева",
-     "nation": "СПБ"
-    },
-    {
-     "name": "Василиса Курлова",
-     "nation": "САМ"
-    },
-    {
-     "name": "Вера Козвонина",
-     "nation": "КУР"
-    },
-    {
-     "name": "Вероника Кравченко",
-     "nation": "МРД"
-    },
-    {
-     "name": "Вероника Шиленкова",
-     "nation": "МРД"
-    },
-    {
-     "name": "Владислава Прокофьева",
-     "nation": "ТЮМ"
-    },
-    {
-     "name": "Дарья Автомонова",
-     "nation": "ХМА"
-    },
-    {
-     "name": "Дарья Балясникова",
-     "nation": "МАР"
-    },
-    {
-     "name": "Дарья Кобицкая",
-     "nation": "МРД"
-    },
-    {
-     "name": "Екатерина Цепелева",
-     "nation": "ВОЛ"
-    },
-    {
-     "name": "Ирина Гаращук",
-     "nation": "МРД"
-    },
-    {
-     "name": "Ксения Денисова",
-     "nation": "ВЛГ"
-    },
-    {
-     "name": "Маргарита Игонова",
-     "nation": "ТАТ"
-    },
-    {
-     "name": "Мелания Демиденко",
-     "nation": "НСО"
-    },
-    {
-     "name": "Милана Гагарина",
-     "nation": "ИВА"
+     "name": "Олеся Пермякова",
+     "nation": "МРД",
+     "time": "10:07",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Мия Зимина",
-     "nation": "КЛД"
+     "nation": "КЛД",
+     "time": "10:13",
+     "no": 2,
+     "warmup": 1
     },
     {
-     "name": "Олеся Пермякова",
-     "nation": "МРД"
-    },
-    {
-     "name": "София Хасанова",
-     "nation": "БАШ"
-    },
-    {
-     "name": "Ульяна Голубева",
-     "nation": "КРК"
-    },
-    {
-     "name": "Ульяна Лукьянова",
-     "nation": "СТА"
+     "name": "Анастасия Романова",
+     "nation": "КОС",
+     "time": "10:19",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Яна Казеннова",
-     "nation": "ПРИ"
+     "nation": "ПРИ",
+     "time": "10:24",
+     "no": 4,
+     "warmup": 1
+    },
+    {
+     "name": "Милана Гагарина",
+     "nation": "ИВА",
+     "time": "10:30",
+     "no": 5,
+     "warmup": 1
+    },
+    {
+     "name": "Вера Козвонина",
+     "nation": "КУР",
+     "time": "10:43",
+     "no": 6,
+     "warmup": 2
+    },
+    {
+     "name": "Вероника Кравченко",
+     "nation": "МРД",
+     "time": "10:49",
+     "no": 7,
+     "warmup": 2
+    },
+    {
+     "name": "Анастасия Докучаева",
+     "nation": "ЧЕЛ",
+     "time": "10:55",
+     "no": 8,
+     "warmup": 2
+    },
+    {
+     "name": "Екатерина Цепелева",
+     "nation": "ВОЛ",
+     "time": "11:01",
+     "no": 9,
+     "warmup": 2
+    },
+    {
+     "name": "София Хасанова",
+     "nation": "БАШ",
+     "time": "11:06",
+     "no": 10,
+     "warmup": 2
+    },
+    {
+     "name": "Дарья Автомонова",
+     "nation": "ХМА",
+     "time": "11:20",
+     "no": 11,
+     "warmup": 3
+    },
+    {
+     "name": "Владислава Прокофьева",
+     "nation": "ТЮМ",
+     "time": "11:25",
+     "no": 12,
+     "warmup": 3
+    },
+    {
+     "name": "Дарья Балясникова",
+     "nation": "МАР",
+     "time": "11:31",
+     "no": 13,
+     "warmup": 3
+    },
+    {
+     "name": "Августина Устинова",
+     "nation": "ТУЛ",
+     "time": "11:37",
+     "no": 14,
+     "warmup": 3
+    },
+    {
+     "name": "Амалия Кустова",
+     "nation": "КАР",
+     "time": "11:43",
+     "no": 15,
+     "warmup": 3
+    },
+    {
+     "name": "Дарья Кобицкая",
+     "nation": "МРД",
+     "time": "11:48",
+     "no": 16,
+     "warmup": 3
+    },
+    {
+     "name": "Ульяна Голубева",
+     "nation": "КРК",
+     "time": "12:17",
+     "no": 17,
+     "warmup": 4
+    },
+    {
+     "name": "Маргарита Игонова",
+     "nation": "ТАТ",
+     "time": "12:22",
+     "no": 18,
+     "warmup": 4
+    },
+    {
+     "name": "Ксения Денисова",
+     "nation": "ВЛГ",
+     "time": "12:28",
+     "no": 19,
+     "warmup": 4
+    },
+    {
+     "name": "Анисия Ефимова",
+     "nation": "КЛЖ",
+     "time": "12:34",
+     "no": 20,
+     "warmup": 4
+    },
+    {
+     "name": "Ульяна Лукьянова",
+     "nation": "СТА",
+     "time": "12:40",
+     "no": 21,
+     "warmup": 4
+    },
+    {
+     "name": "Александра Одинцова",
+     "nation": "МРД",
+     "time": "12:45",
+     "no": 22,
+     "warmup": 4
+    },
+    {
+     "name": "Варвара Кондратьева",
+     "nation": "СПБ",
+     "time": "12:59",
+     "no": 23,
+     "warmup": 5
+    },
+    {
+     "name": "Вероника Шиленкова",
+     "nation": "МРД",
+     "time": "13:04",
+     "no": 24,
+     "warmup": 5
+    },
+    {
+     "name": "Варвара Гарибян",
+     "nation": "НВГ",
+     "time": "13:10",
+     "no": 25,
+     "warmup": 5
+    },
+    {
+     "name": "Ирина Гаращук",
+     "nation": "МРД",
+     "time": "13:16",
+     "no": 26,
+     "warmup": 5
+    },
+    {
+     "name": "Арина Ореховская",
+     "nation": "ОРЕ",
+     "time": "13:22",
+     "no": 27,
+     "warmup": 5
+    },
+    {
+     "name": "Мелания Демиденко",
+     "nation": "НСО",
+     "time": "13:27",
+     "no": 28,
+     "warmup": 5
     }
    ],
    "live": {
@@ -94169,35 +94253,34 @@
     "cat": "https://fsrussia.ru/results/2627/mordovian_ornament2026/CAT004RS.htm",
     "first": "https://fsrussia.ru/results/2627/mordovian_ornament2026/SEG007.htm",
     "names": {
-     "Дарья АВТОМОНОВА": "Дарья Автомонова",
-     "Дарья БАЛЯСНИКОВА": "Дарья Балясникова",
-     "Милана ГАГАРИНА": "Милана Гагарина",
-     "Ирина ГАРАЩУК": "Ирина Гаращук",
-     "Варвара ГАРИБЯН": "Варвара Гарибян",
-     "Ульяна ГОЛУБЕВА": "Ульяна Голубева",
-     "Мелания ДЕМИДЕНКО": "Мелания Демиденко",
-     "Ксения ДЕНИСОВА": "Ксения Денисова",
-     "Анастасия ДОКУЧАЕВА": "Анастасия Докучаева",
-     "Анисия ЕФИМОВА": "Анисия Ефимова",
+     "Олеся ПЕРМЯКОВА": "Олеся Пермякова",
      "Мия ЗИМИНА": "Мия Зимина",
-     "Маргарита ИГОНОВА": "Маргарита Игонова",
+     "Анастасия РОМАНОВА": "Анастасия Романова",
      "Яна КАЗЕННОВА": "Яна Казеннова",
-     "Дарья КОБИЦКАЯ": "Дарья Кобицкая",
+     "Милана ГАГАРИНА": "Милана Гагарина",
      "Вера КОЗВОНИНА": "Вера Козвонина",
-     "Варвара КОНДРАТЬЕВА": "Варвара Кондратьева",
      "Вероника КРАВЧЕНКО": "Вероника Кравченко",
-     "Василиса КУРЛОВА": "Василиса Курлова",
+     "Анастасия ДОКУЧАЕВА": "Анастасия Докучаева",
+     "Екатерина ЦЕПЕЛЕВА": "Екатерина Цепелева",
+     "София ХАСАНОВА": "София Хасанова",
+     "Дарья АВТОМОНОВА": "Дарья Автомонова",
+     "Владислава ПРОКОФЬЕВА": "Владислава Прокофьева",
+     "Дарья БАЛЯСНИКОВА": "Дарья Балясникова",
+     "Августина УСТИНОВА": "Августина Устинова",
      "Амалия КУСТОВА": "Амалия Кустова",
+     "Дарья КОБИЦКАЯ": "Дарья Кобицкая",
+     "Ульяна ГОЛУБЕВА": "Ульяна Голубева",
+     "Маргарита ИГОНОВА": "Маргарита Игонова",
+     "Ксения ДЕНИСОВА": "Ксения Денисова",
+     "Анисия ЕФИМОВА": "Анисия Ефимова",
      "Ульяна ЛУКЬЯНОВА": "Ульяна Лукьянова",
      "Александра ОДИНЦОВА": "Александра Одинцова",
+     "Варвара КОНДРАТЬЕВА": "Варвара Кондратьева",
+     "Вероника ШИЛЕНКОВА": "Вероника Шиленкова",
+     "Варвара ГАРИБЯН": "Варвара Гарибян",
+     "Ирина ГАРАЩУК": "Ирина Гаращук",
      "Арина ОРЕХОВСКАЯ": "Арина Ореховская",
-     "Олеся ПЕРМЯКОВА": "Олеся Пермякова",
-     "Владислава ПРОКОФЬЕВА": "Владислава Прокофьева",
-     "Анастасия РОМАНОВА": "Анастасия Романова",
-     "Августина УСТИНОВА": "Августина Устинова",
-     "София ХАСАНОВА": "София Хасанова",
-     "Екатерина ЦЕПЕЛЕВА": "Екатерина Цепелева",
-     "Вероника ШИЛЕНКОВА": "Вероника Шиленкова"
+     "Мелания ДЕМИДЕНКО": "Мелания Демиденко"
     },
     "basis": null
    },
@@ -113079,7 +113162,8 @@
   {
    "n": "Вероника Кравченко",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "feac4f83fa87"
   },
   {
    "n": "Вероника Меренкова",
@@ -113573,7 +113657,8 @@
   {
    "n": "Дарья Кобицкая",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "328bee6cc0d6"
   },
   {
    "n": "Дарья Кузнецова",
@@ -114070,7 +114155,8 @@
   {
    "n": "Екатерина Цепелева",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "6315f7adba93"
   },
   {
    "n": "Екатерина Ципухина",
@@ -114836,7 +114922,8 @@
   {
    "n": "Ксения Денисова",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "5611fc2271d9"
   },
   {
    "n": "Ксения Кислова",
@@ -115478,7 +115565,8 @@
   {
    "n": "Милана Гагарина",
    "c": "RUS",
-   "k": "W"
+   "k": "W",
+   "p": "17610aa4b5de"
   },
   {
    "n": "Милана Горицкова",
@@ -145082,5 +145170,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "aec6c7d0c717bdbe"
+ "rev": "02f248ee242d8ef1"
 }
