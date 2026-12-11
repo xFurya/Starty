@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T14:07:16+03:00",
- "checked": "2026-12-11T11:34:40.315330+00:00",
+ "checked": "2026-12-11T11:38:41.188445+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91403,7 +91403,7 @@
      "time": "14:29",
      "no": 7,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "46.48"
     },
     {
@@ -91448,7 +91448,9 @@
      "nation": "ТЮМ",
      "time": "14:34",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 7,
+     "points": "50.35"
     },
     {
      "name": "Дарья Автомонова",
@@ -144790,5 +144792,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "82ad6eeaed0d73e0"
+ "rev": "c7e7263fe10711bb"
 }
