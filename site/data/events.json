@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T19:31:49+03:00",
- "checked": "2026-12-11T17:50:02.663772+00:00",
+ "checked": "2026-12-11T17:54:02.045111+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92573,7 +92573,7 @@
      "time": "20:34",
      "no": 4,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "55.08"
     },
     {
@@ -92599,7 +92599,9 @@
      "nation": "РОС",
      "time": "20:49",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "59.86"
     }
    ],
    "live": {
@@ -92680,7 +92682,7 @@
     "Tara Prasad"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Промежуточные итоги:\n1. Ana Sofia Beschea — 50.64\n2. Khrystyna Haliareta — 47.82\n3. Krista Georgieva — 47.03\n\nНачало: 20:10 МСК",
+   "desc": "Промежуточные итоги:\n1. Julia van Dijk — 53.30\n2. Ana Sofia Beschea — 50.64\n3. Khrystyna Haliareta — 47.82\n\nНачало: 20:10 МСК",
    "field": [
     {
      "name": "Ana Sofia Beschea",
@@ -92688,7 +92690,7 @@
      "time": "20:16",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "50.64"
     },
     {
@@ -92697,7 +92699,7 @@
      "time": "20:22",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "47.03"
     },
     {
@@ -92706,7 +92708,7 @@
      "time": "20:28",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "47.82"
     },
     {
@@ -92715,7 +92717,7 @@
      "time": "20:35",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "37.44"
     },
     {
@@ -92724,7 +92726,7 @@
      "time": "20:41",
      "no": 5,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "44.53"
     },
     {
@@ -92732,7 +92734,9 @@
      "nation": "NED",
      "time": "20:53",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "53.30"
     },
     {
      "name": "Georgia Despoina Kalomoiri",
@@ -92882,21 +92886,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Julia van Dijk",
+     "nation": "NED",
+     "points": "53.30"
+    },
+    {
+     "place": 2,
      "name": "Ana Sofia Beschea",
      "nation": "ROU",
      "points": "50.64"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Khrystyna Haliareta",
      "nation": "UKR",
      "points": "47.82"
-    },
-    {
-     "place": 3,
-     "name": "Krista Georgieva",
-     "nation": "BUL",
-     "points": "47.03"
     }
    ],
    "provisional": true
@@ -145417,5 +145421,5 @@
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg",
   "Yan To Chan": "photos/738ba9694b898205.jpg"
  },
- "rev": "4ba65a0e57028540"
+ "rev": "789b13f14c076ade"
 }
