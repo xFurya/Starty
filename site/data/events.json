@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T10:55:17+03:00",
- "checked": "2026-12-11T09:10:40.737379+00:00",
+ "checked": "2026-12-11T09:14:40.372543+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89865,29 +89865,29 @@
    "podium": [
     {
      "place": 1,
+     "name": "Jakub Tykal",
+     "nation": "CZE",
+     "points": "127.63"
+    },
+    {
+     "place": 2,
      "name": "Oscar Oliver",
      "nation": "POL",
      "points": "118.25"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Yoanis Apostolu",
      "nation": "BUL",
      "points": "112.06"
-    },
-    {
-     "place": 3,
-     "name": "Edoardo Luigi Profaizer",
-     "nation": "ITA",
-     "points": "99.40"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Oscar Oliver — 118.25\n2. Yoanis Apostolu — 112.06\n3. Edoardo Luigi Profaizer — 99.40\n\nНачало: 09:50 МСК",
+   "desc": "Промежуточные итоги:\n1. Jakub Tykal — 127.63\n2. Oscar Oliver — 118.25\n3. Yoanis Apostolu — 112.06\n\nНачало: 09:50 МСК",
    "field": [
     {
      "name": "Atilla Arda Sahinolanlar",
      "nation": "TUR",
-     "place": 15,
+     "place": 16,
      "points": "63.87",
      "time": "09:56",
      "no": 1,
@@ -89899,7 +89899,7 @@
      "time": "11:43",
      "no": 13,
      "warmup": 3,
-     "place": 4,
+     "place": 5,
      "points": "98.26"
     },
     {
@@ -89908,13 +89908,13 @@
      "time": "11:13",
      "no": 11,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "93.62"
     },
     {
      "name": "Davide Tomas",
      "nation": "ITA",
-     "place": 11,
+     "place": 12,
      "points": "85.87",
      "time": "10:17",
      "no": 4,
@@ -89926,13 +89926,13 @@
      "time": "11:36",
      "no": 12,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "99.40"
     },
     {
      "name": "Ege Alacan",
      "nation": "TUR",
-     "place": 14,
+     "place": 15,
      "points": "68.10",
      "time": "10:38",
      "no": 6,
@@ -89941,7 +89941,7 @@
     {
      "name": "Giovanni Avolio",
      "nation": "ITA",
-     "place": 12,
+     "place": 13,
      "points": "75.94",
      "time": "10:24",
      "no": 5,
@@ -89952,12 +89952,14 @@
      "nation": "CZE",
      "time": "12:04",
      "no": 16,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "127.63"
     },
     {
      "name": "Mark Lysychenko",
      "nation": "UKR",
-     "place": 7,
+     "place": 8,
      "points": "92.70",
      "time": "10:10",
      "no": 3,
@@ -89969,7 +89971,7 @@
      "time": "10:59",
      "no": 9,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "89.30"
     },
     {
@@ -89978,13 +89980,13 @@
      "time": "11:06",
      "no": 10,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "89.73"
     },
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 13,
+     "place": 14,
      "points": "72.54",
      "time": "10:03",
      "no": 2,
@@ -89996,13 +89998,13 @@
      "time": "11:57",
      "no": 15,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "118.25"
     },
     {
      "name": "Razvan Cionac",
      "nation": "ROU",
-     "place": 10,
+     "place": 11,
      "points": "87.72",
      "time": "10:52",
      "no": 8,
@@ -90011,7 +90013,7 @@
     {
      "name": "Wei Te Juan",
      "nation": "TPE",
-     "place": 5,
+     "place": 6,
      "points": "94.26",
      "time": "10:45",
      "no": 7,
@@ -90030,7 +90032,7 @@
      "time": "11:50",
      "no": 14,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "112.06"
     }
    ],
@@ -144277,5 +144279,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "52b8a337b67d2187"
+ "rev": "21de30c6ee660346"
 }
