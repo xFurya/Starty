@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T18:27:56+03:00",
- "checked": "2026-12-11T15:55:11.212466+00:00",
+ "checked": "2026-12-11T15:59:10.788204+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92131,7 +92131,7 @@
      "nation": "КЛД",
      "no": 1,
      "warmup": 1,
-     "place": 12,
+     "place": 13,
      "points": "35.82",
      "time": "17:27"
     },
@@ -92149,7 +92149,7 @@
      "nation": "РОС",
      "no": 3,
      "warmup": 1,
-     "place": 11,
+     "place": 12,
      "points": "39.20",
      "time": "17:37"
     },
@@ -92158,7 +92158,7 @@
      "nation": "КОС",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "63.15",
      "time": "17:42"
     },
@@ -92167,7 +92167,7 @@
      "nation": "КАР",
      "no": 5,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "59.87",
      "time": "17:55"
     },
@@ -92185,7 +92185,7 @@
      "nation": "БЕЛ",
      "no": 7,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "57.34",
      "time": "18:05"
     },
@@ -92194,7 +92194,7 @@
      "nation": "ИВА",
      "no": 8,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "54.73",
      "time": "18:10"
     },
@@ -92203,7 +92203,7 @@
      "nation": "ВОЛ",
      "no": 9,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "55.61",
      "time": "18:15"
     },
@@ -92234,7 +92234,7 @@
      "time": "18:52",
      "no": 12,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "63.10"
     },
     {
@@ -92243,7 +92243,7 @@
      "time": "18:47",
      "no": 11,
      "warmup": 3,
-     "place": 9,
+     "place": 10,
      "points": "55.08"
     },
     {
@@ -92258,7 +92258,9 @@
      "nation": "ТАТ",
      "time": "18:57",
      "no": 13,
-     "warmup": 3
+     "warmup": 3,
+     "place": 4,
+     "points": "65.01"
     },
     {
      "name": "Олеся Козлова",
@@ -92352,25 +92354,25 @@
     },
     {
      "place": 2,
-     "name": "Jarvis Ho",
-     "nation": "HKG",
-     "points": "63.92"
+     "name": "Makar Suntsev",
+     "nation": "FIN",
+     "points": "68.56"
     },
     {
      "place": 3,
-     "name": "Raul Garcia Shibinskiy",
-     "nation": "AND",
-     "points": "57.55"
+     "name": "Jarvis Ho",
+     "nation": "HKG",
+     "points": "63.92"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Tamir Kuperman — 87.01\n2. Jarvis Ho — 63.92\n3. Raul Garcia Shibinskiy — 57.55\n\nНачало: 18:15 МСК",
+   "desc": "Промежуточные итоги:\n1. Tamir Kuperman — 87.01\n2. Makar Suntsev — 68.56\n3. Jarvis Ho — 63.92\n\nНачало: 18:15 МСК",
    "field": [
     {
      "name": "Raul Garcia Shibinskiy",
      "nation": "AND",
      "no": 1,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "57.55",
      "time": "18:21"
     },
@@ -92388,7 +92390,7 @@
      "nation": "HKG",
      "no": 3,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "63.92",
      "time": "18:33"
     },
@@ -92405,7 +92407,7 @@
      "time": "18:46",
      "no": 5,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "49.79"
     },
     {
@@ -92414,7 +92416,7 @@
      "time": "18:40",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "48.90"
     },
     {
@@ -92436,7 +92438,9 @@
      "nation": "FIN",
      "time": "18:58",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "68.56"
     },
     {
      "name": "Mikayel Salazaryan",
@@ -145236,5 +145240,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "bac93a81d9239984"
+ "rev": "dd6a72fd0ff41450"
 }
