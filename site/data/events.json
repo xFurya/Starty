@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T09:51:47+03:00",
- "checked": "2026-12-11T07:38:39.921905+00:00",
+ "checked": "2026-12-11T07:42:40.266610+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89803,7 +89803,9 @@
      "nation": "RUS",
      "time": "10:35",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "120.84"
     }
    ],
    "athletes": [
@@ -89826,7 +89828,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Полина Шешелева / Егор Карнаухов — 123.83\n2. Anita Mapelli / Noah Quesada Grau — 103.42\n3. Reagan Moss / Jakub Galbavy — 88.71\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Полина Шешелева / Егор Карнаухов — 123.83\n2. Таисия Гусева / Даниил Овчинников — 120.84\n3. Anita Mapelli / Noah Quesada Grau — 103.42\n\nРоссияне:\n• Полина Шешелева / Егор Карнаухов — 10:28\n• Таисия Гусева / Даниил Овчинников — 10:35\n\nНачало: 09:45 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Anita Mapelli / Noah Quesada Grau",
@@ -89834,7 +89836,7 @@
      "time": "10:21",
      "no": 4,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "103.42"
     },
     {
@@ -89843,7 +89845,7 @@
      "time": "09:59",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "88.56"
     },
     {
@@ -89852,7 +89854,7 @@
      "time": "10:06",
      "no": 3,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "88.71"
     },
     {
@@ -89861,7 +89863,7 @@
      "time": "09:52",
      "no": 1,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "86.94"
     },
     {
@@ -89878,7 +89880,9 @@
      "nation": "RUS",
      "time": "10:35",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 2,
+     "points": "120.84"
     }
    ],
    "live": {
@@ -89916,15 +89920,15 @@
     },
     {
      "place": 2,
-     "name": "Anita Mapelli / Noah Quesada Grau",
-     "nation": "ESP",
-     "points": "103.42"
+     "name": "Таисия Гусева / Даниил Овчинников",
+     "nation": "RUS",
+     "points": "120.84"
     },
     {
      "place": 3,
-     "name": "Reagan Moss / Jakub Galbavy",
-     "nation": "USA",
-     "points": "88.71"
+     "name": "Anita Mapelli / Noah Quesada Grau",
+     "nation": "ESP",
+     "points": "103.42"
     }
    ],
    "provisional": true
@@ -144275,5 +144279,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "bad8b461ab3dcc19"
+ "rev": "b54dcb3b4c1f63d8"
 }
