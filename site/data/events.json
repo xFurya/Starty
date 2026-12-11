@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T14:07:16+03:00",
- "checked": "2026-12-11T12:18:40.204716+00:00",
+ "checked": "2026-12-11T12:22:40.417787+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91419,7 +91419,9 @@
      "nation": "КОС",
      "time": "15:21",
      "no": 16,
-     "warmup": 3
+     "warmup": 3,
+     "place": 13,
+     "points": "42.08"
     },
     {
      "name": "Арина Ореховская",
@@ -91537,7 +91539,7 @@
      "time": "15:06",
      "no": 13,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "36.32"
     },
     {
@@ -91546,7 +91548,7 @@
      "time": "14:49",
      "no": 11,
      "warmup": 2,
-     "place": 14,
+     "place": 15,
      "points": "35.04"
     },
     {
@@ -144831,5 +144833,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "a9aa2b89aac48ef4"
+ "rev": "b6c0145a8d7fb60d"
 }
