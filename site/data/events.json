@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T14:07:16+03:00",
- "checked": "2026-12-11T12:10:43.056895+00:00",
+ "checked": "2026-12-11T12:18:40.204716+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -91435,7 +91435,9 @@
      "nation": "КУР",
      "time": "15:16",
      "no": 15,
-     "warmup": 3
+     "warmup": 3,
+     "place": 12,
+     "points": "44.98"
     },
     {
      "name": "Вероника Кравченко",
@@ -91535,7 +91537,7 @@
      "time": "15:06",
      "no": 13,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "36.32"
     },
     {
@@ -91544,7 +91546,7 @@
      "time": "14:49",
      "no": 11,
      "warmup": 2,
-     "place": 13,
+     "place": 14,
      "points": "35.04"
     },
     {
@@ -91648,7 +91650,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Mihhail Selevko — 155.21\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Kao Miura — 156.66\n2. Mihhail Selevko — 155.21\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Mihhail Selevko",
@@ -91656,7 +91658,7 @@
      "time": "15:03",
      "no": 1,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "155.21"
     },
     {
@@ -91664,7 +91666,9 @@
      "nation": "JPN",
      "time": "15:10",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "156.66"
     },
     {
      "name": "Adam Siao Him Fa",
@@ -91725,6 +91729,12 @@
    "podium": [
     {
      "place": 1,
+     "name": "Kao Miura",
+     "nation": "JPN",
+     "points": "156.66"
+    },
+    {
+     "place": 2,
      "name": "Mihhail Selevko",
      "nation": "EST",
      "points": "155.21"
@@ -144821,5 +144831,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "e88a1b00d7d74fa3"
+ "rev": "a9aa2b89aac48ef4"
 }
