@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T10:55:17+03:00",
- "checked": "2026-12-11T09:02:40.438562+00:00",
+ "checked": "2026-12-11T09:10:40.737379+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89865,29 +89865,29 @@
    "podium": [
     {
      "place": 1,
+     "name": "Oscar Oliver",
+     "nation": "POL",
+     "points": "118.25"
+    },
+    {
+     "place": 2,
      "name": "Yoanis Apostolu",
      "nation": "BUL",
      "points": "112.06"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Edoardo Luigi Profaizer",
      "nation": "ITA",
      "points": "99.40"
-    },
-    {
-     "place": 3,
-     "name": "Bohdan Pomohaibo",
-     "nation": "UKR",
-     "points": "98.26"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Yoanis Apostolu — 112.06\n2. Edoardo Luigi Profaizer — 99.40\n3. Bohdan Pomohaibo — 98.26\n\nНачало: 09:50 МСК",
+   "desc": "Промежуточные итоги:\n1. Oscar Oliver — 118.25\n2. Yoanis Apostolu — 112.06\n3. Edoardo Luigi Profaizer — 99.40\n\nНачало: 09:50 МСК",
    "field": [
     {
      "name": "Atilla Arda Sahinolanlar",
      "nation": "TUR",
-     "place": 14,
+     "place": 15,
      "points": "63.87",
      "time": "09:56",
      "no": 1,
@@ -89899,7 +89899,7 @@
      "time": "11:43",
      "no": 13,
      "warmup": 3,
-     "place": 3,
+     "place": 4,
      "points": "98.26"
     },
     {
@@ -89908,13 +89908,13 @@
      "time": "11:13",
      "no": 11,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "93.62"
     },
     {
      "name": "Davide Tomas",
      "nation": "ITA",
-     "place": 10,
+     "place": 11,
      "points": "85.87",
      "time": "10:17",
      "no": 4,
@@ -89926,13 +89926,13 @@
      "time": "11:36",
      "no": 12,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "99.40"
     },
     {
      "name": "Ege Alacan",
      "nation": "TUR",
-     "place": 13,
+     "place": 14,
      "points": "68.10",
      "time": "10:38",
      "no": 6,
@@ -89941,7 +89941,7 @@
     {
      "name": "Giovanni Avolio",
      "nation": "ITA",
-     "place": 11,
+     "place": 12,
      "points": "75.94",
      "time": "10:24",
      "no": 5,
@@ -89957,7 +89957,7 @@
     {
      "name": "Mark Lysychenko",
      "nation": "UKR",
-     "place": 6,
+     "place": 7,
      "points": "92.70",
      "time": "10:10",
      "no": 3,
@@ -89969,7 +89969,7 @@
      "time": "10:59",
      "no": 9,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "89.30"
     },
     {
@@ -89978,13 +89978,13 @@
      "time": "11:06",
      "no": 10,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "89.73"
     },
     {
      "name": "Oleksii Naidenko",
      "nation": "UKR",
-     "place": 12,
+     "place": 13,
      "points": "72.54",
      "time": "10:03",
      "no": 2,
@@ -89995,12 +89995,14 @@
      "nation": "POL",
      "time": "11:57",
      "no": 15,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "118.25"
     },
     {
      "name": "Razvan Cionac",
      "nation": "ROU",
-     "place": 9,
+     "place": 10,
      "points": "87.72",
      "time": "10:52",
      "no": 8,
@@ -90009,7 +90011,7 @@
     {
      "name": "Wei Te Juan",
      "nation": "TPE",
-     "place": 4,
+     "place": 5,
      "points": "94.26",
      "time": "10:45",
      "no": 7,
@@ -90028,7 +90030,7 @@
      "time": "11:50",
      "no": 14,
      "warmup": 3,
-     "place": 1,
+     "place": 2,
      "points": "112.06"
     }
    ],
@@ -90084,8 +90086,9 @@
      "time": "11:52",
      "no": 5,
      "warmup": 2,
-     "place": 1,
-     "points": "100.34"
+     "place": 2,
+     "points": "100.34",
+     "final": 2
     }
    ],
    "athletes": [
@@ -90108,7 +90111,7 @@
      "segment_verified": true
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Мария Фефелова / Артём Валов — 100.34\n2. Darya Grimm / Grigorii Rodin — 95.72\n3. Zoe Bianchi / Daniel Basile — 92.02\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 11:52\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Hana Maria Aboian / Daniil Veselukhin — 101.51\n2. Мария Фефелова / Артём Валов — 100.34\n3. Darya Grimm / Grigorii Rodin — 95.72\n\nИтог турнира:\n1. Hana Maria Aboian / Daniil Veselukhin — 167.47\n2. Мария Фефелова / Артём Валов — 165.83\n3. Ambre Perrier Gianesini / Samuel Blanc Klaperman — 157.35\n\nПримечательное:\n• Hana Maria Aboian / Daniil Veselukhin — Личный рекорд за ПТ: 101.51 (был 100.41)\n• Hana Maria Aboian / Daniil Veselukhin — Личный рекорд по сумме: 167.47 (был 167.11)\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 11:52\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Arianna Soldati / Nicholas Tagliabue",
@@ -90116,8 +90119,9 @@
      "time": "11:16",
      "no": 1,
      "warmup": 1,
-     "place": 5,
-     "points": "87.74"
+     "place": 6,
+     "points": "87.74",
+     "final": 6
     },
     {
      "name": "Darya Grimm / Grigorii Rodin",
@@ -90125,8 +90129,9 @@
      "time": "11:23",
      "no": 2,
      "warmup": 1,
-     "place": 2,
-     "points": "95.72"
+     "place": 3,
+     "points": "95.72",
+     "final": 4
     },
     {
      "name": "Zoe Bianchi / Daniel Basile",
@@ -90134,8 +90139,9 @@
      "time": "11:31",
      "no": 3,
      "warmup": 1,
-     "place": 3,
-     "points": "92.02"
+     "place": 4,
+     "points": "92.02",
+     "final": 5
     },
     {
      "name": "Ambre Perrier Gianesini / Samuel Blanc Klaperman",
@@ -90143,8 +90149,9 @@
      "time": "11:45",
      "no": 4,
      "warmup": 2,
-     "place": 4,
-     "points": "91.97"
+     "place": 5,
+     "points": "91.97",
+     "final": 3
     },
     {
      "name": "Мария Фефелова / Артём Валов",
@@ -90152,15 +90159,19 @@
      "time": "11:52",
      "no": 5,
      "warmup": 2,
-     "place": 1,
-     "points": "100.34"
+     "place": 2,
+     "points": "100.34",
+     "final": 2
     },
     {
      "name": "Hana Maria Aboian / Daniil Veselukhin",
      "nation": "USA",
      "time": "11:59",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "101.51",
+     "final": 1
     }
    ],
    "live": {
@@ -90176,7 +90187,7 @@
      "Mariia FEFELOVA / Artem VALOV": "Мария Фефелова / Артём Валов",
      "Hana Maria ABOIAN / Daniil VESELUKHIN": "Hana Maria Aboian / Daniil Veselukhin"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "personal": {
       "Darya Grimm / Grigorii Rodin": 102.38,
@@ -90192,24 +90203,55 @@
    "podium": [
     {
      "place": 1,
+     "name": "Hana Maria Aboian / Daniil Veselukhin",
+     "nation": "USA",
+     "points": "101.51"
+    },
+    {
+     "place": 2,
      "name": "Мария Фефелова / Артём Валов",
      "nation": "RUS",
      "points": "100.34"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Darya Grimm / Grigorii Rodin",
      "nation": "GER",
      "points": "95.72"
+    }
+   ],
+   "facts": [
+    {
+     "who": "Hana Maria Aboian / Daniil Veselukhin",
+     "text": "Личный рекорд за ПТ: 101.51 (был 100.41)",
+     "kind": "score"
+    },
+    {
+     "who": "Hana Maria Aboian / Daniil Veselukhin",
+     "text": "Личный рекорд по сумме: 167.47 (был 167.11)",
+     "kind": "score"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Hana Maria Aboian / Daniil Veselukhin",
+     "nation": "USA",
+     "points": "167.47"
+    },
+    {
+     "place": 2,
+     "name": "Мария Фефелова / Артём Валов",
+     "nation": "RUS",
+     "points": "165.83"
     },
     {
      "place": 3,
-     "name": "Zoe Bianchi / Daniel Basile",
-     "nation": "ITA",
-     "points": "92.02"
+     "name": "Ambre Perrier Gianesini / Samuel Blanc Klaperman",
+     "nation": "FRA",
+     "points": "157.35"
     }
-   ],
-   "provisional": true
+   ]
   },
   {
    "id": "isu:edusport-throphy-2026:women-junior-kp",
@@ -144235,5 +144277,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "7dffcaa666f45e64"
+ "rev": "52b8a337b67d2187"
 }
