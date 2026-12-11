@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T12:47:11.649976+00:00",
+ "checked": "2026-12-11T12:51:10.808008+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 21,
+     "place": 22,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90577,7 +90577,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 14,
+     "place": 15,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 19,
+     "place": 20,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90595,7 +90595,7 @@
      "nation": "UZB",
      "no": 6,
      "warmup": 2,
-     "place": 18,
+     "place": 19,
      "points": "29.81",
      "time": "13:10"
     },
@@ -90649,7 +90649,7 @@
      "nation": "UKR",
      "no": 12,
      "warmup": 3,
-     "place": 15,
+     "place": 16,
      "points": "35.79",
      "time": "14:00"
     },
@@ -90667,7 +90667,7 @@
      "nation": "ROU",
      "no": 14,
      "warmup": 3,
-     "place": 17,
+     "place": 18,
      "points": "30.02",
      "time": "14:11"
     },
@@ -90676,7 +90676,7 @@
      "nation": "ITA",
      "no": 15,
      "warmup": 3,
-     "place": 16,
+     "place": 17,
      "points": "33.63",
      "time": "14:16"
     },
@@ -90685,7 +90685,7 @@
      "nation": "ISR",
      "no": 16,
      "warmup": 4,
-     "place": 13,
+     "place": 14,
      "points": "38.86",
      "time": "14:28"
     },
@@ -90728,7 +90728,9 @@
      "nation": "ROU",
      "time": "15:38",
      "no": 23,
-     "warmup": 5
+     "warmup": 5,
+     "place": 13,
+     "points": "40.50"
     },
     {
      "name": "Anna Caselli",
@@ -90827,7 +90829,7 @@
      "time": "15:33",
      "no": 22,
      "warmup": 5,
-     "place": 20,
+     "place": 21,
      "points": "22.74"
     },
     {
@@ -91662,24 +91664,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Ilia Malinin",
+     "nation": "USA",
+     "points": "195.33"
+    },
+    {
+     "place": 2,
      "name": "Daniel Grassl",
      "nation": "ITA",
      "points": "184.60"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Adam Siao Him Fa",
      "nation": "FRA",
      "points": "176.42"
-    },
-    {
-     "place": 3,
-     "name": "Kevin Aymoz",
-     "nation": "FRA",
-     "points": "174.83"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Daniel Grassl — 184.60\n2. Adam Siao Him Fa — 176.42\n3. Kevin Aymoz — 174.83\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Ilia Malinin — 195.33\n2. Daniel Grassl — 184.60\n3. Adam Siao Him Fa — 176.42\n\nИтог турнира:\n1. Ilia Malinin — 298.23\n2. Daniel Grassl — 287.01\n3. Kevin Aymoz — 267.79\n\nНачало: 14:55 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Adam Siao Him Fa",
@@ -91687,8 +91689,9 @@
      "time": "15:18",
      "no": 3,
      "warmup": 1,
-     "place": 2,
-     "points": "176.42"
+     "place": 3,
+     "points": "176.42",
+     "final": 4
     },
     {
      "name": "Daniel Grassl",
@@ -91696,24 +91699,29 @@
      "time": "15:33",
      "no": 5,
      "warmup": 1,
-     "place": 1,
-     "points": "184.60"
+     "place": 2,
+     "points": "184.60",
+     "final": 2
     },
     {
      "name": "Ilia Malinin",
      "nation": "USA",
      "time": "15:41",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "195.33",
+     "final": 1
     },
     {
      "name": "Kao Miura",
      "nation": "JPN",
-     "place": 4,
+     "place": 5,
      "points": "156.66",
      "time": "15:10",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "final": 5
     },
     {
      "name": "Kevin Aymoz",
@@ -91721,20 +91729,21 @@
      "time": "15:26",
      "no": 4,
      "warmup": 1,
-     "place": 3,
-     "points": "174.83"
+     "place": 4,
+     "points": "174.83",
+     "final": 3
     },
     {
      "name": "Mihhail Selevko",
      "nation": "EST",
-     "place": 5,
+     "place": 6,
      "points": "155.21",
      "time": "15:03",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "final": 6
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
     "seg": "https://results.isu.org/results/season2627/gpf2026/SEG002.htm",
@@ -91748,7 +91757,7 @@
      "Daniel GRASSL": "Daniel Grassl",
      "Ilia MALININ": "Ilia Malinin"
     },
-    "basis": null,
+    "basis": "judges",
     "record_marks": {
      "world": 238.24,
      "personal": {
@@ -91761,7 +91770,27 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "total": [
+    {
+     "place": 1,
+     "name": "Ilia Malinin",
+     "nation": "USA",
+     "points": "298.23"
+    },
+    {
+     "place": 2,
+     "name": "Daniel Grassl",
+     "nation": "ITA",
+     "points": "287.01"
+    },
+    {
+     "place": 3,
+     "name": "Kevin Aymoz",
+     "nation": "FRA",
+     "points": "267.79"
+    }
+   ]
   },
   {
    "id": "isu:isu-grand-prix-final-2026:dance-senior-pt",
@@ -144881,5 +144910,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "e3cb4dd621758736"
+ "rev": "68d6f7bc77990411"
 }
