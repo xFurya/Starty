@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T15:11:47+03:00",
- "checked": "2026-12-11T13:15:13.460665+00:00",
+ "checked": "2026-12-11T13:19:11.874482+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90526,31 +90526,31 @@
    "podium": [
     {
      "place": 1,
+     "name": "Veronika Lucko",
+     "nation": "GBR",
+     "points": "59.60"
+    },
+    {
+     "place": 2,
      "name": "Elina Goidina",
      "nation": "EST",
      "points": "57.54"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Julia Vaha-ruohola",
      "nation": "FIN",
      "points": "56.41"
-    },
-    {
-     "place": 3,
-     "name": "Ketevan Makharadze",
-     "nation": "GEO",
-     "points": "56.18"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Elina Goidina — 57.54\n2. Julia Vaha-ruohola — 56.41\n3. Ketevan Makharadze — 56.18\n\nНачало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Veronika Lucko — 59.60\n2. Elina Goidina — 57.54\n3. Julia Vaha-ruohola — 56.41\n\nНачало: 12:30 МСК",
    "field": [
     {
      "name": "Daria Maria Cocan",
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 25,
+     "place": 26,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90559,7 +90559,7 @@
      "nation": "NED",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "55.39",
      "time": "12:42"
     },
@@ -90568,7 +90568,7 @@
      "nation": "NED",
      "no": 3,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "53.40",
      "time": "12:47"
     },
@@ -90577,7 +90577,7 @@
      "nation": "BEL",
      "no": 4,
      "warmup": 1,
-     "place": 17,
+     "place": 18,
      "points": "38.30",
      "time": "12:53"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 23,
+     "place": 24,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90595,7 +90595,7 @@
      "nation": "UZB",
      "no": 6,
      "warmup": 2,
-     "place": 22,
+     "place": 23,
      "points": "29.81",
      "time": "13:10"
     },
@@ -90604,7 +90604,7 @@
      "nation": "UKR",
      "no": 7,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "42.81",
      "time": "13:16"
     },
@@ -90613,7 +90613,7 @@
      "nation": "ITA",
      "no": 8,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "43.98",
      "time": "13:21"
     },
@@ -90622,7 +90622,7 @@
      "nation": "EST",
      "no": 9,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "57.54",
      "time": "13:27"
     },
@@ -90631,7 +90631,7 @@
      "nation": "SRB",
      "no": 10,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "43.47",
      "time": "13:32"
     },
@@ -90640,7 +90640,7 @@
      "nation": "POL",
      "no": 11,
      "warmup": 3,
-     "place": 12,
+     "place": 13,
      "points": "41.62",
      "time": "13:54"
     },
@@ -90649,7 +90649,7 @@
      "nation": "UKR",
      "no": 12,
      "warmup": 3,
-     "place": 18,
+     "place": 19,
      "points": "35.79",
      "time": "14:00"
     },
@@ -90658,7 +90658,7 @@
      "nation": "GRE",
      "no": 13,
      "warmup": 3,
-     "place": 13,
+     "place": 14,
      "points": "40.82",
      "time": "14:05"
     },
@@ -90667,7 +90667,7 @@
      "nation": "ROU",
      "no": 14,
      "warmup": 3,
-     "place": 21,
+     "place": 22,
      "points": "30.02",
      "time": "14:11"
     },
@@ -90676,7 +90676,7 @@
      "nation": "ITA",
      "no": 15,
      "warmup": 3,
-     "place": 20,
+     "place": 21,
      "points": "33.63",
      "time": "14:16"
     },
@@ -90685,7 +90685,7 @@
      "nation": "ISR",
      "no": 16,
      "warmup": 4,
-     "place": 16,
+     "place": 17,
      "points": "38.86",
      "time": "14:28"
     },
@@ -90694,7 +90694,7 @@
      "nation": "AZE",
      "no": 18,
      "warmup": 4,
-     "place": 8,
+     "place": 9,
      "points": "45.51",
      "time": "14:39"
     },
@@ -90703,7 +90703,7 @@
      "nation": "FIN",
      "no": 19,
      "warmup": 4,
-     "place": 2,
+     "place": 3,
      "points": "56.41",
      "time": "14:45"
     },
@@ -90712,7 +90712,7 @@
      "nation": "ROU",
      "no": 20,
      "warmup": 4,
-     "place": 7,
+     "place": 8,
      "points": "49.13",
      "time": "14:50"
     },
@@ -90729,7 +90729,7 @@
      "time": "15:38",
      "no": 23,
      "warmup": 5,
-     "place": 14,
+     "place": 15,
      "points": "40.50"
     },
     {
@@ -90745,7 +90745,7 @@
      "time": "15:44",
      "no": 24,
      "warmup": 5,
-     "place": 15,
+     "place": 16,
      "points": "39.86"
     },
     {
@@ -90803,7 +90803,7 @@
      "time": "16:01",
      "no": 26,
      "warmup": 6,
-     "place": 3,
+     "place": 4,
      "points": "56.18"
     },
     {
@@ -90833,7 +90833,7 @@
      "time": "15:33",
      "no": 22,
      "warmup": 5,
-     "place": 24,
+     "place": 25,
      "points": "22.74"
     },
     {
@@ -90856,7 +90856,7 @@
      "time": "15:49",
      "no": 25,
      "warmup": 5,
-     "place": 19,
+     "place": 20,
      "points": "34.29"
     },
     {
@@ -90865,7 +90865,7 @@
      "time": "15:27",
      "no": 21,
      "warmup": 5,
-     "place": 5,
+     "place": 6,
      "points": "53.60"
     },
     {
@@ -90880,7 +90880,9 @@
      "nation": "GBR",
      "time": "16:07",
      "no": 27,
-     "warmup": 6
+     "warmup": 6,
+     "place": 1,
+     "points": "59.60"
     },
     {
      "name": "Yan To Chan",
@@ -91349,19 +91351,19 @@
     },
     {
      "place": 3,
-     "name": "Варвара Гарибян",
-     "nation": "НВГ",
-     "points": "61.76"
+     "name": "Ирина Гаращук",
+     "nation": "МРД",
+     "points": "62.28"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Мелания Демиденко — 67.05\n2. Арина Ореховская — 66.21\n3. Варвара Гарибян — 61.76\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Мелания Демиденко — 67.05\n2. Арина Ореховская — 66.21\n3. Ирина Гаращук — 62.28\n\nНачало: 13:45 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Анисия Ефимова",
      "nation": "КЛЖ",
      "no": 1,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "58.61",
      "time": "13:52"
     },
@@ -91370,7 +91372,7 @@
      "nation": "НВГ",
      "no": 2,
      "warmup": 1,
-     "place": 3,
+     "place": 4,
      "points": "61.76",
      "time": "13:57"
     },
@@ -91379,7 +91381,7 @@
      "nation": "СТА",
      "no": 3,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "59.13",
      "time": "14:02"
     },
@@ -91388,7 +91390,7 @@
      "nation": "СПБ",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "60.46",
      "time": "14:07"
     },
@@ -91406,7 +91408,7 @@
      "nation": "ВЛГ",
      "no": 6,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "52.91",
      "time": "14:24"
     },
@@ -91415,7 +91417,7 @@
      "nation": "ЧЕЛ",
      "no": 7,
      "warmup": 2,
-     "place": 17,
+     "place": 18,
      "points": "46.48",
      "time": "14:29"
     },
@@ -91424,7 +91426,7 @@
      "nation": "ТЮМ",
      "no": 8,
      "warmup": 2,
-     "place": 13,
+     "place": 14,
      "points": "50.35",
      "time": "14:34"
     },
@@ -91442,7 +91444,7 @@
      "nation": "МРД",
      "no": 11,
      "warmup": 2,
-     "place": 21,
+     "place": 22,
      "points": "35.04",
      "time": "14:49"
     },
@@ -91451,7 +91453,7 @@
      "nation": "БАШ",
      "no": 12,
      "warmup": 3,
-     "place": 15,
+     "place": 16,
      "points": "47.07",
      "time": "15:01"
     },
@@ -91460,7 +91462,7 @@
      "nation": "КЛД",
      "no": 13,
      "warmup": 3,
-     "place": 20,
+     "place": 21,
      "points": "36.32",
      "time": "15:06"
     },
@@ -91469,7 +91471,7 @@
      "nation": "ВОЛ",
      "no": 14,
      "warmup": 3,
-     "place": 16,
+     "place": 17,
      "points": "47.02",
      "time": "15:11"
     },
@@ -91478,7 +91480,7 @@
      "nation": "КУР",
      "no": 15,
      "warmup": 3,
-     "place": 18,
+     "place": 19,
      "points": "44.98",
      "time": "15:16"
     },
@@ -91502,7 +91504,7 @@
      "time": "15:53",
      "no": 18,
      "warmup": 4,
-     "place": 11,
+     "place": 12,
      "points": "50.66"
     },
     {
@@ -91511,7 +91513,7 @@
      "time": "15:21",
      "no": 16,
      "warmup": 3,
-     "place": 19,
+     "place": 20,
      "points": "42.08"
     },
     {
@@ -91534,7 +91536,7 @@
      "time": "16:03",
      "no": 20,
      "warmup": 4,
-     "place": 14,
+     "place": 15,
      "points": "48.81"
     },
     {
@@ -91543,7 +91545,7 @@
      "time": "16:13",
      "no": 22,
      "warmup": 4,
-     "place": 12,
+     "place": 13,
      "points": "50.49"
     },
     {
@@ -91552,7 +91554,7 @@
      "time": "15:58",
      "no": 19,
      "warmup": 4,
-     "place": 10,
+     "place": 11,
      "points": "50.75"
     },
     {
@@ -91560,7 +91562,9 @@
      "nation": "МРД",
      "time": "16:18",
      "no": 23,
-     "warmup": 4
+     "warmup": 4,
+     "place": 3,
+     "points": "62.28"
     },
     {
      "name": "Маргарита Игонова",
@@ -91568,7 +91572,7 @@
      "time": "15:26",
      "no": 17,
      "warmup": 3,
-     "place": 8,
+     "place": 9,
      "points": "52.38"
     },
     {
@@ -91584,7 +91588,7 @@
      "time": "16:08",
      "no": 21,
      "warmup": 4,
-     "place": 9,
+     "place": 10,
      "points": "52.21"
     },
     {
@@ -144926,5 +144930,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "3a0f61e214b20b17"
+ "rev": "6c02c37558386e2b"
 }
