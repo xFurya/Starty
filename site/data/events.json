@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T11:59:29+03:00",
- "checked": "2026-12-11T11:59:29+03:00",
+ "checked": "2026-12-11T09:26:41.143576+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -89897,13 +89897,11 @@
     {
      "name": "Bohdan Pomohaibo",
      "nation": "UKR",
-     "place": 4,
+     "place": 6,
      "points": "98.26",
      "time": "11:43",
      "no": 13,
      "warmup": 3,
-     "place": 6,
-     "points": "98.26",
      "final": 6
     },
     {
@@ -90005,13 +90003,11 @@
     {
      "name": "Oscar Oliver",
      "nation": "POL",
-     "place": 1,
+     "place": 3,
      "points": "118.25",
      "time": "11:57",
      "no": 15,
      "warmup": 3,
-     "place": 3,
-     "points": "118.25",
      "final": 3
     },
     {
@@ -90047,13 +90043,11 @@
     {
      "name": "Yoanis Apostolu",
      "nation": "BUL",
-     "place": 2,
+     "place": 4,
      "points": "112.06",
      "time": "11:50",
      "no": 14,
      "warmup": 3,
-     "place": 4,
-     "points": "112.06",
      "final": 4
     }
    ],
@@ -90157,8 +90151,6 @@
      "time": "11:52",
      "no": 5,
      "warmup": 2,
-     "place": 2,
-     "points": "100.34",
      "final": 2
     }
    ],
@@ -90202,7 +90194,7 @@
      "points": "95.72"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Hana Maria Aboian / Daniil Veselukhin — 101.51\n2. Мария Фефелова / Артём Валов — 100.34\n3. Darya Grimm / Grigorii Rodin — 95.72\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 11:52\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Итог:\n1. Hana Maria Aboian / Daniil Veselukhin — 101.51\n2. Мария Фефелова / Артём Валов — 100.34\n3. Darya Grimm / Grigorii Rodin — 95.72\n\nИтог турнира:\n1. Hana Maria Aboian / Daniil Veselukhin — 167.47\n2. Мария Фефелова / Артём Валов — 165.83\n3. Ambre Perrier Gianesini / Samuel Blanc Klaperman — 157.35\n\nПримечательное:\n• Hana Maria Aboian / Daniil Veselukhin — Личный рекорд за ПТ: 101.51 (был 100.41)\n• Hana Maria Aboian / Daniil Veselukhin — Личный рекорд по сумме: 167.47 (был 167.11)\n\nРоссияне:\n• Мария Фефелова / Артём Валов — 11:52\n\nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Ambre Perrier Gianesini / Samuel Blanc Klaperman",
@@ -90211,7 +90203,8 @@
      "points": "91.97",
      "time": "11:45",
      "no": 4,
-     "warmup": 2
+     "warmup": 2,
+     "final": 3
     },
     {
      "name": "Arianna Soldati / Nicholas Tagliabue",
@@ -90220,7 +90213,8 @@
      "points": "87.74",
      "time": "11:16",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "final": 6
     },
     {
      "name": "Darya Grimm / Grigorii Rodin",
@@ -90229,7 +90223,8 @@
      "points": "95.72",
      "time": "11:23",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "final": 4
     },
     {
      "name": "Hana Maria Aboian / Daniil Veselukhin",
@@ -90238,7 +90233,8 @@
      "points": "101.51",
      "time": "11:59",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "final": 1
     },
     {
      "name": "Zoe Bianchi / Daniel Basile",
@@ -90247,7 +90243,8 @@
      "points": "92.02",
      "time": "11:31",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "final": 5
     },
     {
      "name": "Мария Фефелова / Артём Валов",
@@ -90256,10 +90253,10 @@
      "points": "100.34",
      "time": "11:52",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "final": 2
     }
    ],
-   "provisional": true,
    "live": {
     "idx": "https://results.isu.org/results/season2627/gpf2026/index.htm",
     "seg": "https://results.isu.org/results/season2627/gpf2026/SEG016.htm",
@@ -90285,7 +90282,39 @@
      }
     }
    },
-   "proto": "isu_isu-grand-prix-final-2026.json"
+   "proto": "isu_isu-grand-prix-final-2026.json",
+   "facts": [
+    {
+     "who": "Hana Maria Aboian / Daniil Veselukhin",
+     "text": "Личный рекорд за ПТ: 101.51 (был 100.41)",
+     "kind": "score"
+    },
+    {
+     "kind": "score",
+     "text": "Личный рекорд по сумме: 167.47 (был 167.11)",
+     "who": "Hana Maria Aboian / Daniil Veselukhin"
+    }
+   ],
+   "total": [
+    {
+     "place": 1,
+     "name": "Hana Maria Aboian / Daniil Veselukhin",
+     "nation": "USA",
+     "points": "167.47"
+    },
+    {
+     "place": 2,
+     "name": "Мария Фефелова / Артём Валов",
+     "nation": "RUS",
+     "points": "165.83"
+    },
+    {
+     "place": 3,
+     "name": "Ambre Perrier Gianesini / Samuel Blanc Klaperman",
+     "nation": "FRA",
+     "points": "157.35"
+    }
+   ]
   },
   {
    "id": "isu:edusport-throphy-2026:women-junior-kp",
@@ -144311,5 +144340,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "d58f8a005808162c"
+ "rev": "9f3c888f077bc64c"
 }
