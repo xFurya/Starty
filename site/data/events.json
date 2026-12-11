@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T17:23:27+03:00",
- "checked": "2026-12-11T14:47:11.849850+00:00",
+ "checked": "2026-12-11T14:55:11.435065+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90550,7 +90550,7 @@
      "nation": "ROU",
      "no": 1,
      "warmup": 1,
-     "place": 38,
+     "place": 39,
      "points": "22.19",
      "time": "12:36"
     },
@@ -90586,7 +90586,7 @@
      "nation": "ROU",
      "no": 5,
      "warmup": 1,
-     "place": 36,
+     "place": 37,
      "points": "24.19",
      "time": "12:58"
     },
@@ -90730,7 +90730,7 @@
      "nation": "ROU",
      "no": 22,
      "warmup": 5,
-     "place": 37,
+     "place": 38,
      "points": "22.74",
      "time": "15:33"
     },
@@ -90888,7 +90888,9 @@
      "nation": "ROU",
      "time": "17:41",
      "no": 40,
-     "warmup": 8
+     "warmup": 8,
+     "place": 36,
+     "points": "26.72"
     },
     {
      "name": "Ginevra Antonina Volante",
@@ -145174,5 +145176,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "ee617ea273d0e798"
+ "rev": "48c4a19bb05f8b4f"
 }
