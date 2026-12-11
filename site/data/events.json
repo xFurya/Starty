@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T17:23:27+03:00",
- "checked": "2026-12-11T15:47:11.319740+00:00",
+ "checked": "2026-12-11T15:51:11.863018+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -92382,7 +92382,7 @@
      "time": "18:40",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "48.90"
     },
     {
@@ -92390,7 +92390,9 @@
      "nation": "BUL",
      "time": "18:46",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 4,
+     "points": "49.79"
     },
     {
      "name": "Makar Suntsev",
@@ -145229,5 +145231,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "1b86525bdbfcd456"
+ "rev": "fc3989225db44f02"
 }
