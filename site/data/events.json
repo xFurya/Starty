@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-11T11:59:29+03:00",
- "checked": "2026-12-11T09:46:41.483856+00:00",
+ "checked": "2026-12-11T09:50:40.533972+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -90376,14 +90376,16 @@
     "Yan To Chan"
    ],
    "src": "https://www.frponline.ro/html2/edust2026/index.htm",
-   "desc": "Начало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Daria Maria Cocan — 22.19\n\nНачало: 12:30 МСК",
    "field": [
     {
      "name": "Daria Maria Cocan",
      "nation": "ROU",
      "time": "12:36",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "22.19"
     },
     {
      "name": "Angel Delevaque",
@@ -90732,7 +90734,16 @@
     },
     "basis": null
    },
-   "proto": "isu_edusport-throphy-2026.json"
+   "proto": "isu_edusport-throphy-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Daria Maria Cocan",
+     "nation": "ROU",
+     "points": "22.19"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "isu:isu-grand-prix-final-2026:women-junior-pp",
@@ -144353,5 +144364,5 @@
   "Anita Mapelli": "photos/97aa68b8fd52d557.jpg",
   "Esther Fan": "photos/2b9cf6a2af931e9f.jpg"
  },
- "rev": "2a06f096a7e127b8"
+ "rev": "2b18fa6f9f9d94cf"
 }
