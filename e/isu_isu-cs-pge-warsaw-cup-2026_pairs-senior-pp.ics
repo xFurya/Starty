@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-pge-warsaw-cup-2026:pairs-senior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261128T224000
+DTEND;TZID=Europe/Moscow:20261128T232000
+SUMMARY:CS PGE Warsaw Cup — пары ПП
+DESCRIPTION:Итог:\n1. Xuanyu Liu / Wenbao Han — 87.35\n2. Sofia Tride
+ llo / Alberto Tommasi — 83.12\n3. Sarah Nunez / Blake Eisenach — 80.33
+ \n\nИтог турнира:\n1. Xuanyu Liu / Wenbao Han — 138.32\n2. So
+ fia Tridello / Alberto Tommasi — 136.85\n3. Sarah Nunez / Blake Eisenach
+  — 131.17\n\nПримечательное:\n• Xuanyu Liu / Wenbao Han 
+ — Личный рекорд за ПП: 87.35 (был 73.60)\n• Sarah N
+ unez / Blake Eisenach — Личный рекорд за ПП: 80.33 (бы
+ л 79.19)\n• Xuanyu Liu / Wenbao Han — Личный рекорд по 
+ сумме: 138.32 (был 116.45)\n• Sarah Nunez / Blake Eisenach — 
+ Личный рекорд по сумме: 131.17 (был 125.44)\n\nНа
+ чало: 22:40 МСК
+LOCATION:Warsaw\, Poland
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-pge-warsaw-cup-2026:pairs
+ -senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS PGE Warsaw Cup — пары ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

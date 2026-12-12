@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:edusport-throphy-2026:dance-junior-pt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261209T134000
+DTEND;TZID=Europe/Moscow:20261209T160500
+SUMMARY:EduSport Trophy — юниорские танцы ПТ
+DESCRIPTION:Итог:\n1. Seraina Tscharner / Laurin Wiederkehr — 95.56\n
+ 2. Shanjie Yin / Shirui Yang — 91.15\n3. Лилия Литенко / А
+ лександр Рыженков — 88.27\n\nИтог турнира:\n1
+ . Seraina Tscharner / Laurin Wiederkehr — 157.97\n2. Shanjie Yin / Shiru
+ i Yang — 152.69\n3. Лилия Литенко / Александр Ры
+ женков — 148.14\n\nПримечательное:\n• Seraina Tsch
+ arner / Laurin Wiederkehr — Личный рекорд за ПТ: 95.56 (
+ был 81.03)\n• Shanjie Yin / Shirui Yang — Личный рекорд
+  за ПТ: 91.15 (был 81.31)\n• Лилия Литенко / Алек
+ сандр Рыженков — Личный рекорд за ПТ: 88.27
+  (был 86.79)\n• Seraina Tscharner / Laurin Wiederkehr — Личны
+ й рекорд по сумме: 157.97 (был 134.00)\n• Shanjie Yin /
+  Shirui Yang — Личный рекорд по сумме: 152.69 (был
+  135.80)\n• Лилия Литенко / Александр Рыженк
+ ов — Личный рекорд по сумме: 148.14 (был 142.27)
+ \n\nРоссияне:\n• Дарина Томашевич / Aliaksandr Ba
+ hdanovich — 5-й\n\nНачало: 13:40 МСК
+LOCATION:Bucharest\, Romania
+URL:https://xfurya.github.io/Starty/#e=isu:edusport-throphy-2026:dance-juni
+ or-pt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EduSport Trophy — юниорские танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

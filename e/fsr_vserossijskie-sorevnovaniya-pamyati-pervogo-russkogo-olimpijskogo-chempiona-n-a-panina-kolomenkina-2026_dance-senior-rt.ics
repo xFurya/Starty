@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-c
+ hempiona-n-a-panina-kolomenkina-2026:dance-senior-rt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261205T123000
+DTEND;TZID=Europe/Moscow:20261205T130000
+SUMMARY:Памяти Панина-Коломенкина — танцы Р
+ Т
+DESCRIPTION:Итог:\n1. Елизавета Пасечник / Дарио 
+ Чиризано — 78.38\n2. Софья Тютюнина / Матвей 
+ Грачев — 70.41\n3. Диана Арнет / Мирон Суслов
+  — 57.42\n\nНачало: 12:30 МСК\nТрансляция: VK Вид
+ ео
+LOCATION:СПб ГБУ ДО СШОР «Академия фигурного 
+ катания»\, Санкт-Петербург
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-pamy
+ ati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:da
+ nce-senior-rt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Памяти Панина-Коломенкина — танцы
+  РТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

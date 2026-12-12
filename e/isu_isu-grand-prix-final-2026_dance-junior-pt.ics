@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-grand-prix-final-2026:dance-junior-pt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261211T111000
+DTEND;TZID=Europe/Moscow:20261211T120500
+SUMMARY:Финал Гран-при — юниорские танцы ПТ
+DESCRIPTION:Итог:\n1. Hana Maria Aboian / Daniil Veselukhin — 101.51\
+ n2. Мария Фефелова / Артём Валов — 100.34\n3. Dar
+ ya Grimm / Grigorii Rodin — 95.72\n\nИтог турнира:\n1. Hana M
+ aria Aboian / Daniil Veselukhin — 167.47\n2. Мария Фефелова
+  / Артём Валов — 165.83\n3. Ambre Perrier Gianesini / Samuel B
+ lanc Klaperman — 157.35\n\nПримечательное:\n• Hana Maria
+  Aboian / Daniil Veselukhin — Личный рекорд за ПТ: 101.5
+ 1 (был 100.41)\n• Hana Maria Aboian / Daniil Veselukhin — Личн
+ ый рекорд по сумме: 167.47 (был 167.11)\n\nРоссия
+ не:\n• Мария Фефелова / Артём Валов — 11:52\n
+ \nНачало: 11:10 МСК\nТрансляция: Okko / YouTube ISU
+LOCATION:Chongqing\, China
+URL:https://xfurya.github.io/Starty/#e=isu:isu-grand-prix-final-2026:dance-
+ junior-pt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Финал Гран-при — юниорские танцы П
+ Т
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmur
+ tii-2026:women-senior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261129T204000
+DTEND;TZID=Europe/Moscow:20261129T230000
+SUMMARY:Посвященные государственности Удму
+ ртии — женщины ПП
+DESCRIPTION:Промежуточные итоги:\n1. Виктория Р
+ усеева — 127.04\n2. Валерия Мельникова — 118.35
+ \n3. Мария Красноженова — 117.62\n\nНачало: 20:40
+  МСК\nТрансляция: VK Видео
+LOCATION:г. Глазов\, СКК «Прогресс» «Глазов Ар
+ ена»\, Удмуртская Республика
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-posv
+ yashchennye-gosudarstvennosti-udmurtii-2026:women-senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Посвященные государственности Уд
+ муртии — женщины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

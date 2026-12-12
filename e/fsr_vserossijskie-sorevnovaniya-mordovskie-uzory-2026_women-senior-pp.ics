@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:women-senior-pp@s
+ tarty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261212T142000
+DTEND;TZID=Europe/Moscow:20261212T170700
+SUMMARY:Мордовские узоры — женщины ПП
+DESCRIPTION:Промежуточные итоги:\n1. Екатерина 
+ Кольцова — 130.03\n2. Мария Артёмова — 125.29\n3.
+  Екатерина Ципухина — 119.83\n\nНачало: 14:20 М
+ СК\nТрансляция: VK Видео
+LOCATION:Саранск
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-mord
+ ovskie-uzory-2026:women-senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мордовские узоры — женщины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

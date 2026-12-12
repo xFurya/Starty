@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:dance-senior-rt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261203T223000
+DTEND;TZID=Europe/Moscow:20261203T234000
+SUMMARY:CS Golden Spin of Zagreb — танцы РТ
+DESCRIPTION:Итог:\n1. Oona Brown / Gage Brown — 75.43\n2. Marie-Jade 
+ Lauriault / Romain le Gac — 74.95\n3. Милана Кузьмина / Д
+ митрий Студеникин — 70.79\n\nПримечательно
+ е:\n• Милана Кузьмина / Дмитрий Студеники
+ н — Личный рекорд за РТ: 70.79 (был 60.44)\n\nРос
+ сияне:\n• Анна Щербакова / Егор Гончаров 
+ — 23:14\n• Милана Кузьмина / Дмитрий Студен
+ икин — 23:21\n• Елизавета Шичина / Павел Др
+ озд — 23:27\n\nНачало: 22:30 МСК\nТрансляция: Ice-
+ Stars.TV
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:dan
+ ce-senior-rt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — танцы РТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

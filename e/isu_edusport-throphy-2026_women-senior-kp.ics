@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:edusport-throphy-2026:women-senior-kp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261211T201000
+DTEND;TZID=Europe/Moscow:20261211T231000
+SUMMARY:EduSport Trophy — женщины КП
+DESCRIPTION:Итог:\n1. Mariia Dmitrieva — 58.70\n2. Polina Dzsumanyija
+ zova — 55.60\n3. Lucrezia Gennaro — 53.72\n\nПримечательн
+ ое:\n• Mariia Dmitrieva — Личный рекорд за КП: 58.70
+  (был 51.64)\n\nНачало: 20:10 МСК
+LOCATION:Bucharest\, Romania
+URL:https://xfurya.github.io/Starty/#e=isu:edusport-throphy-2026:women-seni
+ or-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EduSport Trophy — женщины КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

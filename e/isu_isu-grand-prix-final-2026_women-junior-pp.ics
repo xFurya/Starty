@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-grand-prix-final-2026:women-junior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261211T123000
+DTEND;TZID=Europe/Moscow:20261211T132000
+SUMMARY:Финал Гран-при — девушки ПП
+DESCRIPTION:Итог:\n1. Hana Bath — 133.11\n2. София Дзепка 
+ — 133.10\n3. Sumika Kanazawa — 130.49\n\nИтог турнира:\n1. 
+ Hana Bath — 208.51\n2. Mei Okada — 201.25\n3. Sumika Kanazawa — 200.
+ 73\n\nПримечательное:\n• Hana Bath — Тройной ак
+ сель\n• София Дзепка — Четверной тулуп\n\
+ nРоссияне:\n• София Дзепка — 12:38\n\nНачало:
+  12:30 МСК\nТрансляция: Okko / YouTube ISU
+LOCATION:Chongqing\, China
+URL:https://xfurya.github.io/Starty/#e=isu:isu-grand-prix-final-2026:women-
+ junior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Финал Гран-при — девушки ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

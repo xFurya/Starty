@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gs:skate-celje:women-junior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261129T103000
+DTEND;TZID=Europe/Moscow:20261129T161500
+SUMMARY:Skate Celje — девушки ПП
+DESCRIPTION:Итог:\n1. Lucca Dijkhuizen — 109.95\n2. Angel Delevaque 
+ — 109.81\n3. Arina Gertsog — 100.65\n\nИтог турнира:\n1. Lu
+ cca Dijkhuizen — 169.00\n2. Arina Gertsog — 167.09\n3. Angel Delevaque
+  — 161.11\n\nПримечательное:\n• Lucca Dijkhuizen — Л
+ ичный рекорд за ПП: 109.95 (был 107.02)\n• Angel Delev
+ aque — Личный рекорд за ПП: 109.81 (был 105.58)\n• 
+ Arina Gertsog — Четверной тулуп\n• Lucca Dijkhuizen — 
+ Личный рекорд по сумме: 169.00 (был 153.30)\n• Ang
+ el Delevaque — После короткой программы — 7-е 
+ место\, в итоге — 3-е место\n\nНачало: 10:30 МС
+ К
+LOCATION:Celje\, Slovenia
+URL:https://xfurya.github.io/Starty/#e=gs:skate-celje:women-junior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Skate Celje — девушки ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

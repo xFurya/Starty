@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:dance-junior-pt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261206T182000
+DTEND;TZID=Europe/Moscow:20261206T204500
+SUMMARY:Ice Classic — юниорские танцы ПТ
+DESCRIPTION:Итог:\n1. Xinyu Chen / Gordei Chitipakhovian — 96.68\n2. 
+ Полина Тихонова / Матвей Лысов — 93.29\n3. Ми
+ лана Жабина / Вениамин Башуров — 92.55\n\nИт
+ ог турнира:\n1. Xinyu Chen / Gordei Chitipakhovian — 161.04\n2.
+  Полина Тихонова / Матвей Лысов — 156.38\n3. М
+ илана Жабина / Вениамин Башуров — 155.95\n\nП
+ римечательное:\n• Xinyu Chen / Gordei Chitipakhovian — Л
+ ичный рекорд за ПТ: 96.68 (был 91.95)\n• Xinyu Chen / 
+ Gordei Chitipakhovian — Личный рекорд по сумме: 161.0
+ 4 (был 153.65)\n\nРоссияне:\n• Полина Тихонова 
+ / Матвей Лысов — 13-й (разминка 3)\n• Милана
+  Жабина / Вениамин Башуров — 14-й (разминк
+ а 3)\n\nНачало: 18:20 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:dance-junior-p
+ t
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — юниорские танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

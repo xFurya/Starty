@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-pge-warsaw-cup-2026:women-senior-kp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261128T170000
+DTEND;TZID=Europe/Moscow:20261128T220500
+SUMMARY:CS PGE Warsaw Cup — женщины КП
+DESCRIPTION:Итог:\n1. Ekaterina Kurakova — 64.40\n2. Olivia Lengyelov
+ a — 63.17\n3. Gioia Fiori — 58.47\n\nПримечательное:\n
+ • Olivia Lengyelova — Личный рекорд за КП: 63.17 (бы
+ л 62.28)\n• Gioia Fiori — Личный рекорд за КП: 58.47 
+ (был 56.67)\n\nНачало: 17:00 МСК
+LOCATION:Warsaw\, Poland
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-pge-warsaw-cup-2026:women
+ -senior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS PGE Warsaw Cup — женщины КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

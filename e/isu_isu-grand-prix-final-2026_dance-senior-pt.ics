@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-grand-prix-final-2026:dance-senior-pt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261211T161000
+DTEND;TZID=Europe/Moscow:20261211T170500
+SUMMARY:Финал Гран-при — танцы ПТ
+DESCRIPTION:Итог:\n1. Laurence Fournier Beaudry / Guillaume Cizeron —
+  130.23\n2. Emilea Zingas / Vadym Kolesnik — 121.25\n3. Lilah Fear / Lew
+ is Gibson — 116.87\n\nИтог турнира:\n1. Laurence Fournier Bea
+ udry / Guillaume Cizeron — 215.69\n2. Emilea Zingas / Vadym Kolesnik —
+  205.77\n3. Christina Carreira / Anthony Ponomarenko — 197.18\n\nПри
+ мечательное:\n• Laurence Fournier Beaudry / Guillaume Cizeron
+  — Все судьи — +5 за ChAJ1\n• Laurence Fournier Beaudry / 
+ Guillaume Cizeron — Лучшая в мире оценка сезона 
+ за ПТ: 130.23\n• Laurence Fournier Beaudry / Guillaume Cizeron — 
+ Лучшая в мире сумма сезона: 215.69\n• Laurence Fou
+ rnier Beaudry / Guillaume Cizeron — Отрыв от второго ме
+ ста — 9.92 балла\n\nНачало: 16:10 МСК\nТрансляц
+ ия: Okko / YouTube ISU
+LOCATION:Chongqing\, China
+URL:https://xfurya.github.io/Starty/#e=isu:isu-grand-prix-final-2026:dance-
+ senior-pt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Финал Гран-при — танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:edusport-throphy-2026:dance-junior-rt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261208T154000
+DTEND;TZID=Europe/Moscow:20261208T175000
+SUMMARY:EduSport Trophy — юниорские танцы РТ
+DESCRIPTION:Итог:\n1. Seraina Tscharner / Laurin Wiederkehr — 62.41\n
+ 2. Shanjie Yin / Shirui Yang — 61.54\n3. Chanelle Chum / Osckar Chum —
+  61.49\n\nПримечательное:\n• Seraina Tscharner / Laurin Wi
+ ederkehr — Личный рекорд за РТ: 62.41 (был 52.97)\n
+ • Shanjie Yin / Shirui Yang — Личный рекорд за РТ: 61.
+ 54 (был 54.49)\n• Chanelle Chum / Osckar Chum — Личный рек
+ орд за РТ: 61.49 (был 44.55)\n\nРоссияне:\n• Дари
+ на Томашевич / Aliaksandr Bahdanovich — 3-й\n\nНачало:
+  15:40 МСК
+LOCATION:Bucharest\, Romania
+URL:https://xfurya.github.io/Starty/#e=isu:edusport-throphy-2026:dance-juni
+ or-rt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EduSport Trophy — юниорские танцы РТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

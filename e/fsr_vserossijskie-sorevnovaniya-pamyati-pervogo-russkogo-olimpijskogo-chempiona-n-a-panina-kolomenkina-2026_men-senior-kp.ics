@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-c
+ hempiona-n-a-panina-kolomenkina-2026:men-senior-kp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261205T194500
+DTEND;TZID=Europe/Moscow:20261205T211500
+SUMMARY:Памяти Панина-Коломенкина — мужчины
+  КП
+DESCRIPTION:Итог:\n1. Иван Конихин — 90.20\n2. Илья Н
+ еретин — 87.20\n3. Глеб Лутфуллин — 85.53\n\nНач
+ ало: 19:45 МСК\nТрансляция: VK Видео
+LOCATION:СПб ГБУ ДО СШОР «Академия фигурного 
+ катания»\, Санкт-Петербург
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-pamy
+ ati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:me
+ n-senior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Памяти Панина-Коломенкина — мужчи
+ ны КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

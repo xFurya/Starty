@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:men-senior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261203T194800
+DTEND;TZID=Europe/Moscow:20261203T220300
+SUMMARY:Ice Classic — мужчины ПП
+DESCRIPTION:Итог:\n1. Donovan Carrillo — 160.00\n2. Gabriele Frangipa
+ ni — 154.03\n3. Nikita Starostin — 140.02\n\nИтог турнира:\
+ n1. Gabriele Frangipani — 237.73\n2. Donovan Carrillo — 224.73\n3. Nik
+ ita Starostin — 215.05\n\nПримечательное:\n• Donovan Car
+ rillo — Личный рекорд за ПП: 160.00 (был 153.89)\n•
+  Алекс Лабович — Личный рекорд по сумме: 
+ 193.24 (был 189.37)\n• Donovan Carrillo — После коротко
+ й программы — 5-е место\, в итоге — 2-е мес
+ то\n\nРоссияне:\n• Георгий Козловский — 11-
+ й (разминка 3)\n• Алекс Лабович — 12-й (разм
+ инка 3)\n\nНачало: 19:48 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:men-senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — мужчины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:pairs-senior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261204T203000
+DTEND;TZID=Europe/Moscow:20261204T215000
+SUMMARY:CS Golden Spin of Zagreb — пары ПП
+DESCRIPTION:Итог:\n1. Екатерина Чикмарёва / Матв
+ ей Янченков — 120.82\n2. Таисия Щербинина / А
+ ртём Петров — 114.59\n3. Debora Anna Cohen / Lukas Vochozka 
+ — 101.90\n\nИтог турнира:\n1. Екатерина Чикмар
+ ёва / Матвей Янченков — 195.06\n2. Таисия Щер
+ бинина / Артём Петров — 183.94\n3. Debora Anna Cohen / 
+ Lukas Vochozka — 156.93\n\nПримечательное:\n• Debora Ann
+ a Cohen / Lukas Vochozka — Личный рекорд за ПП: 101.90 (
+ был 90.23)\n• Debora Anna Cohen / Lukas Vochozka — Личный р
+ екорд по сумме: 156.93 (был 143.49)\n\nРоссияне:\n
+ • Таисия Щербинина / Артём Петров — 21:30\n
+ • Екатерина Чикмарёва / Матвей Янченков 
+ — 21:37\n\nНачало: 20:30 МСК\nТрансляция: Ice-Stars.T
+ V
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:pai
+ rs-senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — пары ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

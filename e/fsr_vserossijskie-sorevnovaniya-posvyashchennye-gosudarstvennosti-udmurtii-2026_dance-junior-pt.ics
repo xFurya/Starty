@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-posvyashchennye-gosudarstvennosti-udmur
+ tii-2026:dance-junior-pt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261129T163000
+DTEND;TZID=Europe/Moscow:20261129T185500
+SUMMARY:Посвященные государственности Удму
+ ртии — юниорские танцы ПТ
+DESCRIPTION:Промежуточные итоги:\n1. Алиса Крем
+ ер / Илья Целковский — 91.95\n2. Полина Пунег
+ ова / Дмитрий Кашубин — 86.33\n3. Маргарита С
+ ырова / Илья Павлинов — 84.32\n\nНачало: 16:30 М
+ СК\nТрансляция: VK Видео
+LOCATION:г. Глазов\, СКК «Прогресс» «Глазов Ар
+ ена»\, Удмуртская Республика
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-posv
+ yashchennye-gosudarstvennosti-udmurtii-2026:dance-junior-pt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Посвященные государственности Уд
+ муртии — юниорские танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

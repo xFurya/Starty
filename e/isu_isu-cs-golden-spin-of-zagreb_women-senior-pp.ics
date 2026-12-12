@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-cs-golden-spin-of-zagreb:women-senior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261205T154000
+DTEND;TZID=Europe/Moscow:20261205T201000
+SUMMARY:CS Golden Spin of Zagreb — женщины ПП
+DESCRIPTION:Итог:\n1. Камилла Нелюбова — 143.87\n2. А
+ нна Фролова — 137.21\n3. Sarah Everhardt — 127.80\n\nИто
+ г турнира:\n1. Камилла Нелюбова — 207.60\n2. Ан
+ на Фролова — 204.52\n3. Sarah Everhardt — 189.09\n\nПрим
+ ечательное:\n• Камилла Нелюбова — Тройн
+ ой аксель\n• Камилла Нелюбова — Четверн
+ ой тулуп\n• Камилла Нелюбова — Личный ре
+ корд за ПП: 143.87 (был 125.26)\n• Анна Фролова 
+ — Личный рекорд за ПП: 137.21 (был 134.20)\n• Ка
+ милла Нелюбова — Личный рекорд по сумме:
+  207.60 (был 201.34)\n\nРоссияне:\n• Камилла Нелю
+ бова — 20:14\n• Анна Фролова — 20:21\n\nНачало:
+  15:40 МСК\nТрансляция: Ice-Stars.TV
+LOCATION:Zagreb\, Croatia
+URL:https://xfurya.github.io/Starty/#e=isu:isu-cs-golden-spin-of-zagreb:wom
+ en-senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CS Golden Spin of Zagreb — женщины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

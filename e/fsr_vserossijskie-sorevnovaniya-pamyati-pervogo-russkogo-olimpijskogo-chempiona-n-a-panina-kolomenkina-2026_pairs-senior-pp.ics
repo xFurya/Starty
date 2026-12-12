@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-pamyati-pervogo-russkogo-olimpijskogo-c
+ hempiona-n-a-panina-kolomenkina-2026:pairs-senior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261206T143000
+DTEND;TZID=Europe/Moscow:20261206T154000
+SUMMARY:Памяти Панина-Коломенкина — пары ПП
+DESCRIPTION:Итог:\n1. Анастасия Мишина / Алексан
+ др Галлямов — 144.52\n2. Александра Бойкова /
+  Дмитрий Козловский — 135.61\n3. Алена Криво
+ носова / Андрей Анисимов — 113.71\n\nИтог тур
+ нира:\n1. Анастасия Мишина / Александр Гал
+ лямов — 224.47\n2. Александра Бойкова / Дмитр
+ ий Козловский — 212.17\n3. София Диана Касин
+ с / Александр Брегей — 181.08\n\nНачало: 14:30 М
+ СК\nТрансляция: VK Видео
+LOCATION:СПб ГБУ ДО СШОР «Академия фигурного 
+ катания»\, Санкт-Петербург
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-pamy
+ ati-pervogo-russkogo-olimpijskogo-chempiona-n-a-panina-kolomenkina-2026:pa
+ irs-senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Памяти Панина-Коломенкина — пары 
+ ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:edusport-throphy-2026:dance-senior-pt@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261209T184800
+DTEND;TZID=Europe/Moscow:20261209T210800
+SUMMARY:EduSport Trophy — танцы ПТ
+DESCRIPTION:Итог:\n1. Sofia Val / Asaf Kazimov — 108.89\n2. Gina Zehn
+ der / Beda Leon Sieber — 105.83\n3. Layla Karnes / Freddie Leggott — 1
+ 02.93\n\nИтог турнира:\n1. Sofia Val / Asaf Kazimov — 186.12\
+ n2. Gina Zehnder / Beda Leon Sieber — 178.00\n3. Layla Karnes / Freddie 
+ Leggott — 175.07\n\nПримечательное:\n• Gina Zehnder / Be
+ da Leon Sieber — Личный рекорд за ПТ: 105.83 (был 92.
+ 73)\n• Sofia Val / Asaf Kazimov — Личный рекорд по су
+ мме: 186.12 (был 181.45)\n• Gina Zehnder / Beda Leon Sieber — Л
+ ичный рекорд по сумме: 178.00 (был 154.42)\n• Sofia
+  Val / Asaf Kazimov — Отрыв от второго места — 8.12
+  балла\n\nНачало: 18:48 МСК
+LOCATION:Bucharest\, Romania
+URL:https://xfurya.github.io/Starty/#e=isu:edusport-throphy-2026:dance-seni
+ or-pt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EduSport Trophy — танцы ПТ
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

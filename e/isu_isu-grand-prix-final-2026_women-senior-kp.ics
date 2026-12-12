@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-grand-prix-final-2026:women-senior-kp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261210T141000
+DTEND;TZID=Europe/Moscow:20261210T145500
+SUMMARY:Финал Гран-при — женщины КП
+DESCRIPTION:Итог:\n1. Mao Shimada — 85.11\n2. Ami Nakai — 82.02\n3.
+  Mone Chiba — 76.49\n\nПримечательное:\n• Mao Shimada 
+ — Тройной аксель\n• Mao Shimada — Личный реко
+ рд за КП: 85.11 (был 82.11)\n• Mao Shimada — Лучшая в 
+ мире оценка сезона за КП: 85.11\n• Ami Nakai — Т
+ ройной аксель\n\nРоссияне:\n• Александра 
+ Трусова — 14:30\n\nНачало: 14:10 МСК\nТрансляци
+ я: Okko / YouTube ISU
+LOCATION:Chongqing\, China
+URL:https://xfurya.github.io/Starty/#e=isu:isu-grand-prix-final-2026:women-
+ senior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Финал Гран-при — женщины КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

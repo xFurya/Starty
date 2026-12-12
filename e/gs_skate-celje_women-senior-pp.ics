@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gs:skate-celje:women-senior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261129T160000
+DTEND;TZID=Europe/Moscow:20261129T173000
+SUMMARY:Skate Celje — женщины ПП
+DESCRIPTION:Итог:\n1. Alexandra Feigin — 107.84\n2. Ula Zadnikar — 
+ 97.52\n3. Julija Lovrencic — 96.86\n\nИтог турнира:\n1. Alexa
+ ndra Feigin — 170.47\n2. Barbora Tykalova — 153.87\n3. Julija Lovrenci
+ c — 151.48\n\nПримечательное:\n• Ula Zadnikar — Лич
+ ный рекорд за ПП: 97.52 (был 96.60)\n• Barbora Tykalova 
+ — Личный рекорд по сумме: 153.87 (был 146.19)\n•
+  Julija Lovrencic — Личный рекорд по сумме: 151.48 (
+ был 148.92)\n• Alexandra Feigin — Отрыв от второго м
+ еста — 16.60 балла\n\nНачало: 16:00 МСК
+LOCATION:Celje\, Slovenia
+URL:https://xfurya.github.io/Starty/#e=gs:skate-celje:women-senior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Skate Celje — женщины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

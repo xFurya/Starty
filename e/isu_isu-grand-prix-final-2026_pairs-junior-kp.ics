@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-grand-prix-final-2026:pairs-junior-kp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261210T084500
+DTEND;TZID=Europe/Moscow:20261210T093500
+SUMMARY:Финал Гран-при — юниорские пары КП
+DESCRIPTION:Итог:\n1. Таисия Гусева / Даниил Овчи
+ нников — 71.91\n2. Полина Шешелева / Егор Кар
+ наухов — 71.31\n3. Anita Mapelli / Noah Quesada Grau — 62.32\n\n
+ Примечательное:\n• Таисия Гусева / Дании
+ л Овчинников — Личный рекорд за КП: 71.91 (б
+ ыл 70.48)\n• Таисия Гусева / Даниил Овчинник
+ ов — Лучшая среди юниоров оценка сезона 
+ за КП: 71.91\n• Полина Шешелева / Егор Карна
+ ухов — Личный рекорд за КП: 71.31 (был 65.54)\n
+ • Anita Mapelli / Noah Quesada Grau — Личный рекорд за 
+ КП: 62.32 (был 61.66)\n\nРоссияне:\n• Таисия Гусе
+ ва / Даниил Овчинников — 08:52\n• Полина Ше
+ шелева / Егор Карнаухов — 09:30\n\nНачало: 08:4
+ 5 МСК\nТрансляция: Okko / YouTube ISU
+LOCATION:Chongqing\, China
+URL:https://xfurya.github.io/Starty/#e=isu:isu-grand-prix-final-2026:pairs-
+ junior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Финал Гран-при — юниорские пары КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:santa-claus-cup-3:women-senior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261205T120000
+DTEND;TZID=Europe/Moscow:20261205T133500
+SUMMARY:Ice Classic — женщины ПП
+DESCRIPTION:Итог:\n1. Ксения Синицына — 140.89\n2. Ал
+ иса Двоеглазова — 134.11\n3. Sofiia Rymshyna — 109.87\n\
+ nИтог турнира:\n1. Ксения Синицына — 213.98\n2.
+  Алиса Двоеглазова — 192.32\n3. Sofiia Rymshyna — 167.
+ 95\n\nПримечательное:\n• Sofiia Rymshyna — Личный 
+ рекорд за ПП: 109.87 (был 93.11)\n• Sofiia Rymshyna — Л
+ ичный рекорд по сумме: 167.95 (был 146.19)\n• Кс
+ ения Синицына — Отрыв от второго места 
+ — 21.66 балла\n\nРоссияне:\n• Алиса Двоеглаз
+ ова — 10-й (разминка 2)\n• Ксения Синицына 
+ — 11-й (разминка 2)\n\nНачало: 12:00 МСК
+LOCATION:Budapest\, Hungary
+URL:https://xfurya.github.io/Starty/#e=isu:santa-claus-cup-3:women-senior-p
+ p
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ice Classic — женщины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

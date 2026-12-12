@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gs:skate-celje:men-junior-pp@starty
+DTSTAMP:20261212T123313Z
+DTSTART;TZID=Europe/Moscow:20261129T151500
+DTEND;TZID=Europe/Moscow:20261129T154500
+SUMMARY:Skate Celje — юноши ПП
+DESCRIPTION:Итог:\n1. Jakub Tykal — 117.24\n2. Jan Vrsek — 82.72\n3
+ . Marian Klus — 67.04\n\nИтог турнира:\n1. Jakub Tykal — 18
+ 9.30\n2. Jan Vrsek — 136.52\n3. Marian Klus — 119.90\n\nПримеча
+ тельное:\n• Jakub Tykal — Личный рекорд за ПП: 
+ 117.24 (был 117.13)\n• Jakub Tykal — Личный рекорд по
+  сумме: 189.30 (был 172.88)\n• Jakub Tykal — Отрыв от 
+ второго места — 52.78 балла\n\nНачало: 15:15 МС
+ К
+LOCATION:Celje\, Slovenia
+URL:https://xfurya.github.io/Starty/#e=gs:skate-celje:men-junior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Skate Celje — юноши ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
