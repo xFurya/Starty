@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-12T11:55:49+03:00",
- "checked": "2026-12-12T10:03:03.463237+00:00",
+ "checked": "2026-12-12T10:07:03.472095+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -93490,7 +93490,7 @@
      "note": "Все эфиры канала"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Yuna Nagaoka / Sumitada Moriguchi — 123.96\n2. Alisa Efimova / Misha Mitrofanov — 118.74\n\nНачало: 12:35 МСК\nТрансляция: Okko / YouTube ISU",
+   "desc": "Промежуточные итоги:\n1. Yuna Nagaoka / Sumitada Moriguchi — 123.96\n2. Annika Hocke / Robert Kunkel — 123.79\n3. Alisa Efimova / Misha Mitrofanov — 118.74\n\nНачало: 12:35 МСК\nТрансляция: Okko / YouTube ISU",
    "field": [
     {
      "name": "Alisa Efimova / Misha Mitrofanov",
@@ -93498,7 +93498,7 @@
      "time": "12:42",
      "no": 1,
      "warmup": 1,
-     "place": 2,
+     "place": 3,
      "points": "118.74"
     },
     {
@@ -93515,7 +93515,9 @@
      "nation": "GER",
      "time": "12:58",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "123.79"
     },
     {
      "name": "Lia Pereira / Trennt Michaud",
@@ -93575,6 +93577,12 @@
     },
     {
      "place": 2,
+     "name": "Annika Hocke / Robert Kunkel",
+     "nation": "GER",
+     "points": "123.79"
+    },
+    {
+     "place": 3,
      "name": "Alisa Efimova / Misha Mitrofanov",
      "nation": "USA",
      "points": "118.74"
@@ -145703,5 +145711,5 @@
   "Beat Schuemperli": "photos/7fc20277e62fae03.jpg",
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg"
  },
- "rev": "0afbb56cddf3495a"
+ "rev": "5e34bf9b7695a8e0"
 }
