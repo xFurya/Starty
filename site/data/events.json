@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-12T16:40:53+03:00",
- "checked": "2026-12-12T16:40:53+03:00",
+ "checked": "2026-12-12T14:04:07.369013+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -93941,17 +93941,17 @@
     },
     {
      "place": 3,
-     "name": "Мария Артёмова",
-     "nation": "НВГ",
-     "points": "125.29"
+     "name": "Анна Рябова",
+     "nation": "РЯЗ",
+     "points": "127.90"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Екатерина Кольцова — 130.03\n2. Олеся Козлова — 128.34\n3. Мария Артёмова — 125.29\n\nНачало: 14:20 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Екатерина Кольцова — 130.03\n2. Олеся Козлова — 128.34\n3. Анна Рябова — 127.90\n\nНачало: 14:20 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Анастасия Быкова",
      "nation": "КРД",
-     "place": 13,
+     "place": 16,
      "points": "95.78",
      "time": "14:46",
      "no": 4,
@@ -93960,7 +93960,7 @@
     {
      "name": "Анастасия Фурсова",
      "nation": "БЕЛ",
-     "place": 6,
+     "place": 9,
      "points": "114.18",
      "time": "16:07",
      "no": 12,
@@ -93971,12 +93971,14 @@
      "nation": "РЯЗ",
      "time": "16:59",
      "no": 19,
-     "warmup": 4
+     "warmup": 4,
+     "place": 3,
+     "points": "127.90"
     },
     {
      "name": "Арина Мариничева",
      "nation": "КАР",
-     "place": 7,
+     "place": 10,
      "points": "113.20",
      "time": "16:13",
      "no": 13,
@@ -93988,13 +93990,13 @@
      "time": "16:52",
      "no": 18,
      "warmup": 4,
-     "place": 5,
+     "place": 6,
      "points": "117.52"
     },
     {
      "name": "Вероника Попова",
      "nation": "СПБ",
-     "place": 12,
+     "place": 15,
      "points": "96.00",
      "time": "15:25",
      "no": 9,
@@ -94003,7 +94005,7 @@
     {
      "name": "Виктория Ушакова",
      "nation": "РОС",
-     "place": 11,
+     "place": 14,
      "points": "98.45",
      "time": "14:33",
      "no": 2,
@@ -94012,7 +94014,7 @@
     {
      "name": "Дарья Чернова",
      "nation": "КУР",
-     "place": 14,
+     "place": 17,
      "points": "85.44",
      "time": "14:40",
      "no": 3,
@@ -94021,7 +94023,7 @@
     {
      "name": "Диана Евлахина",
      "nation": "ИВА",
-     "place": 9,
+     "place": 12,
      "points": "102.47",
      "time": "15:06",
      "no": 6,
@@ -94039,7 +94041,7 @@
     {
      "name": "Екатерина Ципухина",
      "nation": "МОС",
-     "place": 3,
+     "place": 5,
      "points": "119.83",
      "time": "16:19",
      "no": 14,
@@ -94048,7 +94050,7 @@
     {
      "name": "Залина Капачева",
      "nation": "ЯАО",
-     "place": 6,
+     "place": 7,
      "points": "116.59",
      "time": "15:13",
      "no": 7,
@@ -94057,7 +94059,7 @@
     {
      "name": "Мария Артёмова",
      "nation": "НВГ",
-     "place": 2,
+     "place": 4,
      "points": "125.29",
      "time": "15:54",
      "no": 10,
@@ -94066,18 +94068,16 @@
     {
      "name": "Мария Котова",
      "nation": "ТАТ",
-     "place": 5,
+     "place": 8,
      "points": "116.58",
      "time": "16:40",
      "no": 16,
-     "warmup": 4,
-     "place": 7,
-     "points": "116.58"
+     "warmup": 4
     },
     {
      "name": "Надежда Ничик",
      "nation": "КЛД",
-     "place": 15,
+     "place": 18,
      "points": "76.53",
      "time": "14:27",
      "no": 1,
@@ -94095,7 +94095,7 @@
     {
      "name": "Полина Цурикова",
      "nation": "МОБ",
-     "place": 10,
+     "place": 13,
      "points": "98.86",
      "time": "16:00",
      "no": 11,
@@ -94104,7 +94104,7 @@
     {
      "name": "Таисия Лепихина",
      "nation": "ВОЛ",
-     "place": 8,
+     "place": 11,
      "points": "109.10",
      "time": "15:19",
      "no": 8,
@@ -94397,24 +94397,24 @@
    "podium": [
     {
      "place": 1,
+     "name": "Raul Garcia Shibinskiy",
+     "nation": "AND",
+     "points": "108.58"
+    },
+    {
+     "place": 2,
      "name": "Beat Schuemperli",
      "nation": "BUL",
      "points": "95.58"
     },
     {
-     "place": 2,
-     "name": "Dillon Judge",
-     "nation": "IRL",
-     "points": "81.22"
-    },
-    {
      "place": 3,
-     "name": "Ho Yin Vincent Li",
+     "name": "Lap Kan Lincoln Yuen",
      "nation": "HKG",
-     "points": "78.24"
+     "points": "81.44"
     }
    ],
-   "desc": "Промежуточные итоги:\n1. Beat Schuemperli — 95.58\n2. Dillon Judge — 81.22\n3. Ho Yin Vincent Li — 78.24\n\nНачало: 16:20 МСК",
+   "desc": "Промежуточные итоги:\n1. Raul Garcia Shibinskiy — 108.58\n2. Beat Schuemperli — 95.58\n3. Lap Kan Lincoln Yuen — 81.44\n\nНачало: 16:20 МСК",
    "field": [
     {
      "name": "Alexander Zlatkov",
@@ -94426,18 +94426,16 @@
     {
      "name": "Beat Schuemperli",
      "nation": "BUL",
-     "place": 1,
+     "place": 2,
      "points": "95.58",
      "time": "16:34",
      "no": 2,
-     "warmup": 1,
-     "place": 1,
-     "points": "95.58"
+     "warmup": 1
     },
     {
      "name": "Dillon Judge",
      "nation": "IRL",
-     "place": 2,
+     "place": 4,
      "points": "81.22",
      "time": "16:26",
      "no": 1,
@@ -94446,13 +94444,11 @@
     {
      "name": "Ho Yin Vincent Li",
      "nation": "HKG",
-     "place": 3,
+     "place": 5,
      "points": "78.24",
      "time": "16:42",
      "no": 3,
-     "warmup": 1,
-     "place": 4,
-     "points": "78.24"
+     "warmup": 1
     },
     {
      "name": "Jarvis Ho",
@@ -94466,7 +94462,9 @@
      "nation": "HKG",
      "time": "16:50",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "81.44"
     },
     {
      "name": "Makar Suntsev",
@@ -94480,7 +94478,9 @@
      "nation": "AND",
      "time": "16:57",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "108.58"
     },
     {
      "name": "Tamir Kuperman",
@@ -94517,28 +94517,7 @@
     },
     "basis": null
    },
-   "proto": "isu_edusport-throphy-2026.json",
-   "podium": [
-    {
-     "place": 1,
-     "name": "Beat Schuemperli",
-     "nation": "BUL",
-     "points": "95.58"
-    },
-    {
-     "place": 2,
-     "name": "Lap Kan Lincoln Yuen",
-     "nation": "HKG",
-     "points": "81.44"
-    },
-    {
-     "place": 3,
-     "name": "Dillon Judge",
-     "nation": "IRL",
-     "points": "81.22"
-    }
-   ],
-   "provisional": true
+   "proto": "isu_edusport-throphy-2026.json"
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:men-senior-pp",
@@ -146251,5 +146230,5 @@
   "Beat Schuemperli": "photos/7fc20277e62fae03.jpg",
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg"
  },
- "rev": "41924944e7cbeb84"
+ "rev": "e2c188c280fa19d1"
 }
