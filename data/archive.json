@@ -165,7 +165,8 @@
 ["https://results.isu.org/results/season2627/gpf2026/FSKWSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf", "Финал Гран-при", "2026-12-12", "women", "senior", "ПП", "ISU"],
 ["https://www.frponline.ro/html2/edust2026/FSKWSINGLES-JUNIOR----FNL-000100--_JudgesDetailsperSkater.pdf", "EduSport Trophy", "2026-12-12", "women", "junior", "ПП", "EduSport Trophy"],
 ["https://fsrussia.ru/results/2627/mordovian_ornament2026/FSKWSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf", "Мордовские узоры", "2026-12-12", "women", "senior", "ПП", "ФФККР"],
-["https://www.frponline.ro/html2/edust2026/FSKMSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf", "EduSport Trophy", "2026-12-12", "men", "senior", "ПП", "EduSport Trophy"]
+["https://www.frponline.ro/html2/edust2026/FSKMSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf", "EduSport Trophy", "2026-12-12", "men", "senior", "ПП", "EduSport Trophy"],
+["https://fsrussia.ru/results/2627/mordovian_ornament2026/FSKMSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf", "Мордовские узоры", "2026-12-12", "men", "senior", "ПП", "ФФККР"]
 ],
 "ath": {
 "aboian hana maria / danil veseluhin": {"c": ["USA"], "el": {"Kp4": [1, 10, null, null]}, "k": "dance", "n": "Hana Maria ABOIAN / Daniil VESELUKHIN"},
@@ -176,6 +177,7 @@
 "aleks labovich": {"c": ["AIN1"], "el": {"3A": [1, 121, 8.0, 121]}, "k": "men", "n": "Alex LABOVICH"},
 "aleksa gasparoto": {"c": ["USA"], "el": {"3A": [1, 43, 8.0, 43]}, "k": "women", "n": "Alexa GASPAROTTO"},
 "aleksa rakic": {"c": ["CAN"], "el": {"3A": [1, 42, null, null], "3A+1Eu+2S+2A+SEQ": [1, 42, 12.6, 42]}, "k": "men", "n": "Aleksa RAKIC"},
+"aleksandr borodin": {"c": ["СВЕ"], "el": {"3A": [1, 166, 8.0, 166]}, "k": "men", "n": "Александр БОРОДИН"},
 "aleksandr chmil": {"c": ["СПБ"], "el": {"3A": [1, 30, 8.0, 30], "4Lo": [1, 35, 10.5, 35], "4Lz": [1, 35, 11.5, 35], "4S": [1, 35, 9.7, 35]}, "k": "men", "n": "Александр ЧМИЛЬ", "q": [3, 35, "4Lz 4Lo 4S"]},
 "aleksandr melnikov": {"c": ["МОС"], "el": {"3A": [3, 40, 8.0, 40], "3Lz+3A+1Eu+3S+SEQ": [1, 48, 18.2, 48], "4S": [2, 40, 9.7, 40], "4T": [3, 40, 9.5, 48], "4T+3T": [2, 40, 13.7, 40]}, "k": "men", "n": "Александр МЕЛЬНИКОВ", "q": [3, 48, "4T 4S 4T"]},
 "aleksandr selevko": {"c": ["EST"], "el": {"3A": [1, 37, 8.0, 37], "4Lz": [1, 42, 11.5, 42], "4T": [2, 42, 9.5, 42], "4T+1Eu+2S+2A+SEQ": [1, 42, 14.1, 42]}, "k": "men", "n": "Aleksandr SELEVKO", "q": [3, 42, "4Lz 4T 4T"]},
@@ -269,7 +271,7 @@
 "ilia malishev": {"c": [], "el": {"3A": [2, 90, 8.0, 90]}, "k": "men", "n": "Илья МАЛЫШЕВ"},
 "ilia malkov": {"c": ["AIN2", "ТАТ"], "el": {"3A": [4, 6, 8.0, 6], "3A+1Eu+3S+2A+SEQ": [1, 7, 15.6, 7], "4S": [3, 7, 9.7, 7], "4S+2T": [1, 7, 11.0, 7], "4T": [1, 7, 9.5, 7]}, "k": "men", "n": "Илья МАЛЬКОВ", "q": [3, 7, "4T 4S 4S"]},
 "ilia mavlianov": {"c": ["МОС"], "el": {"3A": [1, 40, 8.0, 40], "4Lo": [1, 48, 10.5, 48], "4S": [2, 40, null, null], "4S+3T": [2, 40, 13.9, 40]}, "k": "men", "n": "Илья МАВЛЯНОВ", "q": [2, 48, "4Lo 4S"]},
-"ilia molianov": {"c": ["МОС"], "el": {"3A": [1, 158, 8.0, 158], "4T": [1, 158, null, null], "4T+3T": [1, 158, 13.7, 158]}, "k": "men", "n": "Илья МОЛЯНОВ"},
+"ilia molianov": {"c": ["МОС"], "el": {"3A": [2, 158, 8.0, 158], "3A+2A+1Eu+3S+SEQ": [1, 166, 15.6, 166], "4S": [1, 166, 9.7, 166], "4T": [1, 158, null, null], "4T+3T": [1, 158, 13.7, 158]}, "k": "men", "n": "Илья МОЛЯНОВ"},
 "ilia neretin": {"c": ["СПБ"], "el": {"4Lz": [1, 48, 11.5, 48], "4T": [3, 40, 9.5, 40], "4T+2T": [1, 48, 10.8, 48]}, "k": "men", "n": "Илья НЕРЕТИН", "q": [3, 48, "4Lz 4T 4T"]},
 "ilia starkov": {"c": ["ЛОБ"], "el": {"3A": [3, 30, 8.0, 30]}, "k": "men", "n": "Илья СТАРКОВ"},
 "ilia stroganov": {"c": ["СПБ"], "el": {"3A": [2, 40, 8.0, 40], "3A+2A+1Eu+3S+SEQ": [1, 48, 15.6, 48], "4Lo": [3, 40, 10.5, 40], "4Lo+3T": [1, 48, 14.7, 48], "4Lz": [2, 40, 11.5, 48], "4Lz+3T": [1, 40, 15.7, 40]}, "k": "men", "n": "Илья СТРОГАНОВ", "q": [3, 48, "4Lz 4Lo 4Lo"]},
@@ -278,7 +280,7 @@
 "irina pidgaina / artem koval": {"c": ["UKR"], "el": {"Kp4": [1, 131, null, null]}, "k": "dance", "n": "Iryna PIDGAINA / Artem KOVAL"},
 "iuhsiang li": {"c": ["TPE"], "el": {"4T": [1, 98, 9.5, 98]}, "k": "men", "n": "Yu-Hsiang LI"},
 "iuiae kim": {"c": ["KOR"], "el": {"3A": [2, 43, 8.0, 43]}, "k": "women", "n": "Yujae KIM"},
-"iuri sidorov": {"c": ["ОРЕ", "САМ"], "el": {"4S": [1, 82, 9.7, 82], "4T": [4, 79, 9.5, 79], "4T+2T": [1, 82, 10.8, 82]}, "k": "men", "n": "Юрий СИДОРОВ", "q": [3, 82, "4S 4T 4T"]},
+"iuri sidorov": {"c": ["ОРЕ", "САМ"], "el": {"4S": [2, 82, 9.7, 82], "4T": [5, 79, 9.5, 79], "4T+2T": [1, 82, 10.8, 82]}, "k": "men", "n": "Юрий СИДОРОВ", "q": [3, 82, "4S 4T 4T"]},
 "iuseong kim": {"c": ["KOR"], "el": {"3A": [2, 64, 8.0, 64]}, "k": "women", "n": "Yuseong KIM"},
 "ivan makev": {"c": ["МОС"], "el": {"3A": [1, 79, 8.0, 79]}, "k": "men", "n": "Иван МАКИЕВ"},
 "kamila neliubova": {"c": ["AIN2"], "el": {"3A": [2, 124, 8.0, 124], "4T": [1, 129, 9.5, 129]}, "k": "women", "n": "Kamilla NELIUBOVA"},
