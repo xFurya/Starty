@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-13T13:49:56+03:00",
- "checked": "2026-12-13T13:49:56+03:00",
+ "checked": "2026-12-13T11:17:04.101396+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -95772,14 +95772,16 @@
      "url": "https://vkvideo.ru/video712647720_456239421"
     }
    ],
-   "desc": "Начало: 14:00 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Данил Золотарев — 105.97\n\nНачало: 14:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Данил Золотарев",
      "nation": "ТАТ",
      "time": "14:07",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "105.97"
     },
     {
      "name": "Владимир Гилев",
@@ -95888,7 +95890,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Данил Золотарев",
+     "nation": "ТАТ",
+     "points": "105.97"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:chempionat-rossii-2027:pairs-senior-kp",
@@ -146716,5 +146727,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "7cc957279b388dd3"
+ "rev": "6ca9dfccc4202cfc"
 }
