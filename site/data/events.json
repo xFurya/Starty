@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-13T13:49:56+03:00",
- "checked": "2026-12-13T11:45:35.145447+00:00",
+ "checked": "2026-12-13T11:53:37.067803+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -95789,7 +95789,7 @@
      "time": "14:13",
      "no": 2,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "101.11"
     },
     {
@@ -95798,7 +95798,7 @@
      "time": "14:19",
      "no": 3,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "97.01"
     },
     {
@@ -95824,7 +95824,9 @@
      "nation": "КРК",
      "time": "14:44",
      "no": 6,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "102.91"
     },
     {
      "name": "Егор Иванов",
@@ -146747,5 +146749,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "56080ad7b0e4991e"
+ "rev": "4fb68626ea38ef9c"
 }
