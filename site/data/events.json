@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-13T06:16:02+03:00",
- "checked": "2026-12-13T06:16:02+03:00",
+ "checked": "2026-12-13T07:17:03.275740+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -95221,14 +95221,16 @@
      "url": "https://vkvideo.ru/video712647720_456239421"
     }
    ],
-   "desc": "Начало: 10:00 МСК\nТрансляция: VK Видео",
+   "desc": "Промежуточные итоги:\n1. Олеся Пермякова — 69.06\n\nНачало: 10:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Олеся Пермякова",
      "nation": "МРД",
      "time": "10:07",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "69.06"
     },
     {
      "name": "Мия Зимина",
@@ -95457,7 +95459,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
+   "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Олеся Пермякова",
+     "nation": "МРД",
+     "points": "69.06"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:men-junior-pp",
@@ -146441,5 +146452,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "fdfed46ab741d9e0"
+ "rev": "9093d0b824cc0a5b"
 }
