@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T19:19:11+03:00",
- "checked": "2026-12-13T19:19:11+03:00",
+ "generated": "2026-12-13T23:19:37+03:00",
+ "checked": "2026-12-13T23:19:37+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -640,9 +640,9 @@
    },
    "facts": [
     {
-     "who": "Полина Жарова / Алексей Столяров",
+     "kind": "place",
      "text": "Отрыв от второго места — 8.99 балла",
-     "kind": "place"
+     "who": "Полина Жарова / Алексей Столяров"
     }
    ],
    "tier": "regional",
@@ -9881,9 +9881,9 @@
    },
    "facts": [
     {
-     "who": "Мария Фефелова / Артём Валов",
+     "kind": "place",
      "text": "Отрыв от второго места — 20.40 балла",
-     "kind": "place"
+     "who": "Мария Фефелова / Артём Валов"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-led-mechty-sredi-yuniorov-2026.json"
@@ -10937,9 +10937,9 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-led-mechty-sredi-yuniorov-2026.json"
@@ -11489,34 +11489,34 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "3 четверных в программе: 4S, 4T, 4S",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "Дарья Лебедева",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4T",
-     "kind": "element"
+     "who": "Дарья Лебедева"
     },
     {
-     "who": "Софья Смагина",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4T",
-     "kind": "element"
+     "who": "Софья Смагина"
     },
     {
-     "who": "Алена Болдырева",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Алена Болдырева"
     },
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "Дарья Лебедева",
+     "kind": "place",
      "text": "После короткой программы — 10-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Дарья Лебедева"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-led-mechty-sredi-yuniorov-2026.json"
@@ -11803,29 +11803,29 @@
    },
    "facts": [
     {
-     "who": "Даниил Жолобов",
+     "kind": "element",
      "text": "4 четверных в программе: 4T, 4Lz, 4Lo, 4Lo",
-     "kind": "element"
+     "who": "Даниил Жолобов"
     },
     {
-     "who": "Макар Солодников",
+     "kind": "element",
      "text": "3 четверных в программе: 4T, 4S, 4S",
-     "kind": "element"
+     "who": "Макар Солодников"
     },
     {
-     "who": "Михаил Алексахин",
+     "kind": "element",
      "text": "3 четверных в программе: 4T, 4S, 4T",
-     "kind": "element"
+     "who": "Михаил Алексахин"
     },
     {
-     "who": "Эдуард Камоев",
+     "kind": "place",
      "text": "После короткой программы — 5-е место, в итоге — 2-е место",
-     "kind": "place"
+     "who": "Эдуард Камоев"
     },
     {
-     "who": "Макар Солодников",
+     "kind": "place",
      "text": "Отрыв от второго места — 16.45 балла",
-     "kind": "place"
+     "who": "Макар Солодников"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-led-mechty-sredi-yuniorov-2026.json"
@@ -16553,9 +16553,9 @@
    },
    "facts": [
     {
-     "who": "Таисия Гусева / Даниил Овчинников",
+     "kind": "element",
      "text": "Четверная подкрутка",
-     "kind": "element"
+     "who": "Таисия Гусева / Даниил Овчинников"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-memorial-a-g-gorshkova-sredi-yuniorov-2026.json"
@@ -16837,9 +16837,9 @@
    },
    "facts": [
     {
-     "who": "София Сарновская",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "София Сарновская"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-memorial-a-g-gorshkova-sredi-yuniorov-2026.json"
@@ -17416,24 +17416,24 @@
    },
    "facts": [
     {
-     "who": "Анна Докукина",
+     "kind": "element",
      "text": "3 четверных в программе: 4S, 4T, 4T",
-     "kind": "element"
+     "who": "Анна Докукина"
     },
     {
-     "who": "Софья Смагина",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4T",
-     "kind": "element"
+     "who": "Софья Смагина"
     },
     {
-     "who": "Екатерина Корчажникова",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4S",
-     "kind": "element"
+     "who": "Екатерина Корчажникова"
     },
     {
-     "who": "София Сарновская",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "София Сарновская"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-memorial-a-g-gorshkova-sredi-yuniorov-2026.json"
@@ -17730,14 +17730,14 @@
    },
    "facts": [
     {
-     "who": "Никита Малютин",
+     "kind": "element",
      "text": "3 четверных в программе: 4S, 4T, 4T",
-     "kind": "element"
+     "who": "Никита Малютин"
     },
     {
-     "who": "Николай Колесников",
+     "kind": "element",
      "text": "3 четверных в программе: 4S, 4T, 4T",
-     "kind": "element"
+     "who": "Николай Колесников"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-memorial-a-g-gorshkova-sredi-yuniorov-2026.json"
@@ -26604,9 +26604,9 @@
    },
    "facts": [
     {
-     "who": "Зоя Ковязина / Дмитрий Родионов",
+     "kind": "place",
      "text": "Отрыв от второго места — 21.80 балла",
-     "kind": "place"
+     "who": "Зоя Ковязина / Дмитрий Родионов"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-rapsodiya-l-da-sredi-yuniorov-2026.json"
@@ -26866,9 +26866,9 @@
    },
    "facts": [
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Алиса Заикина"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-rapsodiya-l-da-sredi-yuniorov-2026.json"
@@ -27411,19 +27411,19 @@
    },
    "facts": [
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "2 четверных в программе: 4T, 4T",
-     "kind": "element"
+     "who": "Алиса Заикина"
     },
     {
-     "who": "Дарья Лебедева",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4T",
-     "kind": "element"
+     "who": "Дарья Лебедева"
     },
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Алиса Заикина"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-rapsodiya-l-da-sredi-yuniorov-2026.json"
@@ -27710,29 +27710,29 @@
    },
    "facts": [
     {
-     "who": "Даниил Жолобов",
+     "kind": "element",
      "text": "4 четверных в программе: 4T, 4Lz, 4Lo, 4Lo",
-     "kind": "element"
+     "who": "Даниил Жолобов"
     },
     {
-     "who": "Николай Колесников",
+     "kind": "element",
      "text": "3 четверных в программе: 4S, 4T, 4T",
-     "kind": "element"
+     "who": "Николай Колесников"
     },
     {
-     "who": "Ильяс Халиуллин",
+     "kind": "element",
      "text": "3 четверных в программе: 4Lz, 4Lz, 4S",
-     "kind": "element"
+     "who": "Ильяс Халиуллин"
     },
     {
-     "who": "Михаил Алексахин",
+     "kind": "element",
      "text": "3 четверных в программе: 4T, 4S, 4T",
-     "kind": "element"
+     "who": "Михаил Алексахин"
     },
     {
-     "who": "Николай Колесников",
+     "kind": "place",
      "text": "После короткой программы — 12-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Николай Колесников"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-rapsodiya-l-da-sredi-yuniorov-2026.json"
@@ -29910,9 +29910,9 @@
    },
    "facts": [
     {
-     "who": "Камилла Нелюбова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Камилла Нелюбова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-rapsodiya-l-da-2026.json"
@@ -32257,14 +32257,14 @@
    },
    "facts": [
     {
-     "who": "Камилла Нелюбова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Камилла Нелюбова"
     },
     {
-     "who": "Ксения Синицына",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Ксения Синицына"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-rapsodiya-l-da-2026.json"
@@ -32485,14 +32485,14 @@
    },
    "facts": [
     {
-     "who": "Артём Ковалёв",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Артём Ковалёв"
     },
     {
-     "who": "Евгений Семененко",
+     "kind": "place",
      "text": "Отрыв от второго места — 43.97 балла",
-     "kind": "place"
+     "who": "Евгений Семененко"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-rapsodiya-l-da-2026.json"
@@ -35686,9 +35686,9 @@
    },
    "facts": [
     {
-     "who": "Дина Хуснутдинова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Дина Хуснутдинова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-nevskij-led-2026.json"
@@ -37317,19 +37317,19 @@
    },
    "facts": [
     {
-     "who": "Глеб Лутфуллин",
+     "kind": "element",
      "text": "Секвенция 4T+3A+3A",
-     "kind": "element"
+     "who": "Глеб Лутфуллин"
     },
     {
-     "who": "Лев Лазарев",
+     "kind": "element",
      "text": "5 четверных в программе: 4F, 4Lz, 4S, 4Lz, 4T",
-     "kind": "element"
+     "who": "Лев Лазарев"
     },
     {
-     "who": "Глеб Лутфуллин",
+     "kind": "element",
      "text": "5 четверных в программе: 4F, 4Lo, 4T, 4S, 4S",
-     "kind": "element"
+     "who": "Глеб Лутфуллин"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-nevskij-led-2026.json"
@@ -37998,24 +37998,24 @@
    },
    "facts": [
     {
-     "who": "Милана Лебедева",
+     "kind": "element",
      "text": "Четверной сальхов",
-     "kind": "element"
+     "who": "Милана Лебедева"
     },
     {
-     "who": "Мария Захарова",
+     "kind": "element",
      "text": "2 четверных в программе: 4T, 4T",
-     "kind": "element"
+     "who": "Мария Захарова"
     },
     {
-     "who": "Дина Хуснутдинова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Дина Хуснутдинова"
     },
     {
-     "who": "Вероника Яметова",
+     "kind": "place",
      "text": "После короткой программы — 7-е место, в итоге — 2-е место",
-     "kind": "place"
+     "who": "Вероника Яметова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-nevskij-led-2026.json"
@@ -38609,9 +38609,9 @@
    },
    "facts": [
     {
-     "who": "Василиса Кагановская / Максим Некрасов",
+     "kind": "place",
      "text": "Отрыв от второго места — 19.05 балла",
-     "kind": "place"
+     "who": "Василиса Кагановская / Максим Некрасов"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-nevskij-led-2026.json"
@@ -39213,9 +39213,9 @@
    },
    "facts": [
     {
-     "who": "Дарья Дрожжина / Иван Тельнов",
+     "kind": "place",
      "text": "После ритм-танца — 6-е место, в итоге — 2-е место",
-     "kind": "place"
+     "who": "Дарья Дрожжина / Иван Тельнов"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-krasnoyar-e-sredi-yuniorov-2026.json"
@@ -39645,9 +39645,9 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-krasnoyar-e-sredi-yuniorov-2026.json"
@@ -40525,24 +40525,24 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "2 четверных в программе: 4T, 4S",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "Екатерина Корчажникова",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4S",
-     "kind": "element"
+     "who": "Екатерина Корчажникова"
     },
     {
-     "who": "Екатерина Стоцкая",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4S",
-     "kind": "element"
+     "who": "Екатерина Стоцкая"
     },
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-krasnoyar-e-sredi-yuniorov-2026.json"
@@ -40847,14 +40847,14 @@
    },
    "facts": [
     {
-     "who": "Макар Солодников",
+     "kind": "element",
      "text": "3 четверных в программе: 4T, 4S, 4S",
-     "kind": "element"
+     "who": "Макар Солодников"
     },
     {
-     "who": "Макар Солодников",
+     "kind": "place",
      "text": "После короткой программы — 5-е место, в итоге — 1-е место",
-     "kind": "place"
+     "who": "Макар Солодников"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-krasnoyar-e-sredi-yuniorov-2026.json"
@@ -42163,9 +42163,9 @@
    },
    "facts": [
     {
-     "who": "Лидия Плескачева",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Лидия Плескачева"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-krasnoyar-e-2026.json"
@@ -43632,19 +43632,19 @@
    },
    "facts": [
     {
-     "who": "Пётр Гуменник",
+     "kind": "element",
      "text": "5 четверных в программе: 4F, 4Lz, 4Lo, 4Lz, 4S",
-     "kind": "element"
+     "who": "Пётр Гуменник"
     },
     {
-     "who": "Даниил Самсонов",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Даниил Самсонов"
     },
     {
-     "who": "Пётр Гуменник",
+     "kind": "place",
      "text": "Отрыв от второго места — 21.66 балла",
-     "kind": "place"
+     "who": "Пётр Гуменник"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-krasnoyar-e-2026.json"
@@ -43877,14 +43877,14 @@
    },
    "facts": [
     {
-     "who": "Любовь Рубцова",
+     "kind": "element",
      "text": "Четверной лутц",
-     "kind": "element"
+     "who": "Любовь Рубцова"
     },
     {
-     "who": "Лидия Плескачева",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Лидия Плескачева"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-krasnoyar-e-2026.json"
@@ -44093,9 +44093,9 @@
    },
    "facts": [
     {
-     "who": "Александра Степанова / Иван Букин",
+     "kind": "place",
      "text": "Отрыв от второго места — 9.84 балла",
-     "kind": "place"
+     "who": "Александра Степанова / Иван Букин"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-krasnoyar-e-2026.json"
@@ -46383,19 +46383,19 @@
    },
    "facts": [
     {
-     "who": "Екатерина Стоцкая",
+     "kind": "element",
      "text": "Четверной сальхов",
-     "kind": "element"
+     "who": "Екатерина Стоцкая"
     },
     {
-     "who": "Анна Докукина",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4T",
-     "kind": "element"
+     "who": "Анна Докукина"
     },
     {
-     "who": "Юлиана Черенева",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Юлиана Черенева"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-zoloto-urala-sredi-yuniorov-2026.json"
@@ -46929,19 +46929,19 @@
    },
    "facts": [
     {
-     "who": "Ильяс Халиуллин",
+     "kind": "element",
      "text": "3 четверных в программе: 4Lz, 4T, 4S",
-     "kind": "element"
+     "who": "Ильяс Халиуллин"
     },
     {
-     "who": "Ильяс Халиуллин",
+     "kind": "place",
      "text": "После короткой программы — 5-е место, в итоге — 2-е место",
-     "kind": "place"
+     "who": "Ильяс Халиуллин"
     },
     {
-     "who": "Вячеслав Касьяненко",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Вячеслав Касьяненко"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-zoloto-urala-sredi-yuniorov-2026.json"
@@ -48372,19 +48372,19 @@
    },
    "facts": [
     {
-     "who": "Камилла Нелюбова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Камилла Нелюбова"
     },
     {
-     "who": "Дина Хуснутдинова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Дина Хуснутдинова"
     },
     {
-     "who": "Мария Елисова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Мария Елисова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-zoloto-urala-2026.json"
@@ -49024,9 +49024,9 @@
    },
    "facts": [
     {
-     "who": "Глеб Лутфуллин",
+     "kind": "element",
      "text": "Секвенция 4T+3A+3A",
-     "kind": "element"
+     "who": "Глеб Лутфуллин"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-zoloto-urala-2026.json"
@@ -49259,14 +49259,14 @@
    },
    "facts": [
     {
-     "who": "Аделия Петросян",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Аделия Петросян"
     },
     {
-     "who": "Дина Хуснутдинова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Дина Хуснутдинова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-zoloto-urala-2026.json"
@@ -49451,9 +49451,9 @@
    },
    "facts": [
     {
-     "who": "Екатерина Чикмарёва / Матвей Янченков",
+     "kind": "place",
      "text": "Отрыв от второго места — 33.43 балла",
-     "kind": "place"
+     "who": "Екатерина Чикмарёва / Матвей Янченков"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-zoloto-urala-2026.json"
@@ -50064,14 +50064,14 @@
    },
    "facts": [
     {
-     "who": "София Сарновская",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "София Сарновская"
     },
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Алиса Заикина"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-serdtse-sibiri-sredi-yuniorov-2026.json"
@@ -50576,9 +50576,9 @@
    },
    "facts": [
     {
-     "who": "Мария Фефелова / Артём Валов",
+     "kind": "place",
      "text": "Отрыв от второго места — 11.14 балла",
-     "kind": "place"
+     "who": "Мария Фефелова / Артём Валов"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-serdtse-sibiri-sredi-yuniorov-2026.json"
@@ -50738,14 +50738,14 @@
    },
    "facts": [
     {
-     "who": "Таисия Гусева / Даниил Овчинников",
+     "kind": "element",
      "text": "Четверная подкрутка",
-     "kind": "element"
+     "who": "Таисия Гусева / Даниил Овчинников"
     },
     {
-     "who": "Таисия Гусева / Даниил Овчинников",
+     "kind": "place",
      "text": "Отрыв от второго места — 40.97 балла",
-     "kind": "place"
+     "who": "Таисия Гусева / Даниил Овчинников"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-serdtse-sibiri-sredi-yuniorov-2026.json"
@@ -51071,44 +51071,44 @@
    },
    "facts": [
     {
-     "who": "Лизавета Мельникова",
+     "kind": "element",
      "text": "Четверной лутц",
-     "kind": "element"
+     "who": "Лизавета Мельникова"
     },
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "2 четверных в программе: 4T, 4T",
-     "kind": "element"
+     "who": "Алиса Заикина"
     },
     {
-     "who": "Юлиана Черенева",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Юлиана Черенева"
     },
     {
-     "who": "София Сарновская",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "София Сарновская"
     },
     {
-     "who": "Валерия Лукашова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Валерия Лукашова"
     },
     {
-     "who": "Лизавета Мельникова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Лизавета Мельникова"
     },
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Алиса Заикина"
     },
     {
-     "who": "София Сарновская",
+     "kind": "place",
      "text": "Отрыв от второго места — 18.39 балла",
-     "kind": "place"
+     "who": "София Сарновская"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-serdtse-sibiri-sredi-yuniorov-2026.json"
@@ -51424,14 +51424,14 @@
    },
    "facts": [
     {
-     "who": "Александр Чмиль",
+     "kind": "element",
      "text": "3 четверных в программе: 4Lz, 4Lo, 4S",
-     "kind": "element"
+     "who": "Александр Чмиль"
     },
     {
-     "who": "Марк Лукин",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Марк Лукин"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-serdtse-sibiri-sredi-yuniorov-2026.json"
@@ -51633,9 +51633,9 @@
    },
    "facts": [
     {
-     "who": "Donovan Carrillo",
+     "kind": "score",
      "text": "Личный рекорд за КП: 86.49",
-     "kind": "score"
+     "who": "Donovan Carrillo"
     }
    ],
    "proto": "isu_isu-gp-skate-america-2026.json"
@@ -51793,9 +51793,9 @@
    },
    "facts": [
     {
-     "who": "Oxana Vouillamoz / Tom Bouvart",
+     "kind": "score",
      "text": "Личный рекорд за КП: 70.63",
-     "kind": "score"
+     "who": "Oxana Vouillamoz / Tom Bouvart"
     },
     {
      "kind": "score",
@@ -52175,14 +52175,14 @@
    },
    "facts": [
     {
-     "who": "Лидия Плескачева",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Лидия Плескачева"
     },
     {
-     "who": "Любовь Рубцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Любовь Рубцова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-serdtse-sibiri-2026.json"
@@ -52925,29 +52925,29 @@
      "who": "Ami Nakai"
     },
     {
-     "who": "Ami Nakai",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Ami Nakai"
     },
     {
-     "who": "Yujae Kim",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Yujae Kim"
     },
     {
-     "who": "Sophie Joline von Felten",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Sophie Joline von Felten"
     },
     {
-     "who": "Alexa Gasparotto",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Alexa Gasparotto"
     },
     {
-     "who": "Ami Nakai",
+     "kind": "score",
      "text": "Личный рекорд за КП: 82.20",
-     "kind": "score"
+     "who": "Ami Nakai"
     }
    ],
    "proto": "isu_isu-gp-skate-america-2026.json"
@@ -53181,24 +53181,24 @@
    },
    "facts": [
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "Секвенция 4Lz+3A+2A",
-     "kind": "element"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Tamir Kuperman",
+     "kind": "place",
      "text": "После короткой программы — 7-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Tamir Kuperman"
     },
     {
-     "who": "Tamir Kuperman",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 165.42",
-     "kind": "score"
+     "who": "Tamir Kuperman"
     },
     {
-     "who": "Tamir Kuperman",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 248.55",
-     "kind": "score"
+     "who": "Tamir Kuperman"
     }
    ],
    "proto": "isu_isu-gp-skate-america-2026.json"
@@ -53828,24 +53828,24 @@
    },
    "facts": [
     {
-     "who": "Любовь Рубцова",
+     "kind": "element",
      "text": "Четверной лутц",
-     "kind": "element"
+     "who": "Любовь Рубцова"
     },
     {
-     "who": "Мария Захарова",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Мария Захарова"
     },
     {
-     "who": "Лидия Плескачева",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Лидия Плескачева"
     },
     {
-     "who": "Любовь Рубцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Любовь Рубцова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-serdtse-sibiri-2026.json"
@@ -54066,9 +54066,9 @@
    },
    "facts": [
     {
-     "who": "Лев Лазарев",
+     "kind": "element",
      "text": "5 четверных в программе: 4F, 4Lz, 4S, 4Lz, 4T",
-     "kind": "element"
+     "who": "Лев Лазарев"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-gran-pri-rossii-serdtse-sibiri-2026.json"
@@ -54451,9 +54451,9 @@
    },
    "facts": [
     {
-     "who": "Katerina Mrazkova / Daniel Mrazek",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 190.88",
-     "kind": "score"
+     "who": "Katerina Mrazkova / Daniel Mrazek"
     }
    ],
    "proto": "isu_isu-gp-skate-america-2026.json"
@@ -54718,54 +54718,54 @@
      "who": "Ami Nakai"
     },
     {
-     "who": "Александра Трусова",
+     "kind": "element",
      "text": "Четверной лутц",
-     "kind": "element"
+     "who": "Александра Трусова"
     },
     {
-     "who": "Ami Nakai",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Ami Nakai"
     },
     {
-     "who": "Sofia Samodelkina",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Sofia Samodelkina"
     },
     {
-     "who": "Yujae Kim",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Yujae Kim"
     },
     {
-     "who": "Sophie Joline von Felten",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Sophie Joline von Felten"
     },
     {
-     "who": "Sara-Maude Dupuis",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Sara-Maude Dupuis"
     },
     {
-     "who": "Ami Nakai",
+     "kind": "place",
      "text": "Отрыв от второго места — 22.91 балла",
-     "kind": "place"
+     "who": "Ami Nakai"
     },
     {
-     "who": "Ami Nakai",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 154.61",
-     "kind": "score"
+     "who": "Ami Nakai"
     },
     {
-     "who": "Ami Nakai",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 236.81",
-     "kind": "score"
+     "who": "Ami Nakai"
     },
     {
-     "who": "Rino Matsuike",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 211.63",
-     "kind": "score"
+     "who": "Rino Matsuike"
     }
    ],
    "proto": "isu_isu-gp-skate-america-2026.json"
@@ -55141,14 +55141,14 @@
    },
    "facts": [
     {
-     "who": "Sofia Nekrassova",
+     "kind": "score",
      "text": "Личный рекорд за КП: 62.73 (был 53.49)",
-     "kind": "score"
+     "who": "Sofia Nekrassova"
     },
     {
-     "who": "Sophie Erhardt",
+     "kind": "score",
      "text": "Личный рекорд за КП: 56.33 (был 56.04)",
-     "kind": "score"
+     "who": "Sophie Erhardt"
     }
    ],
    "watch": [
@@ -55469,9 +55469,9 @@
    },
    "facts": [
     {
-     "who": "Matteo Marchioni",
+     "kind": "score",
      "text": "Личный рекорд за КП: 64.81 (был 60.16)",
-     "kind": "score"
+     "who": "Matteo Marchioni"
     }
    ],
    "watch": [
@@ -55928,14 +55928,14 @@
    },
    "facts": [
     {
-     "who": "Sofia Nekrassova",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 173.56 (был 168.83)",
-     "kind": "score"
+     "who": "Sofia Nekrassova"
     },
     {
-     "who": "Sophie Erhardt",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 161.43 (был 149.59)",
-     "kind": "score"
+     "who": "Sophie Erhardt"
     }
    ],
    "watch": [
@@ -56717,14 +56717,14 @@
    },
    "facts": [
     {
-     "who": "Ilya Nesterov",
+     "kind": "place",
      "text": "После короткой программы — 4-е место, в итоге — 1-е место",
-     "kind": "place"
+     "who": "Ilya Nesterov"
     },
     {
-     "who": "Matteo Marchioni",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 171.36 (был 167.49)",
-     "kind": "score"
+     "who": "Matteo Marchioni"
     }
    ],
    "watch": [
@@ -57640,9 +57640,9 @@
    },
    "facts": [
     {
-     "who": "Maria Eliise Kaljuvere",
+     "kind": "score",
      "text": "Личный рекорд за КП: 69.20",
-     "kind": "score"
+     "who": "Maria Eliise Kaljuvere"
     }
    ],
    "watch": [
@@ -58208,9 +58208,9 @@
    },
    "facts": [
     {
-     "who": "Арсений Димитриев",
+     "kind": "place",
      "text": "Отрыв от второго места — 59.69 балла",
-     "kind": "place"
+     "who": "Арсений Димитриев"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-na-prizy-olimpijskogo-chempiona-f-a-klimova-2026.json"
@@ -58630,9 +58630,9 @@
    },
    "facts": [
     {
-     "who": "Linzy Fitzpatrick / Keyton Bearinger",
+     "kind": "score",
      "text": "Личный рекорд за КП: 53.20",
-     "kind": "score"
+     "who": "Linzy Fitzpatrick / Keyton Bearinger"
     }
    ],
    "watch": [
@@ -58986,19 +58986,19 @@
    },
    "facts": [
     {
-     "who": "Anthony Paradis",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 141.91",
-     "kind": "score"
+     "who": "Anthony Paradis"
     },
     {
-     "who": "Matteo Nalbone",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 136.42",
-     "kind": "score"
+     "who": "Matteo Nalbone"
     },
     {
-     "who": "Anthony Paradis",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 214.33",
-     "kind": "score"
+     "who": "Anthony Paradis"
     }
    ],
    "watch": [
@@ -59479,24 +59479,24 @@
    },
    "facts": [
     {
-     "who": "Maria Eliise Kaljuvere",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 134.05",
-     "kind": "score"
+     "who": "Maria Eliise Kaljuvere"
     },
     {
-     "who": "Breken Brezden",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 117.91",
-     "kind": "score"
+     "who": "Breken Brezden"
     },
     {
-     "who": "Maria Eliise Kaljuvere",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 203.25",
-     "kind": "score"
+     "who": "Maria Eliise Kaljuvere"
     },
     {
-     "who": "Breken Brezden",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 179.91",
-     "kind": "score"
+     "who": "Breken Brezden"
     }
    ],
    "watch": [
@@ -60004,9 +60004,9 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-idel-2026-pamyati-ztr-g-s-tarasova.json"
@@ -60164,14 +60164,14 @@
    },
    "facts": [
     {
-     "who": "Annika Hocke / Robert Kunkel",
+     "kind": "score",
      "text": "Личный рекорд за КП: 72.63",
-     "kind": "score"
+     "who": "Annika Hocke / Robert Kunkel"
     },
     {
-     "who": "Katie McBEATH / Balazs Nagy",
+     "kind": "score",
      "text": "Личный рекорд за КП: 70.81",
-     "kind": "score"
+     "who": "Katie McBEATH / Balazs Nagy"
     }
    ],
    "proto": "isu_isu-gp-finlandia-trophy-2026.json"
@@ -60373,24 +60373,24 @@
    },
    "facts": [
     {
-     "who": "Mao Shimada",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Yuseong Kim",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Yuseong Kim"
     },
     {
-     "who": "Haein Lee",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Haein Lee"
     },
     {
-     "who": "Seoyoung Kim",
+     "kind": "score",
      "text": "Личный рекорд за КП: 69.03",
-     "kind": "score"
+     "who": "Seoyoung Kim"
     }
    ],
    "proto": "isu_isu-gp-finlandia-trophy-2026.json"
@@ -60860,14 +60860,14 @@
    },
    "facts": [
     {
-     "who": "Yudong Chen",
+     "kind": "score",
      "text": "Личный рекорд за КП: 82.88",
-     "kind": "score"
+     "who": "Yudong Chen"
     },
     {
-     "who": "Andreas Nordeback",
+     "kind": "score",
      "text": "Личный рекорд за КП: 82.08",
-     "kind": "score"
+     "who": "Andreas Nordeback"
     }
    ],
    "proto": "isu_isu-gp-finlandia-trophy-2026.json"
@@ -61029,14 +61029,14 @@
    },
    "facts": [
     {
-     "who": "Злата Камалова / Данил Панов",
+     "kind": "place",
      "text": "Отрыв от второго места — 19.85 балла",
-     "kind": "place"
+     "who": "Злата Камалова / Данил Панов"
     },
     {
-     "who": "Leontina Horcickova / Jindrich Klement",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 76.54 (был 75.97)",
-     "kind": "score"
+     "who": "Leontina Horcickova / Jindrich Klement"
     }
    ],
    "watch": [
@@ -61205,29 +61205,29 @@
    },
    "facts": [
     {
-     "who": "Linzy Fitzpatrick / Keyton Bearinger",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 103.07",
-     "kind": "score"
+     "who": "Linzy Fitzpatrick / Keyton Bearinger"
     },
     {
-     "who": "Miyu Yunoki / Tristan Taylor",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 98.48",
-     "kind": "score"
+     "who": "Miyu Yunoki / Tristan Taylor"
     },
     {
-     "who": "Reagan Moss / Jakub Galbavy",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 94.19",
-     "kind": "score"
+     "who": "Reagan Moss / Jakub Galbavy"
     },
     {
-     "who": "Linzy Fitzpatrick / Keyton Bearinger",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 156.27",
-     "kind": "score"
+     "who": "Linzy Fitzpatrick / Keyton Bearinger"
     },
     {
-     "who": "Reagan Moss / Jakub Galbavy",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 146.95",
-     "kind": "score"
+     "who": "Reagan Moss / Jakub Galbavy"
     }
    ],
    "watch": [
@@ -61414,9 +61414,9 @@
    },
    "facts": [
     {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "kind": "score",
      "text": "Лучшая в мире оценка сезона за РТ: 85.78",
-     "kind": "score"
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     }
    ],
    "proto": "isu_isu-gp-finlandia-trophy-2026.json"
@@ -61977,19 +61977,19 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "3 четверных в программе: 4T, 4S, 4S",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "Софья Смагина",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4T",
-     "kind": "element"
+     "who": "Софья Смагина"
     },
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-idel-2026-pamyati-ztr-g-s-tarasova.json"
@@ -62175,14 +62175,14 @@
    },
    "facts": [
     {
-     "who": "Audrey Shin / Spencer Akira Howe",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 125.92",
-     "kind": "score"
+     "who": "Audrey Shin / Spencer Akira Howe"
     },
     {
-     "who": "Audrey Shin / Spencer Akira Howe",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 193.18",
-     "kind": "score"
+     "who": "Audrey Shin / Spencer Akira Howe"
     }
    ],
    "proto": "isu_isu-gp-finlandia-trophy-2026.json"
@@ -62416,39 +62416,39 @@
    },
    "facts": [
     {
-     "who": "Mao Shimada",
+     "kind": "element",
      "text": "Все судьи — +5 за CCoSp4",
-     "kind": "element"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Yuseong Kim",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Yuseong Kim"
     },
     {
-     "who": "Haein Lee",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Haein Lee"
     },
     {
-     "who": "Isabeau Levito",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Isabeau Levito"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "place",
      "text": "Отрыв от второго места — 15.43 балла",
-     "kind": "place"
+     "who": "Mao Shimada"
     }
    ],
    "proto": "isu_isu-gp-finlandia-trophy-2026.json"
@@ -62668,9 +62668,9 @@
    },
    "facts": [
     {
-     "who": "Alexia Kruk / Jan Eisenhaber",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 57.78 (был 56.50)",
-     "kind": "score"
+     "who": "Alexia Kruk / Jan Eisenhaber"
     }
    ],
    "watch": [
@@ -62989,14 +62989,14 @@
    },
    "facts": [
     {
-     "who": "Ильяс Халиуллин",
+     "kind": "element",
      "text": "3 четверных в программе: 4Lz, 4T, 4S",
-     "kind": "element"
+     "who": "Ильяс Халиуллин"
     },
     {
-     "who": "Ильяс Халиуллин",
+     "kind": "place",
      "text": "Отрыв от второго места — 49.10 балла",
-     "kind": "place"
+     "who": "Ильяс Халиуллин"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-idel-2026-pamyati-ztr-g-s-tarasova.json"
@@ -63230,19 +63230,19 @@
    },
    "facts": [
     {
-     "who": "Mihhail Selevko",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 169.98",
-     "kind": "score"
+     "who": "Mihhail Selevko"
     },
     {
-     "who": "Andreas Nordeback",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 158.86",
-     "kind": "score"
+     "who": "Andreas Nordeback"
     },
     {
-     "who": "Andreas Nordeback",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 240.94",
-     "kind": "score"
+     "who": "Andreas Nordeback"
     }
    ],
    "proto": "isu_isu-gp-finlandia-trophy-2026.json"
@@ -63459,19 +63459,19 @@
    },
    "facts": [
     {
-     "who": "Holly Harris / Jason Chan",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 74.17",
-     "kind": "score"
+     "who": "Holly Harris / Jason Chan"
     },
     {
-     "who": "Alicia Fabbri / Marko Jevgeni Gaidajenko",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 73.79",
-     "kind": "score"
+     "who": "Alicia Fabbri / Marko Jevgeni Gaidajenko"
     },
     {
-     "who": "Amy Cui / Jonathan Rogers",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 71.21",
-     "kind": "score"
+     "who": "Amy Cui / Jonathan Rogers"
     }
    ],
    "watch": [
@@ -63977,9 +63977,9 @@
      "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     },
     {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "kind": "place",
      "text": "Отрыв от второго места — 22.03 балла",
-     "kind": "place"
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     }
    ],
    "proto": "isu_isu-gp-finlandia-trophy-2026.json"
@@ -64465,9 +64465,9 @@
    },
    "facts": [
     {
-     "who": "Екатерина Кольцова",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Екатерина Кольцова"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-idel-2026-pamyati-ztr-g-s-tarasova.json"
@@ -64713,19 +64713,19 @@
    },
    "facts": [
     {
-     "who": "Lea Hienne / Louis Varescon",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 90.45 (был 89.45)",
-     "kind": "score"
+     "who": "Lea Hienne / Louis Varescon"
     },
     {
-     "who": "Kristyna Stanclova / Karel Kostron",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 79.57 (был 78.19)",
-     "kind": "score"
+     "who": "Kristyna Stanclova / Karel Kostron"
     },
     {
-     "who": "Lea Hienne / Louis Varescon",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 149.26 (был 149.03)",
-     "kind": "score"
+     "who": "Lea Hienne / Louis Varescon"
     }
    ],
    "watch": [
@@ -65187,19 +65187,19 @@
      "kind": "score"
     },
     {
-     "who": "Holly Harris / Jason Chan",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 185.82",
-     "kind": "score"
+     "who": "Holly Harris / Jason Chan"
     },
     {
-     "who": "Alicia Fabbri / Marko Jevgeni Gaidajenko",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 179.56",
-     "kind": "score"
+     "who": "Alicia Fabbri / Marko Jevgeni Gaidajenko"
     },
     {
-     "who": "Amy Cui / Jonathan Rogers",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 175.76",
-     "kind": "score"
+     "who": "Amy Cui / Jonathan Rogers"
     }
    ],
    "watch": [
@@ -66034,9 +66034,9 @@
    },
    "facts": [
     {
-     "who": "Зоя Пестова / Сергей Лагутов",
+     "kind": "place",
      "text": "Отрыв от второго места — 9.66 балла",
-     "kind": "place"
+     "who": "Зоя Пестова / Сергей Лагутов"
     }
    ],
    "tier": "regional",
@@ -67577,9 +67577,9 @@
    },
    "facts": [
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Алиса Заикина"
     }
    ],
    "tier": "regional",
@@ -67701,9 +67701,9 @@
    },
    "facts": [
     {
-     "who": "Роман Попов",
+     "kind": "place",
      "text": "Отрыв от второго места — 17.84 балла",
-     "kind": "place"
+     "who": "Роман Попов"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-tyumenskij-meridian-2026.json"
@@ -68560,14 +68560,14 @@
    },
    "facts": [
     {
-     "who": "Мария Кулакова",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 2-е место",
-     "kind": "place"
+     "who": "Мария Кулакова"
     },
     {
-     "who": "Арина Ореховская",
+     "kind": "place",
      "text": "Отрыв от второго места — 22.19 балла",
-     "kind": "place"
+     "who": "Арина Ореховская"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-tyumenskij-meridian-2026.json"
@@ -69276,14 +69276,14 @@
    },
    "facts": [
     {
-     "who": "Lucas Broussard",
+     "kind": "score",
      "text": "Личный рекорд за КП: 90.16",
-     "kind": "score"
+     "who": "Lucas Broussard"
     },
     {
-     "who": "Lucius Kazanecki",
+     "kind": "score",
      "text": "Личный рекорд за КП: 82.63",
-     "kind": "score"
+     "who": "Lucius Kazanecki"
     }
    ],
    "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
@@ -70090,9 +70090,9 @@
    },
    "facts": [
     {
-     "who": "Jia Shin",
+     "kind": "score",
      "text": "Личный рекорд за КП: 75.31",
-     "kind": "score"
+     "who": "Jia Shin"
     }
    ],
    "proto": "isu_isu-gp-nhk-trophy-2026.json"
@@ -70313,14 +70313,14 @@
    },
    "facts": [
     {
-     "who": "Ilia Malinin",
+     "kind": "record",
      "text": "Мировой рекорд за КП: 114.81 (рекорд 113.97)",
-     "kind": "record"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Ilia Malinin",
+     "kind": "score",
      "text": "Личный рекорд за КП: 114.81",
-     "kind": "score"
+     "who": "Ilia Malinin"
     }
    ],
    "proto": "isu_isu-gp-nhk-trophy-2026.json"
@@ -70677,59 +70677,59 @@
    },
    "facts": [
     {
-     "who": "Дарья Лебедева",
+     "kind": "element",
      "text": "3 четверных в программе: 4S, 4T, 4S",
-     "kind": "element"
+     "who": "Дарья Лебедева"
     },
     {
-     "who": "Лизавета Мельникова",
+     "kind": "element",
      "text": "Четверной лутц",
-     "kind": "element"
+     "who": "Лизавета Мельникова"
     },
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "2 четверных в программе: 4T, 4T",
-     "kind": "element"
+     "who": "Алиса Заикина"
     },
     {
-     "who": "Софья Смагина",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4T",
-     "kind": "element"
+     "who": "Софья Смагина"
     },
     {
-     "who": "Анна Докукина",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4T",
-     "kind": "element"
+     "who": "Анна Докукина"
     },
     {
-     "who": "Алиса Чистякова",
+     "kind": "element",
      "text": "2 четверных в программе: 4S, 4S",
-     "kind": "element"
+     "who": "Алиса Чистякова"
     },
     {
-     "who": "София Левшова",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "София Левшова"
     },
     {
-     "who": "Алиса Заикина",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Алиса Заикина"
     },
     {
-     "who": "Майя Сарафанова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Майя Сарафанова"
     },
     {
-     "who": "Ника Маскайкина",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Ника Маскайкина"
     },
     {
-     "who": "Алиса Корнаухова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Алиса Корнаухова"
     }
    ],
    "tier": "regional",
@@ -71071,19 +71071,19 @@
    },
    "facts": [
     {
-     "who": "Даниил Жолобов",
+     "kind": "element",
      "text": "4 четверных в программе: 4T, 4Lo, 4S, 4Lo",
-     "kind": "element"
+     "who": "Даниил Жолобов"
     },
     {
-     "who": "Николай Колесников",
+     "kind": "element",
      "text": "3 четверных в программе: 4S, 4T, 4T",
-     "kind": "element"
+     "who": "Николай Колесников"
     },
     {
-     "who": "Никита Малютин",
+     "kind": "element",
      "text": "3 четверных в программе: 4S, 4T, 4T",
-     "kind": "element"
+     "who": "Никита Малютин"
     }
    ],
    "tier": "regional",
@@ -71185,14 +71185,14 @@
    },
    "facts": [
     {
-     "who": "Xuanyu Liu / Wenbao Han",
+     "kind": "score",
      "text": "Личный рекорд за КП: 50.97 (был 42.85)",
-     "kind": "score"
+     "who": "Xuanyu Liu / Wenbao Han"
     },
     {
-     "who": "Sarah Nunez / Blake Eisenach",
+     "kind": "score",
      "text": "Личный рекорд за КП: 50.84 (был 46.25)",
-     "kind": "score"
+     "who": "Sarah Nunez / Blake Eisenach"
     }
    ],
    "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
@@ -71616,9 +71616,9 @@
    },
    "facts": [
     {
-     "who": "Lucas Broussard",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 246.70",
-     "kind": "score"
+     "who": "Lucas Broussard"
     }
    ],
    "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
@@ -71985,14 +71985,14 @@
    },
    "facts": [
     {
-     "who": "Minerva Fabienne Hase / Nikita Volodin",
+     "kind": "score",
      "text": "Лучшая в мире оценка сезона за ПП: 137.87",
-     "kind": "score"
+     "who": "Minerva Fabienne Hase / Nikita Volodin"
     },
     {
-     "who": "Minerva Fabienne Hase / Nikita Volodin",
+     "kind": "place",
      "text": "Отрыв от второго места — 17.39 балла",
-     "kind": "place"
+     "who": "Minerva Fabienne Hase / Nikita Volodin"
     }
    ],
    "proto": "isu_isu-gp-nhk-trophy-2026.json"
@@ -72274,19 +72274,19 @@
    },
    "facts": [
     {
-     "who": "Аделия Петросян",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Аделия Петросян"
     },
     {
-     "who": "Jia Shin",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 145.53",
-     "kind": "score"
+     "who": "Jia Shin"
     },
     {
-     "who": "Jia Shin",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 220.84",
-     "kind": "score"
+     "who": "Jia Shin"
     }
    ],
    "proto": "isu_isu-gp-nhk-trophy-2026.json"
@@ -72773,14 +72773,14 @@
    },
    "facts": [
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "Секвенция 4Lz+3A+2A",
-     "kind": "element"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Ilia Malinin",
+     "kind": "place",
      "text": "Отрыв от второго места — 34.82 балла",
-     "kind": "place"
+     "who": "Ilia Malinin"
     }
    ],
    "proto": "isu_isu-gp-nhk-trophy-2026.json"
@@ -73543,14 +73543,14 @@
    },
    "facts": [
     {
-     "who": "Olivia Lengyelova",
+     "kind": "score",
      "text": "Личный рекорд за КП: 63.17",
-     "kind": "score"
+     "who": "Olivia Lengyelova"
     },
     {
-     "who": "Gioia Fiori",
+     "kind": "score",
      "text": "Личный рекорд за КП: 58.47",
-     "kind": "score"
+     "who": "Gioia Fiori"
     }
    ],
    "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
@@ -74200,24 +74200,24 @@
    },
    "facts": [
     {
-     "who": "Xuanyu Liu / Wenbao Han",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 87.35 (был 73.60)",
-     "kind": "score"
+     "who": "Xuanyu Liu / Wenbao Han"
     },
     {
-     "who": "Sarah Nunez / Blake Eisenach",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 80.33 (был 79.19)",
-     "kind": "score"
+     "who": "Sarah Nunez / Blake Eisenach"
     },
     {
-     "who": "Xuanyu Liu / Wenbao Han",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 138.32 (был 116.45)",
-     "kind": "score"
+     "who": "Xuanyu Liu / Wenbao Han"
     },
     {
-     "who": "Sarah Nunez / Blake Eisenach",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 131.17 (был 125.44)",
-     "kind": "score"
+     "who": "Sarah Nunez / Blake Eisenach"
     }
    ],
    "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
@@ -75494,19 +75494,19 @@
    },
    "facts": [
     {
-     "who": "Julia van Dijk",
+     "kind": "place",
      "text": "После короткой программы — 11-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Julia van Dijk"
     },
     {
-     "who": "Julia van Dijk",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 102.95",
-     "kind": "score"
+     "who": "Julia van Dijk"
     },
     {
-     "who": "Julia van Dijk",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 155.20",
-     "kind": "score"
+     "who": "Julia van Dijk"
     }
    ],
    "proto": "isu_isu-cs-pge-warsaw-cup-2026.json"
@@ -78130,19 +78130,19 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "",
+     "kind": "place",
      "text": "Весь пьедестал — россияне и белорусы",
-     "kind": "place"
+     "who": ""
     },
     {
-     "who": "Варвара Стахович",
+     "kind": "score",
      "text": "Личный рекорд за КП: 71.27 (был 61.01)",
-     "kind": "score"
+     "who": "Варвара Стахович"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -78355,9 +78355,9 @@
    },
    "facts": [
     {
-     "who": "Алекс Лабович",
+     "kind": "score",
      "text": "Личный рекорд за КП: 68.89 (был 61.26)",
-     "kind": "score"
+     "who": "Алекс Лабович"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -79282,9 +79282,9 @@
    },
    "facts": [
     {
-     "who": "Kaan Sanal",
+     "kind": "score",
      "text": "Личный рекорд за КП: 65.16 (был 62.13)",
-     "kind": "score"
+     "who": "Kaan Sanal"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -79551,9 +79551,9 @@
    },
    "facts": [
     {
-     "who": "Patrick Blackwell",
+     "kind": "score",
      "text": "Личный рекорд за КП: 81.14",
-     "kind": "score"
+     "who": "Patrick Blackwell"
     }
    ],
    "watch": [
@@ -79748,9 +79748,9 @@
    },
    "facts": [
     {
-     "who": "Sofiia Rymshyna",
+     "kind": "score",
      "text": "Личный рекорд за КП: 58.08 (был 53.08)",
-     "kind": "score"
+     "who": "Sofiia Rymshyna"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -80034,9 +80034,9 @@
    },
    "facts": [
     {
-     "who": "Екатерина Чикмарёва / Матвей Янченков",
+     "kind": "score",
      "text": "Личный рекорд за КП: 74.24 (был 74.00)",
-     "kind": "score"
+     "who": "Екатерина Чикмарёва / Матвей Янченков"
     }
    ],
    "watch": [
@@ -80286,19 +80286,19 @@
    },
    "facts": [
     {
-     "who": "Donovan Carrillo",
+     "kind": "place",
      "text": "После короткой программы — 5-е место, в итоге — 2-е место",
-     "kind": "place"
+     "who": "Donovan Carrillo"
     },
     {
-     "who": "Donovan Carrillo",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 160.00 (был 153.89)",
-     "kind": "score"
+     "who": "Donovan Carrillo"
     },
     {
-     "who": "Алекс Лабович",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 193.24 (был 189.37)",
-     "kind": "score"
+     "who": "Алекс Лабович"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -80642,9 +80642,9 @@
    },
    "facts": [
     {
-     "who": "Милана Кузьмина / Дмитрий Студеникин",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 70.79",
-     "kind": "score"
+     "who": "Милана Кузьмина / Дмитрий Студеникин"
     }
    ],
    "watch": [
@@ -81715,34 +81715,34 @@
    },
    "facts": [
     {
-     "who": "Ильяс Халиуллин",
+     "kind": "element",
      "text": "4 четверных в программе: 4Lz, 4T, 4T, 4S",
-     "kind": "element"
+     "who": "Ильяс Халиуллин"
     },
     {
-     "who": "Louis Mallane",
+     "kind": "place",
      "text": "После короткой программы — 11-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Louis Mallane"
     },
     {
-     "who": "Ильяс Халиуллин",
+     "kind": "place",
      "text": "Отрыв от второго места — 45.76 балла",
-     "kind": "place"
+     "who": "Ильяс Халиуллин"
     },
     {
-     "who": "Louis Mallane",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 130.00 (был 126.20)",
-     "kind": "score"
+     "who": "Louis Mallane"
     },
     {
-     "who": "Kaan Sanal",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 123.69 (был 114.05)",
-     "kind": "score"
+     "who": "Kaan Sanal"
     },
     {
-     "who": "Kaan Sanal",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 188.85 (был 176.18)",
-     "kind": "score"
+     "who": "Kaan Sanal"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -82138,9 +82138,9 @@
    },
    "facts": [
     {
-     "who": "Камилла Нелюбова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Камилла Нелюбова"
     }
    ],
    "watch": [
@@ -82693,49 +82693,49 @@
    },
    "facts": [
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "3 четверных в программе: 4T, 4S, 4S",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "Виктория Стрельцова",
+     "kind": "score",
      "text": "Лучшая среди юниоров оценка сезона за ПП: 143.34",
-     "kind": "score"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "Виктория Стрельцова",
+     "kind": "score",
      "text": "Лучшая среди юниоров сумма сезона: 217.17",
-     "kind": "score"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "Виктория Стрельцова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "",
+     "kind": "place",
      "text": "Весь пьедестал — россияне и белорусы",
-     "kind": "place"
+     "who": ""
     },
     {
-     "who": "Виктория Стрельцова",
+     "kind": "place",
      "text": "Отрыв от второго места — 28.44 балла",
-     "kind": "place"
+     "who": "Виктория Стрельцова"
     },
     {
-     "who": "Rachel Samiri",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 124.27 (был 119.18)",
-     "kind": "score"
+     "who": "Rachel Samiri"
     },
     {
-     "who": "Leyla Cetin",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 120.07 (был 103.44)",
-     "kind": "score"
+     "who": "Leyla Cetin"
     },
     {
-     "who": "Варвара Стахович",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 188.73 (был 183.35)",
-     "kind": "score"
+     "who": "Варвара Стахович"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -83119,14 +83119,14 @@
    },
    "facts": [
     {
-     "who": "Debora Anna Cohen / Lukas Vochozka",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 101.90 (был 90.23)",
-     "kind": "score"
+     "who": "Debora Anna Cohen / Lukas Vochozka"
     },
     {
-     "who": "Debora Anna Cohen / Lukas Vochozka",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 156.93 (был 143.49)",
-     "kind": "score"
+     "who": "Debora Anna Cohen / Lukas Vochozka"
     }
    ],
    "watch": [
@@ -83338,24 +83338,24 @@
    },
    "facts": [
     {
-     "who": "Милана Кузьмина / Дмитрий Студеникин",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 104.59",
-     "kind": "score"
+     "who": "Милана Кузьмина / Дмитрий Студеникин"
     },
     {
-     "who": "Елизавета Шичина / Павел Дрозд",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 98.83",
-     "kind": "score"
+     "who": "Елизавета Шичина / Павел Дрозд"
     },
     {
-     "who": "Милана Кузьмина / Дмитрий Студеникин",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 175.38",
-     "kind": "score"
+     "who": "Милана Кузьмина / Дмитрий Студеникин"
     },
     {
-     "who": "Елизавета Шичина / Павел Дрозд",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 164.30",
-     "kind": "score"
+     "who": "Елизавета Шичина / Павел Дрозд"
     }
    ],
    "watch": [
@@ -83921,19 +83921,19 @@
    },
    "facts": [
     {
-     "who": "Ксения Синицына",
+     "kind": "place",
      "text": "Отрыв от второго места — 21.66 балла",
-     "kind": "place"
+     "who": "Ксения Синицына"
     },
     {
-     "who": "Sofiia Rymshyna",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 109.87 (был 93.11)",
-     "kind": "score"
+     "who": "Sofiia Rymshyna"
     },
     {
-     "who": "Sofiia Rymshyna",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 167.95 (был 146.19)",
-     "kind": "score"
+     "who": "Sofiia Rymshyna"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -84792,29 +84792,29 @@
    },
    "facts": [
     {
-     "who": "Камилла Нелюбова",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Камилла Нелюбова"
     },
     {
-     "who": "Камилла Нелюбова",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Камилла Нелюбова"
     },
     {
-     "who": "Камилла Нелюбова",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 143.87",
-     "kind": "score"
+     "who": "Камилла Нелюбова"
     },
     {
-     "who": "Анна Фролова",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 137.21",
-     "kind": "score"
+     "who": "Анна Фролова"
     },
     {
-     "who": "Камилла Нелюбова",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 207.60",
-     "kind": "score"
+     "who": "Камилла Нелюбова"
     }
    ],
    "watch": [
@@ -85178,9 +85178,9 @@
    },
    "facts": [
     {
-     "who": "Xinyu Chen / Gordei Chitipakhovian",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 64.36 (был 61.70)",
-     "kind": "score"
+     "who": "Xinyu Chen / Gordei Chitipakhovian"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -85688,29 +85688,29 @@
    },
    "facts": [
     {
-     "who": "Arlet Levandi",
+     "kind": "place",
      "text": "После короткой программы — 5-е место, в итоге — 2-е место",
-     "kind": "place"
+     "who": "Arlet Levandi"
     },
     {
-     "who": "Arlet Levandi",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 156.63",
-     "kind": "score"
+     "who": "Arlet Levandi"
     },
     {
-     "who": "Maksim Varakin",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 152.10",
-     "kind": "score"
+     "who": "Maksim Varakin"
     },
     {
-     "who": "Arlet Levandi",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 235.65",
-     "kind": "score"
+     "who": "Arlet Levandi"
     },
     {
-     "who": "Maksim Varakin",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 232.24",
-     "kind": "score"
+     "who": "Maksim Varakin"
     }
    ],
    "watch": [
@@ -85960,14 +85960,14 @@
    },
    "facts": [
     {
-     "who": "Iryna Pidgaina / Artem Koval",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 74.46 (был 69.38)",
-     "kind": "score"
+     "who": "Iryna Pidgaina / Artem Koval"
     },
     {
-     "who": "Zixi Xiao / Linghao He",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 64.98 (был 62.48)",
-     "kind": "score"
+     "who": "Zixi Xiao / Linghao He"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -86983,14 +86983,14 @@
    },
    "facts": [
     {
-     "who": "Xinyu Chen / Gordei Chitipakhovian",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 96.68 (был 91.95)",
-     "kind": "score"
+     "who": "Xinyu Chen / Gordei Chitipakhovian"
     },
     {
-     "who": "Xinyu Chen / Gordei Chitipakhovian",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 161.04 (был 153.65)",
-     "kind": "score"
+     "who": "Xinyu Chen / Gordei Chitipakhovian"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -87272,29 +87272,29 @@
    },
    "facts": [
     {
-     "who": "Iryna Pidgaina / Artem Koval",
+     "kind": "place",
      "text": "Отрыв от второго места — 11.49 балла",
-     "kind": "place"
+     "who": "Iryna Pidgaina / Artem Koval"
     },
     {
-     "who": "Iryna Pidgaina / Artem Koval",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 106.84 (был 101.67)",
-     "kind": "score"
+     "who": "Iryna Pidgaina / Artem Koval"
     },
     {
-     "who": "Zixi Xiao / Linghao He",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 96.81 (был 95.07)",
-     "kind": "score"
+     "who": "Zixi Xiao / Linghao He"
     },
     {
-     "who": "Iryna Pidgaina / Artem Koval",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 181.30 (был 171.05)",
-     "kind": "score"
+     "who": "Iryna Pidgaina / Artem Koval"
     },
     {
-     "who": "Zixi Xiao / Linghao He",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 161.79 (был 157.43)",
-     "kind": "score"
+     "who": "Zixi Xiao / Linghao He"
     }
    ],
    "proto": "isu_santa-claus-cup-3.json"
@@ -87509,19 +87509,19 @@
    },
    "facts": [
     {
-     "who": "Seraina Tscharner / Laurin Wiederkehr",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 62.41 (был 52.97)",
-     "kind": "score"
+     "who": "Seraina Tscharner / Laurin Wiederkehr"
     },
     {
-     "who": "Shanjie Yin / Shirui Yang",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 61.54 (был 54.49)",
-     "kind": "score"
+     "who": "Shanjie Yin / Shirui Yang"
     },
     {
-     "who": "Chanelle Chum / Osckar Chum",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 61.49 (был 44.55)",
-     "kind": "score"
+     "who": "Chanelle Chum / Osckar Chum"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -87725,14 +87725,14 @@
    },
    "facts": [
     {
-     "who": "Sofia Val / Asaf Kazimov",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 77.23 (был 70.59)",
-     "kind": "score"
+     "who": "Sofia Val / Asaf Kazimov"
     },
     {
-     "who": "Gina Zehnder / Beda Leon Sieber",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 72.17 (был 62.71)",
-     "kind": "score"
+     "who": "Gina Zehnder / Beda Leon Sieber"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -87983,34 +87983,34 @@
    },
    "facts": [
     {
-     "who": "Seraina Tscharner / Laurin Wiederkehr",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 95.56 (был 81.03)",
-     "kind": "score"
+     "who": "Seraina Tscharner / Laurin Wiederkehr"
     },
     {
-     "who": "Shanjie Yin / Shirui Yang",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 91.15 (был 81.31)",
-     "kind": "score"
+     "who": "Shanjie Yin / Shirui Yang"
     },
     {
-     "who": "Лилия Литенко / Александр Рыженков",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 88.27 (был 86.79)",
-     "kind": "score"
+     "who": "Лилия Литенко / Александр Рыженков"
     },
     {
-     "who": "Seraina Tscharner / Laurin Wiederkehr",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 157.97 (был 134.00)",
-     "kind": "score"
+     "who": "Seraina Tscharner / Laurin Wiederkehr"
     },
     {
-     "who": "Shanjie Yin / Shirui Yang",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 152.69 (был 135.80)",
-     "kind": "score"
+     "who": "Shanjie Yin / Shirui Yang"
     },
     {
-     "who": "Лилия Литенко / Александр Рыженков",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 148.14 (был 142.27)",
-     "kind": "score"
+     "who": "Лилия Литенко / Александр Рыженков"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -88240,24 +88240,24 @@
    },
    "facts": [
     {
-     "who": "Sofia Val / Asaf Kazimov",
+     "kind": "place",
      "text": "Отрыв от второго места — 8.12 балла",
-     "kind": "place"
+     "who": "Sofia Val / Asaf Kazimov"
     },
     {
-     "who": "Gina Zehnder / Beda Leon Sieber",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 105.83 (был 92.73)",
-     "kind": "score"
+     "who": "Gina Zehnder / Beda Leon Sieber"
     },
     {
-     "who": "Sofia Val / Asaf Kazimov",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 186.12 (был 181.45)",
-     "kind": "score"
+     "who": "Sofia Val / Asaf Kazimov"
     },
     {
-     "who": "Gina Zehnder / Beda Leon Sieber",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 178.00 (был 154.42)",
-     "kind": "score"
+     "who": "Gina Zehnder / Beda Leon Sieber"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -88422,24 +88422,24 @@
    },
    "facts": [
     {
-     "who": "Таисия Гусева / Даниил Овчинников",
+     "kind": "score",
      "text": "Лучшая среди юниоров оценка сезона за КП: 71.91",
-     "kind": "score"
+     "who": "Таисия Гусева / Даниил Овчинников"
     },
     {
-     "who": "Таисия Гусева / Даниил Овчинников",
+     "kind": "score",
      "text": "Личный рекорд за КП: 71.91",
-     "kind": "score"
+     "who": "Таисия Гусева / Даниил Овчинников"
     },
     {
-     "who": "Полина Шешелева / Егор Карнаухов",
+     "kind": "score",
      "text": "Личный рекорд за КП: 71.31",
-     "kind": "score"
+     "who": "Полина Шешелева / Егор Карнаухов"
     },
     {
-     "who": "Anita Mapelli / Noah Quesada Grau",
+     "kind": "score",
      "text": "Личный рекорд за КП: 62.32",
-     "kind": "score"
+     "who": "Anita Mapelli / Noah Quesada Grau"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -88595,14 +88595,14 @@
    },
    "facts": [
     {
-     "who": "Лев Лазарев",
+     "kind": "score",
      "text": "Лучшая среди юниоров оценка сезона за КП: 87.60",
-     "kind": "score"
+     "who": "Лев Лазарев"
     },
     {
-     "who": "Лев Лазарев",
+     "kind": "score",
      "text": "Личный рекорд за КП: 87.60",
-     "kind": "score"
+     "who": "Лев Лазарев"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -88758,24 +88758,24 @@
    },
    "facts": [
     {
-     "who": "Hana Bath",
+     "kind": "score",
      "text": "Лучшая среди юниоров оценка сезона за КП: 75.40",
-     "kind": "score"
+     "who": "Hana Bath"
     },
     {
-     "who": "Hana Bath",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Hana Bath"
     },
     {
-     "who": "Hana Bath",
+     "kind": "score",
      "text": "Личный рекорд за КП: 75.40 (был 69.06)",
-     "kind": "score"
+     "who": "Hana Bath"
     },
     {
-     "who": "Mei Okada",
+     "kind": "score",
      "text": "Личный рекорд за КП: 74.73 (был 74.27)",
-     "kind": "score"
+     "who": "Mei Okada"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -88922,14 +88922,14 @@
    },
    "facts": [
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "Четверной аксель",
-     "kind": "element"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Daniel Grassl",
+     "kind": "score",
      "text": "Личный рекорд за КП: 102.41",
-     "kind": "score"
+     "who": "Daniel Grassl"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -89086,24 +89086,24 @@
    },
    "facts": [
     {
-     "who": "Mao Shimada",
+     "kind": "score",
      "text": "Лучшая в мире оценка сезона за КП: 85.11",
-     "kind": "score"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Ami Nakai",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Ami Nakai"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "score",
      "text": "Личный рекорд за КП: 85.11 (был 82.11)",
-     "kind": "score"
+     "who": "Mao Shimada"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -89259,9 +89259,9 @@
    },
    "facts": [
     {
-     "who": "Мария Фефелова / Артём Валов",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 65.49",
-     "kind": "score"
+     "who": "Мария Фефелова / Артём Валов"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -89487,14 +89487,14 @@
    },
    "facts": [
     {
-     "who": "Yehor Kurtsev",
+     "kind": "score",
      "text": "Личный рекорд за КП: 74.21 (был 71.39)",
-     "kind": "score"
+     "who": "Yehor Kurtsev"
     },
     {
-     "who": "Jakub Tykal",
+     "kind": "score",
      "text": "Личный рекорд за КП: 70.45 (был 58.95)",
-     "kind": "score"
+     "who": "Jakub Tykal"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -89641,9 +89641,9 @@
    },
    "facts": [
     {
-     "who": "Emilea Zingas / Vadym Kolesnik",
+     "kind": "score",
      "text": "Личный рекорд за РТ: 84.52",
-     "kind": "score"
+     "who": "Emilea Zingas / Vadym Kolesnik"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -89836,14 +89836,14 @@
    },
    "facts": [
     {
-     "who": "Таисия Гусева / Даниил Овчинников",
+     "kind": "element",
      "text": "Четверная подкрутка",
-     "kind": "element"
+     "who": "Таисия Гусева / Даниил Овчинников"
     },
     {
-     "who": "Полина Шешелева / Егор Карнаухов",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 195.14",
-     "kind": "score"
+     "who": "Полина Шешелева / Егор Карнаухов"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -90123,29 +90123,29 @@
    },
    "facts": [
     {
-     "who": "Yehor Kurtsev",
+     "kind": "place",
      "text": "Отрыв от второго места — 16.02 балла",
-     "kind": "place"
+     "who": "Yehor Kurtsev"
     },
     {
-     "who": "Yehor Kurtsev",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 139.89 (был 138.40)",
-     "kind": "score"
+     "who": "Yehor Kurtsev"
     },
     {
-     "who": "Jakub Tykal",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 127.63 (был 117.13)",
-     "kind": "score"
+     "who": "Jakub Tykal"
     },
     {
-     "who": "Yehor Kurtsev",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 214.10 (был 208.45)",
-     "kind": "score"
+     "who": "Yehor Kurtsev"
     },
     {
-     "who": "Jakub Tykal",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 198.08 (был 172.88)",
-     "kind": "score"
+     "who": "Jakub Tykal"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -90328,14 +90328,14 @@
    },
    "facts": [
     {
-     "who": "Hana Maria Aboian / Daniil Veselukhin",
+     "kind": "score",
      "text": "Личный рекорд за ПТ: 101.51",
-     "kind": "score"
+     "who": "Hana Maria Aboian / Daniil Veselukhin"
     },
     {
-     "who": "Hana Maria Aboian / Daniil Veselukhin",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 167.47",
-     "kind": "score"
+     "who": "Hana Maria Aboian / Daniil Veselukhin"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -90850,9 +90850,9 @@
    },
    "facts": [
     {
-     "who": "Lilou Remeysen",
+     "kind": "score",
      "text": "Личный рекорд за КП: 60.63 (был 55.56)",
-     "kind": "score"
+     "who": "Lilou Remeysen"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -91035,14 +91035,14 @@
    },
    "facts": [
     {
-     "who": "София Дзепка",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "София Дзепка"
     },
     {
-     "who": "Hana Bath",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Hana Bath"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -91729,19 +91729,19 @@
    },
    "facts": [
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "Четверной аксель",
-     "kind": "element"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "Секвенция 4Lz+3A+3A",
-     "kind": "element"
+     "who": "Ilia Malinin"
     },
     {
-     "who": "Ilia Malinin",
+     "kind": "element",
      "text": "6 четверных в программе: 4F, 4A, 4T, 4Lz, 4Lz, 4S",
-     "kind": "element"
+     "who": "Ilia Malinin"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -91914,24 +91914,24 @@
    },
    "facts": [
     {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "kind": "element",
      "text": "Все судьи — +5 за ChAJ1",
-     "kind": "element"
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     },
     {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "kind": "score",
      "text": "Лучшая в мире оценка сезона за ПТ: 130.23",
-     "kind": "score"
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     },
     {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "kind": "score",
      "text": "Лучшая в мире сумма сезона: 215.69",
-     "kind": "score"
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     },
     {
-     "who": "Laurence Fournier Beaudry / Guillaume Cizeron",
+     "kind": "place",
      "text": "Отрыв от второго места — 9.92 балла",
-     "kind": "place"
+     "who": "Laurence Fournier Beaudry / Guillaume Cizeron"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -92370,14 +92370,14 @@
    },
    "facts": [
     {
-     "who": "Tamir Kuperman",
+     "kind": "score",
      "text": "Личный рекорд за КП: 87.01 (был 83.13)",
-     "kind": "score"
+     "who": "Tamir Kuperman"
     },
     {
-     "who": "Alexander Zlatkov",
+     "kind": "score",
      "text": "Личный рекорд за КП: 66.29 (был 64.77)",
-     "kind": "score"
+     "who": "Alexander Zlatkov"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -92805,9 +92805,9 @@
    },
    "facts": [
     {
-     "who": "Mariia Dmitrieva",
+     "kind": "score",
      "text": "Личный рекорд за КП: 58.70 (был 51.64)",
-     "kind": "score"
+     "who": "Mariia Dmitrieva"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -93374,24 +93374,24 @@
    },
    "facts": [
     {
-     "who": "Angel Delevaque",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Angel Delevaque"
     },
     {
-     "who": "Lilou Remeysen",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 107.89 (был 106.80)",
-     "kind": "score"
+     "who": "Lilou Remeysen"
     },
     {
-     "who": "Angel Delevaque",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 105.61 (был 105.58)",
-     "kind": "score"
+     "who": "Angel Delevaque"
     },
     {
-     "who": "Lilou Remeysen",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 168.52 (был 162.36)",
-     "kind": "score"
+     "who": "Lilou Remeysen"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -93574,19 +93574,19 @@
    },
    "facts": [
     {
-     "who": "Лев Лазарев",
+     "kind": "element",
      "text": "5 четверных в программе: 4F, 4Lz, 4S, 4Lz, 4T",
-     "kind": "element"
+     "who": "Лев Лазарев"
     },
     {
-     "who": "Habin Choi",
+     "kind": "element",
      "text": "3 четверных в программе: 4Lz, 4Lz, 4T",
-     "kind": "element"
+     "who": "Habin Choi"
     },
     {
-     "who": "Лев Лазарев",
+     "kind": "place",
      "text": "Отрыв от второго места — 32.44 балла",
-     "kind": "place"
+     "who": "Лев Лазарев"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -94238,44 +94238,44 @@
    },
    "facts": [
     {
-     "who": "Mao Shimada",
+     "kind": "score",
      "text": "Лучшая в мире оценка сезона за ПП: 162.31",
-     "kind": "score"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "score",
      "text": "Лучшая в мире сумма сезона: 247.42",
-     "kind": "score"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Александра Трусова",
+     "kind": "element",
      "text": "Четверной лутц",
-     "kind": "element"
+     "who": "Александра Трусова"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "element",
      "text": "Четверной тулуп",
-     "kind": "element"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Ami Nakai",
+     "kind": "element",
      "text": "Тройной аксель",
-     "kind": "element"
+     "who": "Ami Nakai"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 162.31 (был 156.16)",
-     "kind": "score"
+     "who": "Mao Shimada"
     },
     {
-     "who": "Mao Shimada",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 247.42 (был 235.44)",
-     "kind": "score"
+     "who": "Mao Shimada"
     }
    ],
    "proto": "isu_isu-grand-prix-final-2026.json"
@@ -94471,19 +94471,19 @@
    },
    "facts": [
     {
-     "who": "Tamir Kuperman",
+     "kind": "place",
      "text": "Отрыв от второго места — 35.70 балла",
-     "kind": "place"
+     "who": "Tamir Kuperman"
     },
     {
-     "who": "Alexander Zlatkov",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 126.28 (был 125.93)",
-     "kind": "score"
+     "who": "Alexander Zlatkov"
     },
     {
-     "who": "Alexander Zlatkov",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 192.57 (был 188.07)",
-     "kind": "score"
+     "who": "Alexander Zlatkov"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -94651,9 +94651,9 @@
    },
    "facts": [
     {
-     "who": "Константин Сафонов",
+     "kind": "place",
      "text": "После короткой программы — 4-е место, в итоге — 1-е место",
-     "kind": "place"
+     "who": "Константин Сафонов"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
@@ -94974,14 +94974,14 @@
    },
    "facts": [
     {
-     "who": "Lucrezia Gennaro",
+     "kind": "score",
      "text": "Личный рекорд за ПП: 102.88 (был 95.44)",
-     "kind": "score"
+     "who": "Lucrezia Gennaro"
     },
     {
-     "who": "Lucrezia Gennaro",
+     "kind": "score",
      "text": "Личный рекорд по сумме: 156.60 (был 146.32)",
-     "kind": "score"
+     "who": "Lucrezia Gennaro"
     }
    ],
    "proto": "isu_edusport-throphy-2026.json"
@@ -95603,9 +95603,9 @@
    },
    "facts": [
     {
-     "who": "Варвара Кондратьева",
+     "kind": "place",
      "text": "После короткой программы — 6-е место, в итоге — 3-е место",
-     "kind": "place"
+     "who": "Варвара Кондратьева"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
@@ -95845,9 +95845,9 @@
    },
    "facts": [
     {
-     "who": "Егор Иванов",
+     "kind": "place",
      "text": "После короткой программы — 7-е место, в итоге — 2-е место",
-     "kind": "place"
+     "who": "Егор Иванов"
     }
    ],
    "proto": "fsr_vserossijskie-sorevnovaniya-mordovskie-uzory-2026.json"
@@ -146678,5 +146678,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "86b8e6aeb211df91"
+ "rev": "b23463df33acacdc"
 }
