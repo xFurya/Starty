@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-13T06:16:02+03:00",
- "checked": "2026-12-13T08:09:04.156384+00:00",
+ "checked": "2026-12-13T08:17:03.971750+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -95229,7 +95229,7 @@
      "time": "10:07",
      "no": 1,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "69.06"
     },
     {
@@ -95238,7 +95238,7 @@
      "time": "10:13",
      "no": 2,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "57.92"
     },
     {
@@ -95256,7 +95256,7 @@
      "time": "10:24",
      "no": 4,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "75.24"
     },
     {
@@ -95265,7 +95265,7 @@
      "time": "10:30",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "81.06"
     },
     {
@@ -95309,7 +95309,9 @@
      "nation": "БАШ",
      "time": "11:06",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "81.51"
     },
     {
      "name": "Дарья Автомонова",
@@ -146480,5 +146482,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "b34ccd69ec7722a9"
+ "rev": "2347894dc5d74c35"
 }
