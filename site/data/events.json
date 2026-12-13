@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-13T14:54:16+03:00",
- "checked": "2026-12-13T12:21:56.522823+00:00",
+ "checked": "2026-12-13T12:29:35.089588+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "9",
@@ -95797,7 +95797,7 @@
     {
      "name": "Артём Кошутин",
      "nation": "ВОЛ",
-     "place": 6,
+     "place": 7,
      "points": "111.29",
      "time": "14:55",
      "no": 8,
@@ -95808,12 +95808,14 @@
      "nation": "ЯАО",
      "time": "15:20",
      "no": 11,
-     "warmup": 3
+     "warmup": 3,
+     "place": 5,
+     "points": "112.69"
     },
     {
      "name": "Владимир Гилев",
      "nation": "БАШ",
-     "place": 9,
+     "place": 10,
      "points": "101.11",
      "time": "14:13",
      "no": 2,
@@ -95836,7 +95838,7 @@
     {
      "name": "Данил Золотарев",
      "nation": "ТАТ",
-     "place": 7,
+     "place": 8,
      "points": "105.97",
      "time": "14:07",
      "no": 1,
@@ -95857,7 +95859,7 @@
      "time": "15:09",
      "no": 9,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "112.45"
     },
     {
@@ -95890,7 +95892,7 @@
     {
      "name": "Прохор Кухтенков",
      "nation": "ТВЕ",
-     "place": 10,
+     "place": 11,
      "points": "97.01",
      "time": "14:19",
      "no": 3,
@@ -95899,7 +95901,7 @@
     {
      "name": "Роман Шереметьев",
      "nation": "КРК",
-     "place": 8,
+     "place": 9,
      "points": "102.91",
      "time": "14:44",
      "no": 6,
@@ -146757,5 +146759,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "7cc809f43098f1ab"
+ "rev": "be8f8c9493e1c49f"
 }
