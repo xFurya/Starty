@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17T15:13:03+03:00",
- "checked": "2026-12-17T13:51:02.156740+00:00",
+ "checked": "2026-12-17T13:59:02.440103+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96271,7 +96271,7 @@
      "time": "15:43",
      "no": 2,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "78.68"
     },
     {
@@ -96280,7 +96280,7 @@
      "time": "15:50",
      "no": 3,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "67.28"
     },
     {
@@ -96351,7 +96351,9 @@
      "nation": "МОС",
      "time": "16:47",
      "no": 11,
-     "warmup": 2
+     "warmup": 2,
+     "place": 9,
+     "points": "80.01"
     },
     {
      "name": "Артём Ковалёв",
@@ -148095,5 +148097,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "3ce26ad78588480e"
+ "rev": "c348e4df0343f095"
 }
