@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17T15:13:03+03:00",
- "checked": "2026-12-17T12:47:02.179173+00:00",
+ "checked": "2026-12-17T12:51:02.184893+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96254,7 +96254,7 @@
     "Семен Соловьев"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Промежуточные итоги:\n1. Макар Игнатов — 97.81\n\nНачало: 15:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Макар Игнатов — 97.81\n2. Илья Строганов — 78.68\n\nНачало: 15:30 МСК",
    "field": [
     {
      "name": "Макар Игнатов",
@@ -96270,7 +96270,9 @@
      "nation": "СПБ",
      "time": "15:43",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "78.68"
     },
     {
      "name": "Илья Неретин",
@@ -96419,6 +96421,12 @@
      "name": "Макар Игнатов",
      "nation": "МОС",
      "points": "97.81"
+    },
+    {
+     "place": 2,
+     "name": "Илья Строганов",
+     "nation": "СПБ",
+     "points": "78.68"
     }
    ],
    "provisional": true
@@ -148065,5 +148073,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "d928d8026fb6503e"
+ "rev": "818d071c1f9aad73"
 }
