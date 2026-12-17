@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17T15:13:03+03:00",
- "checked": "2026-12-17T14:43:37.637198+00:00",
+ "checked": "2026-12-17T14:51:38.492882+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96262,7 +96262,7 @@
      "time": "15:37",
      "no": 1,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "97.81"
     },
     {
@@ -96271,7 +96271,7 @@
      "time": "15:43",
      "no": 2,
      "warmup": 1,
-     "place": 14,
+     "place": 15,
      "points": "78.68"
     },
     {
@@ -96280,7 +96280,7 @@
      "time": "15:50",
      "no": 3,
      "warmup": 1,
-     "place": 15,
+     "place": 16,
      "points": "67.28"
     },
     {
@@ -96289,7 +96289,7 @@
      "time": "15:56",
      "no": 4,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "88.44"
     },
     {
@@ -96298,7 +96298,7 @@
      "time": "16:02",
      "no": 5,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "85.68"
     },
     {
@@ -96307,7 +96307,7 @@
      "time": "16:08",
      "no": 6,
      "warmup": 1,
-     "place": 9,
+     "place": 10,
      "points": "87.69"
     },
     {
@@ -96316,7 +96316,7 @@
      "time": "16:22",
      "no": 7,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "92.19"
     },
     {
@@ -96325,7 +96325,7 @@
      "time": "16:28",
      "no": 8,
      "warmup": 2,
-     "place": 12,
+     "place": 13,
      "points": "81.87"
     },
     {
@@ -96334,7 +96334,7 @@
      "time": "16:35",
      "no": 9,
      "warmup": 2,
-     "place": 7,
+     "place": 8,
      "points": "90.00"
     },
     {
@@ -96352,7 +96352,7 @@
      "time": "16:47",
      "no": 11,
      "warmup": 2,
-     "place": 13,
+     "place": 14,
      "points": "80.01"
     },
     {
@@ -96361,7 +96361,7 @@
      "time": "16:53",
      "no": 12,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "83.80"
     },
     {
@@ -96379,7 +96379,7 @@
      "time": "17:28",
      "no": 14,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "97.53"
     },
     {
@@ -96396,7 +96396,9 @@
      "nation": "СПБ",
      "time": "17:41",
      "no": 16,
-     "warmup": 3
+     "warmup": 3,
+     "place": 4,
+     "points": "99.61"
     },
     {
      "name": "Владислав Дикиджи",
@@ -148105,5 +148107,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "2a6e0bf129f77213"
+ "rev": "cf3581d598e3793f"
 }
