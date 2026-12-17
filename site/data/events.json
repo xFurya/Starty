@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17T15:13:03+03:00",
- "checked": "2026-12-17T15:13:03+03:00",
+ "checked": "2026-12-17T12:47:02.179173+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96254,14 +96254,16 @@
     "Семен Соловьев"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Начало: 15:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Макар Игнатов — 97.81\n\nНачало: 15:30 МСК",
    "field": [
     {
      "name": "Макар Игнатов",
      "nation": "МОС",
      "time": "15:37",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "97.81"
     },
     {
      "name": "Илья Строганов",
@@ -96410,7 +96412,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Макар Игнатов",
+     "nation": "МОС",
+     "points": "97.81"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:chempionat-rossii-2027:women-senior-kp",
@@ -148054,5 +148065,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "c42cabb69206fe5e"
+ "rev": "d928d8026fb6503e"
 }
