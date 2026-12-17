@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-17T07:27:12+03:00",
+ "at": "2026-12-17T14:40:49+03:00",
  "ok": false,
  "season": "2026-07-01",
  "problems": [
@@ -8,9 +8,17 @@
    "kind": "source_down",
    "source": "Golden Skate",
    "where": "",
-   "detail": "не ответил 120 полных сбора подряд: fail",
+   "detail": "не ответил 121 полных сбора подряд: fail",
    "key": "source_down:Golden Skate",
    "since": "2026-12-01T03:20:06+03:00"
+  },
+  {
+   "kind": "no_starts",
+   "source": "Самара",
+   "where": "Первенство Самарской области (мальчики, девочки 8-12 лет), Соревнования г.о. Самара \"Памяти Н.А.Поролло\"",
+   "detail": "турнир идёт, а стартов у него нет",
+   "key": "no_starts:samara:pervenstvo-samarskoy-oblasti-malchiki-devochki-8-12-let-sorevnovaniya-g-o-samara-pamyati-n-a-porollo",
+   "since": "2026-12-17T14:40:49+03:00"
   }
  ],
  "counts": {
@@ -20,7 +28,7 @@
   "ФФКМ": 18
  },
  "fails": {
-  "Golden Skate": 120,
+  "Golden Skate": 121,
   "ISU": 0,
   "Самара": 0,
   "ФФККР": 0,
