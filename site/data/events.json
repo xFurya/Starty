@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17T15:13:03+03:00",
- "checked": "2026-12-17T13:59:02.440103+00:00",
+ "checked": "2026-12-17T14:03:02.122192+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96271,7 +96271,7 @@
      "time": "15:43",
      "no": 2,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "78.68"
     },
     {
@@ -96280,7 +96280,7 @@
      "time": "15:50",
      "no": 3,
      "warmup": 1,
-     "place": 11,
+     "place": 12,
      "points": "67.28"
     },
     {
@@ -96325,7 +96325,7 @@
      "time": "16:28",
      "no": 8,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "81.87"
     },
     {
@@ -96352,7 +96352,7 @@
      "time": "16:47",
      "no": 11,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "80.01"
     },
     {
@@ -96360,7 +96360,9 @@
      "nation": "МОБ",
      "time": "16:53",
      "no": 12,
-     "warmup": 2
+     "warmup": 2,
+     "place": 8,
+     "points": "83.80"
     },
     {
      "name": "Евгений Семененко",
@@ -148097,5 +148099,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "c348e4df0343f095"
+ "rev": "1a26403f1fd9e298"
 }
