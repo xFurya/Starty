@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17T07:27:12+03:00",
- "checked": "2026-12-17T10:35:02.911136+00:00",
+ "checked": "2026-12-17T10:39:02.652440+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96097,7 +96097,7 @@
      "time": "12:44",
      "no": 2,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "59.75"
     },
     {
@@ -96106,7 +96106,7 @@
      "time": "12:51",
      "no": 3,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "63.90"
     },
     {
@@ -96150,7 +96150,9 @@
      "nation": "МОС",
      "time": "13:32",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "64.65"
     },
     {
      "name": "Екатерина Чикмарёва / Матвей Янченков",
@@ -148014,5 +148016,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "b61ddff6c7059ee5"
+ "rev": "81dc527311703bbf"
 }
