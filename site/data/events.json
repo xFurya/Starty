@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17T15:13:03+03:00",
- "checked": "2026-12-17T13:31:02.498220+00:00",
+ "checked": "2026-12-17T13:39:02.874774+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96271,7 +96271,7 @@
      "time": "15:43",
      "no": 2,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "78.68"
     },
     {
@@ -96280,7 +96280,7 @@
      "time": "15:50",
      "no": 3,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "67.28"
     },
     {
@@ -96324,7 +96324,9 @@
      "nation": "МОС",
      "time": "16:28",
      "no": 8,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "81.87"
     },
     {
      "name": "Роман Савосин",
@@ -148089,5 +148091,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "46144aa40d451f2f"
+ "rev": "c91b76c0b8ff26a2"
 }
