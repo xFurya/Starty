@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17T07:27:12+03:00",
- "checked": "2026-12-17T07:27:12+03:00",
+ "checked": "2026-12-17T09:51:02.205330+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96080,14 +96080,16 @@
     "Юлия Артемьева / Алексей Брюханов"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Начало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Алиса Блинникова / Алексей Карпов — 66.65\n\nНачало: 12:30 МСК",
    "field": [
     {
      "name": "Алиса Блинникова / Алексей Карпов",
      "nation": "СПБ",
      "time": "12:37",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "66.65"
     },
     {
      "name": "Анна Ляшенко / Пётр Алексеенко",
@@ -96188,7 +96190,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Алиса Блинникова / Алексей Карпов",
+     "nation": "СПБ",
+     "points": "66.65"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:chempionat-rossii-2027:men-senior-kp",
@@ -147979,5 +147990,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "88ac8c8a09a8a3a1"
+ "rev": "a1cc121f340b4726"
 }
