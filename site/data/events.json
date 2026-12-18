@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T18:35:55+03:00",
- "checked": "2026-12-18T17:05:37.283380+00:00",
+ "generated": "2026-12-18T19:55:02+03:00",
+ "checked": "2026-12-18T19:55:02+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
  "sources": {
-  "ФФККР": "fail",
+  "ФФККР": "ok",
   "ISU": "ok",
   "Golden Skate": "fail",
   "ФФКМ": "ok",
@@ -97591,36 +97591,6 @@
    "region": "Самарская область"
   },
   {
-   "tid": "fsr:chempionat-i-pervenstvo-szfo-2027-01-13",
-   "name": "Чемпионат и первенство СЗФО",
-   "start": "2027-01-13",
-   "end": "2027-01-17",
-   "venue": "Выборг",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:pamiati-grushmana-2027-01-19",
-   "name": "Памяти Грушмана",
-   "start": "2027-01-19",
-   "end": "2027-01-22",
-   "venue": "СШОР АФК, Санкт-Петербург",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:krasnoiarskie-uzory-2027-01-22",
-   "name": "Красноярские узоры",
-   "start": "2027-01-22",
-   "end": "2027-01-24",
-   "venue": "ЛД «Кристалл», Красноярск",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
    "tid": "samara:vs-zhiguli-2026-",
    "name": "ВС \"Жигули\" 2027",
    "start": "2027-01-24",
@@ -97629,16 +97599,6 @@
    "intl": false,
    "tier": "regional",
    "region": "Самарская область"
-  },
-  {
-   "tid": "fsr:zhiguli-2027-01-24",
-   "name": "Жигули",
-   "start": "2027-01-24",
-   "end": "2027-01-26",
-   "venue": "Самара",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
   },
   {
    "tid": "isu:isu-european-championships-2027",
@@ -97672,16 +97632,6 @@
    "region": "Москва"
   },
   {
-   "tid": "fsr:na-prizy-chaikovskoi-2027-01-28",
-   "name": "На призы Чайковской",
-   "start": "2027-01-28",
-   "end": "2027-01-29",
-   "venue": "ДС «Янтарь», Москва",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
    "tid": "samara:vfm-syzranskaya-lastochka-2026-god",
    "name": "ВФМ \"Сызранская ласточка\" 2027",
    "start": "2027-01-29",
@@ -97690,26 +97640,6 @@
    "intl": false,
    "tier": "regional",
    "region": "Самарская область"
-  },
-  {
-   "tid": "fsr:uralskie-samotsvety-2027-01-31",
-   "name": "Уральские самоцветы",
-   "start": "2027-01-31",
-   "end": "2027-02-02",
-   "venue": "Екатеринбург",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:pervenstvo-rossii-sredi-iuniorov-2027-02-01",
-   "name": "Первенство России среди юниоров",
-   "start": "2027-02-01",
-   "end": "2027-02-05",
-   "venue": "Казань",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
   },
   {
    "tid": "ffkm:vserossiyskie-sorevnovaniya-zimniy-kubok-a1660",
@@ -97740,16 +97670,6 @@
    "intl": false,
    "tier": "regional",
    "region": "Москва"
-  },
-  {
-   "tid": "fsr:zimniaia-spartakiada-molodezhi-ii-etap-szfo-iufo-i-skfo-2027",
-   "name": "Зимняя Спартакиада молодежи (II этап) – СЗФО, ЮФО и СКФО",
-   "start": "2027-02-08",
-   "end": "2027-02-10",
-   "venue": "Выборг",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
   },
   {
    "tid": "isu:isu-figure-skating-four-continents-championships",
@@ -97786,46 +97706,6 @@
    "watch": []
   },
   {
-   "tid": "fsr:zimniaia-spartakiada-molodezhi-ii-etap-sfo-i-dfo-2027-02-11",
-   "name": "Зимняя Спартакиада молодежи (II этап) – СФО и ДФО",
-   "start": "2027-02-11",
-   "end": "2027-02-14",
-   "venue": "Омск",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:zimniaia-spartakiada-molodezhi-ii-etap-tsfo-2027-02-11",
-   "name": "Зимняя Спартакиада молодежи (II этап) – ЦФО",
-   "start": "2027-02-11",
-   "end": "2027-02-14",
-   "venue": "Владимир",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:zimniaia-spartakiada-molodezhi-ii-etap-ufo-i-pfo-2027-02-12",
-   "name": "Зимняя Спартакиада молодежи (II этап) – УФО и ПФО",
-   "start": "2027-02-12",
-   "end": "2027-02-15",
-   "venue": "Йошкар-Ола",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:kumparsita-2027-02-12",
-   "name": "Кумпарсита",
-   "start": "2027-02-12",
-   "end": "2027-02-15",
-   "venue": "Самара",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
    "tid": "ffkm:pervenstvo-moskvy-starshiy-vozrast-a1673",
    "name": "Первенство Москвы старший возраст",
    "start": "2027-02-16",
@@ -97834,56 +97714,6 @@
    "intl": false,
    "tier": "regional",
    "region": "Москва"
-  },
-  {
-   "tid": "fsr:mezhregionalnye-sorevnovaniia-pervenstvo-szfo-skfo-i-iufo-sr",
-   "name": "Межрегиональные соревнования – Первенство СЗФО, СКФО и ЮФО среди юношей и девушек",
-   "start": "2027-02-17",
-   "end": "2027-02-19",
-   "venue": "Ухта",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:mezhregionalnye-sorevnovaniia-pervenstvo-ufo-i-pfo-sredi-iun",
-   "name": "Межрегиональные соревнования – Первенство УФО и ПФО среди юношей и девушек",
-   "start": "2027-02-19",
-   "end": "2027-02-21",
-   "venue": "Казань",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:mezhregionalnye-sorevnovaniia-pervenstvo-tsfo-sredi-iunoshei",
-   "name": "Межрегиональные соревнования – Первенство ЦФО среди юношей и девушек",
-   "start": "2027-02-21",
-   "end": "2027-02-22",
-   "venue": "ЛД «Наро-Фоминск», Наро-Фоминск, Московская обл.",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:mezhregionalnye-sorevnovaniia-pervenstvo-sfo-i-dfo-sredi-iun",
-   "name": "Межрегиональные соревнования – Первенство СФО и ДФО среди юношей и девушек",
-   "start": "2027-02-22",
-   "end": "2027-02-24",
-   "venue": "ЛД «Кристалл», Красноярск",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:vserossiiskie-finalnye-sorevnovaniia-kubok-federatsii-2027-0",
-   "name": "Всероссийские финальные соревнования \"Кубок Федерации\"",
-   "start": "2027-02-23",
-   "end": "2027-02-25",
-   "venue": "Огарев Арена, Саранск",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
   },
   {
    "tid": "isu:isu-world-junior-championships-2027",
@@ -97907,16 +97737,6 @@
    ]
   },
   {
-   "tid": "fsr:final-gran-pri-rossii-2027-02-25",
-   "name": "Финал Гран-при России",
-   "start": "2027-02-25",
-   "end": "2027-02-28",
-   "venue": "Огарев Арена, Саранск",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
    "tid": "ffkm:vserossiyskie-sorevnovaniya-pamyati-i-s-rusakova-a1684",
    "name": "Всероссийские соревнования «Памяти И.С. Русакова»",
    "start": "2027-03-01",
@@ -97927,46 +97747,6 @@
    "region": "Москва"
   },
   {
-   "tid": "fsr:pamiati-rusakova-2027-03-01",
-   "name": "Памяти Русакова",
-   "start": "2027-03-01",
-   "end": "2027-03-03",
-   "venue": "ДС «Мегаспорт», Москва",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:na-prizy-ffkmo-2027-03-06",
-   "name": "На призы ФФКМО",
-   "start": "2027-03-06",
-   "end": "2027-03-08",
-   "venue": "ЛД им. В. Харламова, Клин, Московская обл.",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:zimniaia-spartakiada-molodezhi-final-2027-03-08",
-   "name": "Зимняя Спартакиада молодежи (Финал)",
-   "start": "2027-03-08",
-   "end": "2027-03-12",
-   "venue": "Йошкар-Ола",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:kubok-pervogo-kanala-sredi-iuniorov-2027-03-11",
-   "name": "Кубок Первого канала среди юниоров",
-   "start": "2027-03-11",
-   "end": "2027-03-12",
-   "venue": "Санкт-Петербург",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
    "tid": "ffkm:vserossiyskie-sorevnovaniya-kubok-dvukratnogo-och-e-v-plyushchenko-a1694",
    "name": "Всероссийские соревнования «Кубок двукратного ОЧ Е.В. Плющенко»",
    "start": "2027-03-12",
@@ -97975,36 +97755,6 @@
    "intl": false,
    "tier": "regional",
    "region": "Москва"
-  },
-  {
-   "tid": "fsr:kubok-pervogo-kanala-2027-03-12",
-   "name": "Кубок Первого канала",
-   "start": "2027-03-12",
-   "end": "2027-03-15",
-   "venue": "Санкт-Петербург",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:kubok-pliushchenko-2027-03-12",
-   "name": "Кубок Плющенко",
-   "start": "2027-03-12",
-   "end": "2027-03-14",
-   "venue": "Москва",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:pamiati-tiukova-2027-03-15",
-   "name": "Памяти Тюкова",
-   "start": "2027-03-15",
-   "end": "2027-03-17",
-   "venue": "Пермь",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
   },
   {
    "tid": "isu:isu-world-championships-2027",
@@ -98025,56 +97775,6 @@
    ]
   },
   {
-   "tid": "fsr:serebrianoe-ozherele-rossii-2027-03-18",
-   "name": "Серебряное ожерелье России",
-   "start": "2027-03-18",
-   "end": "2027-03-21",
-   "venue": "Великий Устюг",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:sibirskie-konki-2027-03-22",
-   "name": "Сибирские коньки",
-   "start": "2027-03-22",
-   "end": "2027-03-25",
-   "venue": "Омск",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:iuzhnyi-briz-2027-03-24",
-   "name": "Южный бриз",
-   "start": "2027-03-24",
-   "end": "2027-03-26",
-   "venue": "ДС «Большой», Сириус",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:45-parallel-2027-03-27",
-   "name": "45-параллель",
-   "start": "2027-03-27",
-   "end": "2027-03-29",
-   "venue": "Ставрополь Арена, Ставрополь",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:pervenstvo-rossii-sredi-devushek-i-iunoshei-2027-04-01",
-   "name": "Первенство России среди девушек и юношей",
-   "start": "2027-04-01",
-   "end": "2027-04-05",
-   "venue": "Казань",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
    "tid": "ffkm:vserossiyskie-sorevnovaniya-na-prizy-ffkm-a1716",
    "name": "Всероссийские соревнования «На призы ФФКМ»",
    "start": "2027-04-06",
@@ -98083,16 +97783,6 @@
    "intl": false,
    "tier": "regional",
    "region": "Москва"
-  },
-  {
-   "tid": "fsr:na-prizy-ffkm-2027-04-06",
-   "name": "На призы ФФКМ",
-   "start": "2027-04-06",
-   "end": "2027-04-09",
-   "venue": "ЛД «Мечта», Москва",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
   },
   {
    "tid": "isu:isu-world-figure-skating-team-trophy",
@@ -98111,66 +97801,6 @@
      "note": "Все эфиры канала"
     }
    ]
-  },
-  {
-   "tid": "fsr:pamiati-serebrovskogo-2027-04-09",
-   "name": "Памяти Серебровского",
-   "start": "2027-04-09",
-   "end": "2027-04-11",
-   "venue": "Нижний Новгород",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:pamiati-chernomyrdina-2027-04-12",
-   "name": "Памяти Черномырдина",
-   "start": "2027-04-12",
-   "end": "2027-04-14",
-   "venue": "Оренбург",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:na-prizy-federatsii-figurnogo-kataniia-na-konkakh-sankt-pete",
-   "name": "На призы Федерации фигурного катания на коньках Санкт-Петербурга",
-   "start": "2027-04-14",
-   "end": "2027-04-17",
-   "venue": "СШОР АФК, Санкт-Петербург",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:pamiati-ksenofontova-2027-04-17",
-   "name": "Памяти Ксенофонтова",
-   "start": "2027-04-17",
-   "end": "2027-04-19",
-   "venue": "ФОК «Факел», Екатеринбург",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:pamiati-romarovskogo-2027-04-21",
-   "name": "Памяти Ромаровского",
-   "start": "2027-04-21",
-   "end": "2027-04-23",
-   "venue": "Челябинск",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
-  },
-  {
-   "tid": "fsr:pamiati-kudriavtseva-2027-04-23",
-   "name": "Памяти Кудрявцева",
-   "start": "2027-04-23",
-   "end": "2027-04-25",
-   "venue": "МФЛА «Сибирь-Арена» (малая арена), Новосибирск",
-   "intl": false,
-   "broadcast": [],
-   "watch": []
   }
  ],
  "watchlist": [
@@ -120056,7 +119686,9 @@
   {
    "n": "София Диана Касинс",
    "c": "RUS",
-   "k": "p"
+   "k": "",
+   "was": "p",
+   "y": ""
   },
   {
    "n": "Валерия Авдейкина",
@@ -148363,5 +147995,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "a4dbe3d5ac5a1a7b"
+ "rev": "b33dafcc38402d74"
 }
