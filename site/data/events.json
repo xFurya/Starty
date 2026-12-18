@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18T14:36:28+03:00",
- "checked": "2026-12-18T13:21:03.807705+00:00",
+ "checked": "2026-12-18T15:53:36.774558+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96503,7 +96503,7 @@
     "Мария Захарова"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Промежуточные итоги:\n1. Ксения Синицына — 78.17\n2. Алиса Двоеглазова — 76.78\n3. Анна Фролова — 75.44\n\nНачало: 15:00 МСК",
+   "desc": "Итог:\n1. Камилла Нелюбова — 79.58\n2. Александра Трусова — 79.12\n3. Лидия Плескачева — 78.69\n\nПримечательное:\n• Камилла Нелюбова — Тройной аксель\n• Лидия Плескачева — Тройной аксель\n• Мария Захарова — Тройной аксель\n• Любовь Рубцова — Тройной аксель\n• Дина Хуснутдинова — Тройной аксель\n\nНачало: 15:00 МСК",
    "field": [
     {
      "name": "Агата Петрова",
@@ -96511,7 +96511,7 @@
      "time": "15:07",
      "no": 1,
      "warmup": 1,
-     "place": 10,
+     "place": 17,
      "points": "59.53"
     },
     {
@@ -96520,7 +96520,7 @@
      "time": "15:13",
      "no": 2,
      "warmup": 1,
-     "place": 6,
+     "place": 12,
      "points": "70.66"
     },
     {
@@ -96529,7 +96529,7 @@
      "time": "15:20",
      "no": 3,
      "warmup": 1,
-     "place": 5,
+     "place": 10,
      "points": "71.42"
     },
     {
@@ -96538,7 +96538,7 @@
      "time": "15:26",
      "no": 4,
      "warmup": 1,
-     "place": 9,
+     "place": 16,
      "points": "60.47"
     },
     {
@@ -96547,7 +96547,7 @@
      "time": "15:32",
      "no": 5,
      "warmup": 1,
-     "place": 11,
+     "place": 18,
      "points": "58.66"
     },
     {
@@ -96556,7 +96556,7 @@
      "time": "15:38",
      "no": 6,
      "warmup": 1,
-     "place": 4,
+     "place": 9,
      "points": "74.92"
     },
     {
@@ -96565,7 +96565,7 @@
      "time": "15:52",
      "no": 7,
      "warmup": 2,
-     "place": 8,
+     "place": 15,
      "points": "64.25"
     },
     {
@@ -96574,7 +96574,7 @@
      "time": "15:58",
      "no": 8,
      "warmup": 2,
-     "place": 1,
+     "place": 4,
      "points": "78.17"
     },
     {
@@ -96583,7 +96583,7 @@
      "time": "16:05",
      "no": 9,
      "warmup": 2,
-     "place": 7,
+     "place": 13,
      "points": "70.28"
     },
     {
@@ -96592,7 +96592,7 @@
      "time": "16:11",
      "no": 10,
      "warmup": 2,
-     "place": 3,
+     "place": 7,
      "points": "75.44"
     },
     {
@@ -96601,7 +96601,7 @@
      "time": "16:17",
      "no": 11,
      "warmup": 2,
-     "place": 2,
+     "place": 5,
      "points": "76.78"
     },
     {
@@ -96609,49 +96609,63 @@
      "nation": "СПБ",
      "time": "16:23",
      "no": 12,
-     "warmup": 2
+     "warmup": 2,
+     "place": 11,
+     "points": "70.74"
     },
     {
      "name": "Алина Горбачёва",
      "nation": "СПБ",
      "time": "16:52",
      "no": 13,
-     "warmup": 3
+     "warmup": 3,
+     "place": 14,
+     "points": "66.39"
     },
     {
      "name": "Александра Трусова",
      "nation": "МОС",
      "time": "16:58",
      "no": 14,
-     "warmup": 3
+     "warmup": 3,
+     "place": 2,
+     "points": "79.12"
     },
     {
      "name": "Камилла Нелюбова",
      "nation": "ЧУВ",
      "time": "17:05",
      "no": 15,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "79.58"
     },
     {
      "name": "Вероника Яметова",
      "nation": "МОБ",
      "time": "17:11",
      "no": 16,
-     "warmup": 3
+     "warmup": 3,
+     "place": 6,
+     "points": "75.88"
     },
     {
      "name": "Лидия Плескачева",
      "nation": "МОС",
      "time": "17:17",
      "no": 17,
-     "warmup": 3
+     "warmup": 3,
+     "place": 3,
+     "points": "78.69"
     },
     {
      "name": "Аделия Петросян",
      "nation": "МОС",
      "time": "17:23",
      "no": 18,
-     "warmup": 3
+     "warmup": 3,
+     "place": 8,
+     "points": "75.33"
     }
    ],
    "live": {
@@ -96679,30 +96693,56 @@
      "Лидия ПЛЕСКАЧЕВА": "Лидия Плескачева",
      "Аделия ПЕТРОСЯН": "Аделия Петросян"
     },
-    "basis": null
+    "basis": "judges"
    },
    "proto": "fsr_chempionat-rossii-2027.json",
    "podium": [
     {
      "place": 1,
-     "name": "Ксения Синицына",
-     "nation": "МОБ",
-     "points": "78.17"
+     "name": "Камилла Нелюбова",
+     "nation": "ЧУВ",
+     "points": "79.58"
     },
     {
      "place": 2,
-     "name": "Алиса Двоеглазова",
+     "name": "Александра Трусова",
      "nation": "МОС",
-     "points": "76.78"
+     "points": "79.12"
     },
     {
      "place": 3,
-     "name": "Анна Фролова",
-     "nation": "СПБ",
-     "points": "75.44"
+     "name": "Лидия Плескачева",
+     "nation": "МОС",
+     "points": "78.69"
     }
    ],
-   "provisional": true
+   "facts": [
+    {
+     "who": "Камилла Нелюбова",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "Лидия Плескачева",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "Мария Захарова",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "Любовь Рубцова",
+     "text": "Тройной аксель",
+     "kind": "element"
+    },
+    {
+     "who": "Дина Хуснутдинова",
+     "text": "Тройной аксель",
+     "kind": "element"
+    }
+   ]
   },
   {
    "id": "fsr:chempionat-rossii-2027:men-senior-pp",
@@ -96739,49 +96779,61 @@
     "Семен Соловьев"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Начало: 17:45 МСК",
+   "desc": "Промежуточные итоги:\n1. Артём Ковалёв — 174.91\n2. Андрей Мозалёв — 161.57\n3. Александр Мельников — 160.31\n\nНачало: 17:45 МСК",
    "field": [
     {
      "name": "Илья Неретин",
      "nation": "СПБ",
      "time": "17:52",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 4,
+     "points": "157.81"
     },
     {
      "name": "Илья Строганов",
      "nation": "СПБ",
      "time": "18:00",
      "no": 2,
-     "warmup": 1
+     "warmup": 1,
+     "place": 5,
+     "points": "143.36"
     },
     {
      "name": "Андрей Мозалёв",
      "nation": "МОС",
      "time": "18:08",
      "no": 3,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "161.57"
     },
     {
      "name": "Александр Мельников",
      "nation": "МОС",
      "time": "18:16",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "160.31"
     },
     {
      "name": "Артём Ковалёв",
      "nation": "МОБ",
      "time": "18:23",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "174.91"
     },
     {
      "name": "Семен Соловьев",
      "nation": "СПБ",
      "time": "18:31",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 6,
+     "points": "142.01"
     },
     {
      "name": "Никита Сарновский",
@@ -96895,7 +96947,28 @@
     },
     "basis": null
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Артём Ковалёв",
+     "nation": "МОБ",
+     "points": "174.91"
+    },
+    {
+     "place": 2,
+     "name": "Андрей Мозалёв",
+     "nation": "МОС",
+     "points": "161.57"
+    },
+    {
+     "place": 3,
+     "name": "Александр Мельников",
+     "nation": "МОС",
+     "points": "160.31"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:chempionat-rossii-2027:dance-senior-rt",
@@ -148198,5 +148271,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "89ce26fe4e5a901d"
+ "rev": "1bae7040aa64b917"
 }
