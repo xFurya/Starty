@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T14:36:28+03:00",
- "checked": "2026-12-18T15:53:36.774558+00:00",
+ "generated": "2026-12-18T18:35:55+03:00",
+ "checked": "2026-12-18T18:35:55+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
  "sources": {
-  "ФФККР": "ok",
+  "ФФККР": "fail",
   "ISU": "ok",
   "Golden Skate": "fail",
   "ФФКМ": "ok",
@@ -96048,7 +96048,9 @@
    "end": "2026-12-17T14:10:00+03:00",
    "venue": "ЛА «Трактор», Челябинск",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "Первый канал"
+   ],
    "ours": [],
    "athletes": [
     "Александра Бойкова / Дмитрий Козловский",
@@ -96217,7 +96219,13 @@
     },
     "basis": "judges"
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "watch": [
+    {
+     "name": "Первый канал",
+     "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
+    }
+   ]
   },
   {
    "id": "fsr:chempionat-rossii-2027:men-senior-kp",
@@ -96231,7 +96239,9 @@
    "end": "2026-12-17T18:05:00+03:00",
    "venue": "ЛА «Трактор», Челябинск",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "Первый канал"
+   ],
    "ours": [],
    "athletes": [
     "Александр Мельников",
@@ -96466,7 +96476,13 @@
     },
     "basis": "judges"
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "watch": [
+    {
+     "name": "Первый канал",
+     "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
+    }
+   ]
   },
   {
    "id": "fsr:chempionat-rossii-2027:women-senior-kp",
@@ -96480,7 +96496,9 @@
    "end": "2026-12-18T17:30:00+03:00",
    "venue": "ЛА «Трактор», Челябинск",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "Первый канал"
+   ],
    "ours": [],
    "athletes": [
     "Агата Петрова",
@@ -96716,31 +96734,11 @@
      "points": "78.69"
     }
    ],
-   "facts": [
+   "provisional": true,
+   "watch": [
     {
-     "who": "Камилла Нелюбова",
-     "text": "Тройной аксель",
-     "kind": "element"
-    },
-    {
-     "who": "Лидия Плескачева",
-     "text": "Тройной аксель",
-     "kind": "element"
-    },
-    {
-     "who": "Мария Захарова",
-     "text": "Тройной аксель",
-     "kind": "element"
-    },
-    {
-     "who": "Любовь Рубцова",
-     "text": "Тройной аксель",
-     "kind": "element"
-    },
-    {
-     "who": "Дина Хуснутдинова",
-     "text": "Тройной аксель",
-     "kind": "element"
+     "name": "Первый канал",
+     "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
     }
    ]
   },
@@ -96756,7 +96754,9 @@
    "end": "2026-12-18T20:43:00+03:00",
    "venue": "ЛА «Трактор», Челябинск",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "Первый канал"
+   ],
    "ours": [],
    "athletes": [
     "Александр Мельников",
@@ -96948,27 +96948,12 @@
     "basis": null
    },
    "proto": "fsr_chempionat-rossii-2027.json",
-   "podium": [
+   "watch": [
     {
-     "place": 1,
-     "name": "Артём Ковалёв",
-     "nation": "МОБ",
-     "points": "174.91"
-    },
-    {
-     "place": 2,
-     "name": "Андрей Мозалёв",
-     "nation": "МОС",
-     "points": "161.57"
-    },
-    {
-     "place": 3,
-     "name": "Александр Мельников",
-     "nation": "МОС",
-     "points": "160.31"
+     "name": "Первый канал",
+     "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
     }
-   ],
-   "provisional": true
+   ]
   },
   {
    "id": "fsr:chempionat-rossii-2027:dance-senior-rt",
@@ -96982,7 +96967,9 @@
    "end": "2026-12-19T14:44:00+03:00",
    "venue": "ЛА «Трактор», Челябинск",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "Первый канал"
+   ],
    "ours": [],
    "athletes": [
     "Александра Прокопец / Александр Васькович",
@@ -97125,7 +97112,13 @@
     },
     "basis": null
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "watch": [
+    {
+     "name": "Первый канал",
+     "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
+    }
+   ]
   },
   {
    "id": "fsr:chempionat-rossii-2027:pairs-senior-pp",
@@ -97139,7 +97132,9 @@
    "end": "2026-12-19T17:15:00+03:00",
    "venue": "ЛА «Трактор», Челябинск",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "Первый канал"
+   ],
    "ours": [],
    "athletes": [
     "Александра Бойкова / Дмитрий Козловский",
@@ -97264,7 +97259,13 @@
     },
     "basis": null
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "watch": [
+    {
+     "name": "Первый канал",
+     "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
+    }
+   ]
   },
   {
    "id": "fsr:chempionat-rossii-2027:women-senior-pp",
@@ -97278,7 +97279,9 @@
    "end": "2026-12-19T20:35:00+03:00",
    "venue": "ЛА «Трактор», Челябинск",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "Первый канал"
+   ],
    "ours": [],
    "athletes": [
     "Агата Петрова",
@@ -97403,7 +97406,13 @@
     },
     "basis": null
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "watch": [
+    {
+     "name": "Первый канал",
+     "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
+    }
+   ]
   },
   {
    "id": "fsr:chempionat-rossii-2027:dance-senior-pt",
@@ -97417,7 +97426,9 @@
    "end": "2026-12-20T14:55:00+03:00",
    "venue": "ЛА «Трактор», Челябинск",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "Первый канал"
+   ],
    "ours": [],
    "athletes": [
     "Александра Прокопец / Александр Васькович",
@@ -97524,7 +97535,13 @@
     },
     "basis": null
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "watch": [
+    {
+     "name": "Первый канал",
+     "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
+    }
+   ]
   }
  ],
  "upcoming": [
@@ -97569,6 +97586,16 @@
    "watch": []
   },
   {
+   "tid": "samara:vs-zhiguli-2026-",
+   "name": "ВС \"Жигули\" 2027",
+   "start": "2027-01-24",
+   "end": "2027-01-26",
+   "venue": "",
+   "intl": false,
+   "tier": "regional",
+   "region": "Самарская область"
+  },
+  {
    "tid": "fsr:zhiguli-2027-01-24",
    "name": "Жигули",
    "start": "2027-01-24",
@@ -97598,6 +97625,16 @@
      "note": "Все эфиры канала"
     }
    ]
+  },
+  {
+   "tid": "ffkm:vserossiyskie-sorevnovaniya-na-prizy-zt-sssr-e-a-chaykovskoy-a1657",
+   "name": "Всероссийские соревнования «На призы ЗТ СССР Е.А. Чайковской»",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "venue": "ДС «Янтарь», Москва",
+   "intl": false,
+   "tier": "regional",
+   "region": "Москва"
   },
   {
    "tid": "fsr:na-prizy-chaikovskoi-2027-01-28",
@@ -97845,6 +97882,16 @@
    "watch": []
   },
   {
+   "tid": "ffkm:vserossiyskie-sorevnovaniya-pamyati-i-s-rusakova-a1684",
+   "name": "Всероссийские соревнования «Памяти И.С. Русакова»",
+   "start": "2027-03-01",
+   "end": "2027-03-03",
+   "venue": "ДС «Мегаспорт», Москва",
+   "intl": false,
+   "tier": "regional",
+   "region": "Москва"
+  },
+  {
    "tid": "fsr:pamiati-rusakova-2027-03-01",
    "name": "Памяти Русакова",
    "start": "2027-03-01",
@@ -97885,6 +97932,16 @@
    "watch": []
   },
   {
+   "tid": "ffkm:vserossiyskie-sorevnovaniya-kubok-dvukratnogo-och-e-v-plyushchenko-a1694",
+   "name": "Всероссийские соревнования «Кубок двукратного ОЧ Е.В. Плющенко»",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "venue": "АФК «Ангелы Плющенко», Москва",
+   "intl": false,
+   "tier": "regional",
+   "region": "Москва"
+  },
+  {
    "tid": "fsr:kubok-pervogo-kanala-2027-03-12",
    "name": "Кубок Первого канала",
    "start": "2027-03-12",
@@ -97903,16 +97960,6 @@
    "intl": false,
    "broadcast": [],
    "watch": []
-  },
-  {
-   "tid": "ffkm:vserossiyskie-sorevnovaniya-kubok-dvukratnogo-och-e-v-plyushchenko-a1694",
-   "name": "Всероссийские соревнования «Кубок двукратного ОЧ Е.В. Плющенко»",
-   "start": "2027-03-12",
-   "end": "2027-03-14",
-   "venue": "АФК «Ангелы Плющенко», Москва",
-   "intl": false,
-   "tier": "regional",
-   "region": "Москва"
   },
   {
    "tid": "fsr:pamiati-tiukova-2027-03-15",
@@ -97991,6 +98038,16 @@
    "intl": false,
    "broadcast": [],
    "watch": []
+  },
+  {
+   "tid": "ffkm:vserossiyskie-sorevnovaniya-na-prizy-ffkm-a1716",
+   "name": "Всероссийские соревнования «На призы ФФКМ»",
+   "start": "2027-04-06",
+   "end": "2027-04-09",
+   "venue": "ЛД «Мечта», Москва",
+   "intl": false,
+   "tier": "regional",
+   "region": "Москва"
   },
   {
    "tid": "fsr:na-prizy-ffkm-2027-04-06",
@@ -119306,11 +119363,6 @@
    "p": "235e090aee13"
   },
   {
-   "n": "София Диана Касинс",
-   "c": "RUS",
-   "k": "p"
-  },
-  {
    "n": "София Диана Касинс / Александр Брегей",
    "c": "RUS",
    "k": "p",
@@ -119965,6 +120017,11 @@
    "c": "RUS",
    "k": "",
    "p": "b87112a41735"
+  },
+  {
+   "n": "София Диана Касинс",
+   "c": "RUS",
+   "k": "p"
   },
   {
    "n": "Валерия Авдейкина",
@@ -148271,5 +148328,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "1bae7040aa64b917"
+ "rev": "128080aa4b715916"
 }
