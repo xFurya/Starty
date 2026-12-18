@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18T14:36:28+03:00",
- "checked": "2026-12-18T14:36:28+03:00",
+ "checked": "2026-12-18T12:17:03.609661+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -96503,14 +96503,16 @@
     "Мария Захарова"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Начало: 15:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Агата Петрова — 59.53\n\nНачало: 15:00 МСК",
    "field": [
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
      "time": "15:07",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "59.53"
     },
     {
      "name": "Любовь Рубцова",
@@ -96659,7 +96661,16 @@
     },
     "basis": null
    },
-   "proto": "fsr_chempionat-rossii-2027.json"
+   "proto": "fsr_chempionat-rossii-2027.json",
+   "podium": [
+    {
+     "place": 1,
+     "name": "Агата Петрова",
+     "nation": "СПБ",
+     "points": "59.53"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:chempionat-rossii-2027:men-senior-pp",
@@ -148155,5 +148166,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "62e7f8c4e37ea278"
+ "rev": "6376844b0888ba42"
 }
