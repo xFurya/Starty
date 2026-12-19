@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T18:59:36+03:00",
- "checked": "2026-12-19T18:59:36+03:00",
+ "checked": "2026-12-19T16:18:04.745331+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97642,12 +97642,12 @@
     "Мария Захарова"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Промежуточные итоги:\n1. Алина Горбачёва — 140.52\n2. Арина Кудлай — 134.00\n3. Ксения Гущина — 131.30\n\nНачало: 17:45 МСК\nТрансляция: Первый канал",
+   "desc": "Промежуточные итоги:\n1. Мария Захарова — 152.18\n2. Алина Горбачёва — 140.52\n3. Арина Кудлай — 134.00\n\nНачало: 17:45 МСК\nТрансляция: Первый канал",
    "field": [
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
-     "place": 9,
+     "place": 10,
      "points": "112.95",
      "no": 2,
      "warmup": 1
@@ -97669,7 +97669,7 @@
      "nation": "СПБ",
      "no": 5,
      "warmup": 1,
-     "place": 1,
+     "place": 2,
      "points": "140.52"
     },
     {
@@ -97681,7 +97681,7 @@
     {
      "name": "Алиса Юрова",
      "nation": "ЛИП",
-     "place": 7,
+     "place": 8,
      "points": "118.89",
      "no": 1,
      "warmup": 1
@@ -97697,7 +97697,7 @@
      "nation": "СПБ",
      "no": 8,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "134.00"
     },
     {
@@ -97709,7 +97709,7 @@
     {
      "name": "Дина Хуснутдинова",
      "nation": "ТАТ",
-     "place": 6,
+     "place": 7,
      "points": "119.59",
      "no": 3,
      "warmup": 1
@@ -97719,7 +97719,7 @@
      "nation": "МОС",
      "no": 6,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "128.32"
     },
     {
@@ -97727,7 +97727,7 @@
      "nation": "МОС",
      "no": 4,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "127.83"
     },
     {
@@ -97741,7 +97741,7 @@
      "nation": "СПБ",
      "no": 9,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "131.30"
     },
     {
@@ -97761,14 +97761,16 @@
      "nation": "МОБ",
      "no": 7,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "116.66"
     },
     {
      "name": "Мария Захарова",
      "nation": "МОС",
      "no": 10,
-     "warmup": 2
+     "warmup": 2,
+     "place": 1,
+     "points": "152.18"
     }
    ],
    "live": {
@@ -97808,21 +97810,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Мария Захарова",
+     "nation": "МОС",
+     "points": "152.18"
+    },
+    {
+     "place": 2,
      "name": "Алина Горбачёва",
      "nation": "СПБ",
      "points": "140.52"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Арина Кудлай",
      "nation": "СПБ",
      "points": "134.00"
-    },
-    {
-     "place": 3,
-     "name": "Ксения Гущина",
-     "nation": "СПБ",
-     "points": "131.30"
     }
    ],
    "provisional": true
@@ -148391,5 +148393,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "5177ef3e55d07c61"
+ "rev": "4a802717fe88dbaa"
 }
