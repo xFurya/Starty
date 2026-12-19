@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:07:01+03:00",
- "checked": "2026-12-19T15:38:03.663102+00:00",
+ "generated": "2026-12-19T18:25:49+03:00",
+ "checked": "2026-12-19T18:25:49+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97549,86 +97549,116 @@
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
-     "place": 6,
-     "points": "112.95"
+     "place": 3,
+     "points": "112.95",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Аделия Петросян",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 11,
+     "warmup": 2
     },
     {
      "name": "Александра Трусова",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 17,
+     "warmup": 3
     },
     {
      "name": "Алина Горбачёва",
      "nation": "СПБ",
-     "place": 1,
-     "points": "140.52"
+     "no": 5,
+     "warmup": 1
     },
     {
      "name": "Алиса Двоеглазова",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 14,
+     "warmup": 3
     },
     {
      "name": "Алиса Юрова",
      "nation": "ЛИП",
-     "place": 5,
-     "points": "118.89"
+     "place": 2,
+     "points": "118.89",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Анна Фролова",
-     "nation": "СПБ"
+     "nation": "СПБ",
+     "no": 12,
+     "warmup": 2
     },
     {
      "name": "Арина Кудлай",
-     "nation": "СПБ"
+     "nation": "СПБ",
+     "no": 8,
+     "warmup": 2
     },
     {
      "name": "Вероника Яметова",
-     "nation": "МОБ"
+     "nation": "МОБ",
+     "no": 13,
+     "warmup": 3
     },
     {
      "name": "Дина Хуснутдинова",
      "nation": "ТАТ",
-     "place": 4,
-     "points": "119.59"
+     "place": 1,
+     "points": "119.59",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Елизавета Куликова",
      "nation": "МОС",
-     "place": 2,
-     "points": "128.32"
+     "no": 6,
+     "warmup": 1
     },
     {
      "name": "Злата Буря",
      "nation": "МОС",
-     "place": 3,
-     "points": "127.83"
+     "no": 4,
+     "warmup": 1
     },
     {
      "name": "Камилла Нелюбова",
-     "nation": "ЧУВ"
+     "nation": "ЧУВ",
+     "no": 18,
+     "warmup": 3
     },
     {
      "name": "Ксения Гущина",
-     "nation": "СПБ"
+     "nation": "СПБ",
+     "no": 9,
+     "warmup": 2
     },
     {
      "name": "Ксения Синицына",
-     "nation": "МОБ"
+     "nation": "МОБ",
+     "no": 15,
+     "warmup": 3
     },
     {
      "name": "Лидия Плескачева",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 16,
+     "warmup": 3
     },
     {
      "name": "Любовь Рубцова",
-     "nation": "МОБ"
+     "nation": "МОБ",
+     "no": 7,
+     "warmup": 2
     },
     {
      "name": "Мария Захарова",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 10,
+     "warmup": 2
     }
    ],
    "live": {
@@ -148223,5 +148253,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "7ba1f20c36230fd3"
+ "rev": "34eb321761281d6c"
 }
