@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T19:31:49+03:00",
- "checked": "2026-12-19T17:22:04.158754+00:00",
+ "checked": "2026-12-19T17:30:06.008449+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97642,12 +97642,12 @@
     "Мария Захарова"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Промежуточные итоги:\n1. Мария Захарова — 152.18\n2. Анна Фролова — 143.50\n3. Аделия Петросян — 141.68\n\nНачало: 17:45 МСК\nТрансляция: Первый канал",
+   "desc": "Промежуточные итоги:\n1. Мария Захарова — 152.18\n2. Лидия Плескачева — 147.07\n3. Анна Фролова — 143.50\n\nНачало: 17:45 МСК\nТрансляция: Первый канал",
    "field": [
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
-     "place": 15,
+     "place": 16,
      "points": "112.95",
      "no": 2,
      "warmup": 1
@@ -97657,7 +97657,7 @@
      "nation": "МОС",
      "no": 11,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "141.68"
     },
     {
@@ -97671,7 +97671,7 @@
      "nation": "СПБ",
      "no": 5,
      "warmup": 1,
-     "place": 5,
+     "place": 6,
      "points": "140.52"
     },
     {
@@ -97679,13 +97679,13 @@
      "nation": "МОС",
      "no": 14,
      "warmup": 3,
-     "place": 7,
+     "place": 8,
      "points": "139.85"
     },
     {
      "name": "Алиса Юрова",
      "nation": "ЛИП",
-     "place": 13,
+     "place": 14,
      "points": "118.89",
      "no": 1,
      "warmup": 1
@@ -97695,7 +97695,7 @@
      "nation": "СПБ",
      "no": 12,
      "warmup": 2,
-     "place": 2,
+     "place": 3,
      "points": "143.50"
     },
     {
@@ -97703,7 +97703,7 @@
      "nation": "СПБ",
      "no": 8,
      "warmup": 2,
-     "place": 8,
+     "place": 9,
      "points": "134.00"
     },
     {
@@ -97711,13 +97711,13 @@
      "nation": "МОБ",
      "no": 13,
      "warmup": 3,
-     "place": 6,
+     "place": 7,
      "points": "140.50"
     },
     {
      "name": "Дина Хуснутдинова",
      "nation": "ТАТ",
-     "place": 12,
+     "place": 13,
      "points": "119.59",
      "no": 3,
      "warmup": 1
@@ -97727,7 +97727,7 @@
      "nation": "МОС",
      "no": 6,
      "warmup": 1,
-     "place": 10,
+     "place": 11,
      "points": "128.32"
     },
     {
@@ -97735,7 +97735,7 @@
      "nation": "МОС",
      "no": 4,
      "warmup": 1,
-     "place": 11,
+     "place": 12,
      "points": "127.83"
     },
     {
@@ -97749,7 +97749,7 @@
      "nation": "СПБ",
      "no": 9,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "131.30"
     },
     {
@@ -97757,21 +97757,23 @@
      "nation": "МОБ",
      "no": 15,
      "warmup": 3,
-     "place": 4,
+     "place": 5,
      "points": "141.15"
     },
     {
      "name": "Лидия Плескачева",
      "nation": "МОС",
      "no": 16,
-     "warmup": 3
+     "warmup": 3,
+     "place": 2,
+     "points": "147.07"
     },
     {
      "name": "Любовь Рубцова",
      "nation": "МОБ",
      "no": 7,
      "warmup": 2,
-     "place": 14,
+     "place": 15,
      "points": "116.66"
     },
     {
@@ -97826,15 +97828,15 @@
     },
     {
      "place": 2,
-     "name": "Анна Фролова",
-     "nation": "СПБ",
-     "points": "143.50"
+     "name": "Лидия Плескачева",
+     "nation": "МОС",
+     "points": "147.07"
     },
     {
      "place": 3,
-     "name": "Аделия Петросян",
-     "nation": "МОС",
-     "points": "141.68"
+     "name": "Анна Фролова",
+     "nation": "СПБ",
+     "points": "143.50"
     }
    ],
    "provisional": true
@@ -148403,5 +148405,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "3265b0a6dece99af"
+ "rev": "b327a22b75854e6c"
 }
