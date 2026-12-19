@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T18:25:49+03:00",
- "checked": "2026-12-19T18:25:49+03:00",
+ "checked": "2026-12-19T15:42:04.447684+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97549,7 +97549,7 @@
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
-     "place": 3,
+     "place": 6,
      "points": "112.95",
      "no": 2,
      "warmup": 1
@@ -97570,7 +97570,9 @@
      "name": "Алина Горбачёва",
      "nation": "СПБ",
      "no": 5,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "140.52"
     },
     {
      "name": "Алиса Двоеглазова",
@@ -97581,7 +97583,7 @@
     {
      "name": "Алиса Юрова",
      "nation": "ЛИП",
-     "place": 2,
+     "place": 5,
      "points": "118.89",
      "no": 1,
      "warmup": 1
@@ -97607,7 +97609,7 @@
     {
      "name": "Дина Хуснутдинова",
      "nation": "ТАТ",
-     "place": 1,
+     "place": 4,
      "points": "119.59",
      "no": 3,
      "warmup": 1
@@ -97616,13 +97618,17 @@
      "name": "Елизавета Куликова",
      "nation": "МОС",
      "no": 6,
-     "warmup": 1
+     "warmup": 1,
+     "place": 2,
+     "points": "128.32"
     },
     {
      "name": "Злата Буря",
      "nation": "МОС",
      "no": 4,
-     "warmup": 1
+     "warmup": 1,
+     "place": 3,
+     "points": "127.83"
     },
     {
      "name": "Камилла Нелюбова",
@@ -148253,5 +148259,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "34eb321761281d6c"
+ "rev": "497faf227bf0e02a"
 }
