@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T19:31:49+03:00",
- "checked": "2026-12-19T19:31:49+03:00",
+ "checked": "2026-12-19T17:06:04.665653+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97647,7 +97647,7 @@
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
-     "place": 12,
+     "place": 13,
      "points": "112.95",
      "no": 2,
      "warmup": 1
@@ -97683,7 +97683,7 @@
     {
      "name": "Алиса Юрова",
      "nation": "ЛИП",
-     "place": 10,
+     "place": 11,
      "points": "118.89",
      "no": 1,
      "warmup": 1
@@ -97701,19 +97701,21 @@
      "nation": "СПБ",
      "no": 8,
      "warmup": 2,
-     "place": 5,
+     "place": 6,
      "points": "134.00"
     },
     {
      "name": "Вероника Яметова",
      "nation": "МОБ",
      "no": 13,
-     "warmup": 3
+     "warmup": 3,
+     "place": 5,
+     "points": "140.50"
     },
     {
      "name": "Дина Хуснутдинова",
      "nation": "ТАТ",
-     "place": 9,
+     "place": 10,
      "points": "119.59",
      "no": 3,
      "warmup": 1
@@ -97723,7 +97725,7 @@
      "nation": "МОС",
      "no": 6,
      "warmup": 1,
-     "place": 7,
+     "place": 8,
      "points": "128.32"
     },
     {
@@ -97731,7 +97733,7 @@
      "nation": "МОС",
      "no": 4,
      "warmup": 1,
-     "place": 8,
+     "place": 9,
      "points": "127.83"
     },
     {
@@ -97745,7 +97747,7 @@
      "nation": "СПБ",
      "no": 9,
      "warmup": 2,
-     "place": 6,
+     "place": 7,
      "points": "131.30"
     },
     {
@@ -97765,7 +97767,7 @@
      "nation": "МОБ",
      "no": 7,
      "warmup": 2,
-     "place": 11,
+     "place": 12,
      "points": "116.66"
     },
     {
@@ -148397,5 +148399,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "0e4cf2ce07cd7730"
+ "rev": "66ba6cba6d80b574"
 }
