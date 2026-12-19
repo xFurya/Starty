@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T11:58:19+03:00",
- "checked": "2026-12-19T11:58:19+03:00",
+ "checked": "2026-12-19T09:47:01.810392+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97097,14 +97097,16 @@
     "Софья Тютюнина / Матвей Грачев"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Начало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Алиса Абдуллина / Егор Петров — 59.16\n\nНачало: 12:30 МСК\nТрансляция: Первый канал",
    "field": [
     {
      "name": "Алиса Абдуллина / Егор Петров",
      "nation": "СПБ",
      "time": "12:36",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "59.16"
     },
     {
      "name": "Софья Тютюнина / Матвей Грачев",
@@ -97227,7 +97229,16 @@
      "name": "Первый канал",
      "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
     }
-   ]
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Алиса Абдуллина / Егор Петров",
+     "nation": "СПБ",
+     "points": "59.16"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:chempionat-rossii-2027:pairs-senior-pp",
@@ -148059,5 +148070,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "86a033d762e0a631"
+ "rev": "36083254bb5922f0"
 }
