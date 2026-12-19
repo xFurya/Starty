@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T17:10:22+03:00",
- "checked": "2026-12-19T17:10:22+03:00",
+ "checked": "2026-12-19T15:02:03.909684+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97544,7 +97544,7 @@
     "Мария Захарова"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Начало: 17:45 МСК",
+   "desc": "Промежуточные итоги:\n1. Алиса Юрова — 118.89\n\nНачало: 17:45 МСК\nТрансляция: Первый канал",
    "field": [
     {
      "name": "Агата Петрова",
@@ -97568,7 +97568,9 @@
     },
     {
      "name": "Алиса Юрова",
-     "nation": "ЛИП"
+     "nation": "ЛИП",
+     "place": 1,
+     "points": "118.89"
     },
     {
      "name": "Анна Фролова",
@@ -97652,7 +97654,16 @@
      "name": "Первый канал",
      "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
     }
-   ]
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Алиса Юрова",
+     "nation": "ЛИП",
+     "points": "118.89"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:chempionat-rossii-2027:dance-senior-pt",
@@ -148190,5 +148201,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "18e0b3db6fd02fd2"
+ "rev": "66d7d34b3a370ff7"
 }
