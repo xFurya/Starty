@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:25:49+03:00",
- "checked": "2026-12-19T15:54:03.467992+00:00",
+ "generated": "2026-12-19T18:44:42+03:00",
+ "checked": "2026-12-19T18:44:42+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -1822,7 +1822,9 @@
      "nation": "",
      "place": 2,
      "points": "132.18",
-     "final": 2
+     "final": 2,
+     "no": 47,
+     "warmup": 8
     }
    ],
    "athletes": [
@@ -1920,267 +1922,363 @@
    "field": [
     {
      "name": "Алина Воробьева",
-     "nation": ""
+     "nation": "",
+     "no": 16,
+     "warmup": 3
     },
     {
      "name": "Алина Николаева",
-     "nation": ""
+     "nation": "",
+     "no": 11,
+     "warmup": 2
     },
     {
      "name": "Алиса Корнаухова",
-     "nation": ""
+     "nation": "",
+     "no": 24,
+     "warmup": 4
     },
     {
      "name": "Алиса Мильто",
      "nation": "",
      "place": 12,
      "points": "115.94",
-     "final": 9
+     "final": 9,
+     "no": 41,
+     "warmup": 7
     },
     {
      "name": "Алиса Семина",
      "nation": "",
      "place": 21,
      "points": "98.28",
-     "final": 19
+     "final": 19,
+     "no": 42,
+     "warmup": 7
     },
     {
      "name": "Алиса Чистякова",
-     "nation": ""
+     "nation": "",
+     "no": 21,
+     "warmup": 4
     },
     {
      "name": "Алиса Шатохина",
      "nation": "",
      "place": 18,
      "points": "103.58",
-     "final": 20
+     "final": 20,
+     "no": 32,
+     "warmup": 6
     },
     {
      "name": "Алёна Телятникова",
-     "nation": ""
+     "nation": "",
+     "no": 14,
+     "warmup": 3
     },
     {
      "name": "Анастасия Трошкина",
-     "nation": ""
+     "nation": "",
+     "no": 8,
+     "warmup": 2
     },
     {
      "name": "Анастасия Чиннова",
-     "nation": ""
+     "nation": "",
+     "no": 22,
+     "warmup": 4
     },
     {
      "name": "Анна Ильиных",
-     "nation": ""
+     "nation": "",
+     "no": 13,
+     "warmup": 3
     },
     {
      "name": "Валерия Литвинчёва",
      "nation": "",
      "place": 8,
      "points": "118.24",
-     "final": 7
+     "final": 7,
+     "no": 40,
+     "warmup": 7
     },
     {
      "name": "Валерия Лукашова",
      "nation": "",
      "place": 3,
      "points": "122.82",
-     "final": 5
+     "final": 5,
+     "no": 35,
+     "warmup": 6
     },
     {
      "name": "Варвара Полуэктова",
-     "nation": ""
+     "nation": "",
+     "no": 5,
+     "warmup": 1
     },
     {
      "name": "Виктория Михайлова",
      "nation": "",
      "place": 11,
      "points": "116.40",
-     "final": 11
+     "final": 11,
+     "no": 38,
+     "warmup": 7
     },
     {
      "name": "Виктория Позднякова",
-     "nation": ""
+     "nation": "",
+     "no": 20,
+     "warmup": 4
     },
     {
      "name": "Виктория Сомова",
      "nation": "",
      "place": 17,
      "points": "108.11",
-     "final": 18
+     "final": 18,
+     "no": 30,
+     "warmup": 5
     },
     {
      "name": "Дарья Лебедева",
      "nation": "",
      "place": 1,
      "points": "138.01",
-     "final": 1
+     "final": 1,
+     "no": 46,
+     "warmup": 8
     },
     {
      "name": "Диана Мильто",
      "nation": "",
      "place": 4,
      "points": "122.66",
-     "final": 3
+     "final": 3,
+     "no": 48,
+     "warmup": 8
     },
     {
      "name": "Ева Вачасова",
      "nation": "",
      "place": 23,
      "points": "90.12",
-     "final": 23
+     "final": 23,
+     "no": 28,
+     "warmup": 5
     },
     {
      "name": "Ева Тарасенко",
-     "nation": ""
+     "nation": "",
+     "no": 23,
+     "warmup": 4
     },
     {
      "name": "Евдокия Макарова",
-     "nation": ""
+     "nation": "",
+     "no": 17,
+     "warmup": 3
     },
     {
      "name": "Екатерина Стоцкая",
      "nation": "",
      "place": 13,
      "points": "115.00",
-     "final": 12
+     "final": 12,
+     "no": 36,
+     "warmup": 6
     },
     {
      "name": "Екатерина Титова",
-     "nation": ""
+     "nation": "",
+     "no": 19,
+     "warmup": 4
     },
     {
      "name": "Елизавета Андреева",
-     "nation": ""
+     "nation": "",
+     "no": 12,
+     "warmup": 2
     },
     {
      "name": "Елизавета Борисова",
      "nation": "",
      "place": 22,
      "points": "97.80",
-     "final": 22
+     "final": 22,
+     "no": 29,
+     "warmup": 5
     },
     {
      "name": "Елизавета Дубынина",
-     "nation": ""
+     "nation": "",
+     "no": 18,
+     "warmup": 3
     },
     {
      "name": "Елизавета Ильичева",
-     "nation": ""
+     "nation": "",
+     "no": 7,
+     "warmup": 2
     },
     {
      "name": "Елизавета Мельникова",
      "nation": "",
      "place": 14,
      "points": "114.31",
-     "final": 14
+     "final": 14,
+     "no": 34,
+     "warmup": 6
     },
     {
      "name": "Елизавета Самичева",
-     "nation": ""
+     "nation": "",
+     "no": 4,
+     "warmup": 1
     },
     {
      "name": "Камила Назипова",
      "nation": "",
      "place": 24,
      "points": "84.66",
-     "final": 24
+     "final": 24,
+     "no": 33,
+     "warmup": 6
     },
     {
      "name": "Майя Сарафанова",
      "nation": "",
      "place": 5,
      "points": "120.09",
-     "final": 4
+     "final": 4,
+     "no": 44,
+     "warmup": 8
     },
     {
      "name": "Мария Галушкина",
      "nation": "",
      "place": 15,
      "points": "113.37",
-     "final": 15
+     "final": 15,
+     "no": 31,
+     "warmup": 6
     },
     {
      "name": "Мария Капичникова",
-     "nation": ""
+     "nation": "",
+     "no": 15,
+     "warmup": 3
     },
     {
      "name": "Мелания Гришина",
-     "nation": ""
+     "nation": "",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Наталья Старшова",
      "nation": "",
      "place": 9,
      "points": "118.21",
-     "final": 10
+     "final": 10,
+     "no": 37,
+     "warmup": 7
     },
     {
      "name": "Ника Маскайкина",
      "nation": "",
      "place": 6,
      "points": "120.00",
-     "final": 6
+     "final": 6,
+     "no": 39,
+     "warmup": 7
     },
     {
      "name": "Полина Значкова",
      "nation": "",
      "place": 16,
      "points": "111.95",
-     "final": 17
+     "final": 17,
+     "no": 27,
+     "warmup": 5
     },
     {
      "name": "Полина Мартыненко",
      "nation": "",
      "place": 10,
      "points": "116.53",
-     "final": 8
+     "final": 8,
+     "no": 43,
+     "warmup": 8
     },
     {
      "name": "Полина Павликова",
      "nation": "",
      "place": 19,
      "points": "101.21",
-     "final": 16
+     "final": 16,
+     "no": 45,
+     "warmup": 8
     },
     {
      "name": "София Гречихина",
-     "nation": ""
+     "nation": "",
+     "no": 10,
+     "warmup": 2
     },
     {
      "name": "София Левшова",
-     "nation": ""
+     "nation": "",
+     "no": 9,
+     "warmup": 2
     },
     {
      "name": "София Сокольская",
-     "nation": ""
+     "nation": "",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Софья Лабуткина",
-     "nation": ""
+     "nation": "",
+     "no": 6,
+     "warmup": 1
     },
     {
      "name": "Софья Смагина",
      "nation": "",
      "place": 2,
      "points": "132.18",
-     "final": 2
+     "final": 2,
+     "no": 47,
+     "warmup": 8
     },
     {
      "name": "Софья Федоркова",
-     "nation": ""
+     "nation": "",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Юлиана Черенёва",
      "nation": "",
      "place": 7,
      "points": "119.12",
-     "final": 13
+     "final": 13,
+     "no": 26,
+     "warmup": 5
     },
     {
      "name": "Яна Иванова",
      "nation": "",
      "place": 20,
      "points": "99.54",
-     "final": 21
+     "final": 21,
+     "no": 25,
+     "warmup": 5
     }
    ],
    "absences": {
@@ -97763,55 +97861,81 @@
    "field": [
     {
      "name": "Александра Прокопец / Александр Васькович",
-     "nation": "МОБ"
+     "nation": "МОБ",
+     "no": 2,
+     "warmup": 1
     },
     {
      "name": "Александра Степанова / Иван Букин",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 14,
+     "warmup": 3
     },
     {
      "name": "Алиса Абдуллина / Егор Петров",
-     "nation": "СПБ"
+     "nation": "СПБ",
+     "no": 1,
+     "warmup": 1
     },
     {
      "name": "Анна Коломенская / Артем Фролов",
-     "nation": "МОБ"
+     "nation": "МОБ",
+     "no": 3,
+     "warmup": 1
     },
     {
      "name": "Анна Щербакова / Егор Гончаров",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 7,
+     "warmup": 2
     },
     {
      "name": "Василиса Григорьева / Евгений Артющенко",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 5,
+     "warmup": 2
     },
     {
      "name": "Василиса Кагановская / Максим Некрасов",
-     "nation": "СПБ"
+     "nation": "СПБ",
+     "no": 13,
+     "warmup": 3
     },
     {
      "name": "Екатерина Миронова / Евгений Устенко",
-     "nation": "СПБ"
+     "nation": "СПБ",
+     "no": 6,
+     "warmup": 2
     },
     {
      "name": "Екатерина Рыбакова / Иван Махноносов",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 8,
+     "warmup": 2
     },
     {
      "name": "Елизавета Пасечник / Дарио Чиризано",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 12,
+     "warmup": 3
     },
     {
      "name": "Елизавета Шичина / Павел Дрозд",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 9,
+     "warmup": 2
     },
     {
      "name": "Ирина Хавронина / Девид Нарижный",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 10,
+     "warmup": 3
     },
     {
      "name": "Милана Кузьмина / Дмитрий Студеникин",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 11,
+     "warmup": 3
     },
     {
      "name": "Софья Леонтьева / Даниил Горелкин",
@@ -97819,7 +97943,9 @@
     },
     {
      "name": "Софья Тютюнина / Матвей Грачев",
-     "nation": "МОС"
+     "nation": "МОС",
+     "no": 4,
+     "warmup": 1
     }
    ],
    "live": {
@@ -148261,5 +148387,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "388de06fbb6836b4"
+ "rev": "3fccc2fb9613fec8"
 }
