@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T18:25:49+03:00",
- "checked": "2026-12-19T15:42:04.447684+00:00",
+ "checked": "2026-12-19T15:54:03.467992+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97549,7 +97549,7 @@
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
-     "place": 6,
+     "place": 7,
      "points": "112.95",
      "no": 2,
      "warmup": 1
@@ -97658,7 +97658,9 @@
      "name": "Любовь Рубцова",
      "nation": "МОБ",
      "no": 7,
-     "warmup": 2
+     "warmup": 2,
+     "place": 6,
+     "points": "116.66"
     },
     {
      "name": "Мария Захарова",
@@ -148259,5 +148261,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "497faf227bf0e02a"
+ "rev": "388de06fbb6836b4"
 }
