@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T13:59:30+03:00",
- "checked": "2026-12-19T11:39:02.196111+00:00",
+ "checked": "2026-12-19T12:17:03.302593+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97308,14 +97308,16 @@
     "Юлия Артемьева / Алексей Брюханов"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Начало: 15:00 МСК",
+   "desc": "Промежуточные итоги:\n1. Анна Ляшенко / Пётр Алексеенко — 112.85\n\nНачало: 15:00 МСК\nТрансляция: Первый канал",
    "field": [
     {
      "name": "Анна Ляшенко / Пётр Алексеенко",
      "nation": "МОС",
      "time": "15:07",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "112.85"
     },
     {
      "name": "Анна Карпук / Илья Миронов",
@@ -97422,7 +97424,16 @@
      "name": "Первый канал",
      "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
     }
-   ]
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Анна Ляшенко / Пётр Алексеенко",
+     "nation": "МОС",
+     "points": "112.85"
+    }
+   ],
+   "provisional": true
   },
   {
    "id": "fsr:chempionat-rossii-2027:women-senior-pp",
@@ -148107,5 +148118,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "9e523835312c6186"
+ "rev": "fa6bbc27700a6239"
 }
