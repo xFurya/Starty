@@ -1,0 +1,33 @@
+{
+ "version": "1.0.86",
+ "code": 87,
+ "notes": "Личный результат открывается в привычном протоколе. Возвращено оформление аккаунта и уведомлений Windows.",
+ "at": "2026-11-28T21:19:29Z",
+ "android": {
+  "file": "starty-1.0.86.apk",
+  "size": 12907577,
+  "sha256": "b420491493b39deabdb7111c89571c7dbf9a1e7ba9e4b1b133441775c00837a0"
+ },
+ "windows": {
+  "code": 87,
+  "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.86/Starty-windows.zip",
+  "size": 14967475,
+  "sha256": "9e8647c511b8310bea85da477e05ccbd8381c1ddd068eaab562505da1ab15283",
+  "setup": {
+   "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.86/starty-setup-1.0.86.exe",
+   "size": 13005714,
+   "sha256": "f73c2aabf76f8d5a8bd605cf0d5db7814709b0f2cfd534d5203588b443799b4d"
+  }
+ },
+ "macos": {
+  "code": 87,
+  "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.86/Starty-macos.zip",
+  "size": 22930385,
+  "sha256": "04f3072ccfce5c0b737ca7e78a71365adfd0cdcbf0261d51c07fec4455e00afb",
+  "dmg": {
+   "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.86/Starty-macos.dmg",
+   "size": 26168748,
+   "sha256": "9b3e0e870862da1cc500a963494bab900b4a9e775501a6231751939fe329341f"
+  }
+ }
+}

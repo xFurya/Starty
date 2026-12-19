@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:men-junior-pp@sta
+ rty
+DTSTAMP:20261219T105930Z
+DTSTART;TZID=Europe/Moscow:20261213T140000
+DTEND;TZID=Europe/Moscow:20261213T161500
+SUMMARY:Мордовские узоры — юноши ПП
+DESCRIPTION:Итог:\n1. Егор Иванов — 128.23\n2. Леонид
+  Новожилов — 122.99\n3. Михаил Голояд — 119.82\n\
+ nИтог турнира:\n1. Вячеслав Касьяненко — 19
+ 6.57\n2. Егор Иванов — 190.07\n3. Михаил Голояд 
+ — 186.34\n\nПримечательное:\n• Егор Иванов —
+  После короткой программы — 7-е место\, в 
+ итоге — 2-е место\n\nНачало: 14:00 МСК\nТрансл
+ яция: VK Видео
+LOCATION:Саранск
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-mord
+ ovskie-uzory-2026:men-junior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мордовские узоры — юноши ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fsr:vserossijskie-sorevnovaniya-mordovskie-uzory-2026:men-junior-kp@sta
+ rty
+DTSTAMP:20261219T105930Z
+DTSTART;TZID=Europe/Moscow:20261212T185000
+DTEND;TZID=Europe/Moscow:20261212T205000
+SUMMARY:Мордовские узоры — юноши КП
+DESCRIPTION:Итог:\n1. Вячеслав Касьяненко — 77.58\n
+ 2. Владимир Гудзенко — 68.04\n3. Богдан Шелап
+ утин — 67.68\n\nНачало: 18:50 МСК\nТрансляция: VK
+  Видео
+LOCATION:Саранск
+URL:https://xfurya.github.io/Starty/#e=fsr:vserossijskie-sorevnovaniya-mord
+ ovskie-uzory-2026:men-junior-kp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мордовские узоры — юноши КП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
