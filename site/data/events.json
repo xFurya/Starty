@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T19:31:49+03:00",
- "checked": "2026-12-19T17:30:06.008449+00:00",
+ "checked": "2026-12-19T17:38:04.480687+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97642,12 +97642,12 @@
     "Мария Захарова"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Промежуточные итоги:\n1. Мария Захарова — 152.18\n2. Лидия Плескачева — 147.07\n3. Анна Фролова — 143.50\n\nНачало: 17:45 МСК\nТрансляция: Первый канал",
+   "desc": "Промежуточные итоги:\n1. Александра Трусова — 162.57\n2. Мария Захарова — 152.18\n3. Лидия Плескачева — 147.07\n\nНачало: 17:45 МСК\nТрансляция: Первый канал",
    "field": [
     {
      "name": "Агата Петрова",
      "nation": "СПБ",
-     "place": 16,
+     "place": 17,
      "points": "112.95",
      "no": 2,
      "warmup": 1
@@ -97657,21 +97657,23 @@
      "nation": "МОС",
      "no": 11,
      "warmup": 2,
-     "place": 4,
+     "place": 5,
      "points": "141.68"
     },
     {
      "name": "Александра Трусова",
      "nation": "МОС",
      "no": 17,
-     "warmup": 3
+     "warmup": 3,
+     "place": 1,
+     "points": "162.57"
     },
     {
      "name": "Алина Горбачёва",
      "nation": "СПБ",
      "no": 5,
      "warmup": 1,
-     "place": 6,
+     "place": 7,
      "points": "140.52"
     },
     {
@@ -97679,13 +97681,13 @@
      "nation": "МОС",
      "no": 14,
      "warmup": 3,
-     "place": 8,
+     "place": 9,
      "points": "139.85"
     },
     {
      "name": "Алиса Юрова",
      "nation": "ЛИП",
-     "place": 14,
+     "place": 15,
      "points": "118.89",
      "no": 1,
      "warmup": 1
@@ -97695,7 +97697,7 @@
      "nation": "СПБ",
      "no": 12,
      "warmup": 2,
-     "place": 3,
+     "place": 4,
      "points": "143.50"
     },
     {
@@ -97703,7 +97705,7 @@
      "nation": "СПБ",
      "no": 8,
      "warmup": 2,
-     "place": 9,
+     "place": 10,
      "points": "134.00"
     },
     {
@@ -97711,13 +97713,13 @@
      "nation": "МОБ",
      "no": 13,
      "warmup": 3,
-     "place": 7,
+     "place": 8,
      "points": "140.50"
     },
     {
      "name": "Дина Хуснутдинова",
      "nation": "ТАТ",
-     "place": 13,
+     "place": 14,
      "points": "119.59",
      "no": 3,
      "warmup": 1
@@ -97727,7 +97729,7 @@
      "nation": "МОС",
      "no": 6,
      "warmup": 1,
-     "place": 11,
+     "place": 12,
      "points": "128.32"
     },
     {
@@ -97735,7 +97737,7 @@
      "nation": "МОС",
      "no": 4,
      "warmup": 1,
-     "place": 12,
+     "place": 13,
      "points": "127.83"
     },
     {
@@ -97749,7 +97751,7 @@
      "nation": "СПБ",
      "no": 9,
      "warmup": 2,
-     "place": 10,
+     "place": 11,
      "points": "131.30"
     },
     {
@@ -97757,7 +97759,7 @@
      "nation": "МОБ",
      "no": 15,
      "warmup": 3,
-     "place": 5,
+     "place": 6,
      "points": "141.15"
     },
     {
@@ -97765,7 +97767,7 @@
      "nation": "МОС",
      "no": 16,
      "warmup": 3,
-     "place": 2,
+     "place": 3,
      "points": "147.07"
     },
     {
@@ -97773,7 +97775,7 @@
      "nation": "МОБ",
      "no": 7,
      "warmup": 2,
-     "place": 15,
+     "place": 16,
      "points": "116.66"
     },
     {
@@ -97781,7 +97783,7 @@
      "nation": "МОС",
      "no": 10,
      "warmup": 2,
-     "place": 1,
+     "place": 2,
      "points": "152.18"
     }
    ],
@@ -97822,21 +97824,21 @@
    "podium": [
     {
      "place": 1,
+     "name": "Александра Трусова",
+     "nation": "МОС",
+     "points": "162.57"
+    },
+    {
+     "place": 2,
      "name": "Мария Захарова",
      "nation": "МОС",
      "points": "152.18"
     },
     {
-     "place": 2,
+     "place": 3,
      "name": "Лидия Плескачева",
      "nation": "МОС",
      "points": "147.07"
-    },
-    {
-     "place": 3,
-     "name": "Анна Фролова",
-     "nation": "СПБ",
-     "points": "143.50"
     }
    ],
    "provisional": true
@@ -148405,5 +148407,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "b327a22b75854e6c"
+ "rev": "b7c735035e4d4a75"
 }
