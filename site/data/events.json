@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19T15:02:08+03:00",
- "checked": "2026-12-19T12:45:03.109332+00:00",
+ "checked": "2026-12-19T12:57:02.854552+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97343,7 +97343,7 @@
      "time": "15:31",
      "no": 4,
      "warmup": 1,
-     "place": 4,
+     "place": 5,
      "points": "93.23"
     },
     {
@@ -97351,7 +97351,9 @@
      "nation": "СПБ",
      "time": "15:47",
      "no": 5,
-     "warmup": 2
+     "warmup": 2,
+     "place": 4,
+     "points": "98.98"
     },
     {
      "name": "Екатерина Гейниш / Андрей Рудь",
@@ -148136,5 +148138,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "5140bd4576624e24"
+ "rev": "87435906e592bca5"
 }
