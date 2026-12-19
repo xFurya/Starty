@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # тревога сбора (scraper/alert.py): одна задача, когда данные в приложении неполные
   actions: write   # разбудить live.yml, если идут старты
 
 concurrency:
@@ -59,6 +60,8 @@ jobs:
         run: bash tools/protocols-from-pages.sh
 
       - name: Собрать расписание
+        env:
+          GH_TOKEN: ${{ github.token }}   # тревога сбора (scraper/alert.py)
         run: |
           export STARTY_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/"
           python3 -m scraper.build
