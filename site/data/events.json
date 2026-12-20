@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-20T04:57:01+03:00",
- "checked": "2026-12-20T04:57:01+03:00",
+ "checked": "2026-12-20T09:47:03.654251+00:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -97958,7 +97958,7 @@
     "Софья Тютюнина / Матвей Грачев"
    ],
    "src": "https://fsrussia.ru/results/2627/rusnat2627/index.htm",
-   "desc": "Начало: 12:30 МСК",
+   "desc": "Промежуточные итоги:\n1. Алиса Абдуллина / Егор Петров — 88.49\n\nНачало: 12:30 МСК\nТрансляция: Первый канал",
    "field": [
     {
      "name": "Александра Прокопец / Александр Васькович",
@@ -97976,7 +97976,9 @@
      "name": "Алиса Абдуллина / Егор Петров",
      "nation": "СПБ",
      "no": 1,
-     "warmup": 1
+     "warmup": 1,
+     "place": 1,
+     "points": "88.49"
     },
     {
      "name": "Анна Коломенская / Артем Фролов",
@@ -98079,7 +98081,16 @@
      "name": "Первый канал",
      "url": "https://www.1tv.ru/sport/chempionat-rossii-po-figurnomu-kataniyu-2027"
     }
-   ]
+   ],
+   "podium": [
+    {
+     "place": 1,
+     "name": "Алиса Абдуллина / Егор Петров",
+     "nation": "СПБ",
+     "points": "88.49"
+    }
+   ],
+   "provisional": true
   }
  ],
  "upcoming": [
@@ -148488,5 +148499,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "36f9cc3b31eb773a"
+ "rev": "5d96279875fea1a6"
 }
