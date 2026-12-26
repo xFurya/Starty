@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "at": "2026-12-26T14:55:09+03:00",
+ "ok": false,
+ "season": "2026-07-01",
+ "problems": [
+  {
+   "kind": "source_down",
+   "source": "Golden Skate",
+   "where": "",
+   "detail": "не ответил 162 полных сбора подряд: fail",
+   "key": "source_down:Golden Skate",
+   "since": "2026-12-01T03:20:06+03:00"
+  },
+  {
+   "kind": "source_down",
+   "source": "ФФКМ",
+   "where": "",
+   "detail": "не ответил 3 полных сбора подряд: в календаре 0 строк — подозрительно мало",
+   "key": "source_down:ФФКМ",
+   "since": "2026-12-26T14:55:09+03:00"
+  }
+ ],
+ "counts": {
+  "Golden Skate": 39,
+  "ISU": 196,
+  "ФФККР": 154,
+  "ФФКМ": 18
+ },
+ "fails": {
+  "Golden Skate": 162,
+  "ISU": 0,
+  "Самара": 0,
+  "ФФККР": 0,
+  "ФФКМ": 3
+ },
+ "ref": {
+  "Golden Skate": 39,
+  "ISU": 196,
+  "ФФККР": 154,
+  "ФФКМ": 18
+ },
+ "accepted": {},
+ "notes": []
+}

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:isu-gp-nhk-trophy-2026:women-senior-pp@starty
+DTSTAMP:20261226T115509Z
+DTSTART;TZID=Europe/Moscow:20261128T103000
+DTEND;TZID=Europe/Moscow:20261128T121500
+SUMMARY:GP NHK Trophy — женщины ПП
+DESCRIPTION:Итог:\n1. Jia Shin — 145.53\n2. Mone Chiba — 137.45\n3.
+  Yuna Aoki — 129.81\n\nИтог турнира:\n1. Jia Shin — 220.84\
+ n2. Mone Chiba — 214.57\n3. Young You — 199.99\n\nПримечател
+ ьное:\n• Jia Shin — Личный рекорд за ПП: 145.53\n
+ • Аделия Петросян — Четверной тулуп\n• J
+ ia Shin — Личный рекорд по сумме: 220.84\n\nРосс
+ ияне:\n• Виктория Сафонова — 11:01\n• Адели
+ я Петросян — 11:08\n• Алина Горбачёва — 11:56
+ \n\nНачало: 10:30 МСК\nТрансляция: Okko / YouTube ISU
+LOCATION:Tokyo\, Japan
+URL:https://xfurya.github.io/Starty/#e=isu:isu-gp-nhk-trophy-2026:women-sen
+ ior-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GP NHK Trophy — женщины ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

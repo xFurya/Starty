@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Starty//Календарь стартов//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isu:edusport-throphy-2026:women-junior-pp@starty
+DTSTAMP:20261226T115509Z
+DTSTART;TZID=Europe/Moscow:20261212T095000
+DTEND;TZID=Europe/Moscow:20261212T163000
+SUMMARY:EduSport Trophy — девушки ПП
+DESCRIPTION:Итог:\n1. Elina Goidina — 110.89\n2. Lilou Remeysen — 1
+ 07.89\n3. Angel Delevaque — 105.61\n\nИтог турнира:\n1. Lilou
+  Remeysen — 168.52\n2. Elina Goidina — 168.43\n3. Angel Delevaque — 
+ 161.00\n\nПримечательное:\n• Lilou Remeysen — Личны
+ й рекорд за ПП: 107.89 (был 106.80)\n• Angel Delevaque —
+  Личный рекорд за ПП: 105.61 (был 105.58)\n• Lilou Re
+ meysen — Личный рекорд по сумме: 168.52 (был 162.3
+ 6)\n• Angel Delevaque — После короткой программы
+  — 6-е место\, в итоге — 3-е место\n\nНачало: 
+ 09:50 МСК
+LOCATION:Bucharest\, Romania
+URL:https://xfurya.github.io/Starty/#e=isu:edusport-throphy-2026:women-juni
+ or-pp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EduSport Trophy — девушки ПП
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
