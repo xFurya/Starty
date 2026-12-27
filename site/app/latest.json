@@ -1,33 +1,11 @@
 {
- "version": "1.0.87",
- "code": 88,
- "notes": "Новый дизайн «Лёд и стекло»: пьедестал с тенями фигуристов, круговое меню, фильтр и поиск в календаре, будущие международные старты в нём же. Итог вида считается сразу, следить можно за любой страной.",
- "at": "2026-12-27T09:10:19Z",
+ "version": "1.0.88",
+ "code": 89,
+ "notes": "Жест «назад» показывает, что закроется, ещё до отпускания; открытый раздел меню обводит след конька; протокол с судьями, суммами и пьедесталом; силуэты грузятся сразу; цветной свет арены и ледяная крошка у края списка.",
+ "at": "2026-12-27T11:08:45Z",
  "android": {
-  "file": "starty-1.0.87.apk",
-  "size": 12946881,
-  "sha256": "fbabaceeef604d7ebd7725b55d6a8dc9b4a6eec4aae2e88d1c7d40cfd5800e6e"
- },
- "windows": {
-  "code": 88,
-  "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.87/Starty-windows.zip",
-  "size": 15025305,
-  "sha256": "97f57b45e8a53c320eece28fdc53d7e14bbd3e9674e39055c122ad7ce6ea40fd",
-  "setup": {
-   "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.87/starty-setup-1.0.87.exe",
-   "size": 13045790,
-   "sha256": "5a3d55b8b59219932472dd21abcda65fdac06aef6c2d23084ab50b5805a987e7"
-  }
- },
- "macos": {
-  "code": 88,
-  "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.87/Starty-macos.zip",
-  "size": 23036658,
-  "sha256": "679b97af9c26c7dcde8f6d9d77e482779cd848ec6fd1025d2db11d649da8588e",
-  "dmg": {
-   "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.87/Starty-macos.dmg",
-   "size": 26262454,
-   "sha256": "d00cfb0b425d6a499a120e0ba334b33c6f5afbec23986023456d457943b579ed"
-  }
+  "file": "starty-1.0.88.apk",
+  "size": 12978657,
+  "sha256": "17eeffbadca22f522e4ce8b2668c4babe8694e75c11ef276b8dccd8c80cd7dbe"
  }
 }
