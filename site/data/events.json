@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T15:49:39+03:00",
- "checked": "2026-12-27T15:49:39+03:00",
+ "generated": "2026-12-27T16:01:07+03:00",
+ "checked": "2026-12-27T16:01:07+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -98166,6 +98166,96 @@
  ],
  "upcoming": [
   {
+   "tid": "isu:robin-cousins-cup",
+   "name": "Robin Cousins Cup",
+   "intl": true,
+   "venue": "Nottingham, Great Britain",
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:sofia-trophy-2027",
+   "name": "Sofia Trophy",
+   "intl": true,
+   "venue": "Sofia, Bulgaria",
+   "start": "2027-01-12",
+   "end": "2027-01-17",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:olympic-hopes-in-memoriam-nicolae-bellu",
+   "name": "Olympic Hopes - In Memoriam Nicolae Bellu",
+   "intl": true,
+   "venue": "Bucharest, Romania",
+   "start": "2027-01-12",
+   "end": "2027-01-17",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:the-nordics-open-2027",
+   "name": "The Nordics Open",
+   "intl": true,
+   "venue": "Tampere, Finland",
+   "start": "2027-01-13",
+   "end": "2027-01-17",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:volvo-open-cup-60th",
+   "name": "Volvo Open Cup 60th",
+   "intl": true,
+   "venue": "Riga, Latvia",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:winter-universiade",
+   "name": "Winter Universiade",
+   "intl": true,
+   "venue": "Changchun, China",
+   "start": "2027-01-14",
+   "end": "2027-01-25",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:edge-cup-2027",
+   "name": "EDGE Cup",
+   "intl": true,
+   "venue": "Katowice, Poland",
+   "start": "2027-01-18",
+   "end": "2027-01-24",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:bavarian-open-2027",
+   "name": "Bavarian Open",
+   "intl": true,
+   "venue": "Oberstdorf, Germany",
+   "start": "2027-01-19",
+   "end": "2027-01-24",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:sarajevo-open-2027",
+   "name": "Sarajevo Open",
+   "intl": true,
+   "venue": "Sarajevo, Bosnia and Herzegovina",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "broadcast": [],
+   "watch": []
+  },
+  {
    "tid": "samara:vs-zhiguli-2026-",
    "name": "ВС \"Жигули\" 2027",
    "start": "2027-01-24",
@@ -98198,6 +98288,26 @@
    ]
   },
   {
+   "tid": "isu:dragon-trophy-2",
+   "name": "Dragon Trophy",
+   "intl": true,
+   "venue": "Ljubljana, Slovenia",
+   "start": "2027-01-27",
+   "end": "2027-01-31",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:silver-skate-winter-cup-2027",
+   "name": "Silver Skate Winter Cup",
+   "intl": true,
+   "venue": "Kaunas, Lithuania",
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "broadcast": [],
+   "watch": []
+  },
+  {
    "tid": "ffkm:vserossiyskie-sorevnovaniya-na-prizy-zt-sssr-e-a-chaykovskoy-a1657",
    "name": "Всероссийские соревнования «На призы ЗТ СССР Е.А. Чайковской»",
    "start": "2027-01-28",
@@ -98216,6 +98326,26 @@
    "intl": false,
    "tier": "regional",
    "region": "Самарская область"
+  },
+  {
+   "tid": "isu:cus-torino-cup",
+   "name": "CUS Torino Cup",
+   "intl": true,
+   "venue": "Torino, Italy",
+   "start": "2027-02-03",
+   "end": "2027-02-07",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:skate-helena-2027",
+   "name": "Skate Helena",
+   "intl": true,
+   "venue": "Belgrade, Serbia",
+   "start": "2027-02-03",
+   "end": "2027-02-07",
+   "broadcast": [],
+   "watch": []
   },
   {
    "tid": "ffkm:vserossiyskie-sorevnovaniya-zimniy-kubok-a1660",
@@ -98246,6 +98376,16 @@
    "intl": false,
    "tier": "regional",
    "region": "Москва"
+  },
+  {
+   "tid": "isu:skate-berlin-international",
+   "name": "Skate Berlin International",
+   "intl": true,
+   "venue": "Berlin, Germany",
+   "start": "2027-02-09",
+   "end": "2027-02-13",
+   "broadcast": [],
+   "watch": []
   },
   {
    "tid": "isu:isu-figure-skating-four-continents-championships",
@@ -98284,6 +98424,44 @@
    "watch": []
   },
   {
+   "tid": "isu:daugava-open-cup",
+   "name": "Daugava Open Cup",
+   "intl": true,
+   "venue": "Riga, Latvia",
+   "start": "2027-02-11",
+   "end": "2027-02-14",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:finnish-ice-dance-open-2027",
+   "name": "Finnish Ice Dance Open",
+   "intl": true,
+   "venue": "Helsinki, Finland",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:european-youth-olympic-festival-eyof-2027",
+   "name": "Чемпионат Европы",
+   "intl": true,
+   "venue": "Brasov, Romania",
+   "start": "2027-02-14",
+   "end": "2027-02-21",
+   "broadcast": [
+    "YouTube ISU"
+   ],
+   "watch": [
+    {
+     "name": "YouTube ISU",
+     "url": "https://www.youtube.com/@SkatingISU/streams",
+     "note": "Все эфиры канала"
+    }
+   ]
+  },
+  {
    "tid": "ffkm:pervenstvo-moskvy-starshiy-vozrast-a1673",
    "name": "Первенство Москвы старший возраст",
    "start": "2027-02-16",
@@ -98292,6 +98470,36 @@
    "intl": false,
    "tier": "regional",
    "region": "Москва"
+  },
+  {
+   "tid": "isu:southeast-asian-open-trophy",
+   "name": "Southeast Asian Open Trophy",
+   "intl": true,
+   "venue": "Manila, Philippines",
+   "start": "2027-02-17",
+   "end": "2027-02-21",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:challenge-cup",
+   "name": "Challenge Cup",
+   "intl": true,
+   "venue": "Tilburg, Netherlands",
+   "start": "2027-02-18",
+   "end": "2027-02-21",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:tallink-hotels-cup-2027",
+   "name": "Tallink Hotels Cup",
+   "intl": true,
+   "venue": "Tallinn, Estonia",
+   "start": "2027-02-18",
+   "end": "2027-02-21",
+   "broadcast": [],
+   "watch": []
   },
   {
    "tid": "isu:isu-world-junior-championships-2027",
@@ -98326,6 +98534,76 @@
    "region": "Москва"
   },
   {
+   "tid": "isu:maria-olszewska-memorial-2027",
+   "name": "Maria Olszewska Memorial",
+   "intl": true,
+   "venue": "Łódź, Poland",
+   "start": "2027-03-02",
+   "end": "2027-03-07",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:sisak-open",
+   "name": "Sisak Open",
+   "intl": true,
+   "venue": "Sisak, Croatia",
+   "start": "2027-03-04",
+   "end": "2027-03-07",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:sonja-henie-trophy-2027",
+   "name": "Sonja Henie Trophy",
+   "intl": true,
+   "venue": "Oslo, Norway",
+   "start": "2027-03-04",
+   "end": "2027-03-07",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:crystal-skate-spring-2027",
+   "name": "Crystal Skate Spring",
+   "intl": true,
+   "venue": "Tallinn, Estonia",
+   "start": "2027-03-04",
+   "end": "2027-03-07",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:denver-cup-international-2027",
+   "name": "Denver Cup International",
+   "intl": true,
+   "venue": "Denver, USA",
+   "start": "2027-03-10",
+   "end": "2027-03-13",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:baltic-cup-2027",
+   "name": "Baltic Cup",
+   "intl": true,
+   "venue": "Gdansk, Poland",
+   "start": "2027-03-10",
+   "end": "2027-03-14",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:coupe-du-printemps-2027",
+   "name": "Coupe du Printemps",
+   "intl": true,
+   "venue": "Kockelscheuer, Luxembourg",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "broadcast": [],
+   "watch": []
+  },
+  {
    "tid": "ffkm:vserossiyskie-sorevnovaniya-kubok-dvukratnogo-och-e-v-plyushchenko-a1694",
    "name": "Всероссийские соревнования «Кубок двукратного ОЧ Е.В. Плющенко»",
    "start": "2027-03-12",
@@ -98354,6 +98632,44 @@
    ]
   },
   {
+   "tid": "isu:european-wulfenia-cup-2027",
+   "name": "Чемпионат Европы",
+   "intl": true,
+   "venue": "Pontebba (UD), Italy",
+   "start": "2027-03-18",
+   "end": "2027-03-21",
+   "broadcast": [
+    "YouTube ISU"
+   ],
+   "watch": [
+    {
+     "name": "YouTube ISU",
+     "url": "https://www.youtube.com/@SkatingISU/streams",
+     "note": "Все эфиры канала"
+    }
+   ]
+  },
+  {
+   "tid": "isu:rooster-cup-2027",
+   "name": "Rooster Cup",
+   "intl": true,
+   "venue": "Meudon, France",
+   "start": "2027-03-27",
+   "end": "2027-03-29",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:black-sea-ice-cup-2027",
+   "name": "Black Sea ice Cup",
+   "intl": true,
+   "venue": "Kranevo, Bulgaria",
+   "start": "2027-03-31",
+   "end": "2027-04-04",
+   "broadcast": [],
+   "watch": []
+  },
+  {
    "tid": "ffkm:vserossiyskie-sorevnovaniya-na-prizy-ffkm-a1716",
    "name": "Всероссийские соревнования «На призы ФФКМ»",
    "start": "2027-04-06",
@@ -98362,6 +98678,16 @@
    "intl": false,
    "tier": "regional",
    "region": "Москва"
+  },
+  {
+   "tid": "isu:triglav-trophy-2027",
+   "name": "Triglav Trophy",
+   "intl": true,
+   "venue": "Jesenice, Slovenia",
+   "start": "2027-04-07",
+   "end": "2027-04-11",
+   "broadcast": [],
+   "watch": []
   },
   {
    "tid": "isu:isu-world-figure-skating-team-trophy",
@@ -98380,6 +98706,56 @@
      "note": "Все эфиры канала"
     }
    ]
+  },
+  {
+   "tid": "isu:sisak-trophy",
+   "name": "Sisak Trophy",
+   "intl": true,
+   "venue": "Sisak, Croatia",
+   "start": "2027-04-17",
+   "end": "2027-04-18",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:sea-nations-trophy-2027",
+   "name": "SEA Nations Trophy",
+   "intl": true,
+   "venue": "Jakarta, Indonesia",
+   "start": "2027-04-18",
+   "end": "2027-04-22",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:thailand-open-figure-skating-trophy-2027",
+   "name": "Thailand Open Figure Skating Trophy",
+   "intl": true,
+   "venue": "Bangkok, Thailand",
+   "start": "2027-04-30",
+   "end": "2027-05-04",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:tallinn-trophy-kids-2027",
+   "name": "Tallinn Trophy Kids",
+   "intl": true,
+   "venue": "Tallinn, Estonia",
+   "start": "2027-05-10",
+   "end": "2027-05-13",
+   "broadcast": [],
+   "watch": []
+  },
+  {
+   "tid": "isu:oceania-international-figure-skating-competition-2027",
+   "name": "Oceania International Figure Skating Competition",
+   "intl": true,
+   "venue": "Tba, Australia",
+   "start": "2027-05-18",
+   "end": "2027-05-22",
+   "broadcast": [],
+   "watch": []
   }
  ],
  "watchlist": [
@@ -145513,76 +145889,76 @@
   }
  ],
  "surnames": {
-  "Hector Gonzalez Elvira": "Gonzalez Elvira",
-  "Laurence Fournier Beaudry": "Fournier Beaudry",
-  "Mia Risa Gomez": "Risa Gomez",
-  "Claudia Amaro Letestu": "Amaro Letestu",
-  "Marco Amaro Letestu": "Amaro Letestu",
-  "Sherim Van Geffen": "Van Geffen",
-  "Raul Garcia Shibinskiy": "Garcia Shibinskiy",
-  "Ana Belen Velez Burbano": "Velez Burbano",
-  "Raffaella Oberti Pinto": "Oberti Pinto",
-  "Andrea Astrain Maynez": "Astrain Maynez",
-  "Jennifer Janse Van Rensburg": "Janse Van Rensburg",
-  "Sarah Abu Elseoud": "Abu Elseoud",
-  "Ilona Van Steenberghe": "Van Steenberghe",
-  "Theo Le Mercier": "Le Mercier",
-  "Mimi Marler Davies": "Marler Davies",
-  "Carolina Portesi Peroni": "Portesi Peroni",
-  "Louise Dos Santos": "Dos Santos",
-  "Ariadna Gupta Espada": "Gupta Espada",
-  "Julie Straus Casini": "Straus Casini",
-  "Maite Van Mulders": "Van Mulders",
-  "Robbe De Vos": "De Vos",
-  "Sofia Gomez Moreno": "Gomez Moreno",
-  "Adam Siao Him Fa": "Siao Him Fa",
-  "Adrian Jimenez De Baldomero": "Jimenez De Baldomero",
-  "Andrea Pazos Guerra": "Pazos Guerra",
-  "Sarah Marcilly Vazquez": "Marcilly Vazquez",
-  "Victoria Sutton Hop": "Sutton Hop",
-  "Juan Urena Ruiz": "Urena Ruiz",
-  "Tomas Guarino Sabate": "Guarino Sabate",
-  "Pablo Bueno Garcia": "Bueno Garcia",
-  "David Escribano Salvador": "Escribano Salvador",
-  "Siza Suyana Diaz Bermudez": "Diaz Bermudez",
-  "Sara Zofrea Bravo": "Zofrea Bravo",
-  "Romain Le Gac": "Le Gac",
-  "Maria Velazquez Toscano": "Velazquez Toscano",
-  "Arturo Alonso Fernandez": "Alonso Fernandez",
-  "Sophie Joline Von Felten": "Von Felten",
-  "Antonio SOUZA KORDEIRU": "SOUZA KORDEIRU",
-  "Sophia Jonsson Zhou": "Jonsson Zhou",
-  "Hektor Giotopoulos Moore": "Giotopoulos Moore",
-  "Fatima Ormaeche Servan": "Ormaeche Servan",
-  "Sandro De Angelo": "De Angelo",
-  "Noah Quesada Grau": "Quesada Grau",
-  "Rebecca Lo Cascio": "Lo Cascio",
-  "Sophia Awny Farajallah": "Awny Farajallah",
-  "Patrizio Romano Rossi Lopez": "Rossi Lopez",
-  "Regina Llado Fernandez Del Campo": "Llado Fernandez Del Campo",
   "Zoja Zupancic Prevolsek": "Zupancic Prevolsek",
-  "Katarina Fedorova Coelho": "Fedorova Coelho",
-  "Alejandra Osuna Tirado": "Osuna Tirado",
-  "Sara Bin Karam": "Bin Karam",
-  "Nicole De Rosa": "De Rosa",
-  "Katherine Medland Spence": "Medland Spence",
-  "Zoe Mosca Barberis": "Mosca Barberis",
-  "Davide Lewton Brain": "Lewton Brain",
-  "Deniels Van Lubeks": "Van Lubeks",
-  "Camila Simone Arevalo Arias": "Arevalo Arias",
-  "Julia Van Dijk": "Van Dijk",
-  "Noa Segui Jimenez": "Segui Jimenez",
-  "Andrea Montesinos Cantu": "Montesinos Cantu",
-  "Landry Le May": "Le May",
-  "Lucaz Filipe Trindade Candria": "Trindade Candria",
-  "Carlota Garcia Barranco": "Garcia Barranco",
-  "Irina Shaila Rios Grande": "Rios Grande",
-  "Iker Oyarzabal Albas": "Oyarzabal Albas",
+  "Ana Belen Velez Burbano": "Velez Burbano",
+  "Julie Straus Casini": "Straus Casini",
+  "Raffaella Oberti Pinto": "Oberti Pinto",
   "Ambre Perrier Gianesini": "Perrier Gianesini",
   "Samuel Blanc Klaperman": "Blanc Klaperman",
-  "Daniel Rouco Morcillo": "Rouco Morcillo",
-  "Ninon Pichard": "Ninon Pichard",
+  "Maite Van Mulders": "Van Mulders",
+  "Robbe De Vos": "De Vos",
+  "Carlota Garcia Barranco": "Garcia Barranco",
+  "Pablo Bueno Garcia": "Bueno Garcia",
+  "Camila Simone Arevalo Arias": "Arevalo Arias",
+  "Alejandra Osuna Tirado": "Osuna Tirado",
+  "Landry Le May": "Le May",
+  "Maria Velazquez Toscano": "Velazquez Toscano",
+  "Andrea Pazos Guerra": "Pazos Guerra",
+  "Sophie Joline Von Felten": "Von Felten",
+  "Hektor Giotopoulos Moore": "Giotopoulos Moore",
+  "Arturo Alonso Fernandez": "Alonso Fernandez",
+  "Deniels Van Lubeks": "Van Lubeks",
+  "Noa Segui Jimenez": "Segui Jimenez",
+  "Raul Garcia Shibinskiy": "Garcia Shibinskiy",
+  "Mimi Marler Davies": "Marler Davies",
+  "Hector Gonzalez Elvira": "Gonzalez Elvira",
+  "Sarah Marcilly Vazquez": "Marcilly Vazquez",
+  "Noah Quesada Grau": "Quesada Grau",
+  "Fatima Ormaeche Servan": "Ormaeche Servan",
+  "Theo Le Mercier": "Le Mercier",
+  "Ilona Van Steenberghe": "Van Steenberghe",
+  "Sofia Gomez Moreno": "Gomez Moreno",
+  "David Escribano Salvador": "Escribano Salvador",
+  "Louise Dos Santos": "Dos Santos",
+  "Siza Suyana Diaz Bermudez": "Diaz Bermudez",
+  "Sophia Jonsson Zhou": "Jonsson Zhou",
+  "Sara Bin Karam": "Bin Karam",
+  "Ariadna Gupta Espada": "Gupta Espada",
+  "Rebecca Lo Cascio": "Lo Cascio",
+  "Laurence Fournier Beaudry": "Fournier Beaudry",
+  "Juan Urena Ruiz": "Urena Ruiz",
+  "Carolina Portesi Peroni": "Portesi Peroni",
   "Chaima Ben Khelifa": "Ben Khelifa",
+  "Irina Shaila Rios Grande": "Rios Grande",
+  "Julia Van Dijk": "Van Dijk",
+  "Tomas Guarino Sabate": "Guarino Sabate",
+  "Ninon Pichard": "Ninon Pichard",
+  "Katherine Medland Spence": "Medland Spence",
+  "Sara Zofrea Bravo": "Zofrea Bravo",
+  "Sandro De Angelo": "De Angelo",
+  "Sophia Awny Farajallah": "Awny Farajallah",
+  "Lucaz Filipe Trindade Candria": "Trindade Candria",
+  "Adam Siao Him Fa": "Siao Him Fa",
+  "Nicole De Rosa": "De Rosa",
+  "Mia Risa Gomez": "Risa Gomez",
+  "Sarah Abu Elseoud": "Abu Elseoud",
+  "Davide Lewton Brain": "Lewton Brain",
+  "Claudia Amaro Letestu": "Amaro Letestu",
+  "Marco Amaro Letestu": "Amaro Letestu",
+  "Andrea Astrain Maynez": "Astrain Maynez",
+  "Sherim Van Geffen": "Van Geffen",
+  "Regina Llado Fernandez Del Campo": "Llado Fernandez Del Campo",
+  "Zoe Mosca Barberis": "Mosca Barberis",
+  "Andrea Montesinos Cantu": "Montesinos Cantu",
+  "Victoria Sutton Hop": "Sutton Hop",
+  "Patrizio Romano Rossi Lopez": "Rossi Lopez",
+  "Katarina Fedorova Coelho": "Fedorova Coelho",
+  "Daniel Rouco Morcillo": "Rouco Morcillo",
+  "Antonio SOUZA KORDEIRU": "SOUZA KORDEIRU",
+  "Adrian Jimenez De Baldomero": "Jimenez De Baldomero",
+  "Jennifer Janse Van Rensburg": "Janse Van Rensburg",
+  "Iker Oyarzabal Albas": "Oyarzabal Albas",
+  "Romain Le Gac": "Le Gac",
   "Billy Wilson French": "Wilson French",
   "Sara Schiavone Recio": "Schiavone Recio",
   "Natalia Acosta Moises": "Acosta Moises",
@@ -148696,5 +149072,5 @@
   "Georgia Despoina Kalomoiri": "photos/38112c036e7ef20c.jpg",
   "Ilona van Steenberghe": "photos/9d03c17bc4e2f061.jpg"
  },
- "rev": "fd0da875ea49990d"
+ "rev": "71618560b8e9d35d"
 }
