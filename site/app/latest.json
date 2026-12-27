@@ -7,5 +7,27 @@
   "file": "starty-1.0.87.apk",
   "size": 12946881,
   "sha256": "fbabaceeef604d7ebd7725b55d6a8dc9b4a6eec4aae2e88d1c7d40cfd5800e6e"
+ },
+ "windows": {
+  "code": 88,
+  "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.87/Starty-windows.zip",
+  "size": 15025305,
+  "sha256": "97f57b45e8a53c320eece28fdc53d7e14bbd3e9674e39055c122ad7ce6ea40fd",
+  "setup": {
+   "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.87/starty-setup-1.0.87.exe",
+   "size": 13045790,
+   "sha256": "5a3d55b8b59219932472dd21abcda65fdac06aef6c2d23084ab50b5805a987e7"
+  }
+ },
+ "macos": {
+  "code": 88,
+  "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.87/Starty-macos.zip",
+  "size": 23036658,
+  "sha256": "679b97af9c26c7dcde8f6d9d77e482779cd848ec6fd1025d2db11d649da8588e",
+  "dmg": {
+   "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.87/Starty-macos.dmg",
+   "size": 26262454,
+   "sha256": "d00cfb0b425d6a499a120e0ba334b33c6f5afbec23986023456d457943b579ed"
+  }
  }
 }
