@@ -19,18 +19,6 @@ jobs:
       - name: Старые адреса ISU и список ФФККР
         run: |
           python3 - <<'PY'
-          import re
-          from scraper import net, fsr, backfill as bf
-          base = "https://old.fsrussia.ru"
-          for u in [base + "/sorevnovaniya", base + "/sorevnovaniya/sorevnovaniya/page-30", base + "/sorevnovaniya/sorevnovaniya/page-80", base + "/sorevnovaniya/sorevnovaniya/page-120"]:
-              try:
-                  p = net.fetch(u)
-                  links = bf.list_links(p)
-                  links = [l.replace(fsr.BASE, base) for l in links]
-                  print("FSR", u, len(p), len(links), links[:4])
-                  if links:
-                      t = fsr.tournament(links[0])
-                      print("  T", t and {k: str(v)[:100] for k, v in t.items()})
-              except Exception as e:
-                  print("--", u, type(e).__name__, str(e)[:150])
+          from scraper import net
+          print(repr(net.fetch("https://old.fsrussia.ru/sorevnovaniya")))
           PY
