@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T10:14:21+03:00",
- "checked": "2026-12-28T10:14:21+03:00",
+ "generated": "2026-12-28T10:37:26+03:00",
+ "checked": "2026-12-28T10:37:26+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
@@ -99325,7 +99325,6 @@
   "Daria Kostromina",
   "Daria Krashevskaia",
   "Daria Kulikova",
-  "Daria Kvartalova",
   "Daria Malaeva",
   "Daria Malova",
   "Daria Maltsava",
@@ -101301,7 +101300,6 @@
   "Александра Дмитриевна Пискотина",
   "Александра Зотова",
   "Александра Зотова / Максим Абрамов",
-  "Александра Игнатова",
   "Александра Игоревна Бойкова",
   "Александра Игоревна Гончаровская",
   "Александра Клячина",
@@ -101967,6 +101965,7 @@
   "Дарья Канева",
   "Дарья Кардаполова",
   "Дарья Кардаполова / Антон Рязанов",
+  "Дарья Кварталова",
   "Дарья Кобицкая",
   "Дарья Кузнецова",
   "Дарья Курдина",
@@ -105841,11 +105840,6 @@
    "p": "3d729760f2f8"
   },
   {
-   "n": "Daria Kvartalova",
-   "c": "RUS",
-   "k": ""
-  },
-  {
    "n": "Daria Malova",
    "c": "RUS",
    "k": ""
@@ -107192,10 +107186,10 @@
    "k": "d"
   },
   {
-   "n": "Evgeniia Lopareva / Geoffrey Brissaud",
+   "n": "Евгения Лопарёва / Geoffrey Brissaud",
    "c": "FRA",
    "k": "d",
-   "p": "21d6393083b1"
+   "p": "868ffd8b90db"
   },
   {
    "n": "Evgeniia Mariasova",
@@ -117032,6 +117026,11 @@
    "p": "34381eb81375"
   },
   {
+   "n": "Дарья Кварталова",
+   "c": "RUS",
+   "k": ""
+  },
+  {
    "n": "Дарья Кобицкая",
    "c": "RUS",
    "k": "W",
@@ -122937,11 +122936,6 @@
   },
   {
    "n": "Anastasiia Matveeva",
-   "c": "RUS",
-   "k": ""
-  },
-  {
-   "n": "Александра Игнатова",
    "c": "RUS",
    "k": ""
   },
@@ -135883,9 +135877,9 @@
    "n": "Natasja Remstedt",
    "c": "SWE",
    "k": "",
+   "p": "d600c6c94c46",
    "was": "w",
-   "y": "2019/20",
-   "p": "d600c6c94c46"
+   "y": "2019/20"
   },
   {
    "n": "Nina Ouellette / Rique Newby-estrella",
@@ -136026,9 +136020,9 @@
    "n": "Fruzsina Medgyesi",
    "c": "HUN",
    "k": "",
+   "p": "2ea962f4abee",
    "was": "w",
-   "y": "2019/20",
-   "p": "2ea962f4abee"
+   "y": "2019/20"
   },
   {
    "n": "Giulia Bellino",
@@ -138156,9 +138150,9 @@
    "n": "Natran Tzagai",
    "c": "SWE",
    "k": "",
+   "p": "0cb7520e9ac7",
    "was": "m",
-   "y": "2019/20",
-   "p": "0cb7520e9ac7"
+   "y": "2019/20"
   },
   {
    "n": "Patricija Lastovskyte",
@@ -138744,9 +138738,9 @@
    "n": "Nevena Mihajlovic",
    "c": "SRB",
    "k": "",
+   "p": "89848e7c3da2",
    "was": "W",
-   "y": "2019/20",
-   "p": "89848e7c3da2"
+   "y": "2019/20"
   },
   {
    "n": "Tom Bouvard",
@@ -138852,9 +138846,9 @@
    "n": "Shaline Rьеggеr",
    "c": "SUI",
    "k": "",
+   "p": "7c4f4755b7aa",
    "was": "w",
-   "y": "2019/20",
-   "p": "7c4f4755b7aa"
+   "y": "2019/20"
   },
   {
    "n": "Taisia Rumyantseva",
@@ -139600,9 +139594,9 @@
    "n": "Loica Demougeot / Theo Le Mercier",
    "c": "FRA",
    "k": "",
+   "p": "2d29dedf15e1",
    "was": "D",
-   "y": "2019/20",
-   "p": "2d29dedf15e1"
+   "y": "2019/20"
   },
   {
    "n": "Valeria Pruttsenko",
@@ -146429,13 +146423,6 @@
    "y": "2014/15"
   },
   {
-   "n": "Salma Agamova",
-   "c": "TUR",
-   "k": "",
-   "was": "w",
-   "y": "2026/27"
-  },
-  {
    "n": "Elizaveta Tretiakov / Viktor Kovalenko",
    "c": "UZB",
    "k": "",
@@ -146910,13 +146897,6 @@
    "k": "",
    "was": "W",
    "y": "2016/17"
-  },
-  {
-   "n": "Daniil Murzin",
-   "c": "USA",
-   "k": "",
-   "was": "m",
-   "y": "2023/24"
   },
   {
    "n": "Felipe Montoya",
@@ -147402,13 +147382,6 @@
    "y": "2014/15"
   },
   {
-   "n": "Evgenia Medvedeva",
-   "c": "OAR",
-   "k": "",
-   "was": "w",
-   "y": "2017/18"
-  },
-  {
    "n": "Kristof Forgo",
    "c": "HUN",
    "k": "",
@@ -147652,13 +147625,6 @@
    "k": "",
    "was": "w",
    "y": "2015/16"
-  },
-  {
-   "n": "Veronika Zhilina",
-   "c": "AZE",
-   "k": "",
-   "was": "w",
-   "y": "2026/27"
   },
   {
    "n": "Евгения Ткаченко / Юрий Гулицкий",
@@ -149243,13 +149209,6 @@
    "y": "2013/14"
   },
   {
-   "n": "Mikhail Kolyada",
-   "c": "OAR",
-   "k": "",
-   "was": "m",
-   "y": "2020/21"
-  },
-  {
    "n": "Brian Krentz",
    "c": "USA",
    "k": "",
@@ -149992,25 +149951,11 @@
    "y": "2017/18"
   },
   {
-   "n": "Genrikh Gartung",
-   "c": "GER",
-   "k": "",
-   "was": "m",
-   "y": "2026/27"
-  },
-  {
    "n": "Hannah Grace Cook / Temirlan Yerzhanov",
    "c": "KAZ",
    "k": "",
    "was": "D",
    "y": "2016/17"
-  },
-  {
-   "n": "Mariia Kryzhova",
-   "c": "SRB",
-   "k": "",
-   "was": "w",
-   "y": "2026/27"
   },
   {
    "n": "Anzhelika Jurchenko / Vladimir Belikov",
@@ -150186,13 +150131,6 @@
    "k": "",
    "was": "W",
    "y": "2013/14"
-  },
-  {
-   "n": "Uliana Shiryaeva",
-   "c": "CAN",
-   "k": "",
-   "was": "w",
-   "y": "2026/27"
   },
   {
    "n": "Yuheng Li",
@@ -153168,79 +153106,136 @@
    "k": "",
    "was": "D",
    "y": "2015/16"
+  },
+  {
+   "n": "Salma Agamova",
+   "c": "TUR",
+   "k": "",
+   "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Daniil Murzin",
+   "c": "USA",
+   "k": "",
+   "was": "m",
+   "y": "2023/24"
+  },
+  {
+   "n": "Veronika Zhilina",
+   "c": "AZE",
+   "k": "",
+   "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Евгений Плющенко",
+   "c": "RUS",
+   "k": "",
+   "was": "m",
+   "y": "2013/14"
+  },
+  {
+   "n": "Genrikh Gartung",
+   "c": "GER",
+   "k": "",
+   "was": "m",
+   "y": "2026/27"
+  },
+  {
+   "n": "Mariia Kryzhova",
+   "c": "SRB",
+   "k": "",
+   "was": "w",
+   "y": "2026/27"
+  },
+  {
+   "n": "Uliana Shiryaeva",
+   "c": "CAN",
+   "k": "",
+   "was": "w",
+   "y": "2026/27"
   }
  ],
+ "aka": {
+  "Алёна Косторная": [
+   "Алёна Косторная-Куница"
+  ],
+  "Александра Трусова": [
+   "Александра Игнатова"
+  ]
+ },
  "surnames": {
-  "Andrea Montesinos Cantu": "Montesinos Cantu",
-  "Arturo Alonso Fernandez": "Alonso Fernandez",
-  "Davide Lewton Brain": "Lewton Brain",
-  "Raul Garcia Shibinskiy": "Garcia Shibinskiy",
-  "Sara Zofrea Bravo": "Zofrea Bravo",
-  "Victoria Sutton Hop": "Sutton Hop",
-  "Claudia Amaro Letestu": "Amaro Letestu",
-  "Marco Amaro Letestu": "Amaro Letestu",
-  "Hector Gonzalez Elvira": "Gonzalez Elvira",
-  "Sara Bin Karam": "Bin Karam",
-  "Chaima Ben Khelifa": "Ben Khelifa",
-  "David Escribano Salvador": "Escribano Salvador",
-  "Zoja Zupancic Prevolsek": "Zupancic Prevolsek",
-  "Andrea Pazos Guerra": "Pazos Guerra",
-  "Regina Llado Fernandez Del Campo": "Llado Fernandez Del Campo",
-  "Patrizio Romano Rossi Lopez": "Rossi Lopez",
-  "Raffaella Oberti Pinto": "Oberti Pinto",
-  "Noah Quesada Grau": "Quesada Grau",
-  "Katherine Medland Spence": "Medland Spence",
-  "Adrian Jimenez De Baldomero": "Jimenez De Baldomero",
-  "Alejandra Osuna Tirado": "Osuna Tirado",
-  "Ana Belen Velez Burbano": "Velez Burbano",
-  "Maite Van Mulders": "Van Mulders",
-  "Robbe De Vos": "De Vos",
-  "Tomas Guarino Sabate": "Guarino Sabate",
-  "Antonio SOUZA KORDEIRU": "SOUZA KORDEIRU",
-  "Louise Dos Santos": "Dos Santos",
-  "Andrea Astrain Maynez": "Astrain Maynez",
-  "Sarah Abu Elseoud": "Abu Elseoud",
-  "Iker Oyarzabal Albas": "Oyarzabal Albas",
-  "Sophia Jonsson Zhou": "Jonsson Zhou",
-  "Carolina Portesi Peroni": "Portesi Peroni",
-  "Julia Van Dijk": "Van Dijk",
-  "Ninon Pichard": "Ninon Pichard",
-  "Camila Simone Arevalo Arias": "Arevalo Arias",
-  "Theo Le Mercier": "Le Mercier",
+  "Laurence Fournier Beaudry": "Fournier Beaudry",
+  "Carlota Garcia Barranco": "Garcia Barranco",
   "Zoe Mosca Barberis": "Mosca Barberis",
-  "Siza Suyana Diaz Bermudez": "Diaz Bermudez",
-  "Sarah Marcilly Vazquez": "Marcilly Vazquez",
-  "Sofia Gomez Moreno": "Gomez Moreno",
-  "Nicole De Rosa": "De Rosa",
+  "Sarah Abu Elseoud": "Abu Elseoud",
+  "Lucaz Filipe Trindade Candria": "Trindade Candria",
+  "Fatima Ormaeche Servan": "Ormaeche Servan",
   "Katarina Fedorova Coelho": "Fedorova Coelho",
-  "Ambre Perrier Gianesini": "Perrier Gianesini",
-  "Samuel Blanc Klaperman": "Blanc Klaperman",
+  "Landry Le May": "Le May",
+  "Noa Segui Jimenez": "Segui Jimenez",
+  "Juan Urena Ruiz": "Urena Ruiz",
+  "Alejandra Osuna Tirado": "Osuna Tirado",
+  "Carolina Portesi Peroni": "Portesi Peroni",
+  "Sophia Jonsson Zhou": "Jonsson Zhou",
+  "Victoria Sutton Hop": "Sutton Hop",
+  "Mia Risa Gomez": "Risa Gomez",
+  "Sara Zofrea Bravo": "Zofrea Bravo",
+  "Louise Dos Santos": "Dos Santos",
+  "Ariadna Gupta Espada": "Gupta Espada",
+  "Theo Le Mercier": "Le Mercier",
+  "Daniel Rouco Morcillo": "Rouco Morcillo",
+  "Patrizio Romano Rossi Lopez": "Rossi Lopez",
+  "Sherim Van Geffen": "Van Geffen",
+  "Romain Le Gac": "Le Gac",
+  "Hektor Giotopoulos Moore": "Giotopoulos Moore",
+  "Ilona Van Steenberghe": "Van Steenberghe",
+  "Deniels Van Lubeks": "Van Lubeks",
+  "Irina Shaila Rios Grande": "Rios Grande",
+  "Noah Quesada Grau": "Quesada Grau",
+  "David Escribano Salvador": "Escribano Salvador",
+  "Ninon Pichard": "Ninon Pichard",
+  "Sarah Marcilly Vazquez": "Marcilly Vazquez",
   "Julie Straus Casini": "Straus Casini",
   "Sophie Joline Von Felten": "Von Felten",
+  "Regina Llado Fernandez Del Campo": "Llado Fernandez Del Campo",
+  "Raffaella Oberti Pinto": "Oberti Pinto",
+  "Maite Van Mulders": "Van Mulders",
+  "Sara Bin Karam": "Bin Karam",
+  "Davide Lewton Brain": "Lewton Brain",
+  "Hector Gonzalez Elvira": "Gonzalez Elvira",
+  "Camila Simone Arevalo Arias": "Arevalo Arias",
+  "Ambre Perrier Gianesini": "Perrier Gianesini",
+  "Samuel Blanc Klaperman": "Blanc Klaperman",
   "Jennifer Janse Van Rensburg": "Janse Van Rensburg",
-  "Mia Risa Gomez": "Risa Gomez",
-  "Fatima Ormaeche Servan": "Ormaeche Servan",
-  "Ariadna Gupta Espada": "Gupta Espada",
-  "Ilona Van Steenberghe": "Van Steenberghe",
-  "Carlota Garcia Barranco": "Garcia Barranco",
-  "Sherim Van Geffen": "Van Geffen",
-  "Laurence Fournier Beaudry": "Fournier Beaudry",
-  "Adam Siao Him Fa": "Siao Him Fa",
-  "Juan Urena Ruiz": "Urena Ruiz",
-  "Sandro De Angelo": "De Angelo",
-  "Landry Le May": "Le May",
-  "Deniels Van Lubeks": "Van Lubeks",
-  "Maria Velazquez Toscano": "Velazquez Toscano",
-  "Irina Shaila Rios Grande": "Rios Grande",
-  "Hektor Giotopoulos Moore": "Giotopoulos Moore",
-  "Romain Le Gac": "Le Gac",
-  "Noa Segui Jimenez": "Segui Jimenez",
-  "Rebecca Lo Cascio": "Lo Cascio",
-  "Daniel Rouco Morcillo": "Rouco Morcillo",
-  "Lucaz Filipe Trindade Candria": "Trindade Candria",
+  "Sofia Gomez Moreno": "Gomez Moreno",
+  "Andrea Astrain Maynez": "Astrain Maynez",
   "Mimi Marler Davies": "Marler Davies",
+  "Chaima Ben Khelifa": "Ben Khelifa",
   "Sophia Awny Farajallah": "Awny Farajallah",
+  "Arturo Alonso Fernandez": "Alonso Fernandez",
+  "Andrea Pazos Guerra": "Pazos Guerra",
+  "Tomas Guarino Sabate": "Guarino Sabate",
+  "Nicole De Rosa": "De Rosa",
+  "Claudia Amaro Letestu": "Amaro Letestu",
+  "Marco Amaro Letestu": "Amaro Letestu",
   "Pablo Bueno Garcia": "Bueno Garcia",
+  "Antonio SOUZA KORDEIRU": "SOUZA KORDEIRU",
+  "Raul Garcia Shibinskiy": "Garcia Shibinskiy",
+  "Ana Belen Velez Burbano": "Velez Burbano",
+  "Iker Oyarzabal Albas": "Oyarzabal Albas",
+  "Katherine Medland Spence": "Medland Spence",
+  "Siza Suyana Diaz Bermudez": "Diaz Bermudez",
+  "Zoja Zupancic Prevolsek": "Zupancic Prevolsek",
+  "Adam Siao Him Fa": "Siao Him Fa",
+  "Maria Velazquez Toscano": "Velazquez Toscano",
+  "Sandro De Angelo": "De Angelo",
+  "Adrian Jimenez De Baldomero": "Jimenez De Baldomero",
+  "Robbe De Vos": "De Vos",
+  "Rebecca Lo Cascio": "Lo Cascio",
+  "Andrea Montesinos Cantu": "Montesinos Cantu",
+  "Julia Van Dijk": "Van Dijk",
   "Billy Wilson French": "Wilson French",
   "Sara Schiavone Recio": "Schiavone Recio",
   "Natalia Acosta Moises": "Acosta Moises",
@@ -156602,7 +156597,58 @@
   "Cathy Reed": "photos/1044a944c71cefd4.jpg",
   "Yoonmi Lehmann": "photos/bd8f3959188849ce.jpg",
   "Elizaveta Orlova": "photos/f9fe03da1087b098.jpg",
-  "Юрий Власенко": "photos/54b0fd4058bd6466.jpg"
+  "Юрий Власенко": "photos/54b0fd4058bd6466.jpg",
+  "Ami Koga": "photos/b3a827e3b2944374.jpg",
+  "Anastasia Ozerova": "photos/94db9e290025ecf9.jpg",
+  "Florent Amodio": "photos/5ae49b8aa783b668.jpg",
+  "Grant Hochstein": "photos/af973a8ee8b4e139.jpg",
+  "Stephen Carriere": "photos/28ab42ddb22755a8.jpg",
+  "Peter Liebers": "photos/1fc680473fda988f.jpg",
+  "Amelie Lacoste": "photos/3d26ed8f17e29ce1.jpg",
+  "Ondrej Hotarek": "photos/f6a66b94551a7ba4.jpg",
+  "Klara Svetlikova": "photos/649d3f4796cc40a5.jpg",
+  "Ryuju Hino": "photos/9a4a5a1274bc94ca.jpg",
+  "Matej Novak": "photos/80dfa584c9be98f0.jpg",
+  "Giada Russo": "photos/7aaa5ac32527c509.jpg",
+  "Bronislava Dobiasova": "photos/ce9754f0cc69325d.jpg",
+  "Nathalie Pechalat": "photos/921df48651cb721e.jpg",
+  "Fabian Bourzat": "photos/97b18669155ed431.jpg",
+  "Emilia Ros Omarsdottir": "photos/0d8f3433662b627d.jpg",
+  "Tanja Kolbe": "photos/c82b03cc01771236.jpg",
+  "Stefano Caruso": "photos/af63227608a42c35.jpg",
+  "Courtney Hicks": "photos/97c28ac17434ea3e.jpg",
+  "Yana Bozhilova": "photos/00f9919715cb2e29.jpg",
+  "Kaloyan Georgiev": "photos/5dca0228f60a889a.jpg",
+  "Kanako Murakami": "photos/69099b1adc5bd1fc.jpg",
+  "Nicole Kuzmichova": "photos/bb3f485bf52b2790.jpg",
+  "Alexandr Sinicyn": "photos/0630354f4191fbe3.jpg",
+  "Jakub Krsnak": "photos/0746613385eaf7d4.jpg",
+  "Alexandra Aldridge": "photos/beb0b42eb515b531.jpg",
+  "Denis Ten": "photos/18a3251c5a31d8f0.jpg",
+  "Priscilla June Chau": "photos/7af95da89be8a2b0.jpg",
+  "Misha Ge": "photos/85bf9c18d01406d5.jpg",
+  "Daniel-Olivier Boulanger-trottier": "photos/4be6e7a35b6c3edc.jpg",
+  "Ali Demirboga": "photos/5a85ec2585baf0fd.jpg",
+  "Maisy Hiu Ching Ma": "photos/c2bb2e11b2afde27.jpg",
+  "Hannah Miller": "photos/4d141b3c435bb45a.jpg",
+  "Mariami Meshveliani": "photos/ef6c21b2b4f98888.jpg",
+  "Stefania Berton": "photos/8142b5eba6309e3d.jpg",
+  "Kaetlyn Osmond": "photos/a30e41e40c14f0ae.jpg",
+  "Su Yeon Kim": "photos/004f0a689bc2b4e9.jpg",
+  "Hyungtae Kim": "photos/cf1f23b514926895.jpg",
+  "Yi Wang": "photos/c1345d3e5aac0012.jpg",
+  "Hojung Lee": "photos/267bdba901d51c78.jpg",
+  "Xiaoyu Yu": "photos/778f04b943b2027f.jpg",
+  "Ashley Wagner": "photos/a61e4ccd6d5326c3.jpg",
+  "Rockne Brubaker": "photos/f148b760baffbd69.jpg",
+  "Soyoun Park": "photos/0192ffa6acc45e86.jpg",
+  "Ross Miner": "photos/199847746365e5bd.jpg",
+  "Polina Edmunds": "photos/70dc491cfe4f05b9.jpg",
+  "Tomas Verner": "photos/c32307fa3695a38b.jpg",
+  "Francis Boudreau-audet": "photos/de8de8dd52323962.jpg",
+  "Joti Polizoakis": "photos/267a6ba231c70609.jpg",
+  "Lucy Burton": "photos/1c05d450c11ed00b.jpg",
+  "Kristina Dubrovskaya": "photos/7196b22eb16c261e.jpg"
  },
- "rev": "eefef8f7cdfb200d"
+ "rev": "a32b211b55cbce5a"
 }
