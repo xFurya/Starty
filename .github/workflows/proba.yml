@@ -19,20 +19,21 @@ jobs:
       - name: Старые адреса ISU и список ФФККР
         run: |
           python3 - <<'PY'
+          import re
           from scraper import net
-          from scraper import swisstiming as st, backfill as bf
-          u = "https://results.isu.org/results/owg2014/index.htm"
-          p = net.fetch(u)
-          print("=====BEGIN owg"); print(p); print("=====END owg")
-          try:
-              d = st.parse_index_page(p, u); print("PARSED", len(d["categories"]), str(d)[:1500])
-          except Exception as e:
-              print("parse err", e)
-          for y in ("1314", "1415", "1516", "1617", "1718"):
-              for name in (f"rusnat{y}", f"rusnat20{y[2:]}"):
-                  u = f"https://fsrussia.ru/results/{y}/{name}/index.htm"
-                  try:
-                      net.fetch(u); print("OK", u)
-                  except Exception as e:
-                      print("--", u, str(e)[-60:])
+          from scraper import swisstiming as st
+          tries = ["1314/rusnat1314", "1314/rusnat2014", "1314/abracadabra", "1415/rusnat2015", "1516/rusnat2016", "1617/rusnat2017", "1718/rusnat2018", "1718/rusnat1718",
+                   "1314/russjr2014", "1718/cup-final2018", "1718/jrnat2018", "1718/rusjnat2018", "1718/cupfinal1718"]
+          for t in tries:
+              u = f"https://fsrussia.ru/results/{t}/index.htm"
+              try:
+                  p = net.fetch(u)
+              except Exception as e:
+                  print("--", t, str(e)[-60:]); continue
+              title = re.findall(r"(?is)<title>(.*?)</title>", p)[:1]
+              try:
+                  d = st.parse_index_page(p, u); info = (d["name"], d.get("city"), len(d["categories"]))
+              except Exception as e:
+                  info = "parse err " + str(e)[:80]
+              print("OK", t, len(p), title, info)
           PY
