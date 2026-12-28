@@ -1,0 +1,105 @@
+name: Архив прошлых сезонов (разовый)
+
+# Разовый добор сезонов 2013/14 – 2017/18. Результат — артефакт, в витрину его кладут вручную.
+on:
+  push:
+    branches: [arhiv-2013]
+
+permissions:
+  contents: read
+
+jobs:
+  spiski:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/core
+        with:
+          token: ${{ secrets.SRC_PAT }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Списки турниров до лета 2018
+        run: |
+          mkdir -p out
+          python3 -m scraper.backfill discover --only ISU --dir out
+          python3 - <<'PY'
+          import datetime as dt, json
+          from scraper import history as h
+          edge = "2018-07-01"
+          for f in ("isu.json", "fsr.json"):
+              try:
+                  items = json.load(open("out/" + f, encoding="utf-8"))
+              except OSError:
+                  items = []
+              items = [x for x in items if x.get("start") and x["start"] < edge]
+              items = [x for x in items if x.get("code") in ("owg2014", "owg2018")]  # только командные Игр
+              json.dump(items, open("out/" + f, "w", encoding="utf-8"), ensure_ascii=False)
+              print(f, len(items))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spiski
+          path: out/*.json
+          retention-days: 1
+
+  sbor:
+    needs: spiski
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        dolya: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/core
+        with:
+          token: ${{ secrets.SRC_PAT }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - uses: actions/download-artifact@v4
+        with:
+          name: spiski
+          path: out
+      - name: Разбор табло и протоколов
+        env:
+          DOLYA: ${{ matrix.dolya }}
+        run: |
+          mkdir -p parts
+          python3 -m scraper.history run --src ISU --dir out --shard "$DOLYA/4" --out "parts/isu-$DOLYA.jsonl"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chasti-${{ matrix.dolya }}
+          path: parts/*.jsonl
+          retention-days: 1
+
+  sliyanie:
+    needs: sbor
+    if: always() && needs.spiski.result != 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/core
+        with:
+          token: ${{ secrets.SRC_PAT }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chasti-*
+          path: parts
+          merge-multiple: true
+      - name: Прежние протоколы с gh-pages
+        env:
+          REPO_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: bash tools/protocols-from-pages.sh
+      - name: Слить в архив
+        run: |
+          python3 -m scraper.history merge parts/*.jsonl
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A site/data/past site/h
+          git status --short | head -20
+          git commit -q -m "Архив 2013/14–2017/18 (на проверку)"
+          git push -q -f origin HEAD:refs/heads/arhiv-itog
