@@ -20,5 +20,19 @@ jobs:
         run: |
           python3 - <<'PY'
           from scraper import net
-          print(repr(net.fetch("https://old.fsrussia.ru/sorevnovaniya")))
+          from scraper import swisstiming as st, backfill as bf
+          u = "https://results.isu.org/results/owg2014/index.htm"
+          p = net.fetch(u)
+          print("=====BEGIN owg"); print(p); print("=====END owg")
+          try:
+              d = st.parse_index_page(p, u); print("PARSED", len(d["categories"]), str(d)[:1500])
+          except Exception as e:
+              print("parse err", e)
+          for y in ("1314", "1415", "1516", "1617", "1718"):
+              for name in (f"rusnat{y}", f"rusnat20{y[2:]}"):
+                  u = f"https://fsrussia.ru/results/{y}/{name}/index.htm"
+                  try:
+                      net.fetch(u); print("OK", u)
+                  except Exception as e:
+                      print("--", u, str(e)[-60:])
           PY
