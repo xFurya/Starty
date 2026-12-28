@@ -21,11 +21,12 @@ jobs:
           python3 - <<'PY'
           import re, collections
           from scraper import net, fsr, backfill as bf
-          p = net.fetch(bf.FSR_LIST[0])
-          hrefs = re.findall(r'href=\\?"([^"\\]+)', p)
-          print(len(hrefs), collections.Counter("/".join(h.split("/")[:3]) for h in hrefs).most_common(30))
-          print([h for h in hrefs if "sorev" in h or "result" in h][:40])
-          for k in ("/competitions", "/events", "results", "season", "sezon", "2014"):
-              i = p.find(k)
-              print(k, i, re.sub(r"\s+", " ", p[max(0, i - 200):i + 300]) if i >= 0 else "")
+          for u in ["https://fsrussia.ru/results/", "https://fsrussia.ru/events/"]:
+              p = net.fetch(u)
+              hrefs = re.findall(r'href=\\?"([^"\\]+)', p)
+              print(u, len(p), len(hrefs))
+              print([h for h in hrefs if re.search(r"result|event|201[3-8]|season|old|archive", h)][:80])
+              for k in ("2013", "2014/", "2017", "oldsite\" href", "old.", "Архив", "архив"):
+                  i = p.find(k)
+                  print(" ", k, i, re.sub(r"\s+", " ", p[max(0, i - 150):i + 250]) if i >= 0 else "")
           PY
