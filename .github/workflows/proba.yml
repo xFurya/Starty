@@ -21,19 +21,8 @@ jobs:
           python3 - <<'PY'
           import re
           from scraper import net
-          from scraper import swisstiming as st
-          tries = ["1314/rusnat1314", "1314/rusnat2014", "1314/abracadabra", "1415/rusnat2015", "1516/rusnat2016", "1617/rusnat2017", "1718/rusnat2018", "1718/rusnat1718",
-                   "1314/russjr2014", "1718/cup-final2018", "1718/jrnat2018", "1718/rusjnat2018", "1718/cupfinal1718"]
-          for t in tries:
-              u = f"https://fsrussia.ru/results/{t}/index.htm"
-              try:
-                  p = net.fetch(u)
-              except Exception as e:
-                  print("--", t, str(e)[-60:]); continue
-              title = re.findall(r"(?is)<title>(.*?)</title>", p)[:1]
-              try:
-                  d = st.parse_index_page(p, u); info = (d["name"], d.get("city"), len(d["categories"]))
-              except Exception as e:
-                  info = "parse err " + str(e)[:80]
-              print("OK", t, len(p), title, info)
+          p = net.fetch("https://results.isu.org/results/season1718/owg2018/index.htm")
+          for l in p.split("\n"):
+              if re.search(r"(?i)team|TEC0|SEG009|Time Schedule|Category", l):
+                  print(l.strip()[:400])
           PY
