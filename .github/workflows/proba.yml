@@ -1,0 +1,45 @@
+name: Проба архива (разовая)
+
+on:
+  push:
+    branches: [arhiv-proba]
+
+permissions:
+  contents: read
+
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/core
+        with:
+          token: ${{ secrets.SRC_PAT }}
+      - name: Старые адреса ISU и список ФФККР
+        run: |
+          python3 - <<'PY'
+          import re
+          from scraper import net, fsr, backfill as bf
+          R = "https://results.isu.org/results/"
+          for u in [R + "season1314/owg2014/index.htm", R + "owg2014/index.htm", R + "season1314/wc2014/index.htm",
+                    R + "wc2014/index.htm", "https://results.isu.org/results/season1314/gpcan2013/index.htm",
+                    R + "gpcan2013/index.htm", R + "season1415/ec2015/index.htm", R + "ec2015/index.htm",
+                    "http://www.isuresults.com/results/owg2014/index.htm",
+                    "http://www.isuresults.com/results/season1314/owg2014/index.htm"]:
+              try:
+                  p = net.fetch(u)
+                  print("OK", u, len(p), re.findall(r"(?i)<title>(.*?)</title>", p)[:1], re.findall(r'(?i)href="([^"]+\.(?:pdf|htm))"', p)[:6])
+              except Exception as e:
+                  print("--", u, type(e).__name__, str(e)[:120])
+          for u in [bf.FSR_LIST[0], bf.FSR_LIST[1].format(2), bf.FSR_LIST[1].format(150)]:
+              try:
+                  p = net.fetch(u)
+                  links = bf.list_links(p)
+                  print("FSR", u, len(p), len(links), links[:3], re.findall(r"(?i)<title>(.*?)</title>", p)[:1])
+                  if not links:
+                      print(re.sub(r"\s+", " ", p)[:600])
+                      print(re.findall(r'href="(/sorev[^"]+)"', p)[:10])
+              except Exception as e:
+                  print("--", u, type(e).__name__, str(e)[:150])
+          PY
