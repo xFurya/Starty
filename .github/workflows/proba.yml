@@ -19,14 +19,18 @@ jobs:
       - name: Старые адреса ISU и список ФФККР
         run: |
           python3 - <<'PY'
-          import re, collections
+          import re
           from scraper import net, fsr, backfill as bf
-          for u in ["https://fsrussia.ru/results/", "https://fsrussia.ru/events/"]:
-              p = net.fetch(u)
-              hrefs = re.findall(r'href=\\?"([^"\\]+)', p)
-              print(u, len(p), len(hrefs))
-              print([h for h in hrefs if re.search(r"result|event|201[3-8]|season|old|archive", h)][:80])
-              for k in ("2013", "2014/", "2017", "oldsite\" href", "old.", "Архив", "архив"):
-                  i = p.find(k)
-                  print(" ", k, i, re.sub(r"\s+", " ", p[max(0, i - 150):i + 250]) if i >= 0 else "")
+          base = "https://old.fsrussia.ru"
+          for u in [base + "/sorevnovaniya", base + "/sorevnovaniya/sorevnovaniya/page-30", base + "/sorevnovaniya/sorevnovaniya/page-80", base + "/sorevnovaniya/sorevnovaniya/page-120"]:
+              try:
+                  p = net.fetch(u)
+                  links = bf.list_links(p)
+                  links = [l.replace(fsr.BASE, base) for l in links]
+                  print("FSR", u, len(p), len(links), links[:4])
+                  if links:
+                      t = fsr.tournament(links[0])
+                      print("  T", t and {k: str(v)[:100] for k, v in t.items()})
+              except Exception as e:
+                  print("--", u, type(e).__name__, str(e)[:150])
           PY
