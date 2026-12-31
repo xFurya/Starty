@@ -1,33 +1,11 @@
 {
- "version": "1.0.90",
- "code": 91,
- "notes": "Олимпийские игры выделены и находятся в поиске, прошлые сезоны — со времён Сочи. Новый шрифт, меню и календарь без рывков, все международные старты в ленте.",
- "at": "2026-12-28T07:22:41Z",
+ "version": "1.0.91",
+ "code": 92,
+ "notes": "Новое круговое меню; клавиатура, вкладки и календарь без рывков; прожекторы на пьедестале чище.",
+ "at": "2026-12-31T08:32:03Z",
  "android": {
-  "file": "starty-1.0.90.apk",
-  "size": 13742906,
-  "sha256": "9edf6ac170b5b2010d856e0c7cc66a1f1fe31717277cdca4deacd7983196d74e"
- },
- "windows": {
-  "code": 91,
-  "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.90/Starty-windows.zip",
-  "size": 15844314,
-  "sha256": "1636efd00a042ba1921a95bfaf9ca2889d035964faecdf53ac62f47691cb148e",
-  "setup": {
-   "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.90/starty-setup-1.0.90.exe",
-   "size": 13406981,
-   "sha256": "df956aa0939c9655b0f746cbe8e89659104ff9619c46621bbc9129805eb955e0"
-  }
- },
- "macos": {
-  "code": 91,
-  "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.90/Starty-macos.zip",
-  "size": 23877969,
-  "sha256": "4185768f823ce1bb252f7f01378563b752939d53232314f06d850d1d73aa927a",
-  "dmg": {
-   "url": "https://github.com/xFurya/Starty/releases/download/app-v1.0.90/Starty-macos.dmg",
-   "size": 27207937,
-   "sha256": "4eb43aeaa1fe2c95661809c2fd75a628bc7acbe02b6616182b23b0b50893ffce"
-  }
+  "file": "starty-1.0.91.apk",
+  "size": 13762538,
+  "sha256": "50f1a3565844fef29f1bb22e0d2f91d4b3b2945aef50992285323285e082669f"
  }
 }
