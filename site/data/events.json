@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-30T21:42:01+03:00",
- "checked": "2026-12-30T21:42:01+03:00",
+ "generated": "2026-12-31T11:29:17+03:00",
+ "checked": "2026-12-31T11:29:17+03:00",
  "complete": false,
  "epoch": 1,
  "facts_version": "10",
  "sources": {
   "ФФККР": "ok",
   "ISU": "ok",
-  "Golden Skate": "fail",
-  "ФФКМ": "в календаре 0 строк — подозрительно мало",
+  "Golden Skate": "HTTP 403: доступ закрыт",
+  "ФФКМ": "ok",
   "Самара": "ok"
  },
  "events": [
@@ -24,7 +24,9 @@
    "end": "2026-08-24T18:35:00+03:00",
    "venue": "ЛД «Мечта», Москва",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "VK Видео"
+   ],
    "ours": [],
    "athletes": [
     "Александра Васенева / Максим Ситько",
@@ -73,7 +75,7 @@
      "points": "62.45"
     }
    ],
-   "desc": "Итог:\n1. Анна Билибина / Дмитрий Кашаев — 66.36\n2. Полина Жарова / Алексей Столяров — 65.28\n3. Евдокия Крючкова / Артем Мякишев — 62.45\n\nНачало: 15:00 МСК",
+   "desc": "Итог:\n1. Анна Билибина / Дмитрий Кашаев — 66.36\n2. Полина Жарова / Алексей Столяров — 65.28\n3. Евдокия Крючкова / Артем Мякишев — 62.45\n\nНачало: 15:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Кристина Яттара / Артем Гаманов",
@@ -303,6 +305,12 @@
    },
    "tier": "regional",
    "region": "Москва",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/live-44553412_456239381"
+    }
+   ],
    "proto": "ffkm_2026-08-24_pm.json"
   },
   {
@@ -317,7 +325,9 @@
    "end": "2026-08-25T18:00:00+03:00",
    "venue": "ЛД «Мечта», Москва",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "VK Видео"
+   ],
    "ours": [],
    "athletes": [
     "Александра Васенева / Максим Ситько",
@@ -386,7 +396,7 @@
      "points": "151.63"
     }
    ],
-   "desc": "Итог:\n1. Полина Жарова / Алексей Столяров — 98.04\n2. Алиса Кремер / Илья Целковский — 92.08\n3. Евдокия Крючкова / Артем Мякишев — 91.88\n\nИтог турнира:\n1. Полина Жарова / Алексей Столяров — 163.32\n2. Евдокия Крючкова / Артем Мякишев — 154.33\n3. Анна Билибина / Дмитрий Кашаев — 151.63\n\nПримечательное:\n• Полина Жарова / Алексей Столяров — Отрыв от второго места — 8.99 балла\n\nНачало: 14:00 МСК",
+   "desc": "Итог:\n1. Полина Жарова / Алексей Столяров — 98.04\n2. Алиса Кремер / Илья Целковский — 92.08\n3. Евдокия Крючкова / Артем Мякишев — 91.88\n\nИтог турнира:\n1. Полина Жарова / Алексей Столяров — 163.32\n2. Евдокия Крючкова / Артем Мякишев — 154.33\n3. Анна Билибина / Дмитрий Кашаев — 151.63\n\nПримечательное:\n• Полина Жарова / Алексей Столяров — Отрыв от второго места — 8.99 балла\n\nНачало: 14:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Полина Ловыгина / Алексей Морозов",
@@ -647,6 +657,12 @@
    ],
    "tier": "regional",
    "region": "Москва",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/live-44553412_456239382"
+    }
+   ],
    "proto": "ffkm_2026-08-24_pm.json"
   },
   {
@@ -661,7 +677,9 @@
    "end": "2026-08-25T19:47:00+03:00",
    "venue": "ЛД «Мечта», Москва",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "VK Видео"
+   ],
    "ours": [
     {
      "name": "Таисия Гусева / Даниил Овчинников",
@@ -703,7 +721,7 @@
      "points": "63.24"
     }
    ],
-   "desc": "Итог:\n1. Таисия Гусева / Даниил Овчинников — 71.49\n2. Полина Сажина / Алексей Белкин — 65.55\n3. Зоя Ковязина / Дмитрий Родионов — 63.24\n\nРоссияне:\n• Таисия Гусева / Даниил Овчинников — 8-й\n\nНачало: 18:37 МСК",
+   "desc": "Итог:\n1. Таисия Гусева / Даниил Овчинников — 71.49\n2. Полина Сажина / Алексей Белкин — 65.55\n3. Зоя Ковязина / Дмитрий Родионов — 63.24\n\nРоссияне:\n• Таисия Гусева / Даниил Овчинников — 8-й\n\nНачало: 18:37 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Полина Сажина / Алексей Белкин",
@@ -789,6 +807,12 @@
    },
    "tier": "regional",
    "region": "Москва",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/live-44553412_456239382"
+    }
+   ],
    "proto": "ffkm_2026-08-24_pm.json"
   },
   {
@@ -803,7 +827,9 @@
    "end": "2026-08-26T21:25:00+03:00",
    "venue": "ЛД «Мечта», Москва",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "VK Видео"
+   ],
    "ours": [
     {
      "name": "Софья Смагина",
@@ -885,7 +911,7 @@
      "points": "67.42"
     }
    ],
-   "desc": "Итог:\n1. Диана Мильто — 68.21\n2. Софья Смагина — 68.03\n3. Дарья Лебедева — 67.42\n\nРоссияне:\n• Софья Смагина — 38-й (разминка 7)\n\nНачало: 14:30 МСК",
+   "desc": "Итог:\n1. Диана Мильто — 68.21\n2. Софья Смагина — 68.03\n3. Дарья Лебедева — 67.42\n\nРоссияне:\n• Софья Смагина — 38-й (разминка 7)\n\nНачало: 14:30 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Алёна Телятникова",
@@ -1331,6 +1357,12 @@
    },
    "tier": "regional",
    "region": "Москва",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/live-44553412_456239383"
+    }
+   ],
    "proto": "ffkm_2026-08-24_pm.json"
   },
   {
@@ -1345,7 +1377,9 @@
    "end": "2026-08-27T19:05:00+03:00",
    "venue": "ЛД «Мечта», Москва",
    "intl": false,
-   "broadcast": [],
+   "broadcast": [
+    "VK Видео"
+   ],
    "ours": [
     {
      "name": "Алдар Самбуев",
@@ -1393,7 +1427,7 @@
     "Ярослав Хрулев"
    ],
    "src": "https://ffkm.ru/results/2026-2027/2026-08-24_pm/index.htm",
-   "desc": "Россияне:\n• Алдар Самбуев — 6-й (разминка 1)\n\nНачало: 14:00 МСК",
+   "desc": "Россияне:\n• Алдар Самбуев — 6-й (разминка 1)\n\nНачало: 14:00 МСК\nТрансляция: VK Видео",
    "field": [
     {
      "name": "Артем Федотов",
@@ -1659,6 +1693,12 @@
    },
    "tier": "regional",
    "region": "Москва",
+   "watch": [
+    {
+     "name": "VK Видео",
+     "url": "https://vkvideo.ru/live-44553412_456239384"
+    }
+   ],
    "proto": "ffkm_2026-08-24_pm.json"
   },
   {
@@ -98346,8 +98386,8 @@
    "watch": []
   },
   {
-   "tid": "ffkm:vserossiyskie-sorevnovaniya-zimniy-kubok-a1660",
-   "name": "Всероссийские соревнования «Зимний Кубок»",
+   "tid": "ffkm:iii-etap-kubka-rossii-a1659",
+   "name": "III Этап Кубка России",
    "start": "2027-02-04",
    "end": "2027-02-07",
    "venue": "ЛД «Мечта», Москва",
@@ -98356,8 +98396,8 @@
    "region": "Москва"
   },
   {
-   "tid": "ffkm:iii-etap-kubka-rossii-a1659",
-   "name": "III Этап Кубка России",
+   "tid": "ffkm:vserossiyskie-sorevnovaniya-zimniy-kubok-a1660",
+   "name": "Всероссийские соревнования «Зимний Кубок»",
    "start": "2027-02-04",
    "end": "2027-02-07",
    "venue": "ЛД «Мечта», Москва",
@@ -153400,76 +153440,76 @@
   ]
  },
  "surnames": {
-  "Rebecca Lo Cascio": "Lo Cascio",
-  "Ambre Perrier Gianesini": "Perrier Gianesini",
-  "Samuel Blanc Klaperman": "Blanc Klaperman",
-  "Davide Lewton Brain": "Lewton Brain",
-  "Victoria Sutton Hop": "Sutton Hop",
-  "Maria Velazquez Toscano": "Velazquez Toscano",
-  "Sophie Joline Von Felten": "Von Felten",
-  "Patrizio Romano Rossi Lopez": "Rossi Lopez",
-  "Louise Dos Santos": "Dos Santos",
-  "Adrian Jimenez De Baldomero": "Jimenez De Baldomero",
-  "Katarina Fedorova Coelho": "Fedorova Coelho",
-  "Maite Van Mulders": "Van Mulders",
-  "Robbe De Vos": "De Vos",
-  "Sarah Abu Elseoud": "Abu Elseoud",
-  "Iker Oyarzabal Albas": "Oyarzabal Albas",
-  "Hektor Giotopoulos Moore": "Giotopoulos Moore",
-  "Sophia Jonsson Zhou": "Jonsson Zhou",
-  "Ana Belen Velez Burbano": "Velez Burbano",
-  "Siza Suyana Diaz Bermudez": "Diaz Bermudez",
-  "Raffaella Oberti Pinto": "Oberti Pinto",
-  "Nicole De Rosa": "De Rosa",
-  "Jennifer Janse Van Rensburg": "Janse Van Rensburg",
-  "Andrea Astrain Maynez": "Astrain Maynez",
-  "Sherim Van Geffen": "Van Geffen",
-  "Daniel Rouco Morcillo": "Rouco Morcillo",
-  "Alejandra Osuna Tirado": "Osuna Tirado",
-  "Adam Siao Him Fa": "Siao Him Fa",
-  "Laurence Fournier Beaudry": "Fournier Beaudry",
-  "Sara Zofrea Bravo": "Zofrea Bravo",
   "Noah Quesada Grau": "Quesada Grau",
-  "Regina Llado Fernandez Del Campo": "Llado Fernandez Del Campo",
-  "Noa Segui Jimenez": "Segui Jimenez",
-  "Deniels Van Lubeks": "Van Lubeks",
-  "Andrea Pazos Guerra": "Pazos Guerra",
-  "Juan Urena Ruiz": "Urena Ruiz",
-  "Mia Risa Gomez": "Risa Gomez",
-  "Romain Le Gac": "Le Gac",
-  "Zoe Mosca Barberis": "Mosca Barberis",
-  "Fatima Ormaeche Servan": "Ormaeche Servan",
-  "Arturo Alonso Fernandez": "Alonso Fernandez",
-  "Sandro De Angelo": "De Angelo",
-  "Tomas Guarino Sabate": "Guarino Sabate",
-  "Sophia Awny Farajallah": "Awny Farajallah",
-  "Antonio SOUZA KORDEIRU": "SOUZA KORDEIRU",
-  "Camila Simone Arevalo Arias": "Arevalo Arias",
-  "Julia Van Dijk": "Van Dijk",
-  "Ariadna Gupta Espada": "Gupta Espada",
-  "Raul Garcia Shibinskiy": "Garcia Shibinskiy",
-  "Andrea Montesinos Cantu": "Montesinos Cantu",
-  "Carolina Portesi Peroni": "Portesi Peroni",
-  "Ilona Van Steenberghe": "Van Steenberghe",
-  "Pablo Bueno Garcia": "Bueno Garcia",
-  "Landry Le May": "Le May",
-  "Ninon Pichard": "Ninon Pichard",
-  "Claudia Amaro Letestu": "Amaro Letestu",
-  "Marco Amaro Letestu": "Amaro Letestu",
-  "Carlota Garcia Barranco": "Garcia Barranco",
-  "Sofia Gomez Moreno": "Gomez Moreno",
-  "Sara Bin Karam": "Bin Karam",
-  "Sarah Marcilly Vazquez": "Marcilly Vazquez",
-  "Julie Straus Casini": "Straus Casini",
-  "Lucaz Filipe Trindade Candria": "Trindade Candria",
-  "Chaima Ben Khelifa": "Ben Khelifa",
-  "Mimi Marler Davies": "Marler Davies",
-  "Katherine Medland Spence": "Medland Spence",
-  "Irina Shaila Rios Grande": "Rios Grande",
-  "David Escribano Salvador": "Escribano Salvador",
   "Zoja Zupancic Prevolsek": "Zupancic Prevolsek",
   "Theo Le Mercier": "Le Mercier",
+  "David Escribano Salvador": "Escribano Salvador",
+  "Andrea Pazos Guerra": "Pazos Guerra",
   "Hector Gonzalez Elvira": "Gonzalez Elvira",
+  "Carolina Portesi Peroni": "Portesi Peroni",
+  "Jennifer Janse Van Rensburg": "Janse Van Rensburg",
+  "Raul Garcia Shibinskiy": "Garcia Shibinskiy",
+  "Rebecca Lo Cascio": "Lo Cascio",
+  "Noa Segui Jimenez": "Segui Jimenez",
+  "Sara Zofrea Bravo": "Zofrea Bravo",
+  "Sofia Gomez Moreno": "Gomez Moreno",
+  "Ilona Van Steenberghe": "Van Steenberghe",
+  "Antonio SOUZA KORDEIRU": "SOUZA KORDEIRU",
+  "Tomas Guarino Sabate": "Guarino Sabate",
+  "Sara Bin Karam": "Bin Karam",
+  "Davide Lewton Brain": "Lewton Brain",
+  "Sophia Awny Farajallah": "Awny Farajallah",
+  "Landry Le May": "Le May",
+  "Chaima Ben Khelifa": "Ben Khelifa",
+  "Zoe Mosca Barberis": "Mosca Barberis",
+  "Sarah Abu Elseoud": "Abu Elseoud",
+  "Juan Urena Ruiz": "Urena Ruiz",
+  "Claudia Amaro Letestu": "Amaro Letestu",
+  "Marco Amaro Letestu": "Amaro Letestu",
+  "Laurence Fournier Beaudry": "Fournier Beaudry",
+  "Mimi Marler Davies": "Marler Davies",
+  "Maria Velazquez Toscano": "Velazquez Toscano",
+  "Lucaz Filipe Trindade Candria": "Trindade Candria",
+  "Alejandra Osuna Tirado": "Osuna Tirado",
+  "Sophie Joline Von Felten": "Von Felten",
+  "Carlota Garcia Barranco": "Garcia Barranco",
+  "Adam Siao Him Fa": "Siao Him Fa",
+  "Ariadna Gupta Espada": "Gupta Espada",
+  "Iker Oyarzabal Albas": "Oyarzabal Albas",
+  "Romain Le Gac": "Le Gac",
+  "Maite Van Mulders": "Van Mulders",
+  "Robbe De Vos": "De Vos",
+  "Adrian Jimenez De Baldomero": "Jimenez De Baldomero",
+  "Fatima Ormaeche Servan": "Ormaeche Servan",
+  "Ambre Perrier Gianesini": "Perrier Gianesini",
+  "Samuel Blanc Klaperman": "Blanc Klaperman",
+  "Ana Belen Velez Burbano": "Velez Burbano",
+  "Arturo Alonso Fernandez": "Alonso Fernandez",
+  "Mia Risa Gomez": "Risa Gomez",
+  "Katherine Medland Spence": "Medland Spence",
+  "Julie Straus Casini": "Straus Casini",
+  "Hektor Giotopoulos Moore": "Giotopoulos Moore",
+  "Regina Llado Fernandez Del Campo": "Llado Fernandez Del Campo",
+  "Victoria Sutton Hop": "Sutton Hop",
+  "Sophia Jonsson Zhou": "Jonsson Zhou",
+  "Andrea Montesinos Cantu": "Montesinos Cantu",
+  "Julia Van Dijk": "Van Dijk",
+  "Sandro De Angelo": "De Angelo",
+  "Irina Shaila Rios Grande": "Rios Grande",
+  "Daniel Rouco Morcillo": "Rouco Morcillo",
+  "Siza Suyana Diaz Bermudez": "Diaz Bermudez",
+  "Nicole De Rosa": "De Rosa",
+  "Louise Dos Santos": "Dos Santos",
+  "Raffaella Oberti Pinto": "Oberti Pinto",
+  "Sherim Van Geffen": "Van Geffen",
+  "Katarina Fedorova Coelho": "Fedorova Coelho",
+  "Ninon Pichard": "Ninon Pichard",
+  "Pablo Bueno Garcia": "Bueno Garcia",
+  "Andrea Astrain Maynez": "Astrain Maynez",
+  "Sarah Marcilly Vazquez": "Marcilly Vazquez",
+  "Deniels Van Lubeks": "Van Lubeks",
+  "Patrizio Romano Rossi Lopez": "Rossi Lopez",
+  "Camila Simone Arevalo Arias": "Arevalo Arias",
   "Billy Wilson French": "Wilson French",
   "Sara Schiavone Recio": "Schiavone Recio",
   "Natalia Acosta Moises": "Acosta Moises",
@@ -156892,5 +156932,5 @@
   "Gioia Fiori": "photos/4651026158a5d49a.jpg",
   "Ria Schiffner": "photos/6cdb147c64097b97.jpg"
  },
- "rev": "a011fa8042c16f54"
+ "rev": "e99641ad73375fb6"
 }
