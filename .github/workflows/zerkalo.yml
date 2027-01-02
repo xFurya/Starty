@@ -13,7 +13,8 @@ on:
 
 concurrency:
   group: zerkalo
-  cancel-in-progress: true
+  # не обрывать идущую заливку: первая копия большая, следующая подождёт
+  cancel-in-progress: false
 
 permissions:
   contents: read
