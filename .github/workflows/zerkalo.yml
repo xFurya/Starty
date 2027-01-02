@@ -48,18 +48,7 @@ jobs:
         run: python3 tools/zerkalo/zerkalo.py opublikovano "$RUNNER_TEMP/kopiya" --user "$WHO"
       - name: Отправить на GitVerse
         if: env.TOKEN != ''
-        working-directory: ${{ runner.temp }}/kopiya
-        run: |
-          set -euo pipefail
-          url="https://${WHO}:${TOKEN}@gitverse.ru/${WHO}/Starty.git"
-          git init -q -b pages
-          git config user.name "starty-zerkalo"
-          git config user.email "zerkalo@users.noreply.github.com"
-          # прошлая копия нужна, чтобы отправить только изменившиеся файлы
-          git fetch -q --depth 1 "$url" pages || true
-          git add -A
-          git commit -q -m "Сайт: копия с GitHub"
-          git push -q --force "$url" HEAD:pages
+        run: python3 tools/zerkalo/otpravka.py sait "$RUNNER_TEMP/kopiya" "https://${WHO}:${TOKEN}@gitverse.ru/${WHO}/Starty.git"
 
   kod:
     runs-on: ubuntu-latest
@@ -88,12 +77,13 @@ jobs:
             git fetch -q --no-tags "$otkuda" +refs/heads/dizayn-i-summa:refs/heads/dizayn-i-summa
             vetki+=(dizayn-i-summa)
           fi
-          # Ключ подписи Android с паролями (keystore/) на GitVerse не уходит: убирается из каждого коммита.
-          # Перед отправкой — проверка, что в копии не осталось ни одного файла ключа.
+          git show main:tools/zerkalo/otpravka.py > "$RUNNER_TEMP/otpravka.py"
+          # На GitVerse не уходят ключ подписи Android с паролями (keystore/) и старые сборки (site/app/):
+          # убираются из каждого коммита. Перед отправкой — проверка, что файлов ключа не осталось.
           FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f --prune-empty \
-            --index-filter 'git rm -r -q --cached --ignore-unmatch keystore' -- "${vetki[@]}" > /dev/null
+            --index-filter 'git rm -r -q --cached --ignore-unmatch keystore site/app' -- "${vetki[@]}" > /dev/null
           git rev-list --objects "${vetki[@]}" > spisok.txt
           if grep -qE '^[0-9a-f]+ (.*/)?keystore(/|$)|\.(jks|keystore|p12|pfx|pem)$|key\.properties$' spisok.txt; then
             echo "::error::в копии остался файл ключа, код не отправлен"; exit 1
           fi
-          git push -q --force "https://${WHO}:${TOKEN}@gitverse.ru/${WHO}/starty-core.git" "${vetki[@]}"
+          python3 "$RUNNER_TEMP/otpravka.py" kod . "https://${WHO}:${TOKEN}@gitverse.ru/${WHO}/starty-core.git" "${vetki[@]}"
