@@ -1,0 +1,175 @@
+/* Страница скачивания. Вид и движение из приложения: фото льда и прожекторы арены, стеклянные плиты с
+   толщиной, след конька и намерзающий лёд, PT Serif и PT Sans. */
+@font-face { font-family: PTS; font-weight: 400; font-display: swap; src: url(fonts/PTSans-Regular.woff2) format("woff2"); }
+@font-face { font-family: PTS; font-weight: 700; font-display: swap; src: url(fonts/PTSans-Bold.woff2) format("woff2"); }
+@font-face { font-family: PTF; font-weight: 700; font-display: swap; src: url(fonts/PTSerif-Bold.woff2) format("woff2"); }
+@font-face { font-family: PTF; font-style: italic; font-weight: 400 700; font-display: swap; src: url(fonts/PTSerif-Italic.woff2) format("woff2"); }
+
+:root {
+  --base: #07111C;
+  --ink: #E8F1FA; --ink2: #B4C7DA; --ink3: #7F99B4;
+  --accent: #80BBF2; --on-accent: #06101B; --deep: #2F6397;
+  --edge: rgba(255, 255, 255, .13);
+  /* кружки систем, промежуток между ними, высота большой кнопки; ширина кнопки равна ряду кружков */
+  --item: 76px; --gap: 15px; --main: 104px;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; min-height: 100svh; background: var(--base); color: var(--ink);
+  font: 400 16px/1.45 PTS, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+h1, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+
+/* лёд крупнее экрана, как в приложении: видны следы коньков */
+.ice-bg { position: fixed; inset: 0; z-index: -3; background: var(--base) url(ice-dark.jpg) 0 0 / auto 150% no-repeat; }
+.ice-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 12, 22, .76), rgba(4, 12, 22, .54) 48%, rgba(4, 12, 22, .8)); }
+@media (min-aspect-ratio: 7/5) { .ice-bg { background-size: cover; } }
+
+/* два цветных прожектора арены: цвет зависит от системы, которую скачивают. Слой маленький и
+   растянут трансформацией — перерисовывать весь экран не нужно */
+.light { position: fixed; z-index: -2; left: 0; top: 0; width: 160px; height: 160px; margin: -80px 0 0 -80px; pointer-events: none; will-change: transform; transition: background-color .45s ease;
+  -webkit-mask: radial-gradient(closest-side, #000, rgba(0, 0, 0, .36) 50%, transparent); mask: radial-gradient(closest-side, #000, rgba(0, 0, 0, .36) 50%, transparent); }
+.light.one { background: #22C3F3; opacity: .26; transform: translate(12vw, 12vh) scale(12); }
+.light.two { background: #5B6CF6; opacity: .24; transform: translate(92vw, 76vh) scale(12); }
+#ice { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+.page { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  padding: calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 10px); }
+
+.name { text-align: center; max-width: 440px; user-select: none; -webkit-user-select: none; text-shadow: 0 1px 14px rgba(3, 9, 18, .9), 0 0 3px rgba(3, 9, 18, .7); }
+.mark { display: block; width: 72px; height: 72px; border-radius: 18px; margin: 0 auto 18px; box-shadow: 0 5px 0 rgba(0, 10, 20, .4), 0 16px 30px rgba(0, 0, 0, .45); }
+h1 { font-family: PTF, Georgia, serif; font-weight: 700; font-size: clamp(32px, 9.4vw, 44px); line-height: 1.1; letter-spacing: -.012em; text-wrap: balance; }
+.name p { margin-top: 3px; font-size: 15.5px; color: var(--ink2); text-wrap: balance; }
+.name h1 + p { margin-top: 10px; }
+
+.get { display: flex; flex-direction: column; align-items: center; width: 100%; margin-top: 30px; }
+
+/* ——— стеклянная плита: свет сверху слева, снизу видна толщина ——— */
+.face {
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(150deg, rgba(36, 70, 106, .9), rgba(13, 31, 51, .86) 62%);
+  border: 1px solid var(--edge);
+}
+.face.lit { position: absolute; inset: 0; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.main, .ways a { position: relative; display: block; color: var(--ink); text-decoration: none; -webkit-user-drag: none; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none;
+  box-shadow: 0 5px 0 rgba(0, 10, 20, .42), 0 16px 24px rgba(0, 0, 0, .34); transition: box-shadow .25s ease, transform .11s ease, filter .11s ease; }
+/* нажатие: плита садится на лёд */
+.main:active, .ways a:active { transform: translateY(3px); filter: brightness(1.12); box-shadow: 0 2px 0 rgba(0, 10, 20, .42), 0 8px 14px rgba(0, 0, 0, .3); }
+.main.iced, .ways a.iced { box-shadow: 0 6px 0 var(--deep), 0 18px 30px rgba(0, 0, 0, .34); }
+
+/* большая кнопка для своей системы */
+.main { width: min(100%, calc(4 * var(--item) + 3 * var(--gap))); height: var(--main); border-radius: 30px; z-index: 3; }
+.main .face { gap: 18px; border-radius: inherit; }
+.main > .face:first-child { width: 100%; height: 100%; }
+.main .face.lit { inset: 0; }
+.words { display: flex; flex-direction: column; align-items: flex-start; }
+.words b { font: italic 600 31px/1.1 PTF, Georgia, serif; }
+.words i { font: 400 14.5px/1.35 PTS, system-ui, sans-serif; white-space: nowrap; opacity: .78; }
+.get-glyph { flex: none; width: 46px; height: 46px; fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.get-glyph .blade { stroke: var(--accent); }
+.lit .get-glyph .blade { stroke: var(--on-accent); }
+
+/* остальные системы: кружки из кругового меню приложения, в ряд */
+.ways { position: relative; z-index: 2; display: flex; justify-content: center; gap: var(--gap); margin-top: 24px; }
+.ways a { width: var(--item); height: var(--item); border-radius: 50%; }
+.ways .face { position: absolute; inset: 0; flex-direction: column; gap: 2px; border-radius: 50%; }
+.ways svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ways .thick { stroke-width: 2.8; }
+em { font: italic 600 13px/1.1 PTF, Georgia, serif; }
+
+.hint { min-height: 58px; max-width: 360px; margin: 6px 0 0; font-size: 13.5px; line-height: 1.4; text-align: center; color: var(--ink2); text-wrap: balance; opacity: 0; transition: opacity .2s ease; }
+.hint.on { opacity: 1; }
+
+/* без скрипта все пять кружков на месте */
+.ways { flex-wrap: wrap; }
+.js .ways { flex-wrap: nowrap; }
+
+/* значок прорисовывается, когда кружок выезжает из-под большой кнопки, как в меню приложения */
+.js .ways svg * { stroke-dasharray: 1 1; stroke-dashoffset: 1; transition: stroke-dashoffset .5s cubic-bezier(.16, 1, .3, 1); }
+.js li.awake svg * { stroke-dashoffset: 0; }
+.js .name { opacity: 0; transform: translateY(10px); }
+.js .up .name { opacity: 1; transform: none; transition: opacity .42s cubic-bezier(.16, 1, .3, 1), transform .42s cubic-bezier(.16, 1, .3, 1); }
+.js .main, .js .ways li { opacity: 0; }
+
+/* невысокий или узкий телефон */
+@media (max-height: 720px) {
+  :root { --item: 68px; --gap: 13px; --main: 92px; }
+  .mark { display: none; }
+  h1 { font-size: 32px; }
+  .name p { font-size: 14.5px; }
+  .get { margin-top: 22px; }
+  .hint { min-height: 56px; font-size: 13px; }
+  .words b { font-size: 28px; }
+}
+@media (max-width: 359px) {
+  :root { --item: 60px; --gap: 12px; --main: 86px; }
+  .main .face { gap: 12px; }
+  .words b { font-size: 25px; }
+  .ways svg { width: 24px; height: 24px; }
+  em { font-size: 11.5px; }
+}
+
+/* планшет и большой экран: всё крупнее */
+@media (min-width: 940px) and (min-height: 600px), (min-width: 600px) and (min-height: 850px) {
+  :root { --item: 104px; --gap: 22px; --main: 144px; }
+  .mark { display: block; width: 100px; height: 100px; border-radius: 25px; margin-bottom: 30px; }
+  h1 { font-size: clamp(48px, 4.6vw, 68px); }
+  .name { max-width: 500px; }
+  .name p { font-size: 20px; margin-top: 6px; }
+  .name h1 + p { margin-top: 18px; }
+  .main { border-radius: 40px; }
+  .main .face { gap: 26px; }
+  .get-glyph { width: 66px; height: 66px; }
+  .words b { font-size: 46px; }
+  .words i { font-size: 19px; }
+  .get { margin-top: 44px; }
+  .ways { margin-top: 34px; }
+  .ways svg { width: 37px; height: 37px; }
+  em { font-size: 17px; }
+  .hint { max-width: 460px; font-size: 15px; }
+}
+
+/* широкий экран: название слева, кнопки справа */
+@media (min-width: 940px) and (min-height: 600px) {
+  .page { flex-direction: row; justify-content: center; gap: clamp(48px, 8vw, 150px); }
+  .name { text-align: left; }
+  .mark { margin-left: 0; margin-right: 0; }
+  .get { width: calc(4 * var(--item) + 3 * var(--gap)); margin-top: 0; }
+}
+
+/* ноутбук поуже */
+@media (min-width: 940px) and (max-width: 1199px) and (min-height: 600px) {
+  :root { --item: 90px; --gap: 18px; --main: 126px; }
+  .page { padding-left: 44px; padding-right: 44px; }
+  .words b { font-size: 40px; }
+  .ways svg { width: 32px; height: 32px; }
+  em { font-size: 15px; }
+}
+
+/* телефон боком */
+@media (orientation: landscape) and (max-height: 599px) {
+  :root { --item: 66px; --gap: 14px; --main: 92px; }
+  .page { flex-direction: row; justify-content: center; gap: 44px; padding-top: 8px; padding-bottom: 8px; }
+  .name { text-align: left; max-width: 340px; }
+  .mark { display: block; width: 56px; height: 56px; border-radius: 14px; margin: 0 0 14px; }
+  h1 { font-size: 30px; }
+  .name p { font-size: 14px; }
+  .get { width: calc(4 * var(--item) + 3 * var(--gap)); margin-top: 0; }
+  .words b { font-size: 28px; }
+  .ways { margin-top: 18px; }
+  .ways svg { width: 23px; height: 23px; }
+  em { font-size: 12px; }
+  .hint { min-height: 0; font-size: 12px; margin-top: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

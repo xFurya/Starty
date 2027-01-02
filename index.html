@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Фигурное катание — календарь стартов</title>
+<meta name="description" content="Скачать «Фигурное катание»: Android, iPhone, Windows, Mac и браузер.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07111C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Фигурное катание">
+<meta property="og:title" content="Фигурное катание — календарь стартов">
+<meta property="og:description" content="Android, iPhone, Windows, Mac и браузер.">
+<meta property="og:url" content="https://xfurya.github.io/Starty/">
+<meta property="og:image" content="https://xfurya.github.io/Starty/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="app/icon-64.png">
+<link rel="apple-touch-icon" href="app/icon-180.png">
+<link rel="preload" href="assets/fonts/PTSerif-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/PTSerif-Italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/PTSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/landing.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+
+<div class="ice-bg" aria-hidden="true"></div>
+<div class="light one" aria-hidden="true"></div>
+<div class="light two" aria-hidden="true"></div>
+<canvas id="ice" aria-hidden="true"></canvas>
+
+<main class="page">
+  <header class="name">
+    <img class="mark" src="app/icon-180.png" alt="" width="72" height="72" draggable="false">
+    <h1>Фигурное катание</h1>
+    <p>Календарь стартов: расписание, трансляции, протоколы.</p>
+    <p>Российские и международные турниры, уведомления о начале.</p>
+  </header>
+
+  <div class="get">
+    <a class="main" id="main" href="web/">
+      <span class="face">
+        <svg class="get-glyph" viewBox="-16 -16 32 32" aria-hidden="true"><path class="down" d="M0-13V3M-7-4 0 3l7-7"/><path class="blade" d="M-13 8q0 4 5 4H7q5 0 7-5"/></svg>
+        <span class="words"><b>Открыть</b><i>в браузере</i></span>
+      </span>
+    </a>
+    <ul class="ways">
+      <li data-way="android" data-do="скачать" data-for="для Android">
+        <a href="app/Starty.apk" download aria-label="Скачать для Android">
+          <span class="face"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="7" y="2.5" width="12" height="21" rx="3" pathLength="1"/><path d="M13 6.2v.1M11 20h4" pathLength="1"/></svg><em>android</em></span>
+        </a>
+      </li>
+      <li data-way="iphone" data-do="установить" data-for="на iPhone">
+        <a href="iphone/" aria-label="Установить на iPhone">
+          <span class="face"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="6.5" y="2.5" width="13" height="21" rx="4.5" pathLength="1"/><path class="thick" d="M11 6h4" pathLength="1"/></svg><em>iphone</em></span>
+        </a>
+      </li>
+      <li data-way="windows" data-do="скачать" data-for="для Windows">
+        <a data-release="Starty-windows-setup.exe" href="https://github.com/xFurya/Starty/releases/latest/download/Starty-windows-setup.exe" aria-label="Скачать для Windows">
+          <span class="face"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4.5" y="5" width="17" height="12.5" rx="2" pathLength="1"/><path d="M2 21h22" pathLength="1"/></svg><em>windows</em></span>
+        </a>
+      </li>
+      <li data-way="mac" data-do="скачать" data-for="для Mac">
+        <a data-release="Starty-macos.dmg" href="https://github.com/xFurya/Starty/releases/latest/download/Starty-macos.dmg" aria-label="Скачать для Mac">
+          <span class="face"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="3.5" width="20" height="14" rx="2.5" pathLength="1"/><path d="M13 17.5v4.5M8.5 22h9" pathLength="1"/></svg><em>mac</em></span>
+        </a>
+      </li>
+      <li data-way="web" data-do="открыть" data-for="в браузере">
+        <a href="web/" aria-label="Открыть в браузере">
+          <span class="face"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="4" width="20" height="18" rx="4" pathLength="1"/><path d="M3 10h20M7 7.1v.1M10.5 7.1v.1" pathLength="1"/></svg><em>браузер</em></span>
+        </a>
+      </li>
+    </ul>
+    <p class="hint" id="hint"></p>
+  </div>
+</main>
+
+<script src="assets/landing.js" defer></script>
+</body>
+</html>
