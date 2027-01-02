@@ -1,0 +1,99 @@
+name: Копия на GitVerse
+
+# Кладётся в витрину как .github/workflows/zerkalo.yml (витрина открытая — минуты бесплатны).
+# Две копии: сайт со скачиваниями → открытый репозиторий Starty (ветка pages), код → закрытый starty-core.
+# Секреты витрины: GITVERSE_TOKEN (токен GitVerse с записью в репозитории) и SRC_PAT (чтение кода).
+# Без GITVERSE_TOKEN сценарий ничего не делает. Имя на GitVerse — переменная GITVERSE_USER, без неё Furya.
+# Идёт после каждого обновления расписания и сборки веб-версии, то есть по нескольку раз в день.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Обновление расписания", "Сборка веб-версии"]
+    types: [completed]
+
+concurrency:
+  group: zerkalo
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  WHO: ${{ vars.GITVERSE_USER || 'Furya' }}
+
+jobs:
+  sait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TOKEN: ${{ secrets.GITVERSE_TOKEN }}
+    steps:
+      - name: Есть ли токен
+        if: env.TOKEN == ''
+        run: echo "::warning::нет секрета GITVERSE_TOKEN, копия не делается"
+      - uses: actions/checkout@v5
+        if: env.TOKEN != ''
+      - name: Исходники
+        if: env.TOKEN != ''
+        uses: ./.github/actions/core
+        with:
+          token: ${{ secrets.SRC_PAT }}
+      - uses: actions/checkout@v5
+        if: env.TOKEN != ''
+        with:
+          ref: gh-pages
+          path: opublikovano
+      - name: Собрать копию
+        if: env.TOKEN != ''
+        run: python3 tools/zerkalo/zerkalo.py opublikovano "$RUNNER_TEMP/kopiya" --user "$WHO"
+      - name: Отправить на GitVerse
+        if: env.TOKEN != ''
+        working-directory: ${{ runner.temp }}/kopiya
+        run: |
+          set -euo pipefail
+          url="https://${WHO}:${TOKEN}@gitverse.ru/${WHO}/Starty.git"
+          git init -q -b pages
+          git config user.name "starty-zerkalo"
+          git config user.email "zerkalo@users.noreply.github.com"
+          # прошлая копия нужна, чтобы отправить только изменившиеся файлы
+          git fetch -q --depth 1 "$url" pages || true
+          git add -A
+          git commit -q -m "Сайт: копия с GitHub"
+          git push -q --force "$url" HEAD:pages
+
+  kod:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TOKEN: ${{ secrets.GITVERSE_TOKEN }}
+    steps:
+      - name: Копия кода без ключа подписи
+        if: env.TOKEN != ''
+        env:
+          SRC: ${{ secrets.SRC_PAT }}
+        run: |
+          set -euo pipefail
+          # открытый репозиторий отдаёт список веток без пароля: тогда код не отправляем
+          otvet=$(curl -s -o /dev/null -w '%{http_code}' "https://gitverse.ru/${WHO}/starty-core.git/info/refs?service=git-upload-pack")
+          case "$otvet" in
+            401|403|404) ;;
+            *) echo "::error::starty-core на GitVerse не выглядит закрытым (ответ $otvet), код не отправлен"; exit 1 ;;
+          esac
+          git init -q --bare "$RUNNER_TEMP/kod.git"
+          cd "$RUNNER_TEMP/kod.git"
+          otkuda="https://x-access-token:${SRC}@github.com/${GITHUB_REPOSITORY_OWNER}/starty-core.git"
+          git fetch -q --no-tags "$otkuda" +refs/heads/main:refs/heads/main
+          vetki=(main)
+          if git ls-remote --exit-code --heads "$otkuda" dizayn-i-summa > /dev/null; then
+            git fetch -q --no-tags "$otkuda" +refs/heads/dizayn-i-summa:refs/heads/dizayn-i-summa
+            vetki+=(dizayn-i-summa)
+          fi
+          # Ключ подписи Android с паролями (keystore/) на GitVerse не уходит: убирается из каждого коммита.
+          # Перед отправкой — проверка, что в копии не осталось ни одного файла ключа.
+          FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f --prune-empty \
+            --index-filter 'git rm -r -q --cached --ignore-unmatch keystore' -- "${vetki[@]}" > /dev/null
+          git rev-list --objects "${vetki[@]}" > spisok.txt
+          if grep -qE '^[0-9a-f]+ (.*/)?keystore(/|$)|\.(jks|keystore|p12|pfx|pem)$|key\.properties$' spisok.txt; then
+            echo "::error::в копии остался файл ключа, код не отправлен"; exit 1
+          fi
+          git push -q --force "https://${WHO}:${TOKEN}@gitverse.ru/${WHO}/starty-core.git" "${vetki[@]}"
